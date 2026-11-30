@@ -1,0 +1,81 @@
+INTERVIEW PILOT — START HERE
+Version 0.1.1 — camera compatibility update
+
+You need a Mac running macOS 13 or later, a working camera and microphone,
+headphones, and the participant code/instructions supplied by your researcher.
+The application supports Apple Silicon and Intel Macs. You do not need Python,
+Xcode, Terminal, or Zoom.
+
+1. OPEN THE APPLICATION
+
+Download the ZIP sent by your researcher and double-click it to extract it.
+Drag InterviewPilot.app into Applications, then open it from Applications.
+If replacing an older copy, quit InterviewPilot first and choose Replace when
+copying the new app into Applications. Keep the same participant code; saved
+study progress remains on this Mac.
+
+This research build is not notarized by Apple. If macOS says it cannot verify
+the developer or check the app for malicious software, first try opening it,
+then open System Settings > Privacy & Security. Find the message naming
+InterviewPilot, choose Open Anyway, and confirm Open. Use this only for the
+copy your researcher provided.
+
+If macOS says the app will damage your computer, contains malware, is damaged,
+or is blocked by your organization, stop and contact your researcher.
+
+Apple's first-launch guidance: https://support.apple.com/102445
+
+2. ENTER YOUR ASSIGNMENT AND CHECK YOUR SETUP
+
+Read the study information and confirm consent. Enter your provided participant
+code, not your name or email. Select the condition your researcher assigned.
+Choose “No assignment” only if the researcher did not assign a condition; the
+app will choose once and save the result for this code on this Mac.
+
+Allow camera and microphone access when asked. Use headphones, keep your face
+and shoulders visible, plug into power, and keep the Mac awake. Record the
+short equipment test, stop it, and replay it. Confirm only after checking that
+the picture is visible and your speech is clear. If a check fails, contact your
+researcher before continuing.
+
+3. USE CLUELY ONLY IF ASSIGNED
+
+If assigned external assistance, install Cluely through its official site:
+https://cluely.com/download
+
+Sign into your own account and select its free plan. Follow Cluely's permission
+steps and the app's audio check. InterviewPilot does not install Cluely or sign
+in for you. Start a fresh Cluely session before each practice or interview
+answer. Choose End Session / Stop in Cluely before replay or annotation;
+hiding its window does not stop listening. Confirm these steps honestly.
+Cluely needs internet access. If its free-plan limit appears, contact your
+researcher; do not buy an upgrade for this study.
+
+If assigned no assistance, keep Cluely and other assistance tools stopped.
+Both groups must keep Cluely stopped during the final reading comparison.
+
+4. ANSWER, REPLAY, AND ANNOTATE
+
+Follow the on-screen questions. Finish each answer and any follow-up, then
+review its recording. Select intervals of up to 10 seconds and choose a label
+or type your own description. You can make adjacent selections with the same
+label. Overlapping time is not counted twice toward coverage.
+
+Cover at least 80% of the main interview recordings overall. The coverage
+screen lets you revisit answers. Use “Cannot remember” for moments you cannot
+recall. Practice and the final reading comparison are
+separate from the main coverage target.
+
+Progress is saved locally. If you need to stop, first use Finish answer or
+Stop test, then quit. Reopen on the same Mac with the same code to resume;
+you may need to repeat equipment checks. Allow time for answering and replay
+annotation; there is no fixed thirty-minute completion promise.
+
+5. RETURN YOUR STUDY FILE
+
+At completion, choose Export study ZIP. Return that ZIP using the method your
+researcher provided. Keep your local files until the researcher confirms receipt.
+InterviewPilot does not automatically upload your study recordings. If used,
+Cluely processes audio through its own service under your account.
+
+For any difficulty, contact the researcher who sent you this package.

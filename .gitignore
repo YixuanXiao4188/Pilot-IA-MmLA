@@ -1,0 +1,28 @@
+# Local build products and participant/test data stay on this Mac.
+.build/
+.local-data/
+dist/*
+.DS_Store
+*.xcuserstate
+*.app/
+
+# Recordings and study exports must not enter repository history.
+*.mov
+*.mp4
+*.m4v
+*.avi
+*.mkv
+*.webm
+*.wav
+*.m4a
+*.mp3
+*.aac
+*.caf
+*.aiff
+*.zip
+
+# Reviewed distribution archives contain only the app, guide and manifest.
+!dist/InterviewPilot-Mac-Participant-Kit.zip
+!dist/InterviewPilot-Mac-Participant-Kit.zip.sha256
+!dist/InterviewPilot-Mac-Participant-Kit-0.1.1.zip
+!dist/InterviewPilot-Mac-Participant-Kit-0.1.1.zip.sha256

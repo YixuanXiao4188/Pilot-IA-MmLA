@@ -1,0 +1,78 @@
+import Foundation
+
+// Only for Command Line Tools installations without native XCTest. The original
+// test methods are compiled unchanged. This executes their assertions, but does
+// not claim to implement the complete XCTest framework or its runner lifecycle.
+public enum TestHarness {
+    public static var failures = 0
+    public static var assertions = 0
+    public static func failure(_ message: String, file: StaticString, line: UInt) {
+        failures += 1
+        print("FAIL \(file):\(line): \(message)")
+    }
+}
+
+open class XCTestCase {
+    public init() {}
+    open func setUpWithError() throws {}
+    open func tearDownWithError() throws {}
+}
+
+public func XCTFail(_ message: String = "", file: StaticString = #file, line: UInt = #line) {
+    TestHarness.assertions += 1
+    TestHarness.failure(message, file: file, line: line)
+}
+
+public func XCTAssertEqual<T: Equatable>(
+    _ first: @autoclosure () throws -> T, _ second: @autoclosure () throws -> T,
+    _ message: @autoclosure () -> String = "", file: StaticString = #file, line: UInt = #line
+) {
+    TestHarness.assertions += 1
+    do {
+        let left = try first(), right = try second()
+        if left != right { TestHarness.failure("\(left) != \(right). \(message())", file: file, line: line) }
+    } catch { TestHarness.failure("Unexpected error: \(error)", file: file, line: line) }
+}
+
+public func XCTAssertNotEqual<T: Equatable>(
+    _ first: @autoclosure () throws -> T, _ second: @autoclosure () throws -> T,
+    _ message: @autoclosure () -> String = "", file: StaticString = #file, line: UInt = #line
+) {
+    TestHarness.assertions += 1
+    do {
+        let left = try first(), right = try second()
+        if left == right { TestHarness.failure("Values unexpectedly equal. \(message())", file: file, line: line) }
+    } catch { TestHarness.failure("Unexpected error: \(error)", file: file, line: line) }
+}
+
+public func XCTAssertTrue(_ expression: @autoclosure () throws -> Bool, _ message: @autoclosure () -> String = "", file: StaticString = #file, line: UInt = #line) {
+    TestHarness.assertions += 1
+    do { if try !expression() { TestHarness.failure("Expected true. \(message())", file: file, line: line) } }
+    catch { TestHarness.failure("Unexpected error: \(error)", file: file, line: line) }
+}
+
+public func XCTAssertFalse(_ expression: @autoclosure () throws -> Bool, _ message: @autoclosure () -> String = "", file: StaticString = #file, line: UInt = #line) {
+    TestHarness.assertions += 1
+    do { if try expression() { TestHarness.failure("Expected false. \(message())", file: file, line: line) } }
+    catch { TestHarness.failure("Unexpected error: \(error)", file: file, line: line) }
+}
+
+public func XCTAssertThrowsError<T>(_ expression: @autoclosure () throws -> T, _ message: @autoclosure () -> String = "", file: StaticString = #file, line: UInt = #line) {
+    TestHarness.assertions += 1
+    do { _ = try expression(); TestHarness.failure("Expected an error. \(message())", file: file, line: line) }
+    catch {}
+}
+
+public func XCTAssertNoThrow<T>(_ expression: @autoclosure () throws -> T, _ message: @autoclosure () -> String = "", file: StaticString = #file, line: UInt = #line) {
+    TestHarness.assertions += 1
+    do { _ = try expression() }
+    catch { TestHarness.failure("Unexpected error \(error). \(message())", file: file, line: line) }
+}
+
+private struct UnwrapFailure: Error {}
+public func XCTUnwrap<T>(_ expression: @autoclosure () throws -> T?, file: StaticString = #file, line: UInt = #line) throws -> T {
+    TestHarness.assertions += 1
+    if let value = try expression() { return value }
+    TestHarness.failure("Expected non-nil value", file: file, line: line)
+    throw UnwrapFailure()
+}

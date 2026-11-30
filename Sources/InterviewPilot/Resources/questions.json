@@ -1,0 +1,122 @@
+{
+  "version": "pilot-interview-1",
+  "isPlaceholder": false,
+  "openingText": "Welcome, and thank you for taking part. This is a self-guided mock interview for a class research project. It is not a real job interview, and your answers will not be graded. The study application records your camera and microphone during recording steps. Review the study information and confirm that you agree to recording before continuing.\n\nYou will answer 12 questions covering four types: case studies, estimation (Fermi) questions, logic puzzles, and behavioral questions about past experiences. You may think aloud and write things down. After each question and any follow-up, you will immediately replay your answer and annotate what you remember doing. Answering time and replay/annotation time are separate; take the time you need for both.\n\nA short reading comparison follows the interview. Follow the instructions for the assistance condition assigned to you. If anything is unclear, contact the researcher before starting.",
+  "assistedInstructions": "You have been assigned to answer with external assistance. Use Cluely’s free plan as your only external assistance for the practice and interview questions. Keep other AI assistants, searches, and prepared answer material closed. Start a Cluely session using its own controls before recording each practice or interview answer, and confirm that it can hear the question and your voice. The study application records your camera and microphone directly; you do not need to join a video call. You may write things down. Stop Cluely before replaying or annotating each answer, then start a fresh session before the next answer. During review, describe how you actually used assistance, including suggestions you changed or did not use. Keep Cluely stopped during the final reading comparison and use only the supplied text for that task.",
+  "unassistedInstructions": "You have been assigned to answer without external assistance. Answer the interview questions using your own reasoning and experiences. Keep Cluely, other AI assistants, searches, and prepared answer material closed during the interview questions. You may write your own notes. The study application records your camera and microphone directly; you do not need to join a video call. After each answer, replay the recording and annotate what you remember doing. During the final reading comparison, consult only the supplied text and keep Cluely stopped.",
+  "questions": [
+    {
+      "id": "case-01",
+      "kind": "Case",
+      "difficulty": "Easy",
+      "sectionID": "case",
+      "sectionTitle": "Case studies",
+      "sectionInstructions": "For these case questions, consider the business situation and walk through how you would think about it. There is no single right answer. Explain how you structure the problem.",
+      "prompt": "A local ice cream shop wants to increase its revenue during the winter months. What are three practical ways it could do so?"
+    },
+    {
+      "id": "case-02",
+      "kind": "Case",
+      "difficulty": "Medium",
+      "sectionID": "case",
+      "sectionTitle": "Case studies",
+      "sectionInstructions": "For these case questions, consider the business situation and walk through how you would think about it. There is no single right answer. Explain how you structure the problem.",
+      "prompt": "A neighborhood coffee shop’s revenue dropped by 20% over the last two months, even though the same number of customers are walking through the door. How would you figure out why?"
+    },
+    {
+      "id": "case-03",
+      "kind": "Case",
+      "difficulty": "Hard",
+      "sectionID": "case",
+      "sectionTitle": "Case studies",
+      "sectionInstructions": "For these case questions, consider the business situation and walk through how you would think about it. There is no single right answer. Explain how you structure the problem.",
+      "prompt": "A popular music streaming app is considering introducing a cheaper ad-supported tier alongside its paid subscription. How should they decide if this will help or hurt the business overall?"
+    },
+    {
+      "id": "fermi-01",
+      "kind": "Fermi",
+      "difficulty": "Easy",
+      "sectionID": "fermi",
+      "sectionTitle": "Estimation",
+      "sectionInstructions": "For these estimation questions, sometimes called Fermi problems, estimate a number you may not know offhand. You are not expected to know the real answer. Explain how you break the problem into smaller pieces, state your assumptions, and combine them into an estimate. You may round numbers and write things down. For example, to estimate the number of piano tuners in Chicago, you could estimate the city’s population, how many households own a piano, how often a piano gets tuned, and how many tunings one tuner can do in a year.",
+      "prompt": "How many minutes is Harry Potter on screen across all eight Harry Potter films?"
+    },
+    {
+      "id": "fermi-02",
+      "kind": "Fermi",
+      "difficulty": "Medium",
+      "sectionID": "fermi",
+      "sectionTitle": "Estimation",
+      "sectionInstructions": "For these estimation questions, sometimes called Fermi problems, estimate a number you may not know offhand. You are not expected to know the real answer. Explain how you break the problem into smaller pieces, state your assumptions, and combine them into an estimate. You may round numbers and write things down. For example, to estimate the number of piano tuners in Chicago, you could estimate the city’s population, how many households own a piano, how often a piano gets tuned, and how many tunings one tuner can do in a year.",
+      "prompt": "How much office space is there in Manhattan?"
+    },
+    {
+      "id": "fermi-03",
+      "kind": "Fermi",
+      "difficulty": "Hard",
+      "sectionID": "fermi",
+      "sectionTitle": "Estimation",
+      "sectionInstructions": "For these estimation questions, sometimes called Fermi problems, estimate a number you may not know offhand. You are not expected to know the real answer. Explain how you break the problem into smaller pieces, state your assumptions, and combine them into an estimate. You may round numbers and write things down. For example, to estimate the number of piano tuners in Chicago, you could estimate the city’s population, how many households own a piano, how often a piano gets tuned, and how many tunings one tuner can do in a year.",
+      "prompt": "The Milan Cortina 2026 Winter Olympics gave a medal to every athlete on the podium, one each for every member of a winning team. How much did all those medals weigh in total?"
+    },
+    {
+      "id": "logic-01",
+      "kind": "Logic",
+      "difficulty": "Easy",
+      "sectionID": "logic",
+      "sectionTitle": "Logic",
+      "sectionInstructions": "These logic questions have exact answers. Talk through your reasoning as you go. It is fine to try an approach, realize it does not work, and try another. If you get stuck, explain where you are stuck.",
+      "prompt": "A jacket costs $100. A store raises the price by 20%, and then puts it on sale for 20% off. What is the final price?"
+    },
+    {
+      "id": "logic-02",
+      "kind": "Logic",
+      "difficulty": "Medium",
+      "sectionID": "logic",
+      "sectionTitle": "Logic",
+      "sectionInstructions": "These logic questions have exact answers. Talk through your reasoning as you go. It is fine to try an approach, realize it does not work, and try another. If you get stuck, explain where you are stuck.",
+      "prompt": "You have a 3-gallon jug and a 5-gallon jug, plus an unlimited supply of water. How do you measure out exactly 4 gallons?"
+    },
+    {
+      "id": "logic-03",
+      "kind": "Logic",
+      "difficulty": "Hard",
+      "sectionID": "logic",
+      "sectionTitle": "Logic",
+      "sectionInstructions": "These logic questions have exact answers. Talk through your reasoning as you go. It is fine to try an approach, realize it does not work, and try another. If you get stuck, explain where you are stuck.",
+      "prompt": "You have 12 identical-looking coins, and one of them is slightly heavier or lighter than the rest. Using a balance scale only three times, how do you find the odd coin and determine whether it is heavier or lighter?"
+    },
+    {
+      "id": "behavioral-01",
+      "kind": "Behavioral",
+      "difficulty": "Easy",
+      "sectionID": "behavioral",
+      "sectionTitle": "Behavioral",
+      "sectionInstructions": "These questions concern your past experiences. Examples from school, work, clubs, or personal projects are welcome. Answer the main question, then respond to its follow-up.",
+      "prompt": "Tell me about a project where your first approach didn’t work. What did you do next?",
+      "followUp": "What was the first clue that you needed to change your approach?"
+    },
+    {
+      "id": "behavioral-02",
+      "kind": "Behavioral",
+      "difficulty": "Medium",
+      "sectionID": "behavioral",
+      "sectionTitle": "Behavioral",
+      "sectionInstructions": "These questions concern your past experiences. Examples from school, work, clubs, or personal projects are welcome. Answer the main question, then respond to its follow-up.",
+      "prompt": "Tell me about a time you and a teammate disagreed about how to approach a task. How did you decide what to do?",
+      "followUp": "What was the strongest argument for your teammate’s approach?"
+    },
+    {
+      "id": "behavioral-03",
+      "kind": "Behavioral",
+      "difficulty": "Hard",
+      "sectionID": "behavioral",
+      "sectionTitle": "Behavioral",
+      "sectionInstructions": "These questions concern your past experiences. Examples from school, work, clubs, or personal projects are welcome. Answer the main question, then respond to its follow-up.",
+      "prompt": "Tell me about a time you had too much to finish before a deadline. How did you decide what to do first?",
+      "followUp": "What would you have done differently if you’d had half as much time?"
+    }
+  ],
+  "readingText": "A community library is testing a new booking system. Visitors may reserve a desk for up to two hours. Unclaimed reservations are released after fifteen minutes. Quiet desks and group desks are listed separately, and visitors can change their booking once per day.",
+  "readingPrompt": "Consult the text and explain the booking rules in your own words. Keep Cluely stopped and use only the supplied text for this task."
+}
