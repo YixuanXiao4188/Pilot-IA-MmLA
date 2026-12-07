@@ -1,0 +1,144 @@
+{
+  "status": "passed",
+  "scope": "Full-sizeLOCALslide11\u201320visualreviewplusnativePPTXnumeric/copy/noteschecksfor4-speakerrevision. Onlythisreceiptwritten.",
+  "reviewed_slides": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "dimensions_px": [
+    1280,
+    720
+  ],
+  "pptx": "deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation.pptx",
+  "pptx_sha256": "dd9b07365ff9121b3e02db9f64ba8eceaa6d746c1f982846d022ab8eee0335dc",
+  "source_builder_sha256": "9bbf5fe2092c2eeb192e1ffc97ce06f6d06c8acec0f9831e0822a7b07c756132",
+  "script_sha256": "3049dc4930314c60351ba9c0f159f4c2f48ca7090076acc283b891ac55ec4090",
+  "slide_images_sha256": {
+    "11": "3959895fba01b96c721ee1eae8574bf2661fc567ff3a04ef620993fe96a08ef0",
+    "12": "84561d577fbea4b0839e2b100f57dba380be622197d2031035a5d90083e3f432",
+    "13": "c37fc65af6503995d61d27c0f5b2656ea7f6dc08be35ab619bc6c04837791837",
+    "14": "d937ba3880b5440edddff1182a50b8b1fcb29edb5241897985730dbfbd7fc486",
+    "15": "bcdad874dd8857114fedfc6459357bd4259d660f7f2507dd4a5a8024dbb48fe9",
+    "16": "c94a439705a226dacd763c84d922ff1085b8faef7b5dbad6b05e9692b34e1102",
+    "17": "19529ea5dd4b67121fa3711fcf15c2f78530075d92d2577fab558dd3df29bb06",
+    "18": "9de0b31ae91e13087cb4ca81d1579af95e002096fd5843a1c0c34dcd18aa1d81",
+    "19": "c0ba3193a68426e6a5d80941b316cb75923499e18bc441365741b50987bc3482",
+    "20": "99f04628896364620fc08dbe61fef8dc671af3632ac5a93575701139e0a86cb8"
+  },
+  "checks": [
+    "11:top5ranking/single-fieldcountsconsistentwithsealedsources;100scoreexplicitlydistinctfrom100percentaccuracy",
+    "12:all8per1000tokenratesandtaskorderingreversalmatchsource;candidateaccuracy/orderconfoundvisible",
+    "13:all9gazevaluesandP05task-changeinfluenceclaimaccurate;newtitleavoidsestablishedsetup/psychologicalcause",
+    "14:12mode-recallvaluesandall6cross-entropy-versus-baselineclaimcorrect;thresholdsensitivitydoesnotrefitStage2",
+    "15\u201316:classcounts,Brierandwindow-scopecomparisonmatchsource;4/7always-unassistedreferencecorrect",
+    "17:678/827=81.98percent;P05/P07first-addelapsed-delayunitscorrect;nooverlap",
+    "18:hardline+19.91pp/\u221221.31ppfullyvisibleandcorrect;20-field90.2percentavailabilitycorrect;hypothesisislabelled",
+    "11\u201320:eachnativeNotespartretainsitsfullfirstscriptparagraphandpresenterguidance",
+    "19:titlefitsonevisibleline;actual-useandreferencegapsaccuratelystated",
+    "20:closurestatesfeasiblemeasurements/candidatepatternsandfuturetests;noestablisheddetector/causalclaim"
+  ],
+  "visual_findings": [
+    "All10titlesfitonevisibleline",
+    "Alltables/figures/qualificationlines/sourcefooters/pagenumberslegible",
+    "Nooverlaporclippedhardlineonslide18",
+    "Slide19titlefits",
+    "Slide20stepstextandclosurefitwithoutoverlap",
+    "MotivationlinksF/B/Mareexplicitinvisiblecopyandnotes"
+  ],
+  "unresolved_issues": [],
+  "timing_claim_scope": "Theplannedfoursectionranges4\u20134.5,3\u20133.5,4\u20134.5,4\u20135minsumto15\u201317.5minconsistentwith15\u201318minbrief. Noactualtimedrehearsalverified.",
+  "not_claimed": [
+    "PowerPointapplicationtesting",
+    "Humanmeasurementaccuracy",
+    "Reliableactual-useinference",
+    "Causaleffectofassistance"
+  ],
+  "notes_full_script_check": {
+    "slides": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "complete_spoken_paragraphs_verified": 31,
+    "status": "passed",
+    "final_reviewed_pptx": true
+  },
+  "original_reviewed_candidate_sha256": "73b66dac03a94cb285cb9e5cd5d3cc0478108e03b382815d0f1ce5184d80cc28",
+  "final_revision_continuity": {
+    "status": "passed",
+    "all_10_reviewed_slide_images_unchanged": true,
+    "later_visible_edits_confined_to_slides": [
+      2,
+      3,
+      9
+    ],
+    "full_native_notes_check": "research/presentation-revision-20-2026-12-07/four-speaker-notes-check.json"
+  },
+  "prior_reviewed_pptx": "deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation-20-Slides.pptx",
+  "prior_reviewed_pptx_sha256": "dd9b07365ff9121b3e02db9f64ba8eceaa6d746c1f982846d022ab8eee0335dc",
+  "review_inheritance": {
+    "slides11_to20_substantive_XML_identical": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "ignored_only_nonsemantic_creationId_and_chart_relationshipId_changes_on": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "chart_relationships_resolved_to_identical_chart_XML_sha256": true,
+    "notes11_to20_substantive_XML_identical": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "image_hashes_still_identical_on": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "rationale": "Reviewedbuildchangesonlyslides2/3/9. All11\u201320text,geometry,tablevalues,stylesandresolvedchartbytesareunchanged;someexport-generatedIDsdiffer."
+  }
+}

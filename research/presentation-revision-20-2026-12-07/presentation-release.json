@@ -1,5 +1,5 @@
 {
-  "status": "ready",
+  "status": "historical-superseded",
   "total_slides": 20,
   "main_slides": 20,
   "backup_slides": 0,
@@ -41,5 +41,6 @@
   "saved_cloud_page_id": "page_a89e7bb2c9b88191a5bea8e99f1bfac9",
   "source_report": "deliverables/pilot-report-2026-12-07/AI-Assistance-Mock-Interview-Pilot-Report.docx",
   "source_slide_data": "research/presentation-release-2026-12-07/slide-content.json",
-  "changes": "Presentation condensation and motivation/background restoration only. No new measurements, fits or significance tests."
+  "changes": "Presentation condensation and motivation/background restoration only. No new measurements, fits or significance tests.",
+  "superseded_by": "research/presentation-revision-20-2026-12-07/four-speaker-release.json"
 }

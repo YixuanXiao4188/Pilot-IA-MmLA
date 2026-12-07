@@ -1,0 +1,179 @@
+{
+  "status": "passed",
+  "reviewer": "deck_story",
+  "review_scope": "Final LOCALfour-speaker presentationraster1–10inspected individuallyatfull1280x720resolution. No hashinheritance fromearlierdeck.",
+  "motivation_connection_assessment": "Openingnowconnects interpretation of interviewperformance tofeasibility,behavior andmodeling questions; IA is explicitly informedmeasurement work; mappings andspeaker handoffs arevisible beforefindings.",
+  "slides": [
+    {
+      "slide": 1,
+      "path": ".local-data/presentation-four-speakers/slide-1.png",
+      "sha256": "218d071d2b5c445fa9dfa3b344c815c88a5488bfea43831562410c24e0ecb597",
+      "individually_inspected_full_size": true,
+      "checks": [
+        "Clear IA-informed MMLA pilot framing",
+        "Assigned-condition prediction wording accurate",
+        "Four-speaker15–18minute allocation visible without invented identities"
+      ],
+      "status": "passed"
+    },
+    {
+      "slide": 2,
+      "path": ".local-data/presentation-four-speakers/slide-2.png",
+      "sha256": "c42956f2f587bb507b13aae076a72e181c16abfa51868b1fe414d6bde9038963",
+      "individually_inspected_full_size": true,
+      "checks": [
+        "Practical motivation,academic question andpilot tests prominently separated",
+        "Matches current argument-map recommended copy",
+        "Assigned-condition/actual-suggestion-use boundary visible",
+        "No clipping or overlap",
+        "Final practical question explicitly asks about undisclosed AI assistance; rechecked after revision"
+      ],
+      "status": "passed"
+    },
+    {
+      "slide": 3,
+      "path": ".local-data/presentation-four-speakers/slide-3.png",
+      "sha256": "24a923409e073640f925ec35d1136e046e2699009f78fa2c29b53115ee4f469e",
+      "individually_inspected_full_size": true,
+      "checks": [
+        "IA now explicitly informs interpretation rather than claiming completed IA sequence analysis",
+        "Heller/Nielsen contexts andcoordination concepts accurate",
+        "Sequence analysis andlabel validation future status visible",
+        "Callout andsource text legible",
+        "Final footnote states that neither source validates the six categories or direct private-thought measurement; rechecked after revision"
+      ],
+      "status": "passed"
+    },
+    {
+      "slide": 4,
+      "path": ".local-data/presentation-four-speakers/slide-4.png",
+      "sha256": "6ac4815bf3abe2cdd3118b6215f6274b2a5df4feaf03fe68851b52e67db8b25e",
+      "individually_inspected_full_size": true,
+      "checks": [
+        "MMLA/EZ,offloading andtask-dependentAI foundations accurate",
+        "Names/years match verified report references",
+        "F/B link andtransfer boundary explicit"
+      ],
+      "status": "passed"
+    },
+    {
+      "slide": 5,
+      "path": ".local-data/presentation-four-speakers/slide-5.png",
+      "sha256": "ae2d6f005bec7e02d6768082700d76c1831d19055526052b19c87818e52934ae",
+      "individually_inspected_full_size": true,
+      "checks": [
+        "F/B/M questions correspond to source argument map",
+        "Evidence slide references7/17,9–13,14–16 correct",
+        "Four speaker ranges1–6/7–10/11–14/15–20 coverall20slides",
+        "Both native tables fit andremain readable"
+      ],
+      "status": "passed"
+    },
+    {
+      "slide": 6,
+      "path": ".local-data/presentation-four-speakers/slide-6.png",
+      "sha256": "a063bf3d73f91ae0e1b566e5b22e1c55ee4a2b3fb0e9f8ce2d9333bc17961f67",
+      "individually_inspected_full_size": true,
+      "checks": [
+        "3assigned-assisted/4unassisted,84responses,127.43media minutes correct",
+        "Twelve fixed-order questions andnotes permissions accurate",
+        "Researcher-assignment andtask/item/order boundaries visible"
+      ],
+      "status": "passed"
+    },
+    {
+      "slide": 7,
+      "path": ".local-data/presentation-four-speakers/slide-7.png",
+      "sha256": "0bc1d3593fb1cfcf9ddcbcc51c95e6d59785c196567dee553599d00907698cbe",
+      "individually_inspected_full_size": true,
+      "checks": [
+        "20-field1272/1410jointcoverage rounds90.2%",
+        "64observed,13unavailable,2quality counts correct",
+        "Joint-core vsoriginal18scope distinguished",
+        "Accuracy remains unvalidated inqualification"
+      ],
+      "status": "passed"
+    },
+    {
+      "slide": 8,
+      "path": ".local-data/presentation-four-speakers/slide-8.png",
+      "sha256": "c4380ec4ea75d95b6f4c2d04b25b682b05116d19605b6b0282bc0b14a8276c25",
+      "individually_inspected_full_size": true,
+      "checks": [
+        "Two-stage/direct routes andtraining-foldselection depictedclearly",
+        "5s/L2/participant holdout framing correct",
+        "Unknown-report exclusion andindependentN7 stated"
+      ],
+      "status": "passed"
+    },
+    {
+      "slide": 9,
+      "path": ".local-data/presentation-four-speakers/slide-9.png",
+      "sha256": "4c480a2b5bb5ca94b0acd7adb9b7e71fc588ecf7530e9583806dd10abf805da8",
+      "individually_inspected_full_size": true,
+      "checks": [
+        "Wording30.73/10.82 andworking-out12.97/34.28 matchsource",
+        "+19.91/−21.31percentage-point changes correct",
+        "Six reported-share bar heights consistent with source",
+        "Protocol-only denominator andno-corrected-effect interpretation present",
+        "Final qualification identifies wording BH q=.3429 explicitly; rechecked after revision"
+      ],
+      "status": "passed"
+    },
+    {
+      "slide": 10,
+      "path": ".local-data/presentation-four-speakers/slide-10.png",
+      "sha256": "0a833887ca4ee42dc976e0e5b3cb4417dc620f06a684fc4957ca5a2df02f2d1a",
+      "individually_inspected_full_size": true,
+      "checks": [
+        "P01following54.11%andallseven displayed values matchprotocolprofiles",
+        "Assigned-unassisted qualification visible",
+        "Following report doesnotidentifyconsultedsource caveat accurate",
+        "Chart labels andcallout fit"
+      ],
+      "status": "passed"
+    }
+  ],
+  "blocking_layout_issues": [],
+  "numeric_errors": [],
+  "clarifications": [],
+  "source_hashes": {
+    "research/presentation-revision-20-2026-12-07/revise-four-speakers.mjs": "9bbf5fe2092c2eeb192e1ffc97ce06f6d06c8acec0f9831e0822a7b07c756132",
+    "research/presentation-revision-20-2026-12-07/argument-map.json": "6d818af148c81f62d6bcd4058bcbd600383a16a773c61b1e9782a1d0f3dfe44f",
+    "research/pilot-report-2026-12-07/contributions/numeric-manifest.json": "ba26fd0a4b84bd63665b046d03edefccdb8edaa1009c1eaf8213d029be9a57c0"
+  },
+  "check_limits": "Raster review verifies displayedfacts,fit andconnections. Parent package/script checks establish total slidecount,nativeeditability andnotes/script persistence.",
+  "clarifications_resolved": [
+    {
+      "slide": 9,
+      "prior_issue": "The correct .3429 value lacked an explicit mode/statistic label.",
+      "final_text": "B: A formulation-shift hypothesis. Reported-time shares only. No corrected mode effect (wording BH q = .3429)",
+      "individually_reinspected_full_size": true
+    }
+  ],
+  "remaining_required_fixes": [],
+  "reviewed_final_pptx_sha256": "dd9b07365ff9121b3e02db9f64ba8eceaa6d746c1f982846d022ab8eee0335dc",
+  "final_validation_report": {
+    "path": ".local-data/presentation-four-speakers/Pilot-Study-Presentation-Four-Speakers-Reviewed-validation.json",
+    "sha256": "6d522b418bbae778b87bc734d0a5f08accd18eda7686b8c0c78057ec229403e3"
+  },
+  "final_changed_slides_reinspected": [
+    2,
+    3,
+    9
+  ],
+  "raster_hash_changes_since_previous_review": [
+    2,
+    3,
+    9
+  ],
+  "unchanged_slides_inherit_individual_full_size_review": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10
+  ]
+}

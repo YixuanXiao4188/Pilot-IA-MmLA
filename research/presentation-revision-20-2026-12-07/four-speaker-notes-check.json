@@ -1,0 +1,133 @@
+{
+  "status": "passed",
+  "presentation_sha256": "dd9b07365ff9121b3e02db9f64ba8eceaa6d746c1f982846d022ab8eee0335dc",
+  "script_sha256": "3049dc4930314c60351ba9c0f159f4c2f48ca7090076acc283b891ac55ec4090",
+  "all_20_native_notes_match_spoken_script": true,
+  "handovers_at": [
+    6,
+    10,
+    14
+  ],
+  "slides": [
+    {
+      "slide": 1,
+      "speaker": 1,
+      "spoken_paragraphs_verified": 1,
+      "script_and_sources_present": true
+    },
+    {
+      "slide": 2,
+      "speaker": 1,
+      "spoken_paragraphs_verified": 3,
+      "script_and_sources_present": true
+    },
+    {
+      "slide": 3,
+      "speaker": 1,
+      "spoken_paragraphs_verified": 3,
+      "script_and_sources_present": true
+    },
+    {
+      "slide": 4,
+      "speaker": 1,
+      "spoken_paragraphs_verified": 3,
+      "script_and_sources_present": true
+    },
+    {
+      "slide": 5,
+      "speaker": 1,
+      "spoken_paragraphs_verified": 3,
+      "script_and_sources_present": true
+    },
+    {
+      "slide": 6,
+      "speaker": 1,
+      "spoken_paragraphs_verified": 3,
+      "script_and_sources_present": true
+    },
+    {
+      "slide": 7,
+      "speaker": 2,
+      "spoken_paragraphs_verified": 3,
+      "script_and_sources_present": true
+    },
+    {
+      "slide": 8,
+      "speaker": 2,
+      "spoken_paragraphs_verified": 3,
+      "script_and_sources_present": true
+    },
+    {
+      "slide": 9,
+      "speaker": 2,
+      "spoken_paragraphs_verified": 4,
+      "script_and_sources_present": true
+    },
+    {
+      "slide": 10,
+      "speaker": 2,
+      "spoken_paragraphs_verified": 3,
+      "script_and_sources_present": true
+    },
+    {
+      "slide": 11,
+      "speaker": 3,
+      "spoken_paragraphs_verified": 3,
+      "script_and_sources_present": true
+    },
+    {
+      "slide": 12,
+      "speaker": 3,
+      "spoken_paragraphs_verified": 3,
+      "script_and_sources_present": true
+    },
+    {
+      "slide": 13,
+      "speaker": 3,
+      "spoken_paragraphs_verified": 4,
+      "script_and_sources_present": true
+    },
+    {
+      "slide": 14,
+      "speaker": 3,
+      "spoken_paragraphs_verified": 4,
+      "script_and_sources_present": true
+    },
+    {
+      "slide": 15,
+      "speaker": 4,
+      "spoken_paragraphs_verified": 3,
+      "script_and_sources_present": true
+    },
+    {
+      "slide": 16,
+      "speaker": 4,
+      "spoken_paragraphs_verified": 3,
+      "script_and_sources_present": true
+    },
+    {
+      "slide": 17,
+      "speaker": 4,
+      "spoken_paragraphs_verified": 3,
+      "script_and_sources_present": true
+    },
+    {
+      "slide": 18,
+      "speaker": 4,
+      "spoken_paragraphs_verified": 2,
+      "script_and_sources_present": true
+    },
+    {
+      "slide": 19,
+      "speaker": 4,
+      "spoken_paragraphs_verified": 3,
+      "script_and_sources_present": true
+    },
+    {
+      "slide": 20,
+      "speaker": 4,
+      "spoken_paragraphs_verified": 3,
+      "script_and_sources_present": true
+    }
+  ]
+}

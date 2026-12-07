@@ -48,21 +48,21 @@
     },
     {
       "published_path": "README.md",
-      "canonical_source_sha256": "c5db6c7fa1acef511f3b64fa89d2915608ec2c3c4c0986ae2f6d0aaf13c09fb4",
-      "published_sha256": "c5db6c7fa1acef511f3b64fa89d2915608ec2c3c4c0986ae2f6d0aaf13c09fb4",
-      "canonical_source_bytes": 20467,
-      "published_bytes": 20467,
-      "transformation": "presentation-revision-byte-copy",
+      "canonical_source_sha256": "74bdb9c9aaab7f1aec019ddbbfd0cc7f19d99a7057a6dff186a7dffc22e6116d",
+      "published_sha256": "74bdb9c9aaab7f1aec019ddbbfd0cc7f19d99a7057a6dff186a7dffc22e6116d",
+      "canonical_source_bytes": 21225,
+      "published_bytes": 21225,
+      "transformation": "four-speaker-presentation-byte-copy",
       "bytes_changed": false,
       "portable_reproducibility_copy": false
     },
     {
       "published_path": "RESEARCH-INDEX.md",
-      "canonical_source_sha256": "98798f5ded48de210c159fa42d09d87e6a752515351416c80cc175b02e6a7f7e",
-      "published_sha256": "98798f5ded48de210c159fa42d09d87e6a752515351416c80cc175b02e6a7f7e",
-      "canonical_source_bytes": 4024,
-      "published_bytes": 4024,
-      "transformation": "presentation-revision-byte-copy",
+      "canonical_source_sha256": "da4a0aa97dc91c659db83af6acfb99e8f63578f53ad6b64bd4ae1547170d17a4",
+      "published_sha256": "da4a0aa97dc91c659db83af6acfb99e8f63578f53ad6b64bd4ae1547170d17a4",
+      "canonical_source_bytes": 4771,
+      "published_bytes": 4771,
+      "transformation": "four-speaker-presentation-byte-copy",
       "bytes_changed": false,
       "portable_reproducibility_copy": false
     },
@@ -19718,31 +19718,41 @@
     },
     {
       "published_path": "deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation-20-Slides.pptx",
-      "canonical_source_sha256": "3f2039fbba39655b72dd16f132d150b61d478c1c760bd9bbf7fabdc485572754",
-      "published_sha256": "3f2039fbba39655b72dd16f132d150b61d478c1c760bd9bbf7fabdc485572754",
-      "canonical_source_bytes": 124805,
-      "published_bytes": 124805,
-      "transformation": "presentation-revision-byte-copy",
+      "canonical_source_sha256": "dd9b07365ff9121b3e02db9f64ba8eceaa6d746c1f982846d022ab8eee0335dc",
+      "published_sha256": "dd9b07365ff9121b3e02db9f64ba8eceaa6d746c1f982846d022ab8eee0335dc",
+      "canonical_source_bytes": 130981,
+      "published_bytes": 130981,
+      "transformation": "four-speaker-presentation-byte-copy",
       "bytes_changed": false,
       "portable_reproducibility_copy": false
     },
     {
       "published_path": "deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation.pptx",
-      "canonical_source_sha256": "3f2039fbba39655b72dd16f132d150b61d478c1c760bd9bbf7fabdc485572754",
-      "published_sha256": "3f2039fbba39655b72dd16f132d150b61d478c1c760bd9bbf7fabdc485572754",
-      "canonical_source_bytes": 124805,
-      "published_bytes": 124805,
-      "transformation": "presentation-revision-byte-copy",
+      "canonical_source_sha256": "dd9b07365ff9121b3e02db9f64ba8eceaa6d746c1f982846d022ab8eee0335dc",
+      "published_sha256": "dd9b07365ff9121b3e02db9f64ba8eceaa6d746c1f982846d022ab8eee0335dc",
+      "canonical_source_bytes": 130981,
+      "published_bytes": 130981,
+      "transformation": "four-speaker-presentation-byte-copy",
       "bytes_changed": false,
       "portable_reproducibility_copy": false
     },
     {
       "published_path": "deliverables/pilot-presentation-2026-12-07/README.md",
-      "canonical_source_sha256": "294cb195ed3c3a9472da4ea4bddcfadf87bc2afd60bcb1eaf8eb218584528df5",
-      "published_sha256": "294cb195ed3c3a9472da4ea4bddcfadf87bc2afd60bcb1eaf8eb218584528df5",
-      "canonical_source_bytes": 1723,
-      "published_bytes": 1723,
-      "transformation": "presentation-revision-byte-copy",
+      "canonical_source_sha256": "b7e4dc3d072cb209c6923e2310f46b5db8bdd9b2fb97fcb5a072cea38862c827",
+      "published_sha256": "b7e4dc3d072cb209c6923e2310f46b5db8bdd9b2fb97fcb5a072cea38862c827",
+      "canonical_source_bytes": 2718,
+      "published_bytes": 2718,
+      "transformation": "four-speaker-presentation-byte-copy",
+      "bytes_changed": false,
+      "portable_reproducibility_copy": false
+    },
+    {
+      "published_path": "deliverables/pilot-presentation-2026-12-07/SPEAKING-SCRIPT.md",
+      "canonical_source_sha256": "3049dc4930314c60351ba9c0f159f4c2f48ca7090076acc283b891ac55ec4090",
+      "published_sha256": "3049dc4930314c60351ba9c0f159f4c2f48ca7090076acc283b891ac55ec4090",
+      "canonical_source_bytes": 17387,
+      "published_bytes": 17387,
+      "transformation": "four-speaker-presentation-byte-copy",
       "bytes_changed": false,
       "portable_reproducibility_copy": false
     },
@@ -24297,11 +24307,31 @@
     },
     {
       "published_path": "research/presentation-revision-20-2026-12-07/README.md",
-      "canonical_source_sha256": "fe0f6fac03bd430bcd8cdd48b02254a5813403526554a380b2811f221326fd17",
-      "published_sha256": "fe0f6fac03bd430bcd8cdd48b02254a5813403526554a380b2811f221326fd17",
-      "canonical_source_bytes": 3673,
-      "published_bytes": 3673,
-      "transformation": "presentation-revision-byte-copy",
+      "canonical_source_sha256": "adcccd004aadb3c2b13ef0f7ec1070773d9f93177a566a35c0a326e17fd25806",
+      "published_sha256": "adcccd004aadb3c2b13ef0f7ec1070773d9f93177a566a35c0a326e17fd25806",
+      "canonical_source_bytes": 6471,
+      "published_bytes": 6471,
+      "transformation": "four-speaker-presentation-byte-copy",
+      "bytes_changed": false,
+      "portable_reproducibility_copy": false
+    },
+    {
+      "published_path": "research/presentation-revision-20-2026-12-07/argument-map.json",
+      "canonical_source_sha256": "6d818af148c81f62d6bcd4058bcbd600383a16a773c61b1e9782a1d0f3dfe44f",
+      "published_sha256": "6d818af148c81f62d6bcd4058bcbd600383a16a773c61b1e9782a1d0f3dfe44f",
+      "canonical_source_bytes": 14786,
+      "published_bytes": 14786,
+      "transformation": "four-speaker-presentation-byte-copy",
+      "bytes_changed": false,
+      "portable_reproducibility_copy": false
+    },
+    {
+      "published_path": "research/presentation-revision-20-2026-12-07/build-four-speakers.mjs",
+      "canonical_source_sha256": "05e495ea6fd42ad5cccddd563c365c3e92b6105c8abb4d7004e4b1b1facf7688",
+      "published_sha256": "05e495ea6fd42ad5cccddd563c365c3e92b6105c8abb4d7004e4b1b1facf7688",
+      "canonical_source_bytes": 3432,
+      "published_bytes": 3432,
+      "transformation": "four-speaker-presentation-byte-copy",
       "bytes_changed": false,
       "portable_reproducibility_copy": false
     },
@@ -24311,7 +24341,7 @@
       "published_sha256": "6810df7b378f2e35d77022522bc2869bc458b62ecd3a3d9e2c72b61071dd8ee8",
       "canonical_source_bytes": 3058,
       "published_bytes": 3058,
-      "transformation": "presentation-revision-byte-copy",
+      "transformation": "four-speaker-presentation-byte-copy",
       "bytes_changed": false,
       "portable_reproducibility_copy": false
     },
@@ -24321,8 +24351,68 @@
       "published_sha256": "8450b613b00a203e64eb4828327371fc82046a927b4673c5c283965cc1abd95b",
       "canonical_source_bytes": 4031,
       "published_bytes": 4031,
-      "transformation": "presentation-revision-byte-copy",
+      "transformation": "four-speaker-presentation-byte-copy",
       "bytes_changed": false,
+      "portable_reproducibility_copy": false
+    },
+    {
+      "published_path": "research/presentation-revision-20-2026-12-07/four-speaker-notes-check.json",
+      "canonical_source_sha256": "388e45b088255e66f0b8c65fe051d47addb0d1e3b2c5fc72ae412db63692ee83",
+      "published_sha256": "388e45b088255e66f0b8c65fe051d47addb0d1e3b2c5fc72ae412db63692ee83",
+      "canonical_source_bytes": 2952,
+      "published_bytes": 2952,
+      "transformation": "four-speaker-presentation-byte-copy",
+      "bytes_changed": false,
+      "portable_reproducibility_copy": false
+    },
+    {
+      "published_path": "research/presentation-revision-20-2026-12-07/four-speaker-release.json",
+      "canonical_source_sha256": "fdccaba6a64a988504770e46457716e5c21241b855bed177a403a965cff3b450",
+      "published_sha256": "fdccaba6a64a988504770e46457716e5c21241b855bed177a403a965cff3b450",
+      "canonical_source_bytes": 2416,
+      "published_bytes": 2416,
+      "transformation": "four-speaker-presentation-byte-copy",
+      "bytes_changed": false,
+      "portable_reproducibility_copy": false
+    },
+    {
+      "published_path": "research/presentation-revision-20-2026-12-07/four-speaker-review-1-10.json",
+      "canonical_source_sha256": "c2a609de766042453a75f652052a0de289aeae950b026c2648db0db0656f1233",
+      "published_sha256": "332b9a9d636ee96702cb5cd1bc4faedd7922f1a2c6874b0ce07fe4e084f687e6",
+      "canonical_source_bytes": 8146,
+      "published_bytes": 7629,
+      "transformation": "text-locator-remapping",
+      "bytes_changed": true,
+      "portable_reproducibility_copy": false
+    },
+    {
+      "published_path": "research/presentation-revision-20-2026-12-07/four-speaker-review-11-20.json",
+      "canonical_source_sha256": "0510db5b842c6f223a9ca3b722914bc1fdca6c5d79c521af209d3df6ef2cc4c5",
+      "published_sha256": "0510db5b842c6f223a9ca3b722914bc1fdca6c5d79c521af209d3df6ef2cc4c5",
+      "canonical_source_bytes": 5005,
+      "published_bytes": 5005,
+      "transformation": "four-speaker-presentation-byte-copy",
+      "bytes_changed": false,
+      "portable_reproducibility_copy": false
+    },
+    {
+      "published_path": "research/presentation-revision-20-2026-12-07/four-speaker-timing-and-data-check.json",
+      "canonical_source_sha256": "5a2a729351d440d3a033fbfdab8cc427e2b42bf01d804ea3a210e7d4a7e9aead",
+      "published_sha256": "5a2a729351d440d3a033fbfdab8cc427e2b42bf01d804ea3a210e7d4a7e9aead",
+      "canonical_source_bytes": 1130,
+      "published_bytes": 1130,
+      "transformation": "four-speaker-presentation-byte-copy",
+      "bytes_changed": false,
+      "portable_reproducibility_copy": false
+    },
+    {
+      "published_path": "research/presentation-revision-20-2026-12-07/four-speaker-validation.json",
+      "canonical_source_sha256": "6d522b418bbae778b87bc734d0a5f08accd18eda7686b8c0c78057ec229403e3",
+      "published_sha256": "25c5ffdd0dc4dfb3d20eea926c507c3d7e628c883648a7cfeb3fc09cbb97c98c",
+      "canonical_source_bytes": 12656,
+      "published_bytes": 12577,
+      "transformation": "text-locator-remapping",
+      "bytes_changed": true,
       "portable_reproducibility_copy": false
     },
     {
@@ -24331,27 +24421,27 @@
       "published_sha256": "e6f3300345967c12754df4659ef8295377845953584cacb1b24baef5b9a211cd",
       "canonical_source_bytes": 17804,
       "published_bytes": 17804,
-      "transformation": "presentation-revision-byte-copy",
+      "transformation": "four-speaker-presentation-byte-copy",
       "bytes_changed": false,
       "portable_reproducibility_copy": false
     },
     {
       "published_path": "research/presentation-revision-20-2026-12-07/outline.json",
-      "canonical_source_sha256": "f1989a708fe4a52060440ca7729322bcd81ba2008bbe99b4560ac811d7f88d38",
-      "published_sha256": "f1989a708fe4a52060440ca7729322bcd81ba2008bbe99b4560ac811d7f88d38",
-      "canonical_source_bytes": 1509,
-      "published_bytes": 1509,
-      "transformation": "presentation-revision-byte-copy",
+      "canonical_source_sha256": "2c9ef13b53ce1428a3e5f0a5af5a855108d232103ae719bf29c88f0d7dc5bc25",
+      "published_sha256": "2c9ef13b53ce1428a3e5f0a5af5a855108d232103ae719bf29c88f0d7dc5bc25",
+      "canonical_source_bytes": 3942,
+      "published_bytes": 3942,
+      "transformation": "four-speaker-presentation-byte-copy",
       "bytes_changed": false,
       "portable_reproducibility_copy": false
     },
     {
       "published_path": "research/presentation-revision-20-2026-12-07/presentation-release.json",
-      "canonical_source_sha256": "74c5558aa757a86970411a9eda3bbaacc45b01a933ed8e1af55798dd35458488",
-      "published_sha256": "74c5558aa757a86970411a9eda3bbaacc45b01a933ed8e1af55798dd35458488",
-      "canonical_source_bytes": 1099,
-      "published_bytes": 1099,
-      "transformation": "presentation-revision-byte-copy",
+      "canonical_source_sha256": "45336dd2af80cc1c3ecf2e9c3e0e6a6da8bd80025ee44c3ac4d69d4ce8deacfc",
+      "published_sha256": "45336dd2af80cc1c3ecf2e9c3e0e6a6da8bd80025ee44c3ac4d69d4ce8deacfc",
+      "canonical_source_bytes": 1208,
+      "published_bytes": 1208,
+      "transformation": "four-speaker-presentation-byte-copy",
       "bytes_changed": false,
       "portable_reproducibility_copy": false
     },
@@ -24366,12 +24456,22 @@
       "portable_reproducibility_copy": false
     },
     {
+      "published_path": "research/presentation-revision-20-2026-12-07/preserve-native-charts.py",
+      "canonical_source_sha256": "139b2928dcb99964ecbdbfffca8625e94d7e68da06fec365e6ac6b0967217bcf",
+      "published_sha256": "139b2928dcb99964ecbdbfffca8625e94d7e68da06fec365e6ac6b0967217bcf",
+      "canonical_source_bytes": 1352,
+      "published_bytes": 1352,
+      "transformation": "four-speaker-presentation-byte-copy",
+      "bytes_changed": false,
+      "portable_reproducibility_copy": false
+    },
+    {
       "published_path": "research/presentation-revision-20-2026-12-07/review-findings.json",
       "canonical_source_sha256": "6a19f91fc032178c0d106543f5259eea8b08b00ff7dbe37930cc17a6a2828f4d",
       "published_sha256": "6a19f91fc032178c0d106543f5259eea8b08b00ff7dbe37930cc17a6a2828f4d",
       "canonical_source_bytes": 4065,
       "published_bytes": 4065,
-      "transformation": "text-locator-remapping",
+      "transformation": "four-speaker-presentation-byte-copy",
       "bytes_changed": false,
       "portable_reproducibility_copy": false
     },
@@ -24386,12 +24486,22 @@
       "portable_reproducibility_copy": false
     },
     {
+      "published_path": "research/presentation-revision-20-2026-12-07/revise-four-speakers.mjs",
+      "canonical_source_sha256": "9bbf5fe2092c2eeb192e1ffc97ce06f6d06c8acec0f9831e0822a7b07c756132",
+      "published_sha256": "9bbf5fe2092c2eeb192e1ffc97ce06f6d06c8acec0f9831e0822a7b07c756132",
+      "canonical_source_bytes": 11796,
+      "published_bytes": 11796,
+      "transformation": "four-speaker-presentation-byte-copy",
+      "bytes_changed": false,
+      "portable_reproducibility_copy": false
+    },
+    {
       "published_path": "research/presentation-revision-20-2026-12-07/revise20.mjs",
       "canonical_source_sha256": "74b75b0ca829ff0c2259cdb4ce2dcd73162a43c23fe5b11563962c4c1a9b93c8",
       "published_sha256": "74b75b0ca829ff0c2259cdb4ce2dcd73162a43c23fe5b11563962c4c1a9b93c8",
       "canonical_source_bytes": 14200,
       "published_bytes": 14200,
-      "transformation": "presentation-revision-byte-copy",
+      "transformation": "four-speaker-presentation-byte-copy",
       "bytes_changed": false,
       "portable_reproducibility_copy": false
     },
@@ -24684,6 +24794,6 @@
   },
   "originals_unchanged": true,
   "raw_media_and_transcript_context_included": false,
-  "last_updated_utc": "2026-12-07T22:19:10.359300+00:00",
-  "current_presentation_revision": "research/presentation-revision-20-2026-12-07/presentation-release.json"
+  "last_updated_utc": "2026-12-07T23:21:03.969169+00:00",
+  "current_presentation_revision": "research/presentation-revision-20-2026-12-07/four-speaker-release.json"
 }

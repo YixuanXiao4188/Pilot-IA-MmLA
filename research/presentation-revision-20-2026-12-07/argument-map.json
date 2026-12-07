@@ -1,0 +1,255 @@
+{
+  "purpose": "Connect the fixed 20-slide pilot presentation to explicit feasibility, association and modeling questions without changing the numerical evidence.",
+  "question_definitions": {
+    "F": "Feasibility: which video/audio measurements are available under explicit quality rules?",
+    "B": "Behavior: which reported activity profiles and behavioral measures differ across assigned assistance conditions?",
+    "M": "Modeling: can compact models recognize reported modes and predict assigned condition for held-out participants?"
+  },
+  "long_term_motivation": "Understand externally supported answering and investigate whether observable conduct can eventually inform detection of undisclosed assistance.",
+  "current_inferential_target": "Assigned assistance condition, not authenticated suggestion exposure or actual uptake.",
+  "slides": [
+    {
+      "slide": 1,
+      "question": "F / B / M",
+      "contribution": "Introduce a pilot linking observable behavior, retrospective activity reports and assigned assistance.",
+      "claim_boundary": "The talk reports extraction feasibility and exploratory associations and predictions, not a validated actual-use detector."
+    },
+    {
+      "slide": 2,
+      "question": "F / B / M",
+      "contribution": "Connect the practical concern about interpreting assisted interview performance to the three pilot questions.",
+      "claim_boundary": "The pilot tests assigned groups; it cannot establish when people saw, read or used an AI suggestion."
+    },
+    {
+      "slide": 3,
+      "question": "B",
+      "contribution": "Use Heller and Nielsen to motivate attention to publicly observable conduct, context and activity sequence.",
+      "claim_boundary": "This is IA-informed measurement design. Completed synchronized sequence analysis and validation of the six report categories remain outstanding."
+    },
+    {
+      "slide": 4,
+      "question": "F / B",
+      "contribution": "Ground multimodal measurement in MMLA and EZ-MMLA and motivate task-dependent activity hypotheses through offloading and AI-work research.",
+      "claim_boundary": "Prior studies support the rationale and candidate measures; they do not validate interview-assistance signatures or the present extraction accuracy."
+    },
+    {
+      "slide": 5,
+      "question": "F / B / M",
+      "contribution": "State the three questions and distinguish the behavior-to-mode-to-condition route from direct behavior-to-condition prediction.",
+      "claim_boundary": "Reported mode shares are an initial descriptive view of activity, not a completed account of temporal coordination or private cognition."
+    },
+    {
+      "slide": 6,
+      "question": "F / B / M",
+      "contribution": "Define the corpus and independent unit: seven people, 84 responses and 127.43 interview media minutes.",
+      "claim_boundary": "Three assisted and four unassisted people remain seven independent observations; task family, item and fixed order are confounded."
+    },
+    {
+      "slide": 7,
+      "question": "F",
+      "contribution": "Establish a concrete feasibility result: a 20-field core jointly qualifies in 1,272 of 1,410 selected windows, or 90.2 percent.",
+      "claim_boundary": "Availability under quality rules is different from human-validated measurement accuracy and from the coverage of the original 18 model inputs."
+    },
+    {
+      "slide": 8,
+      "question": "M",
+      "contribution": "Explain compact regularized models, participant holdout and the comparison between intermediate mode scores and direct behavioral summaries.",
+      "claim_boundary": "Train-fold selection and preprocessing protect held-out people within a fit; repeated cohort inspection still prevents an untouched evaluation claim."
+    },
+    {
+      "slide": 9,
+      "question": "B",
+      "contribution": "Generate a redistribution hypothesis from more reported wording and less working-out in the assisted group: +19.91 and -21.31 percentage points.",
+      "claim_boundary": "The denominator is six-protocol-reported time. No mode contrast survives multiplicity correction, and the result does not demonstrate less thinking or causal change."
+    },
+    {
+      "slide": 10,
+      "question": "B",
+      "contribution": "Use unassisted P01's 54.11 percent following share as a negative case against treating one report label as a unique assistance signature.",
+      "claim_boundary": "The label alone does not reveal the followed source or authenticate AI use. Following existing wording differs from choosing wording."
+    },
+    {
+      "slide": 11,
+      "question": "B / M",
+      "contribution": "Prioritize conditional-expression candidates and camera-relative gaze pitch for verification and compact follow-up models.",
+      "claim_boundary": "A separation score of 100 describes the ordering of seven observed people. It is not prediction accuracy, and no raw-feature contrast survives the relevant correction."
+    },
+    {
+      "slide": 12,
+      "question": "B",
+      "contribution": "Show that conditional-language contrasts reverse across question families, identifying task context as a candidate explanation.",
+      "claim_boundary": "Rates count unverified expression candidates per 1,000 recognized tokens. They do not measure reasoning quality; task and order remain confounded."
+    },
+    {
+      "slide": 13,
+      "question": "B",
+      "contribution": "Test the specificity of the 3.61-degree interview gaze contrast by comparing the final task and diagnosing P05's influence on the change contrast.",
+      "claim_boundary": "The +1.93 to -0.10-degree omission result concerns interview-minus-final change. Camera coordinates, screen geometry and a psychological mechanism remain uncalibrated or unresolved."
+    },
+    {
+      "slide": 14,
+      "question": "M",
+      "contribution": "Identify mode recognition as a bottleneck: lowering the cutoff increases recall and labeling frequency, but all six modes remain worse than frequency priors on cross-entropy.",
+      "claim_boundary": "Changing a cutoff does not improve the learned scores. Scores need not sum to one, and Stage 2 continues to use their continuous values."
+    },
+    {
+      "slide": 15,
+      "question": "M",
+      "contribution": "Compare held-out assigned-condition decisions: both routes reach 5/7, while two-stage finds 1/3 assisted and sparse direct finds 2/3.",
+      "claim_boundary": "Equal total accuracy conceals different mistakes. These seven decisions do not establish superiority, calibration, valid mode meanings or actual-use detection."
+    },
+    {
+      "slide": 16,
+      "question": "M",
+      "contribution": "Show that compact inputs and response-window selection jointly improve the direct model's observed outcome from 1/7 to 5/7.",
+      "claim_boundary": "Sparse full-window models reach only 3/7. The result does not isolate feature reduction alone or establish that discarded features are inherently irrelevant."
+    },
+    {
+      "slide": 17,
+      "question": "F / M",
+      "contribution": "Identify reference-quality questions from high coverage combined with near-cap intervals and unequal annotation delays.",
+      "claim_boundary": "96.31 percent coverage does not establish accurate boundaries. 81.98 percent near ten seconds may reflect the interface; elapsed first-add delay is not active annotation duration."
+    },
+    {
+      "slide": 18,
+      "question": "F / B / M",
+      "contribution": "Answer the three questions explicitly: extraction is feasible, behavioral associations are descriptive and context-sensitive, and predictive results remain exploratory with weak mode recognition.",
+      "claim_boundary": "Temporal coordination, causal redistribution, a psychological gaze explanation and reliable actual-use detection remain unestablished."
+    },
+    {
+      "slide": 19,
+      "question": "F / B / M",
+      "contribution": "Explain which missing references and design constraints limit each question's answer and the long-term detection goal.",
+      "claim_boundary": "Seven participants, one condition per person, fixed order, incomplete event validation and absent authenticated uptake prevent broad predictive or causal claims."
+    },
+    {
+      "slide": 20,
+      "question": "F / B / M",
+      "contribution": "Match future work to the findings: validate measurements, inspect contextual cases and freeze compact models before a new-participant test.",
+      "claim_boundary": "Authenticated assistance exposure and screen geometry are needed for stronger detection claims; pupil response requires a new validated measurement setup."
+    }
+  ],
+  "recommended_copy": {
+    "2": {
+      "title": "Why study AI assistance in interviews?",
+      "subtitle": "From interpreting interview performance to three pilot questions",
+      "blocks": [
+        {
+          "label": "Practical motivation",
+          "text": "Can interview behavior help identify undisclosed AI assistance?"
+        },
+        {
+          "label": "Academic question",
+          "text": "How do reported activity and measured behavior differ across assistance conditions?"
+        },
+        {
+          "label": "Our pilot",
+          "text": "Test measurement feasibility, behavioral associations and participant-held-out prediction."
+        }
+      ],
+      "qualification": "Our target is assigned condition. Actual suggestion exposure and uptake were not captured.",
+      "speaker_bridge": "Understanding coordination remains the broader aim. This pilot first examines measurable signals and reported activity profiles."
+    },
+    "3": {
+      "title": "IA informs how we interpret observable conduct",
+      "subtitle": "Heller (2021) and Nielsen (2021) motivate context and sequence",
+      "left_heading": "Heller: displays of doing thinking",
+      "left_points": [
+        "Talk, gaze and bodily conduct in children's argumentative activity",
+        "Meaning depends on the surrounding activity and responses"
+      ],
+      "right_heading": "Nielsen: talk and note-taking",
+      "right_points": [
+        "Concurrent activity in institutional encounters",
+        "Overlap, suspension and resumption"
+      ],
+      "takeaway": "Our measurements are IA-informed; contextual sequence analysis remains a next step.",
+      "qualification": "Neither study validates our six retrospective labels or a detector of private thought.",
+      "speaker_bridge": "The papers guide what we inspect and how cautiously we interpret it. Current group summaries do not yet demonstrate temporal coordination."
+    },
+    "5": {
+      "title": "Three questions connect motivation to evidence",
+      "subtitle": "F: feasibility. B: behavioral associations. M: mode and condition prediction",
+      "questions": [
+        {
+          "label": "F. Feasibility",
+          "text": "Which measurements are available under explicit quality rules?",
+          "answer_slides": "7 and 17"
+        },
+        {
+          "label": "B. Behavior",
+          "text": "Which reports and behavioral measures differ across assigned groups?",
+          "answer_slides": "9-13"
+        },
+        {
+          "label": "M. Modeling",
+          "text": "Can compact models recognize reported modes and predict held-out participants' condition?",
+          "answer_slides": "14-16"
+        }
+      ],
+      "diagram_labels": {
+        "behavior_to_modes": "M: mode recognition",
+        "modes_to_condition": "M: condition prediction",
+        "direct_behavior_to_condition": "M: direct condition prediction"
+      },
+      "qualification": "All group and prediction results concern assigned condition within seven participants."
+    },
+    "18": {
+      "title": "What the pilot answers",
+      "subtitle": "Feasibility is supported; associations and prediction remain exploratory",
+      "table_headers": [
+        "Question and evidence",
+        "Contribution to the motivation"
+      ],
+      "table_rows": [
+        [
+          "F: 20 fields jointly qualify in 90.2% of windows",
+          "Provides measurable inputs for a follow-up study"
+        ],
+        [
+          "B: Wording +19.91 pp; working-out -21.31 pp",
+          "Generates a hypothesis about the distribution of answering activity"
+        ],
+        [
+          "B: Language varies by task; gaze varies by context",
+          "Identifies rival explanations to check before using behavioral cues"
+        ],
+        [
+          "M: Weak mode recognition; both condition routes reach 5/7",
+          "Prioritizes reference validation and a compact prospective baseline"
+        ]
+      ],
+      "qualification": "These findings do not establish causal reorganization, a psychological gaze mechanism or reliable actual-use detection.",
+      "speaker_bridge": "The findings contribute by establishing what can be measured, what deserves explanation and what remains too weak for a detection claim."
+    },
+    "20": {
+      "title": "Validate the links before a new-participant test",
+      "subtitle": "Each next step addresses a specific pilot finding",
+      "steps": [
+        {
+          "label": "F. Verify measurements",
+          "text": "Review 117 lexical candidates and sample non-events"
+        },
+        {
+          "label": "B. Explain context",
+          "text": "Inspect synchronized cases and document assistance exposure and screen geometry"
+        },
+        {
+          "label": "M. Test generalization",
+          "text": "Freeze compact models before evaluating new participants"
+        }
+      ],
+      "closing": "The pilot establishes extraction feasibility and identifies patterns for stronger tests.",
+      "qualification": "Pupil response is a future extension requiring validated diameter and lighting/baseline controls.",
+      "speaker_bridge": "The long-term motivation remains assistance detection. The next study must authenticate actual use and validate the behavioral measurements before claiming that goal."
+    }
+  },
+  "cross_slide_wording_rules": [
+    "Describe observed group differences as associations. Reserve causal redistribution for a hypothesis.",
+    "Use IA-informed to describe the implemented design. Do not imply a completed contextual sequence analysis.",
+    "Mode occupancy profiles are an initial view of activity, not evidence of transition structure or temporal coordination.",
+    "Use assigned-condition prediction for the current model target and actual-use detection for the longer-term motivation.",
+    "Weak mode recognition means 5/7 Stage 2 decisions cannot validate the intermediate scores' psychological meanings.",
+    "Keep numerical findings, native charts, denominators, source notes and all 20 slide positions unchanged except for the explicitly recommended synthesis copy."
+  ]
+}

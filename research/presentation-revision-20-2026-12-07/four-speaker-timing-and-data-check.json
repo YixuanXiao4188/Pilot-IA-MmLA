@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "source_presentation_sha256": "3f2039fbba39655b72dd16f132d150b61d478c1c760bd9bbf7fabdc485572754",
+  "final_presentation_sha256": "dd9b07365ff9121b3e02db9f64ba8eceaa6d746c1f982846d022ab8eee0335dc",
+  "native_chart_and_workbook_parts_byte_identical": 15,
+  "slide_count": 20,
+  "backup_slide_count": 0,
+  "spoken_words_including_handovers": 1861,
+  "speakers": [
+    {
+      "person": 1,
+      "slides": [
+        1,
+        6
+      ],
+      "spoken_words": 534
+    },
+    {
+      "person": 2,
+      "slides": [
+        7,
+        10
+      ],
+      "spoken_words": 359
+    },
+    {
+      "person": 3,
+      "slides": [
+        11,
+        14
+      ],
+      "spoken_words": 415
+    },
+    {
+      "person": 4,
+      "slides": [
+        15,
+        20
+      ],
+      "spoken_words": 553
+    }
+  ],
+  "timing_assumptions": {
+    "words_per_minute": [
+      120,
+      130
+    ],
+    "figure_pause_minutes": [
+      1,
+      2
+    ]
+  },
+  "estimated_minutes_with_pauses": [
+    15.3,
+    17.5
+  ],
+  "within_15_to_18_minute_target": true,
+  "timing_is_rehearsal_estimate": true,
+  "no_new_model_fits": true
+}

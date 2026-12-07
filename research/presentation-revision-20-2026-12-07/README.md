@@ -1,15 +1,42 @@
 # Current presentation revision: 20 slides
 
-This revision condenses the presentation to **20 slides total, with no backups**.
-Slides 2–4 foreground motivation and prior work before the study and results.
-It changes the presentation, not the research data, feature measurements or ML
-results. All outcomes remain exploratory for seven independent participants and
-target assigned condition rather than authenticated assistance use.
+The current revision presents **20 slides total, with no backups**, planned for
+**four speakers in 15–18 minutes**. Slides 2–4 connect motivation and prior work
+to the feasibility, behavior and modeling questions that the findings answer.
+It changes the deck and speaking script, not the research data, feature
+measurements or ML results. All outcomes remain exploratory for seven independent
+participants and target assigned condition rather than authenticated use.
 
 ## Deliverables
 
 - [Preferred editable deck](../../deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation-20-Slides.pptx).
 - [Matching canonical copy](../../deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation.pptx).
+- [English speaking script](../../deliverables/pilot-presentation-2026-12-07/SPEAKING-SCRIPT.md), also included in native presenter notes.
+
+## Speakers and argument
+
+| Speaker | Slides | Responsibility | Planned time with pauses |
+| --- | --- | --- | --- |
+| Person 1 | 1–6 | Motivation, IA/MMLA foundations, questions and study design | 4–4.5 min |
+| Person 2 | 7–10 | Extraction feasibility, model approach and reported activity | 3–3.5 min |
+| Person 3 | 11–14 | Feature associations, task/gaze context and mode recognition | 4–4.5 min |
+| Person 4 | 15–20 | Condition prediction, sparsity, reference quality and conclusions | 4–5 min |
+
+Handovers occur at the end of slides 6, 10 and 14. Only the paragraphs under the
+twenty slide headings are spoken; timing guidance and script headings are not.
+The 15–18-minute budget is a plan, not a measured rehearsal result.
+
+`argument-map.json` links every slide's evidence and claim boundary to:
+
+- **F. Feasibility:** which measurements are available under explicit quality rules?
+- **B. Behavior:** which reports and behavioral measures differ across assigned groups?
+- **M. Modeling:** can compact models recognize reported modes and predict held-out condition?
+
+This is an **IA-informed MMLA pilot**. Heller and Nielsen guide interpretation,
+while detailed synchronized sequence analysis remains unfinished. Understanding
+externally supported answering and eventual detection of undisclosed assistance
+provide the long-term motivation. The current target is assigned condition;
+suggestion exposure, reading and actual uptake were not authenticated.
 
 ## Outline
 
@@ -27,18 +54,38 @@ target assigned condition rather than authenticated assistance use.
 | 18 | Observed findings and explanations to test |
 | 19–20 | Limitations, source validation and a prospective new-cohort test |
 
-## Sources and building
+## Current four-speaker build
 
-`motivation-background.json` records the revised opening's claims and citations.
-`revise20.mjs` defines the current titles, ordering, exhibits and speaker notes.
-`chart_sources20.py` preserves editable chart data and source notes.
-`build20.mjs` exports and validates the local PowerPoint using the bundled Codex
-Artifact Tool runtime. Runtime/skill locations can be configured with
+`revise-four-speakers.mjs` updates the argument, speaking arrangement and native
+presenter notes. `build-four-speakers.mjs` exports and validates the PowerPoint.
+`preserve-native-charts.py` restores unchanged native charts and their embedded
+workbooks from the source deck. Runtime/skill paths can be configured with
 `PILOT_RUNTIME_DEPENDENCIES` and `PILOT_PRESENTATIONS_SKILL`.
 
-The revision reuses the earlier 32-slide deck as a build input. The local build
+Restore the verified earlier 20-slide input from commit `320d745` for a fresh
+build, keeping it separate from the current deck:
+
+```sh
+mkdir -p .local-data/presentation-four-speakers
+git show 320d745:deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation-20-Slides.pptx > .local-data/presentation-four-speakers/source-20.pptx
+PILOT_PPTX_NAME=Pilot-Study-Presentation-Four-Speakers-Rebuilt.pptx node research/presentation-revision-20-2026-12-07/build-four-speakers.mjs
+```
+
+Choose a new output filename for each build because finalization deliberately
+refuses to overwrite an existing output or validation receipt. The source deck
+above is the earlier 20-slide revision, not the current four-speaker output.
+
+## Earlier revision provenance
+
+`motivation-background.json` records the earlier opening's claims and citations.
+`revise20.mjs` defines the earlier 20-slide titles, ordering, exhibits and notes.
+`chart_sources20.py` preserves editable chart data and source notes.
+`build20.mjs` preserves the earlier 32-to-20-slide export and validation workflow.
+It is historical provenance rather than the current four-speaker build command.
+
+That earlier revision reused the 32-slide deck as a build input. Its local build
 keeps that input at `.local-data/presentation-20-build/original-32.pptx`; it is
-separate from the current 20-slide deliverable. Building this revision on a fresh
+separate from the current 20-slide deliverable. Building that earlier revision on a fresh
 machine therefore requires restoring that original input or recreating it with
 the earlier authoring workflow. The current 20-slide canonical copy cannot serve
 as the required 32-slide input. Earlier source data and builders remain in

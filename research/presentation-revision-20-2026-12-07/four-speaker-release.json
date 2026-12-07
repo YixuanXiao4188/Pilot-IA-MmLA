@@ -1,0 +1,69 @@
+{
+  "status": "ready",
+  "total_slides": 20,
+  "main_slides": 20,
+  "backup_slides": 0,
+  "speakers": [
+    {
+      "person": 1,
+      "start": 1,
+      "end": 6,
+      "role": "Motivation and study design",
+      "minutes": "4\u20134.5"
+    },
+    {
+      "person": 2,
+      "start": 7,
+      "end": 10,
+      "role": "Measurement and activity reports",
+      "minutes": "3\u20133.5"
+    },
+    {
+      "person": 3,
+      "start": 11,
+      "end": 14,
+      "role": "Behavioral context and mode recognition",
+      "minutes": "4\u20134.5"
+    },
+    {
+      "person": 4,
+      "start": 15,
+      "end": 20,
+      "role": "Condition prediction and conclusions",
+      "minutes": "4\u20135"
+    }
+  ],
+  "research_questions": {
+    "F": "Feasibility: which video/audio measurements are available under explicit quality rules?",
+    "B": "Behavior: which reported activity profiles and behavioral measures differ across assigned assistance conditions?",
+    "M": "Modeling: can compact models recognize reported modes and predict assigned condition for held-out participants?"
+  },
+  "spoken_words_including_handovers": 1861,
+  "target_minutes": [
+    15,
+    18
+  ],
+  "estimated_minutes_with_pauses": [
+    15.3,
+    17.5
+  ],
+  "timing_is_rehearsal_estimate": true,
+  "native_tables": 9,
+  "native_charts": 5,
+  "embedded_workbooks": 5,
+  "speaker_note_slides": 20,
+  "complete_script_in_native_notes": true,
+  "script": "deliverables/pilot-presentation-2026-12-07/SPEAKING-SCRIPT.md",
+  "sha256": "dd9b07365ff9121b3e02db9f64ba8eceaa6d746c1f982846d022ab8eee0335dc",
+  "script_sha256": "3049dc4930314c60351ba9c0f159f4c2f48ca7090076acc283b891ac55ec4090",
+  "native_powerpoint_application_tested": false,
+  "structural_font_geometry_workbook_and_first_party_import_checks": "passed",
+  "layout_warnings": [],
+  "native_chart_and_workbook_parts_byte_identical_to_input": 15,
+  "saved_cloud_page_id": "page_a89e7bb2c9b88191a5bea8e99f1bfac9",
+  "source_report": "deliverables/pilot-report-2026-12-07/AI-Assistance-Mock-Interview-Pilot-Report.docx",
+  "argument_map": "research/presentation-revision-20-2026-12-07/argument-map.json",
+  "no_new_measurements_or_model_fits": true,
+  "inferential_target": "Assigned assistance condition. Actual suggestion exposure and uptake were not authenticated.",
+  "IA_scope": "IA-informed measurement and interpretation. Detailed synchronized sequence analysis remains future work."
+}

@@ -1,6 +1,41 @@
 {
   "slides": 20,
   "backup_slides": 0,
+  "speakers": [
+    {
+      "person": 1,
+      "start": 1,
+      "end": 6,
+      "role": "Motivation and study design",
+      "minutes": "4–4.5"
+    },
+    {
+      "person": 2,
+      "start": 7,
+      "end": 10,
+      "role": "Measurement and activity reports",
+      "minutes": "3–3.5"
+    },
+    {
+      "person": 3,
+      "start": 11,
+      "end": 14,
+      "role": "Behavioral context and mode recognition",
+      "minutes": "4–4.5"
+    },
+    {
+      "person": 4,
+      "start": 15,
+      "end": 20,
+      "role": "Condition prediction and conclusions",
+      "minutes": "4–5"
+    }
+  ],
+  "questions": {
+    "F": "Feasibility: which video/audio measurements are available under explicit quality rules?",
+    "B": "Behavior: which reported activity profiles and behavioral measures differ across assigned assistance conditions?",
+    "M": "Modeling: can compact models recognize reported modes and predict assigned condition for held-out participants?"
+  },
   "table_slides": [
     4,
     5,
@@ -18,48 +53,126 @@
     12,
     14
   ],
-  "source_map": [
-    1,
-    null,
-    3,
-    null,
-    2,
-    5,
-    7,
-    8,
-    9,
-    10,
-    11,
-    13,
-    14,
-    16,
-    17,
-    18,
-    20,
-    null,
-    22,
-    null
-  ],
-  "titles": {
-    "1": "AI assistance in\nmock interviews",
-    "2": "Why study AI assistance in interviews?",
-    "3": "IA explains thinking displays and coordination",
-    "4": "MMLA and AI research motivate our approach",
-    "5": "We test behavior and reported activity",
-    "6": "Seven people answered twelve fixed-order questions",
-    "7": "A 20-field core qualifies in 90.2% of windows",
-    "8": "We compare two-stage and direct models",
-    "9": "The assisted group reported more wording",
-    "10": "Unassisted P01 reported the most following",
-    "11": "Two features show the strongest group ordering",
-    "12": "Conditional-language differences reverse by task",
-    "13": "The 3.61° gaze gap has unresolved setup effects",
-    "14": "Mode recognition misses many reported windows",
-    "15": "Two-stage finds 1/3 assisted, sparse finds 2/3",
-    "16": "Sparse response features improve 1/7 to 5/7",
-    "17": "82% of reports last nearly ten seconds",
-    "18": "What we found and what it may mean",
-    "19": "Seven people limit predictive and causal claims",
-    "20": "Verify source events and test a new cohort"
-  }
+  "titles": [
+    {
+      "slide": 1,
+      "title": "AI assistance in\nmock interviews",
+      "speaker": 1,
+      "question": "F / B / M"
+    },
+    {
+      "slide": 2,
+      "title": "Why study AI assistance in interviews?",
+      "speaker": 1,
+      "question": "F / B / M"
+    },
+    {
+      "slide": 3,
+      "title": "IA informs how we interpret observable conduct",
+      "speaker": 1,
+      "question": "B"
+    },
+    {
+      "slide": 4,
+      "title": "MMLA and AI research motivate our approach",
+      "speaker": 1,
+      "question": "F / B"
+    },
+    {
+      "slide": 5,
+      "title": "Three questions connect motivation to evidence",
+      "speaker": 1,
+      "question": "F / B / M"
+    },
+    {
+      "slide": 6,
+      "title": "Seven people answered twelve fixed-order questions",
+      "speaker": 1,
+      "question": "F / B / M"
+    },
+    {
+      "slide": 7,
+      "title": "A 20-field core qualifies in 90.2% of windows",
+      "speaker": 2,
+      "question": "F"
+    },
+    {
+      "slide": 8,
+      "title": "We compare two-stage and direct models",
+      "speaker": 2,
+      "question": "M"
+    },
+    {
+      "slide": 9,
+      "title": "The assisted group reported more wording",
+      "speaker": 2,
+      "question": "B"
+    },
+    {
+      "slide": 10,
+      "title": "Unassisted P01 reported the most following",
+      "speaker": 2,
+      "question": "B"
+    },
+    {
+      "slide": 11,
+      "title": "Two features show the strongest group ordering",
+      "speaker": 3,
+      "question": "B / M"
+    },
+    {
+      "slide": 12,
+      "title": "Conditional-language differences reverse by task",
+      "speaker": 3,
+      "question": "B"
+    },
+    {
+      "slide": 13,
+      "title": "The 3.61° gaze gap needs contextual checks",
+      "speaker": 3,
+      "question": "B"
+    },
+    {
+      "slide": 14,
+      "title": "Mode recognition misses many reported windows",
+      "speaker": 3,
+      "question": "M"
+    },
+    {
+      "slide": 15,
+      "title": "Two-stage finds 1/3 assisted, sparse finds 2/3",
+      "speaker": 4,
+      "question": "M"
+    },
+    {
+      "slide": 16,
+      "title": "Sparse response features improve 1/7 to 5/7",
+      "speaker": 4,
+      "question": "M"
+    },
+    {
+      "slide": 17,
+      "title": "82% of reports last nearly ten seconds",
+      "speaker": 4,
+      "question": "F / M"
+    },
+    {
+      "slide": 18,
+      "title": "What the pilot answers",
+      "speaker": 4,
+      "question": "F / B / M"
+    },
+    {
+      "slide": 19,
+      "title": "What must change before actual-use detection",
+      "speaker": 4,
+      "question": "F / B / M"
+    },
+    {
+      "slide": 20,
+      "title": "Validate the links before testing new participants",
+      "speaker": 4,
+      "question": "F / B / M"
+    }
+  ]
 }

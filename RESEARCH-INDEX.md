@@ -7,9 +7,17 @@ must not be substituted for the latest cohort report.
 ## Report and talk
 
 - [Full academic report](deliverables/pilot-report-2026-12-07/AI-Assistance-Mock-Interview-Pilot-Report.docx).
-- [Current presentation](deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation-20-Slides.pptx), **20 slides total with no backups**. Slides 2–4 foreground motivation and the IA/MMLA and AI research foundations. `Pilot-Study-Presentation.pptx` is the matching canonical copy.
+- [Current presentation](deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation-20-Slides.pptx), **20 slides total with no backups**, planned for **four speakers in 15–18 minutes**. Slides 2–4 connect motivation and the IA/MMLA and AI foundations to explicit feasibility, behavior and modeling questions. `Pilot-Study-Presentation.pptx` is the matching canonical copy.
+- [English speaking script](deliverables/pilot-presentation-2026-12-07/SPEAKING-SCRIPT.md), also embedded in native presenter notes. Speaker ranges are **1–6, 7–10, 11–14 and 15–20**, with handovers after 6, 10 and 14.
 - [Manuscript text](research/pilot-report-2026-12-07/manuscript.md), source manifests and reproducible document/figure builders in the same directory.
-- [Current presentation revision](research/presentation-revision-20-2026-12-07/README.md): the 20-slide outline, revised motivation/background evidence and editable revision builders. The [earlier presentation source data](research/presentation-release-2026-12-07/slide-content.json) retains the historical 32-slide plan and remains an input to the current revision; its old slide counts describe that history, not the current talk. Presentation generation uses the bundled Codex Artifact Tool runtime; the numeric evidence itself does not depend on that runtime.
+- [Current presentation revision](research/presentation-revision-20-2026-12-07/README.md): the motivation-to-findings argument map, four-speaker revision builders, source-preserving chart restoration and earlier 20-slide provenance. The [earlier presentation source data](research/presentation-release-2026-12-07/slide-content.json) retains the historical 32-slide plan; its counts describe that history, not the current talk. Presentation generation uses the bundled Codex Artifact Tool runtime; the numeric evidence itself does not depend on that runtime.
+
+The current talk asks **F: which measurements are available under quality rules?**,
+**B: which reports and behaviors differ across assigned groups?**, and **M: can
+compact models recognize reports and predict held-out participants' condition?**
+It is IA-informed, with contextual sequence analysis still to complete. Eventual
+actual-use detection is the long-term motivation; assigned condition is the
+current inferential target.
 
 ## Evidence and analyses
 
