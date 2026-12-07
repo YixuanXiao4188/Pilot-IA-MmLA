@@ -48,21 +48,21 @@
     },
     {
       "published_path": "README.md",
-      "canonical_source_sha256": "74bdb9c9aaab7f1aec019ddbbfd0cc7f19d99a7057a6dff186a7dffc22e6116d",
-      "published_sha256": "74bdb9c9aaab7f1aec019ddbbfd0cc7f19d99a7057a6dff186a7dffc22e6116d",
-      "canonical_source_bytes": 21225,
-      "published_bytes": 21225,
-      "transformation": "four-speaker-presentation-byte-copy",
+      "canonical_source_sha256": "9350125d7d79cb8460355d8a23b45b4f877240410e061cad750c4e95f0d2590c",
+      "published_sha256": "9350125d7d79cb8460355d8a23b45b4f877240410e061cad750c4e95f0d2590c",
+      "canonical_source_bytes": 21431,
+      "published_bytes": 21431,
+      "transformation": "google-slides-links-and-validation-byte-copy",
       "bytes_changed": false,
       "portable_reproducibility_copy": false
     },
     {
       "published_path": "RESEARCH-INDEX.md",
-      "canonical_source_sha256": "da4a0aa97dc91c659db83af6acfb99e8f63578f53ad6b64bd4ae1547170d17a4",
-      "published_sha256": "da4a0aa97dc91c659db83af6acfb99e8f63578f53ad6b64bd4ae1547170d17a4",
-      "canonical_source_bytes": 4771,
-      "published_bytes": 4771,
-      "transformation": "four-speaker-presentation-byte-copy",
+      "canonical_source_sha256": "71708c96a817288db33b395002a6fb666182e008d5f0f5d45e76aeb301f6b0f7",
+      "published_sha256": "71708c96a817288db33b395002a6fb666182e008d5f0f5d45e76aeb301f6b0f7",
+      "canonical_source_bytes": 4990,
+      "published_bytes": 4990,
+      "transformation": "google-slides-links-and-validation-byte-copy",
       "bytes_changed": false,
       "portable_reproducibility_copy": false
     },
@@ -19738,11 +19738,11 @@
     },
     {
       "published_path": "deliverables/pilot-presentation-2026-12-07/README.md",
-      "canonical_source_sha256": "b7e4dc3d072cb209c6923e2310f46b5db8bdd9b2fb97fcb5a072cea38862c827",
-      "published_sha256": "b7e4dc3d072cb209c6923e2310f46b5db8bdd9b2fb97fcb5a072cea38862c827",
-      "canonical_source_bytes": 2718,
-      "published_bytes": 2718,
-      "transformation": "four-speaker-presentation-byte-copy",
+      "canonical_source_sha256": "0500f5d604912cb4b64bf4102feb5f45ef426affa302ed9af3884879664b674f",
+      "published_sha256": "0500f5d604912cb4b64bf4102feb5f45ef426affa302ed9af3884879664b674f",
+      "canonical_source_bytes": 3376,
+      "published_bytes": 3376,
+      "transformation": "google-slides-links-and-validation-byte-copy",
       "bytes_changed": false,
       "portable_reproducibility_copy": false
     },
@@ -24416,6 +24416,16 @@
       "portable_reproducibility_copy": false
     },
     {
+      "published_path": "research/presentation-revision-20-2026-12-07/google-slides-release.json",
+      "canonical_source_sha256": "95e54b3a30d19890390761507d3c20a898b5110296a307259485a7242266a1b1",
+      "published_sha256": "95e54b3a30d19890390761507d3c20a898b5110296a307259485a7242266a1b1",
+      "canonical_source_bytes": 1829,
+      "published_bytes": 1829,
+      "transformation": "google-slides-links-and-validation-byte-copy",
+      "bytes_changed": false,
+      "portable_reproducibility_copy": false
+    },
+    {
       "published_path": "research/presentation-revision-20-2026-12-07/motivation-background.json",
       "canonical_source_sha256": "e6f3300345967c12754df4659ef8295377845953584cacb1b24baef5b9a211cd",
       "published_sha256": "e6f3300345967c12754df4659ef8295377845953584cacb1b24baef5b9a211cd",
@@ -24794,6 +24804,7 @@
   },
   "originals_unchanged": true,
   "raw_media_and_transcript_context_included": false,
-  "last_updated_utc": "2026-12-07T23:21:03.969169+00:00",
-  "current_presentation_revision": "research/presentation-revision-20-2026-12-07/four-speaker-release.json"
+  "last_updated_utc": "2026-12-07T23:39:25.882137+00:00",
+  "current_presentation_revision": "research/presentation-revision-20-2026-12-07/four-speaker-release.json",
+  "current_google_slides_release": "research/presentation-revision-20-2026-12-07/google-slides-release.json"
 }

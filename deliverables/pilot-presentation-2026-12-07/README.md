@@ -1,6 +1,15 @@
 # Pilot study presentation
 
-Open `Pilot-Study-Presentation-20-Slides.pptx` for the current editable deck:
+Open the [current online presentation in Google Slides](https://docs.google.com/presentation/d/1tRr_xpWn24j1PsNWF_5CIHJBB08hyJuqoMea5nKFSS4/edit?usp=drivesdk)
+for the native online version of the talk.
+
+The online version preserves the script and sources in presenter notes, nine
+editable tables and five charts linked to an
+[editable chart-data workbook](https://docs.google.com/spreadsheets/d/1ceasnWBaHHNyplv8udzf2EeN2xu20ftENFmVjVHomKk/edit?usp=drivesdk).
+All 20 slides were reviewed from a Google-rendered PDF. The conversion receipt
+is [`google-slides-release.json`](../../research/presentation-revision-20-2026-12-07/google-slides-release.json).
+
+`Pilot-Study-Presentation-20-Slides.pptx` remains the editable PowerPoint source:
 **20 slides total, with no backup slides**. `Pilot-Study-Presentation.pptx` is
 the matching canonical copy. The current revision is planned for **four speakers
 in 15–18 minutes**. Slides 2–4 connect the practical motivation and the IA/MMLA
