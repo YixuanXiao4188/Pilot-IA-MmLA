@@ -1,0 +1,88 @@
+{
+  "status": "passed",
+  "scope": "Revised20-slidedeck,localexportslides9\u201320allindividuallyviewedfullsizeandcurrentrepaired12/15/17/18reinspected. ActualsavedPPTXnativechartcachedvaluesandtablescheckedagainstsealedreportoutputs.",
+  "reviewed_slides": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "local_render_base": ".local-data/presentation-20-build",
+  "pptx": "deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation-20-Slides.pptx",
+  "pptx_sha256": "3f2039fbba39655b72dd16f132d150b61d478c1c760bd9bbf7fabdc485572754",
+  "slide_image_sha256": {
+    "9": "62dfce719764713b67596282e4769cf31d37882e1002ff169fa282b0872c6672",
+    "10": "e4d265547bc5f1155f9c0932f299992291673ce55398f82dce8dac9890c0ee77",
+    "11": "0af7a3505247203e3abe5ebdf906587324fbded8f1184d9268dd82e7836e1376",
+    "12": "7e6b271bba79caf674bc2e4fcd5a01b1995117d4950625ece47a77c305da6cfe",
+    "13": "796ec09c308c55714926d55ab5b950f5e41911ff8a7c064acc1e5c929e148660",
+    "14": "c0b0f87d4de6d53694ca0b094055f170799f143e06920ceddf04786a4a83700e",
+    "15": "c6545feacea411c9e1e306beec6c60e88e2ca65a4b63b539a55188839d8cd9b7",
+    "16": "51b75bd297d0208735d228ce36463fc5342b0aa1c7bad637982d7e19b94d8b06",
+    "17": "fc494bd4c8ccd06ac3bdd1bd025793d26807cf8127579db43a62148ddfc3149a",
+    "18": "0d6fb1ed51ab91632056314c7dad52b6fbc7c7473938736aea418f27dde068fa",
+    "19": "461e0f831f901ce68ab3d6e4a444a1b3fa47acdf44594d01d81bbe9559d7bcca",
+    "20": "9f79fd46516fccad51245ec4185cedca09feffbceca24349c864c8bda6a398a1"
+  },
+  "source_builder_sha256": "74b75b0ca829ff0c2259cdb4ce2dcd73162a43c23fe5b11563962c4c1a9b93c8",
+  "numeric_and_claim_checks": [
+    "Slide9:12modeprofilevalues,wording/working-outmeancontrastsandwordingBHqmatchsealedsource",
+    "Slide10:7participantFollowingprofilesmatchsource;P01highestandassignedunassisted",
+    "Slide11:top5separationsandone-fieldLOPOcountsright;rankingisnotvalidatedimportance",
+    "Slide12:nativechartvalues5.76/8.61,10.76/1.53,17.65/10.26,2.75/4.16matchsourceandorderingreversal",
+    "Slide13:all9gazetablecellsandP05influenceclaimmatchreport;geometryandpsychologicalexplanationremainunresolved",
+    "Slide14:12recallsandall6CE-versus-priorclaimmatchsource;thresholdsensitivitydoesnotrefitStage2",
+    "Slides15\u201316:conditionclasscounts,Briersandsourcescopesensitivitymatchsource;noindependentsuperiorityclaim",
+    "Slide17:81.98%=678/827,and70.53hours/16.27minutesarefirst-addelapsedclockdelays",
+    "Slides18\u201320:observedfindingsanduntestedexplanationsseparate;missingdataandfuturepupillometryexplicit"
+  ],
+  "resolved_issues": [
+    {
+      "slide": 17,
+      "prior_issue": "Coverage-distinctionwrappedwordoverlappedqualification",
+      "fix_verified": "Shortenedone-linesentencehasclearspaceabovethe678/827qualification"
+    },
+    {
+      "slide": 15,
+      "prior_issue": "Longmetricreadinglinereachedrightmargin",
+      "fix_verified": "Shortenedmetriclinefitsclearly"
+    },
+    {
+      "slide": 12,
+      "prior_issue": "Repeatedorderingcommentary",
+      "fix_verified": "Replacedwithmeasurement-validationlimit"
+    },
+    {
+      "slide": 18,
+      "prior_issue": "Checksummarytablefit",
+      "fix_verified": "All4finding/interpretationrowslegiblewithoutclipping"
+    }
+  ],
+  "visual_checks": [
+    "Everytitlefitsonevisibleline",
+    "Nounintendedtable/textoverlapinfinal9\u201320",
+    "Allsourcefootersandcorrectpagenumbersvisible",
+    "Mainnumericcontrastsareexplicitandusecorrectunits",
+    "Summaryseparatesobservationfromhypothesis"
+  ],
+  "render_observations": [
+    {
+      "slide": 9,
+      "observation": "LocalAPIpreviewshowsselectivebarlabels,whilekeywording/working-outnumbersremainexplicitintitle/calloutsandall12nativecachedvaluesarecorrect. Nativechart/workbookpartsrestoredbyroot;notanumericblocker."
+    }
+  ],
+  "unresolved_blocking_issues": [],
+  "no_builder_or_git_edits": true,
+  "not_claimed": [
+    "Opening/editinginthePowerPointapplication",
+    "Validatedpsychologicalinterpretationoractual-useclassification"
+  ]
+}

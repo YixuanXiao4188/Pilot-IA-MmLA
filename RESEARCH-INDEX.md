@@ -7,9 +7,9 @@ must not be substituted for the latest cohort report.
 ## Report and talk
 
 - [Full academic report](deliverables/pilot-report-2026-12-07/AI-Assistance-Mock-Interview-Pilot-Report.docx).
-- [Presentation](deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation.pptx), 24 main slides plus eight backups.
+- [Current presentation](deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation-20-Slides.pptx), **20 slides total with no backups**. Slides 2–4 foreground motivation and the IA/MMLA and AI research foundations. `Pilot-Study-Presentation.pptx` is the matching canonical copy.
 - [Manuscript text](research/pilot-report-2026-12-07/manuscript.md), source manifests and reproducible document/figure builders in the same directory.
-- [Presentation source data](research/presentation-release-2026-12-07/slide-content.json) and editable authoring code in the same directory. Presentation generation uses the bundled Codex Artifact Tool runtime; the numeric evidence itself does not depend on that runtime.
+- [Current presentation revision](research/presentation-revision-20-2026-12-07/README.md): the 20-slide outline, revised motivation/background evidence and editable revision builders. The [earlier presentation source data](research/presentation-release-2026-12-07/slide-content.json) retains the historical 32-slide plan and remains an input to the current revision; its old slide counts describe that history, not the current talk. Presentation generation uses the bundled Codex Artifact Tool runtime; the numeric evidence itself does not depend on that runtime.
 
 ## Evidence and analyses
 

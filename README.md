@@ -5,7 +5,7 @@
 The completed pilot contains **seven participants** (three assigned assisted, four unassisted), **84 interview responses**, and 105 source movies including practice, final reading/paraphrase and device checks. The implemented research layer declares 79 numeric fields: **64 observed behavioral fields, 13 unavailable fields and two quality diagnostics**. A 20-field descriptive core is jointly qualified in 1,272 of 1,410 selected-response windows (90.2%). These coverage results establish computability; independent event and gaze-angle accuracy remain unverified.
 
 - [Academic report, editable Word](deliverables/pilot-report-2026-12-07/AI-Assistance-Mock-Interview-Pilot-Report.docx): methods, actual results, all 79 fields, missing information, hypotheses and limitations.
-- [Presentation, editable PowerPoint](deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation.pptx): 24 main slides and eight backups, with speaker notes and editable evidence.
+- [Presentation, editable PowerPoint](deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation-20-Slides.pptx): **20 slides total, no backups**, with motivation and background on slides 2–4, speaker notes and editable evidence. `Pilot-Study-Presentation.pptx` is the matching canonical copy.
 - [Research and results index](RESEARCH-INDEX.md): literature review, implementation, feature comparison, model outputs and independent checks.
 - [Publication scope](research/presentation-release-2026-12-07/PUBLICATION-SCOPE.md): included work, source-preserving alias remapping and explicit exclusions.
 

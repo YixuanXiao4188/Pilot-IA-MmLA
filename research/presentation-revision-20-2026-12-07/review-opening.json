@@ -1,0 +1,116 @@
+{
+  "status": "passed",
+  "reviewer": "deck_story",
+  "version": "20-slide compact revision",
+  "review_scope": "Final LOCAL slide1–8 PNGs individually inspected at full native1280x720 resolution; supersedes earlier live-image inspection",
+  "motivation_background_assessment": "Prominent andcompact:slides2–4 explicitly establish practical andacademic motivation,the IA foundations,the MMLA/offloading/AI rationale andthe bounded gap before methods/results.",
+  "slides": [
+    {
+      "slide": 1,
+      "path": ".local-data/presentation-20-build/slide-1.png",
+      "sha256": "12165e34509a1f7410901318daf485956d1c6bcfe08dcc4895cbfae478f06132",
+      "individually_inspected_full_size": true,
+      "status": "passed",
+      "checks": [
+        "Cover is clean,legible andminimal",
+        "No fabricated author or affiliation"
+      ]
+    },
+    {
+      "slide": 2,
+      "path": ".local-data/presentation-20-build/slide-2.png",
+      "sha256": "4f3379998d7af7bbdd653246bb712ec0187b584b60511bbdb904dee9eb045a80",
+      "individually_inspected_full_size": true,
+      "status": "passed",
+      "checks": [
+        "Practical undisclosed-assistance motivation prominently separated from academic coordination question",
+        "Pilot evidence relationships and actual-use limit visible",
+        "All text fits with readable hierarchy"
+      ]
+    },
+    {
+      "slide": 3,
+      "path": ".local-data/presentation-20-build/slide-3.png",
+      "sha256": "5327ee5227c29acb62c547b362cb17d14b6d297d2b5f404d734d6a13c3540437",
+      "individually_inspected_full_size": true,
+      "status": "passed",
+      "checks": [
+        "Heller2021 andNielsen2021 empirical foundations foregrounded in two clear columns",
+        "Children’s argumentative activities and institutional talk/note-taking contexts accurate",
+        "Coordination/sequence/overlap/suspension/resumption consistent with report",
+        "Transfer boundary visible:no validation of six retrospective labels/private thought"
+      ]
+    },
+    {
+      "slide": 4,
+      "path": ".local-data/presentation-20-build/slide-4.png",
+      "sha256": "73fb01a7763f14a3d96cdf930698512d02d0ffe2af5e8c9675b627fac531b3c5",
+      "individually_inspected_full_size": true,
+      "status": "passed",
+      "checks": [
+        "MMLA/EZ,offloading andAI prior named with authors/years",
+        "Ochoa/Worsley2016,Schneider2022,Risko/Gilbert2016,DellAcqua2026 correct",
+        "Contribution/gap visible without claim of being first",
+        "Table readable andone-line title fits"
+      ]
+    },
+    {
+      "slide": 5,
+      "path": ".local-data/presentation-20-build/slide-5.png",
+      "sha256": "56a2025abd3195e57dbe192948d932b13738189f10f84f4556f98439dd916bab",
+      "individually_inspected_full_size": true,
+      "status": "passed",
+      "checks": [
+        "Three evidence relationships match report",
+        "Direct route distinct from reported-profile reference",
+        "Agenda ranges2–4,5–8,9–17,18–20 consistent with20total deck"
+      ]
+    },
+    {
+      "slide": 6,
+      "path": ".local-data/presentation-20-build/slide-6.png",
+      "sha256": "2188601ef1adfc8fb36b655d21304f9a4b1d701e3629b80acf754ab2e1b83427",
+      "individually_inspected_full_size": true,
+      "status": "passed",
+      "checks": [
+        "3assisted/4unassisted,12fixedquestions,84responses,127.43media min correct",
+        "Both groups may write notes",
+        "Researcher assignment/external randomization unknown visible",
+        "Fixed task/item/order confounding visible"
+      ]
+    },
+    {
+      "slide": 7,
+      "path": ".local-data/presentation-20-build/slide-7.png",
+      "sha256": "5a624949cc4206512b3ba0249ed454636c450ac714a2352650c84b63e55a330a",
+      "individually_inspected_full_size": true,
+      "status": "passed",
+      "checks": [
+        "64observed/13unavailable/2quality counts correct",
+        "20-field core1272/1410=90.2%correct",
+        "Core andoriginal18input scopes distinguished",
+        "Computability/human accuracy boundary visible"
+      ]
+    },
+    {
+      "slide": 8,
+      "path": ".local-data/presentation-20-build/slide-8.png",
+      "sha256": "7cfea79f3c0986ba0e03f4f161e5582beca28b61ea84dbc3272bf60f4bb6ec48",
+      "individually_inspected_full_size": true,
+      "status": "passed",
+      "checks": [
+        "Two-stage anddirect routes represented distinctly",
+        "5s,L2logistic andparticipant holdout accurate",
+        "Unknown reports excluded from mode fitting/metrics",
+        "No clipping or diagram collision"
+      ]
+    }
+  ],
+  "blocking_issues": [],
+  "remaining_required_fixes": [],
+  "source_hashes": {
+    "research/presentation-revision-20-2026-12-07/motivation-background.json": "e6f3300345967c12754df4659ef8295377845953584cacb1b24baef5b9a211cd",
+    "research/pilot-report-2026-12-07/contributions/numeric-manifest.json": "ba26fd0a4b84bd63665b046d03edefccdb8edaa1009c1eaf8213d029be9a57c0"
+  },
+  "check_limits": "Raster review verifies displayed content,fit andnumeric consistency. Parent finalizer/saved-package checks establish total slidecount,nativeeditability,embeddedworkbooks andnotes persistence separately."
+}

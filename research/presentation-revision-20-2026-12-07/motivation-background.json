@@ -1,0 +1,336 @@
+{
+  "purpose": "Three prominent motivation/background slides for the revised20-slide TOTAL presentation",
+  "total_deck_slide_cap": 20,
+  "backup_slides": 0,
+  "language": "English",
+  "visible_word_count_policy": "Count includes title,subtitle,block labels andbody. Source footers are additional compact citations.",
+  "slides": [
+    {
+      "position": 2,
+      "role": "Motivation",
+      "title": "Why study AI assistance in interviews?",
+      "subtitle": "Practical detection and the organization of answering",
+      "visible_blocks": [
+        {
+          "label": "Practical question",
+          "text": "Can interview behavior help identify undisclosed AI assistance?"
+        },
+        {
+          "label": "Academic question",
+          "text": "How does assistance change the coordination of information uptake, answer construction and spoken formulation?"
+        },
+        {
+          "label": "Our pilot",
+          "text": "We connect video/audio measurements, retrospective activity reports and assigned condition. Actual suggestion use remains unverified."
+        }
+      ],
+      "notes": {
+        "cues": [
+          "Open with the practical problem, then the academic question. The study examines how externally supported answering is organized, rather than assuming a universal tell for AI use.",
+          "The intended application concerns undisclosed assistance. The available target is narrower: researcher-assigned condition, because no authenticated suggestion-display, reading or uptake logs were collected.",
+          "The report studies three relationships: measured behavior with reported activity, reported activity with assigned condition, and measured behavior directly with assigned condition. Seven people remain the independent sample."
+        ],
+        "source_report_locators": [
+          "§1 Introduction and motivation",
+          "§3 Research questions and inferential targets",
+          "§4.2 Procedure and available capture",
+          "§8 Limitations and information not yet available"
+        ],
+        "sources": [
+          {
+            "key": "Heller2021",
+            "full_citation": "Heller, Vivien. 2021. “Embodied Displays of “Doing Thinking.” Epistemic and Interactive Functions of Thinking Displays in Children’s Argumentative Activities.” Frontiers in Psychology 12: Article 636671. https://doi.org/10.3389/fpsyg.2021.636671.",
+            "url": "https://doi.org/10.3389/fpsyg.2021.636671",
+            "read_scope": "Local primary fulltext: methods pp4–5, five-practice analysis and discussion; visually verified Tables1–2 pp13/18. Publisher fulltext verified online this audit."
+          },
+          {
+            "key": "RiskoGilbert2016",
+            "full_citation": "Risko, Evan F. and Sam J. Gilbert. 2016. “Cognitive Offloading.” Trends in Cognitive Sciences 20 (9): 676–688. https://doi.org/10.1016/j.tics.2016.07.002.",
+            "url": "https://doi.org/10.1016/j.tics.2016.07.002",
+            "read_scope": "Author manuscript definition, metacognitive framework and concluding argument, selected PDFpp1,7–10."
+          }
+        ]
+      },
+      "visible_word_count": 56,
+      "source_report": "research/pilot-report-2026-12-07/manuscript.md"
+    },
+    {
+      "position": 3,
+      "role": "IA empirical foundations",
+      "title": "IA: thinking displays and coordinated activity",
+      "subtitle": "Two empirical foundations with a defined transfer boundary",
+      "visible_blocks": [
+        {
+          "label": "Heller (2021)",
+          "text": "Children display “doing thinking” through coordinated talk, gaze and bodily conduct."
+        },
+        {
+          "label": "Nielsen (2021)",
+          "text": "Institutional talk and note-taking involve overlap, suspension and resumption."
+        },
+        {
+          "label": "Our question",
+          "text": "Does assistance reorganize observable activity configurations?"
+        },
+        {
+          "label": "Transfer boundary",
+          "text": "These studies motivate contextual analysis. They do not validate our six retrospective modes or detect AI use in self-guided interviews."
+        }
+      ],
+      "notes": {
+        "cues": [
+          "IA means interaction analysis in this project. Heller examines embodied displays in children’s argumentative activities. Its empirical basis concerns publicly organized conduct in sequence, not a direct measurement of private thought.",
+          "Nielsen examines the integration of talk and note-taking in institutional encounters. It motivates measuring concurrent activity and changes between suspension and resumption. A gaze direction alone does not establish note-taking or reading.",
+          "The pilot adapts these ideas to a self-guided interview application without a responsive live interviewer. Our six report labels are a locally implemented participant-report instrument. Neither paper validates that taxonomy.",
+          "A completed synchronized IA case collection and independent coding remain future work. Current IA foundations constrain interpretation and identify episodes to inspect."
+        ],
+        "source_report_locators": [
+          "§2.1 Interaction analysis and publicly organized thinking displays",
+          "§4.3 Replay reports, coverage and timing",
+          "§7.4 The reporting interface is part of the research instrument"
+        ],
+        "sources": [
+          {
+            "key": "Heller2021",
+            "full_citation": "Heller, Vivien. 2021. “Embodied Displays of “Doing Thinking.” Epistemic and Interactive Functions of Thinking Displays in Children’s Argumentative Activities.” Frontiers in Psychology 12: Article 636671. https://doi.org/10.3389/fpsyg.2021.636671.",
+            "url": "https://doi.org/10.3389/fpsyg.2021.636671",
+            "read_scope": "Local primary fulltext: methods pp4–5, five-practice analysis and discussion; visually verified Tables1–2 pp13/18. Publisher fulltext verified online this audit."
+          },
+          {
+            "key": "Nielsen2021",
+            "full_citation": "Nielsen, Søren Beck. 2021. “Interactional Integration of Talk and Note-Taking.” Psychology of Language and Communication 25 (1): 145-167. https://doi.org/10.2478/plc-2021-0007.",
+            "url": "https://doi.org/10.2478/plc-2021-0007",
+            "read_scope": "Local full primarytext; online internal PDF title/author/DOI verified, journalpp148–160 methods/results/conclusion; Table1 visually verified p150."
+          }
+        ]
+      },
+      "visible_word_count": 68,
+      "source_report": "research/pilot-report-2026-12-07/manuscript.md"
+    },
+    {
+      "position": 4,
+      "role": "MMLA and AI background",
+      "title": "MMLA and offloading motivate our approach",
+      "subtitle": "From multimodal measurement to externally supported answering",
+      "visible_blocks": [
+        {
+          "label": "Multimodal measurement",
+          "text": "Ochoa and Worsley (2016) motivate multimodal measurement. Schneider et al. (2022) provide EZ-MMLA tools."
+        },
+        {
+          "label": "External support",
+          "text": "Risko and Gilbert (2016): external resources can change processing demands. Dell’Acqua et al. (2026): AI effects depend on the task."
+        },
+        {
+          "label": "Gap addressed",
+          "text": "Connecting interview behavior, reported activity and assigned assistance across participants."
+        }
+      ],
+      "notes": {
+        "cues": [
+          "MMLA provides a rationale for combining synchronized sources. Ochoa and Worsley is a field-framing contribution, not a new validation of our detector. Schneider, Hassan and Sung demonstrate accessible multimodal tooling and discuss accuracy limitations. We built a custom offline pipeline rather than deploying their web toolkit unchanged.",
+          "Risko and Gilbert’s cognitive-offloading review motivates asking how external resources reorganize cognitive work. Both pilot conditions permit notes, so externalization is not exclusive to the assisted condition.",
+          "Dell’Acqua and colleagues provide task-dependent evidence about AI support in consulting. Use the final 2026 Organization Science article, not only the older working-paper year. It does not establish a visible signature of assisted spoken interviewing.",
+          "Noy and Zhang’s writing experiment is another relevant AI-support comparator. Our full-text access relied on an early author manuscript; the report avoids mixing its numerical estimates with the final publication.",
+          "Liu, Dai and McGrenere’s 2026 preprint is closer to interviewing but assists interviewers, not respondents. It remains a preprint and cannot validate applicant-assistance detection.",
+          "The gap addressed by this pilot is the relationship among synchronized behavioral measurements, retrospective modes and assigned assistance in recorded interview answers, evaluated with participant-held-out models. This is a bounded contribution and not a claim to be the first study of its kind. No learning or answer-quality outcome was measured."
+        ],
+        "source_report_locators": [
+          "§2.2 Multimodal learning analytics and measurement validity",
+          "§2.3 External assistance and the organization of work",
+          "§3 Research questions and inferential targets",
+          "§5 Extraction and analysis methods"
+        ],
+        "sources": [
+          {
+            "key": "OchoaWorsley2016",
+            "full_citation": "Ochoa, Xavier and Marcelo Worsley. 2016. “Augmenting Learning Analytics with Multimodal Sensory Data.” Journal of Learning Analytics 3 (2): 213–219. https://doi.org/10.18608/jla.2016.32.10.",
+            "url": "https://doi.org/10.18608/jla.2016.32.10",
+            "read_scope": "PDFpp1–5 (journal213–217), §§1–4; recording/fusion/noise discussion; primary PDF first/last pages independently rechecked for names and full page range in this contribution."
+          },
+          {
+            "key": "SchneiderEtAl2022",
+            "full_citation": "Schneider, Bertrand, Javaria Hassan, and Gahyun Sung. 2022. “Augmenting Social Science Research with Multimodal Data Collection: The EZ-MMLA Toolkit.” Sensors 22 (2): 568. https://doi.org/10.3390/s22020568.",
+            "url": "https://doi.org/10.3390/s22020568",
+            "read_scope": "Fulltext §§4,4.1–4.3,5.1; Table1 and explicit accuracy limitations; author full names independently rechecked on primary PMC record in this contribution."
+          },
+          {
+            "key": "RiskoGilbert2016",
+            "full_citation": "Risko, Evan F. and Sam J. Gilbert. 2016. “Cognitive Offloading.” Trends in Cognitive Sciences 20 (9): 676–688. https://doi.org/10.1016/j.tics.2016.07.002.",
+            "url": "https://doi.org/10.1016/j.tics.2016.07.002",
+            "read_scope": "Author manuscript definition, metacognitive framework and concluding argument, selected PDFpp1,7–10."
+          },
+          {
+            "key": "DellAcquaEtAl2026",
+            "full_citation": "Dell’Acqua, Fabrizio, Edward McFowland III, Ethan Mollick, Hila Lifshitz, Katherine C. Kellogg, Saran Rajendran, Lisa Krayer, François Candelon, and Karim R. Lakhani. 2026. “Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality.” Organization Science 37 (2): 403–423. https://doi.org/10.1287/orsc.2025.21838.",
+            "url": "https://doi.org/10.1287/orsc.2025.21838",
+            "read_scope": "Published abstract, methods PDFpp5–6 and selected discussion passages PDFpp16–18."
+          },
+          {
+            "key": "NoyZhang2023",
+            "full_citation": "Noy, Shakked and Whitney Zhang. 2023. “Experimental evidence on the productivity effects of generative artificial intelligence.” Science 381 (6654): 187–192. https://doi.org/10.1126/science.adh2586.",
+            "url": "https://doi.org/10.1126/science.adh2586",
+            "read_scope": "Final bibliographic record verified. Accessible March2,2023 MIT author preprint methods/results PDFpp2–5 inspected; final fulltext cookie-blocked."
+          },
+          {
+            "key": "LiuEtAl2026",
+            "full_citation": "Liu, Zhe, Jiamin Dai, and Joanna McGrenere. 2026. “The Interviewer's Perspective: Unpacking the Impact of Real-Time AI Interviewing Assistance on Social Dynamics.” arXiv preprint 2609.30388v1, September24. https://doi.org/10.48550/arXiv.2609.30388.",
+            "url": "https://arxiv.org/abs/2609.30388",
+            "read_scope": "Prototype role and study-design description§4, selected findings§5.2–5.4 and discussion§6 passages."
+          }
+        ]
+      },
+      "visible_word_count": 63,
+      "source_report": "research/pilot-report-2026-12-07/manuscript.md"
+    }
+  ],
+  "suggested_twenty_slide_order": [
+    {
+      "slide": 1,
+      "role": "Cover",
+      "working_title": "AI Assistance in Mock Interviews"
+    },
+    {
+      "slide": 2,
+      "role": "Motivation",
+      "working_title": "Why study AI assistance in interviews?"
+    },
+    {
+      "slide": 3,
+      "role": "Background",
+      "working_title": "IA: thinking displays and coordinated activity"
+    },
+    {
+      "slide": 4,
+      "role": "Background",
+      "working_title": "MMLA and offloading motivate our approach"
+    },
+    {
+      "slide": 5,
+      "role": "Design",
+      "working_title": "Seven participants answer twelve fixed-order questions"
+    },
+    {
+      "slide": 6,
+      "role": "Data and implementation",
+      "working_title": "What the recordings let us extract"
+    },
+    {
+      "slide": 7,
+      "role": "Approach",
+      "working_title": "Two-stage and direct models with participant holdout"
+    },
+    {
+      "slide": 8,
+      "role": "Result1",
+      "working_title": "Reported wording increases while working-out decreases"
+    },
+    {
+      "slide": 9,
+      "role": "Result2",
+      "working_title": "Feature relatedness concentrates in a few descriptors"
+    },
+    {
+      "slide": 10,
+      "role": "Result3",
+      "working_title": "Conditional language varies by question family"
+    },
+    {
+      "slide": 11,
+      "role": "Result4",
+      "working_title": "Gaze differences depend on context and one participant"
+    },
+    {
+      "slide": 12,
+      "role": "Result5",
+      "working_title": "Automatic mode recognition misses many reported windows"
+    },
+    {
+      "slide": 13,
+      "role": "Result6",
+      "working_title": "Condition models reach 5/7 with different class outcomes"
+    },
+    {
+      "slide": 14,
+      "role": "Result7",
+      "working_title": "Sparse features improve the observed selected-window result"
+    },
+    {
+      "slide": 15,
+      "role": "Result8",
+      "working_title": "Equal accuracy conceals different participant errors"
+    },
+    {
+      "slide": 16,
+      "role": "Concise findings",
+      "working_title": "What we found in this pilot"
+    },
+    {
+      "slide": 17,
+      "role": "Interpretation",
+      "working_title": "Which explanations should the next study test?"
+    },
+    {
+      "slide": 18,
+      "role": "Limits",
+      "working_title": "Seven people and missing references limit inference"
+    },
+    {
+      "slide": 19,
+      "role": "Future work",
+      "working_title": "Validate source measurements and test new participants"
+    },
+    {
+      "slide": 20,
+      "role": "Conclusion",
+      "working_title": "Implemented extraction and exploratory findings support the next study"
+    }
+  ],
+  "lean_results": {
+    "count": 8,
+    "slides": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "compression_notes": [
+      "Merge prior gaze mean/context andP05influence slides into one visual:two task rows plus a clear+1.93°to−0.10°influence callout.",
+      "Fold annotation cap/delay and reference heterogeneity into limitations,with detailed timing in speaker notes.",
+      "Keep all18ranking rows and all79feature rows in the accompanying report,not extra backup slides.",
+      "Keep literature details and full references in native notes,without adding slides beyond20.",
+      "Slide16 should state4concise findings explicitly,each with its bound, rather than repeat an agenda."
+    ]
+  },
+  "recommended_slide16_findings": [
+    {
+      "finding": "Feature extraction is implemented",
+      "evidence": "20-field descriptive core jointly qualifies in 90.2% of selected windows",
+      "bound": "Computability is audited,while human measurement accuracy remains unvalidated"
+    },
+    {
+      "finding": "Activity reports differ descriptively",
+      "evidence": "Wording 30.73% versus 10.82%, working-out 12.97% versus 34.28%",
+      "bound": "No six-mode contrast survives correction"
+    },
+    {
+      "finding": "Behavioral contrasts are context-sensitive",
+      "evidence": "Conditional-language ordering reverses by task and gaze residual is sensitive to P05",
+      "bound": "Mechanisms and screen targets remain unresolved"
+    },
+    {
+      "finding": "Compact routes show promising internal outcomes",
+      "evidence": "Original person two-stage and sparse selected-window models reach 5/7 with different errors",
+      "bound": "Seven people and repeated cohort inspection prevent a validated detector claim"
+    }
+  ],
+  "source_hashes": {
+    "research/pilot-report-2026-12-07/contributions/references.json": "d6c5ee0165e8c2b5629f85d72034387ba6ed8cef0f1d3a98c9b6adad023596d6",
+    "research/pilot-report-2026-12-07/manuscript.md": "37dadb44c4510c4c4687b3d9cc0589c7a09fe2a57ea79821b54317f818fca42c"
+  },
+  "no_new_research_or_models": true
+}

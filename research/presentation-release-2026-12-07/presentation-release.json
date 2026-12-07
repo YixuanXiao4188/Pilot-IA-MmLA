@@ -1,5 +1,5 @@
 {
-  "status": "ready",
+  "status": "historical-superseded",
   "main_slides": 24,
   "backup_slides": 8,
   "native_tables": 17,
@@ -11,5 +11,6 @@
   "structural_font_geometry_workbook_and_first_party_import_checks": "passed",
   "saved_cloud_artifact_ref": "artifact_external_8480a8d3-073c-4872-9d42-80fd28661852",
   "saved_cloud_page_id": "page_a89e7bb2c9b88191a5bea8e99f1bfac9",
-  "source_report": "deliverables/pilot-report-2026-12-07/AI-Assistance-Mock-Interview-Pilot-Report.docx"
+  "source_report": "deliverables/pilot-report-2026-12-07/AI-Assistance-Mock-Interview-Pilot-Report.docx",
+  "superseded_by": "research/presentation-revision-20-2026-12-07/presentation-release.json"
 }
