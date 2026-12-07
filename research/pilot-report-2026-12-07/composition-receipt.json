@@ -1,0 +1,19 @@
+{
+  "docx": "$PROJECT_ROOT/deliverables/pilot-report-2026-12-07/AI-Assistance-Mock-Interview-Pilot-Report.docx",
+  "tables": 22,
+  "figures": 4,
+  "native_footnotes": 20,
+  "word_count_approx": 13852,
+  "no_models_refit": true,
+  "source_hashes": {
+    "research/pilot-report-2026-12-07/contributions/numeric-manifest.json": "ba26fd0a4b84bd63665b046d03edefccdb8edaa1009c1eaf8213d029be9a57c0",
+    "research/pilot-report-2026-12-07/contributions/study-information-status.json": "e44275c32790761bd76151c523f7fbf67f5525fc46a2da8917a1d77c8bce26eb",
+    "research/pilot-report-2026-12-07/contributions/references.json": "d6c5ee0165e8c2b5629f85d72034387ba6ed8cef0f1d3a98c9b6adad023596d6",
+    "research/pilot-report-2026-12-07/contributions/feature-appendix.json": "6d955f56d7f46e2e79190c0195eccf5d22887a206c4572fa6aab84b47245f384"
+  },
+  "protected_manifest_hashes": {
+    ".local-data/models/cohort-seven-person-2026-12-07/run.json": "0157ad2706e87dcafc05d9153c38ca5df59ebda4a6613d36e9d44267836a7134",
+    ".local-data/results/cohort-seven-person-features-2026-12-07/run.json": "b205af65ed234fd07235fbd22f1b2f6ffda33b926ec5a863aa12f6e64d9da739"
+  },
+  "final_docx_sha256": "e31cfa91fe84e31298c4660113eee74509d1104becb2f10fe73a137aa0274cc2"
+}

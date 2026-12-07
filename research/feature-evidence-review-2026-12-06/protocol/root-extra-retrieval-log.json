@@ -1,0 +1,26 @@
+[
+  {
+    "name": "R17_Bosch.pdf",
+    "url": "https://pnigel.com/papers/bosch-2022-7RQEL85M.pdf",
+    "exit": 0,
+    "bytes": 10199405,
+    "pdf": true,
+    "error": ""
+  },
+  {
+    "name": "R16_Meziere.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13132886/pdf/13421_2025_Article_1797.pdf",
+    "exit": 0,
+    "bytes": 1817,
+    "pdf": false,
+    "error": ""
+  },
+  {
+    "name": "R18_Mathot.pdf",
+    "url": "https://journalofcognition.org/articles/18/files/submission/proof/18-1-153-1-10-20180221.pdf",
+    "exit": 0,
+    "bytes": 2861370,
+    "pdf": true,
+    "error": ""
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/C8CF761F-6F2A-4421-8A05-1C92B686C057/extraction.json",
+  "source": {
+    "path": "recordings/interview-C8CF761F-6F2A-4421-8A05-1C92B686C057.mov",
+    "sha256": "5b415f0d27440846025274057e3fa02b86eb9c0ae8b9b58b021173ef63710891",
+    "size_bytes": 4339137
+  },
+  "reference": {
+    "archive": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+    "relative_file": "recordings/interview-C8CF761F-6F2A-4421-8A05-1C92B686C057.mov",
+    "participant_id": "P04",
+    "response_id": "C8CF761F-6F2A-4421-8A05-1C92B686C057",
+    "question_id": "fermi-03",
+    "role": "interview",
+    "eligible_main_interview": true
+  },
+  "flags": {
+    "extractors_completed": true,
+    "suite_steps_finished": false,
+    "implementation_unchanged_during_run": true,
+    "source_unchanged_during_extraction": true
+  },
+  "component_statuses": {
+    "visual": "complete",
+    "openface": "ok",
+    "audio": "complete",
+    "visual_events": "complete",
+    "openface_summaries": "ok",
+    "acoustics": "complete",
+    "language": "unavailable",
+    "research": "partial",
+    "all_content.visual_events": "complete",
+    "all_content.openface_summaries": "ok",
+    "all_content.acoustics": "complete",
+    "all_content.language": "unavailable"
+  },
+  "audio_statuses": {
+    "status": "complete",
+    "vad_status": "complete",
+    "asr_status": "insufficient_speech",
+    "pitch_status": "complete",
+    "valid_intervals": [
+      [
+        0.138125,
+        2.7971875
+      ]
+    ],
+    "speech_intervals": [
+      [
+        2.3781250000000003,
+        2.794125
+      ]
+    ]
+  },
+  "audio_summary": {
+    "sample_rate": 16000,
+    "source_time": "seconds from media container origin; gaps excluded by valid_intervals",
+    "asr_corrected": false,
+    "max_seconds": null,
+    "duration_s": 2.7971875,
+    "valid_audio_s": 2.6590625,
+    "sample_count": 44755,
+    "detected_speech_s": 0.4159999999999999
+  }
+}

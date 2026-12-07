@@ -1,0 +1,10 @@
+{
+  "feature_rows": 79,
+  "simple_csv_vs_sealed_json": "all79match",
+  "unit_audit": "independent all79rows passed",
+  "direct_comparator_regression_tests": "8passed",
+  "direct_comparator_independent_model_refits": 14,
+  "previous_model_and_feature_manifests": "unchanged",
+  "model_comparison_unit": "participant,7;notwindoworrecording",
+  "interpretation": "exploratory only; no established feature detector; no universal superiority claim"
+}

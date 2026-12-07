@@ -1,0 +1,19 @@
+{
+  "source_hashes_still_match": true,
+  "raw_window_aggregation_rechecked": true,
+  "all_training_people_exclude_held_person": true,
+  "actual_fold_models_checked": 14,
+  "final_models_checked": 2,
+  "all_16_optimizer_successes": true,
+  "paired_losses_and_metrics_recomputed": true,
+  "max_absolute_errors": {
+    "raw_to_participant_mean": 7.105427357601002e-15,
+    "training_mean": 3.552713678800501e-15,
+    "training_sd": 1.7763568394002505e-15,
+    "saved_model_probability": 1.1102230246251565e-16,
+    "paired_brier": 0.0
+  },
+  "sklearn_refits": 14,
+  "sklearn_evidence": "all_sklearn_refits.csv",
+  "inference": "No paired inferential test; shared training folds do not imply independent held-out errors"
+}

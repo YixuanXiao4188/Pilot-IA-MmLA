@@ -1,0 +1,37 @@
+{
+  "features": [
+    "research_visual.model_gaze_pitch_mean_deg"
+  ],
+  "C": 1.0,
+  "means": [
+    -0.5494132119798271
+  ],
+  "scales": [
+    2.0768391331603477
+  ],
+  "enabled": [
+    true
+  ],
+  "training_people": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07"
+  ],
+  "training_prevalence": 0.42857142857142855,
+  "probability_calibrated": false,
+  "constant_fallback": false,
+  "coefficients": [
+    1.1539518641904611
+  ],
+  "intercept": -0.40822081031883095,
+  "optimizer": {
+    "success": true,
+    "iterations": 4,
+    "loss": 3.2891423877784307,
+    "gradient_max_abs": 2.3492612299946813e-09
+  }
+}

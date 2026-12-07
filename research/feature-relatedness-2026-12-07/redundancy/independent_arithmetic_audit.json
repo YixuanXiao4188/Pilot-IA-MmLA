@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "independent_reference": "scipy.stats.rankdata average-tie ranks + numpy.corrcoef; no hypothesis tests or models",
+  "people": 7,
+  "features": 18,
+  "all153pairs_compared": true,
+  "all7_leave_one_correlations_per_pair_compared": true,
+  "matrix_symmetric_unit_diagonal": true,
+  "max_absolute_error": 3.3306690738754696e-16,
+  "pair_csv_sha256": "e7975450795073500de7eb6f1ec2d3a8d3aa1a6c5f5ad0208411bb267b7de8fd"
+}

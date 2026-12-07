@@ -1,0 +1,70 @@
+{
+  "status": "pass",
+  "seven_person_paired_pitch_differences_replayed": true,
+  "all7_interview_minus_reading_positive": true,
+  "participant_pairs": [
+    {
+      "alias": "P01",
+      "target": "0",
+      "interview": "-0.33369987162594655",
+      "reading": "-2.685483738261372",
+      "value": "2.3517838666354254"
+    },
+    {
+      "alias": "P02",
+      "target": "1",
+      "interview": "1.2752898443858296",
+      "reading": "-0.9195230464002306",
+      "value": "2.1948128907860602"
+    },
+    {
+      "alias": "P03",
+      "target": "0",
+      "interview": "-3.6777207047521174",
+      "reading": "-4.197818573808318",
+      "value": "0.5200978690562006"
+    },
+    {
+      "alias": "P04",
+      "target": "1",
+      "interview": "1.579852817334819",
+      "reading": "-0.09610577146007473",
+      "value": "1.6759585887948938"
+    },
+    {
+      "alias": "P05",
+      "target": "1",
+      "interview": "3.0206669547860603",
+      "reading": "-5.018632330076232",
+      "value": "8.039299284862292"
+    },
+    {
+      "alias": "P06",
+      "target": "0",
+      "interview": "-2.9847813238801497",
+      "reading": "-4.016260516278499",
+      "value": "1.0314791923983493"
+    },
+    {
+      "alias": "P07",
+      "target": "0",
+      "interview": "0.3876689400664766",
+      "reading": "-3.8639425347582215",
+      "value": "4.251611474824698"
+    }
+  ],
+  "posthoc_omit_P05_descriptive_only": {
+    "assisted_n": 2,
+    "unassisted_n": 4,
+    "assisted_mean": 1.935385739790477,
+    "unassisted_mean": 2.0387431007286683,
+    "difference": -0.10335736093819126
+  },
+  "p_value_or_model_computed": false,
+  "interpretation": "Reading-referenced group difference is sensitive to P05. A final reading task is not a pretreatment calibration, and no setup/psychology mechanism is identified.",
+  "source_hashes": {
+    "research/pilot-report-readiness-2026-12-07/data-diagnostics/role_participant_values.csv": "fcd7cbb466cb4977e3e4bf04f2108bd024e84e10ef497caa7a4ad3f8743e7187",
+    "research/pilot-report-readiness-2026-12-07/data-diagnostics/interview_minus_reading_participants.csv": "4c3c028d17791323125aa04c2b3b4df451c3454426edc2cffa8781a5629170af",
+    "research/pilot-report-readiness-2026-12-07/data-diagnostics/results.json": "bdfa1057897cd46c8cfe2ccead50d0d8171b4bc18197eda124d79e3da27d2169"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "source": {
+    "path": "recordings/device-test-35363F24-D7A0-48FF-A01B-36F6006E28BA.mov",
+    "sha256": "a3c6030f547ecf8b52f10b4cf9de4e5a38d799b13fce1961091cf851b777c6eb",
+    "size_bytes": 3526594
+  },
+  "scope": "full_clip",
+  "profile": "research",
+  "requested_components": [
+    "visual",
+    "openface",
+    "audio",
+    "visual_events",
+    "openface_summaries",
+    "acoustics",
+    "language",
+    "research",
+    "all_content.visual_events",
+    "all_content.openface_summaries",
+    "all_content.acoustics",
+    "all_content.language"
+  ],
+  "not_requested_components": {
+    "gesture_tracks": "not_requested_by_research_profile",
+    "gestures": "not_requested_by_research_profile",
+    "ez": "not_requested_by_research_profile"
+  },
+  "component_statuses": {
+    "visual": "complete",
+    "openface": "ok",
+    "audio": "complete",
+    "visual_events": "complete",
+    "openface_summaries": "ok",
+    "acoustics": "complete",
+    "language": "complete",
+    "research": "complete",
+    "all_content.visual_events": "complete",
+    "all_content.openface_summaries": "ok",
+    "all_content.acoustics": "complete",
+    "all_content.language": "complete"
+  },
+  "all_requested_engines_executed": true,
+  "unavailable_features": [],
+  "partly_available_features": [],
+  "feature_availability": {},
+  "component_warnings": {
+    "visual": [
+      "Blendshapes are not FACS action units.",
+      "No calibrated gaze, screen area, attention, emotion or assistance inference is produced.",
+      "Head angles are mathematical matrix rotations; anatomical sign, mirroring and accuracy need footage validation.",
+      "Hand proximity is projected 2D landmark distance, not physical contact.",
+      "No valid shoulder samples; shoulder-relative measures are missing."
+    ],
+    "openface": [
+      "Finite model output does not establish calibrated gaze accuracy or screen/application gaze.",
+      "Clipped faces, multiple faces, and invalid predictions are excluded from primary gaze/AU evidence.",
+      "Expression category scores describe this model's learned output, not a verified emotion or psychological state."
+    ],
+    "audio": [
+      "Audio contains all recorded sources. Human source-time response-region masks must exclude spoken prompts, background voices and technical gaps.",
+      "ASR is an English draft and can omit fillers, partial words and repetitions or hallucinate text. Word probabilities are not accuracy guarantees."
+    ],
+    "visual_events": [
+      "All event labels are versioned rule candidates, not validated behavioral ground truth.",
+      "Eye closures require blendshape/eyelid agreement; glasses, clipping, head rotation and missing exposure can suppress detections.",
+      "Gaze excursions are relative uncalibrated model angles; no application/screen targets are assigned.",
+      "Near-face/mouth and chin-support events describe projected proximity, never confirmed physical contact or writing.",
+      "Handedness and image mirroring are unverified; ambiguous assignments restart or invalidate tracks."
+    ],
+    "openface_summaries": [
+      "Finite model output does not establish calibrated gaze accuracy or screen/application gaze.",
+      "Clipped faces, multiple faces, and invalid predictions are excluded from primary gaze/AU evidence.",
+      "Expression category scores describe this model's learned output, not a verified emotion or psychological state."
+    ],
+    "acoustics": [
+      "Levels, HNR, formants, jitter and shimmer are uncalibrated estimates, not clinical measures.",
+      "Automatic speech includes recorded prompts/background voices unless response masks exclude them.",
+      "Stable-voicing candidates require listener confirmation and are not confirmed phonetic prolongations."
+    ],
+    "language": [
+      "ASR can omit/hallucinate fillers, repeats and words; draft cues and alignments require independent transcription checks.",
+      "Source-admission/recall/hedge/repair/nonanswer cue hits are lexical candidates, not verified use, intention or cognition.",
+      "First-content-token timing is a frozen lexical heuristic, not a confirmed substantive-answer onset."
+    ],
+    "research": [],
+    "all_content.visual_events": [
+      "All event labels are versioned rule candidates, not validated behavioral ground truth.",
+      "Eye closures require blendshape/eyelid agreement; glasses, clipping, head rotation and missing exposure can suppress detections.",
+      "Gaze excursions are relative uncalibrated model angles; no application/screen targets are assigned.",
+      "Near-face/mouth and chin-support events describe projected proximity, never confirmed physical contact or writing.",
+      "Handedness and image mirroring are unverified; ambiguous assignments restart or invalidate tracks."
+    ],
+    "all_content.openface_summaries": [
+      "Finite model output does not establish calibrated gaze accuracy or screen/application gaze.",
+      "Clipped faces, multiple faces, and invalid predictions are excluded from primary gaze/AU evidence.",
+      "Expression category scores describe this model's learned output, not a verified emotion or psychological state."
+    ],
+    "all_content.acoustics": [
+      "Levels, HNR, formants, jitter and shimmer are uncalibrated estimates, not clinical measures.",
+      "Automatic speech includes recorded prompts/background voices unless response masks exclude them.",
+      "Stable-voicing candidates require listener confirmation and are not confirmed phonetic prolongations."
+    ],
+    "all_content.language": [
+      "ASR can omit/hallucinate fillers, repeats and words; draft cues and alignments require independent transcription checks.",
+      "Source-admission/recall/hedge/repair/nonanswer cue hits are lexical candidates, not verified use, intention or cognition.",
+      "First-content-token timing is a frozen lexical heuristic, not a confirmed substantive-answer onset."
+    ]
+  },
+  "automatic_regions": {
+    "status": "complete",
+    "rule_version": "prompt-admission-v1",
+    "regions": [
+      [
+        0.0,
+        3.119813
+      ]
+    ],
+    "selection": "full_recording",
+    "automated": true,
+    "independent_review": false,
+    "excluded_intervals": [],
+    "prompt_match": null,
+    "rules": {
+      "initial_search_seconds": 60,
+      "minimum_prompt_tokens": 6,
+      "minimum_matching_prompt_fraction": 0.8,
+      "minimum_match_density": 0.65,
+      "post_prompt_margin_seconds": 0.15
+    },
+    "limitations": [
+      "Speech-source identity and silent prompt reading are not established by ASR.",
+      "Automatic prompt alignment is an operational exclusion, not a human-certified response mask."
+    ],
+    "reason": "no_usable_known_prompt_alignment; all recording evidence retained"
+  },
+  "measurement_accuracy_verified": false,
+  "qa_interpretation": "Engine execution, observation availability, estimator uncertainty and scientific validation are separate quantities.",
+  "review_tasks": [
+    "Inspect source-time alignment and visible/audio quality on sampled frames and event clips.",
+    "Compare transcript and event candidates with the recording; retain disagreement and unknowns.",
+    "Use independent references to measure missed/false events before interpreting psychological or physiological estimates."
+  ],
+  "export_reference": {
+    "archive": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+    "relative_file": "recordings/device-test-35363F24-D7A0-48FF-A01B-36F6006E28BA.mov",
+    "participant_id": "P01",
+    "response_id": "unreferenced-2f2e475f3e8b49bb",
+    "question_id": null,
+    "role": "unreferenced",
+    "eligible_main_interview": false
+  }
+}

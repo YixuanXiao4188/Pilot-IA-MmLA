@@ -1,0 +1,38 @@
+{
+  "policy": "sealed-exact-source-visual-copy-audio-only-recovery-v1",
+  "source_sha256": "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2",
+  "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/B480614D-2852-430A-89F9-89CD0E0B1525/extraction.json",
+  "parent_receipt_sha256": "fb920722ec6830f9fd68c69674911180659a51b58d3b470387bed32a885d9d3f",
+  "parent_manifest_sha256": "8a4c79d7729e534efa83e539c401617e95108bbdb157137c7f8b783b10c89618",
+  "parent_code_fingerprint": "73b4282e8fe8680afbfc6d3d896087ea93538889802cf6c06044533888ee94ec",
+  "parent_original_suite_steps_finished": false,
+  "parent_original_audio_status": "unavailable",
+  "visual_and_openface_nn_rerun": false,
+  "copied_raw_files": [
+    {
+      "relative_file": "visual/visual_metadata.json",
+      "source_sha256": "6139a4275887ac1d51e3043d6f472655a62daa332f9491db7bbd68c5a3f6fc50",
+      "copied_sha256": "6139a4275887ac1d51e3043d6f472655a62daa332f9491db7bbd68c5a3f6fc50",
+      "bytes": 4132
+    },
+    {
+      "relative_file": "visual/visual_samples.jsonl.gz",
+      "source_sha256": "7fecbad5c453109439ed1260a2b0ce90d711cacbd0ec08053b45e89af9bd8a61",
+      "copied_sha256": "7fecbad5c453109439ed1260a2b0ce90d711cacbd0ec08053b45e89af9bd8a61",
+      "bytes": 81115798
+    },
+    {
+      "relative_file": "openface/openface.metadata.json",
+      "source_sha256": "42d2c33e18e489645c3c7e9084f2092bb1b83e0176d63a9af9d005eb8462a81f",
+      "copied_sha256": "42d2c33e18e489645c3c7e9084f2092bb1b83e0176d63a9af9d005eb8462a81f",
+      "bytes": 4131
+    },
+    {
+      "relative_file": "openface/openface.samples.jsonl.gz",
+      "source_sha256": "db228238b1f1868a11cd67a9d392b813491f065618308ba4ca1f832f47dc3e5f",
+      "copied_sha256": "db228238b1f1868a11cd67a9d392b813491f065618308ba4ca1f832f47dc3e5f",
+      "bytes": 216065
+    }
+  ],
+  "path_rebinding": "Component artifact pointers rebased into this attempt; raw file bytes and all model outputs preserved."
+}

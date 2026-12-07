@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-06",
+  "stream": "Speech, disfluency, prosody and planning; R06–R10",
+  "search_type": "Targeted primary-source retrieval and critical reading, not an exhaustive systematic search",
+  "selection_basis": "Publicly observable speech organization, experimental planning demands, and negative/context-dependent evidence about acoustic specificity. Existing extraction tools, available participant features and participant outcomes were not consulted for this selection.",
+  "queries_and_routes": [
+    {
+      "target": "R06",
+      "queries": [
+        "Clark Fox Tree 2002 Using uh and um spontaneous speaking full text",
+        "Clark Fox Tree 2002 Using uh um DOI 00017"
+      ],
+      "routes": [
+        {
+          "url": "https://www-psych.stanford.edu/~herb/2000s/Clark.FoxTree.02.pdf",
+          "outcome": "Legacy author-host DNS failure"
+        },
+        {
+          "url": "https://web.stanford.edu/~herb/2000s/Clark.FoxTree.02.pdf",
+          "outcome": "Not retrievable in this session"
+        },
+        {
+          "url": "https://web.stanford.edu/class/psych227/2005/restricted/clark_um.pdf",
+          "outcome": "Restricted course route discovered; not accessed or bypassed"
+        },
+        {
+          "url": "https://www.columbia.edu/~rmk7/HC/HC_Readings/Clark_Fox.pdf",
+          "outcome": "Public institutional course copy of the original publisher-formatted39-page paper retrieved by parent; full substantive paper read"
+        }
+      ],
+      "rejected_as_evidence": [
+        "Search snippets, Wikipedia and third-party summaries were discovery aids only; no factual conclusions taken from them",
+        "Third-party PDF mirrors were unnecessary after public institutional original-paper retrieval"
+      ]
+    },
+    {
+      "target": "R07",
+      "queries": [
+        "Bortfeld Leon Bloom Schober Brennan 2001 disfluency rates conversation full text",
+        "Disfluency Rates in Conversation Effects of Age Relationship Topic Role Gender"
+      ],
+      "routes": [
+        {
+          "url": "https://journals.sagepub.com/doi/10.1177/00238309010440020101",
+          "outcome": "Publisher bibliographic identity/DOI checked"
+        },
+        {
+          "url": "https://heatherbortfeld.com/wp-content/uploads/2016/09/bortfeld_etal_ls2001.pdf",
+          "outcome": "Public first-author25-page original PDF retrieved and read"
+        }
+      ],
+      "rejected_as_evidence": [
+        "Abstract-only account would miss the reversed filler-topic effect and turn-length control; full Methods/Results were required"
+      ]
+    },
+    {
+      "target": "R08",
+      "queries": [
+        "Schnadt Corley 2006 lexical conceptual planning disfluency production full text",
+        "Schnadt Corley 2006 disfluency frequency name agreement blur"
+      ],
+      "routes": [
+        {
+          "url": "https://martincorley.org/offprints/schnadt.corley_06.pdf",
+          "outcome": "Author-hosted original proceedings full text retrieved; eScholarship cover plus6 article pages read"
+        },
+        {
+          "url": "https://escholarship.org/uc/item/9337x2hk",
+          "outcome": "Institutional permalink and bibliographic metadata checked; DOI not established"
+        }
+      ],
+      "rejected_as_evidence": [
+        "No invented DOI",
+        "No pure-frequency causal interpretation because frequency and name agreement covary",
+        "No newly pooled effect size from potentially non-reconciling total/category percentage entries in Table2"
+      ]
+    },
+    {
+      "target": "R09",
+      "queries": [
+        "Oviatt 1995 Predicting spoken disfluencies human computer interaction full text",
+        "Oviatt 1995 predicting spoken disfluencies computer speech language 9 19 35 0002"
+      ],
+      "routes": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0885230885700022",
+          "outcome": "Publisher citation/DOI/January1995 publication identity verified; final full publisher version not read"
+        },
+        {
+          "url": "https://www.justinecassell.com/discourse/pdfs/oviatt95predicting.pdf",
+          "outcome": "Public academic-hosted17-page manuscript dated26September1995 retrieved. Broken Type3 font extraction; all17 rendered pages read visually. Table1 present, referenced Figures1–4 absent"
+        }
+      ],
+      "rejected_as_evidence": [
+        "Garbled pypdf/pdfplumber text is not treated as readable evidence",
+        "Local Vision OCR produced no recognized text; visual source-page reading used instead",
+        "Related1994/1996 papers were not substituted for1995 results",
+        "No claim of final-version layout verification or77% mental-state detection accuracy"
+      ]
+    },
+    {
+      "target": "R10",
+      "queries": [
+        "Lively Pisoni Summers Bernacki 1993 cognitive workload speech acoustic analyses perceptual consequences full text",
+        "Lively Pisoni 1993 PMC3499954"
+      ],
+      "routes": [
+        {
+          "url": "https://pisoni.lab.indiana.edu/publications-tab-2/journals-chapters-1991-2000.html",
+          "outcome": "Primary lab bibliography established citation and PMCID"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3499954/",
+          "outcome": "Web browser-check and subagent curl DNS failure; parent normal public HTTPS retrieval succeeded. Full NIH author-manuscript HTML body, tables, appendix and footnotes read"
+        }
+      ],
+      "rejected_as_evidence": [
+        "Erroneous candidate DOI1.407333 rejected; correct DOI1.405815",
+        "Third-party PDF mirrors unnecessary once official PMC full text was retrieved",
+        "Acoustic effects are talker-specific and not a universal F0/RMS workload marker"
+      ]
+    }
+  ],
+  "additional_candidates_not_counted": [
+    {
+      "citation": "Watanabe et al.2004, Clause Types and Filled Pauses in Japanese Spontaneous Monologues, DOI10.21437/Interspeech.2004-748",
+      "route": "https://www.isca-archive.org/interspeech_2004/watanabe04c_interspeech.pdf",
+      "reason": "Considered as an alternative; not read in full or counted because the stronger fixed-content acoustic workload experiment was selected forR10"
+    },
+    {
+      "citation": "Watanabe et al.2008, Filled pauses as cues to the complexity of upcoming phrases for native and non-native listeners, DOI10.1016/j.specom.2007.06.002",
+      "reason": "Considered as an alternative; not read in full or counted"
+    },
+    {
+      "citation": "Oviatt1994 interface/disfluency conference work",
+      "reason": "Related/overlapping HCI evidence; not counted as an independent additional replication"
+    }
+  ],
+  "limitations": [
+    "Exact query strings above are the targeted search topics/queries retained by this reading stream; this is not a database-complete search export or a preregistered search history.",
+    "English-language and public-access selection bias remain.",
+    "R09 full body was read in the available author manuscript; absent figures and final-version uncertainty are explicitly retained in its record.",
+    "All interpretations and proposed feature decisions are reviewer judgments, not published validation of a thinking detector."
+  ]
+}

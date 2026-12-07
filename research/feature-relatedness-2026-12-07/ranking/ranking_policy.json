@@ -1,0 +1,33 @@
+{
+  "exploratory": true,
+  "independent_people": 7,
+  "assisted": 3,
+  "unassisted": 4,
+  "primary_statistic": "100*abs(rank-biserial delta), measuring marginal rank separation in the observed cohort; NOT accuracy, confidence, unique importance or causality",
+  "pair_units": "12crossgrouppairsreuse7people; never12independentparticipants",
+  "zero_score": "No net directional rank ordering in this cohort; not proof of unrelatedness or no nonlinear/conditional utility",
+  "prediction_statistic": "Saved independently trained one-feature person-LOPO C1 predictions, separate from raw feature ordering",
+  "original_p_values": "Exact absolute group-MEAN difference tests, not delta tests; retain original63-feature BH family",
+  "top3_frequency_ties": "Existingfoldsbreakabsdeltatiesbyfieldname; frequencyisinternaldescription,not7independentreplications",
+  "not_entering_any_training_top3": [
+    "research_speech.phrase_repetition_count",
+    "research_speech.silent_pause_count",
+    "research_speech.silent_pause_rate_per_valid_minute",
+    "research_speech.tentative_phrase_candidate_count",
+    "research_visual.head_pitch_mean_deg",
+    "research_visual.head_speed_mean_deg_s",
+    "research_visual.head_yaw_mean_deg",
+    "research_visual.model_gaze_speed_mean_deg_s",
+    "research_visual.relative_gaze_excursion_count",
+    "research_visual.relative_gaze_excursion_during_nonvad_fraction",
+    "research_visual.relative_gaze_excursion_occupancy",
+    "research_visual.relative_gaze_return_count"
+  ],
+  "source_hashes": {
+    "$PROJECT_ROOT/deliverables/direct-feature-assistance-2026-12-07/participant_feature_values.csv": "62d5e351d070ba90a06a6b331feedb417f25f052e9d40a9e6ec4fd9324374884",
+    "$PROJECT_ROOT/deliverables/direct-feature-assistance-2026-12-07/feature_associations.csv": "e7327f6fe6728080f8b6f65cac7e2d0a4537bc6e86bbf0146853939303798ad1",
+    "$PROJECT_ROOT/.local-data/analysis/direct-feature-assistance-2026-12-07/direct_vs_two_stage/primary_full_matched_1487/participant_rows.json": "8db80d6ca863a0dc2a29ed7590bee1d000b8187e4ebe48988a6d01f66b421795",
+    "$PROJECT_ROOT/deliverables/sparse-direct-assistance-2026-12-07/selected_window_sensitivity/full_results.json": "365298f6a3b125c3aaf365b2cc2c34d6a96c88c650c1437a9ffb57857429d8e3"
+  },
+  "code_sha256": "00514c0513ea036e013a16edd7b114bc1c2ff52ad16806065fcde22df5605898"
+}

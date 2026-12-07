@@ -1,0 +1,396 @@
+{
+  "role": "Retrospective participant-report reference, not an oracle, automatic pipeline or private-cognition target",
+  "features": [
+    "taking-in",
+    "remembering",
+    "working-out",
+    "wording",
+    "following",
+    "mixed"
+  ],
+  "method": "Fixed L2 logistic C=1, train-only standardization; one row/person; 7person LOPO; no tuning/selection/custom-label input",
+  "metrics": {
+    "people": 7,
+    "correct": 5,
+    "accuracy": 0.7142857142857143,
+    "assisted_found": 2,
+    "assisted_total": 3,
+    "unassisted_correct": 3,
+    "unassisted_total": 4,
+    "balanced_accuracy": 0.7083333333333333,
+    "brier": 0.23099354553846943,
+    "cross_entropy": 0.7004556323966378,
+    "auc": 0.6666666666666666
+  },
+  "fixed_half_metrics": {
+    "people": 7,
+    "correct": 3,
+    "accuracy": 0.42857142857142855,
+    "assisted_found": 3,
+    "assisted_total": 3,
+    "unassisted_correct": 0,
+    "unassisted_total": 4,
+    "balanced_accuracy": 0.5,
+    "brier": 0.25,
+    "cross_entropy": 0.6931471805599453,
+    "auc": 0.5
+  },
+  "training_prior_metrics": {
+    "people": 7,
+    "correct": 0,
+    "accuracy": 0.0,
+    "assisted_found": 0,
+    "assisted_total": 3,
+    "unassisted_correct": 0,
+    "unassisted_total": 4,
+    "balanced_accuracy": 0.0,
+    "brier": 0.33333333333333337,
+    "cross_entropy": 0.8669179411777301,
+    "auc": 0.0
+  },
+  "folds": [
+    {
+      "held_alias": "P01",
+      "held_person": "P01",
+      "training_people": [
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "training_means": [
+        0.22208576689847556,
+        0.0587298610322848,
+        0.273766647007968,
+        0.19122564558916622,
+        0.18837463156671297,
+        0.11826814013951259
+      ],
+      "training_scales": [
+        0.04291096615199412,
+        0.08675681136335193,
+        0.16155761292498283,
+        0.13166124827640754,
+        0.15491814635851986,
+        0.11302298083879411
+      ],
+      "enabled_features": [
+        "taking-in",
+        "remembering",
+        "working-out",
+        "wording",
+        "following",
+        "mixed"
+      ],
+      "coefficients": [
+        -0.04423129889559037,
+        -0.32044250891702397,
+        -0.6702967687169236,
+        0.6446313745460407,
+        0.3940388634168875,
+        -0.5296003742766114
+      ],
+      "intercept": -0.05559437703206072,
+      "target": 0,
+      "probability": 0.9165020826431889,
+      "prediction": 1,
+      "training_prior": 0.5
+    },
+    {
+      "held_alias": "P02",
+      "held_person": "P02",
+      "training_people": [
+        "P01",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "training_means": [
+        0.20981470340736552,
+        0.05977394872950378,
+        0.2687379281602229,
+        0.15568500028094576,
+        0.2540671915302806,
+        0.10560120718637293
+      ],
+      "training_scales": [
+        0.05218292758388431,
+        0.08607878172236916,
+        0.16581005116659078,
+        0.08582128795434708,
+        0.20032675299797342,
+        0.12102572068734205
+      ],
+      "enabled_features": [
+        "taking-in",
+        "remembering",
+        "working-out",
+        "wording",
+        "following",
+        "mixed"
+      ],
+      "coefficients": [
+        0.3637773105670298,
+        -0.33629535127794785,
+        -0.49640205780232,
+        0.7771632328618444,
+        -0.019115686067770005,
+        -0.1064519511283785
+      ],
+      "intercept": -0.9829258247054405,
+      "target": 1,
+      "probability": 0.890322323457617,
+      "prediction": 1,
+      "training_prior": 0.3333333333333333
+    },
+    {
+      "held_alias": "P03",
+      "held_person": "P03",
+      "training_people": [
+        "P01",
+        "P02",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "training_means": [
+        0.20261827138271346,
+        0.023172817758971977,
+        0.23407914982789238,
+        0.21901565715532725,
+        0.2785540300360978,
+        0.08291276025396706
+      ],
+      "training_scales": [
+        0.0475338216121877,
+        0.0490677633146444,
+        0.1657075559920769,
+        0.11318238491634601,
+        0.17517485461533538,
+        0.11129691835673873
+      ],
+      "enabled_features": [
+        "taking-in",
+        "remembering",
+        "working-out",
+        "wording",
+        "following",
+        "mixed"
+      ],
+      "coefficients": [
+        0.4693664652962865,
+        -0.4040311315909795,
+        -0.5664808192594434,
+        0.7549118461781088,
+        -0.16483380229745592,
+        -0.10599329929354827
+      ],
+      "intercept": 0.005752481737830949,
+      "target": 0,
+      "probability": 0.07488486213242311,
+      "prediction": 0,
+      "training_prior": 0.5
+    },
+    {
+      "held_alias": "P04",
+      "held_person": "P04",
+      "training_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "training_means": [
+        0.2157395333754901,
+        0.05977394872950378,
+        0.27106538031625654,
+        0.18552804081928875,
+        0.22225866689542603,
+        0.1006498792441964
+      ],
+      "training_scales": [
+        0.050601841968917365,
+        0.08607878172236916,
+        0.1639898444854784,
+        0.1301026697037989,
+        0.19966135044590522,
+        0.12152666487656907
+      ],
+      "enabled_features": [
+        "taking-in",
+        "remembering",
+        "working-out",
+        "wording",
+        "following",
+        "mixed"
+      ],
+      "coefficients": [
+        0.45849815904171326,
+        -0.37588397959096587,
+        -0.5167184912243039,
+        0.8086625573364086,
+        -0.07476743542321233,
+        -0.22961116442013121
+      ],
+      "intercept": -0.9798236793406192,
+      "target": 1,
+      "probability": 0.42426616032833225,
+      "prediction": 0,
+      "training_prior": 0.3333333333333333
+    },
+    {
+      "held_alias": "P05",
+      "held_person": "P05",
+      "training_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P06",
+        "P07"
+      ],
+      "training_means": [
+        0.20796913071702763,
+        0.05977394872950378,
+        0.2755223433056669,
+        0.18237853616772629,
+        0.21139243088853088,
+        0.11797905957170608
+      ],
+      "training_scales": [
+        0.05170390743861857,
+        0.08607878172236916,
+        0.1597856364065649,
+        0.1284762033839486,
+        0.19112230403995784,
+        0.11332249232554646
+      ],
+      "enabled_features": [
+        "taking-in",
+        "remembering",
+        "working-out",
+        "wording",
+        "following",
+        "mixed"
+      ],
+      "coefficients": [
+        0.1831928126061532,
+        -0.3729639897662537,
+        -0.520894314089112,
+        0.8000891275320697,
+        -0.2035699058867756,
+        -0.04740497511153858
+      ],
+      "intercept": -0.9173716052778323,
+      "target": 1,
+      "probability": 0.5719870032481131,
+      "prediction": 1,
+      "training_prior": 0.3333333333333333
+    },
+    {
+      "held_alias": "P06",
+      "held_person": "P06",
+      "training_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P07"
+      ],
+      "training_means": [
+        0.2192111408993155,
+        0.05977394872950378,
+        0.23739287377391594,
+        0.2049686588098916,
+        0.23812319926344072,
+        0.06592965430180786
+      ],
+      "training_scales": [
+        0.04729671089602247,
+        0.08607878172236916,
+        0.1678967684028077,
+        0.12825190231209949,
+        0.20437222621871953,
+        0.07732351036190872
+      ],
+      "enabled_features": [
+        "taking-in",
+        "remembering",
+        "working-out",
+        "wording",
+        "following",
+        "mixed"
+      ],
+      "coefficients": [
+        0.27417154065594357,
+        -0.5893406655786659,
+        -0.48227403747804204,
+        0.7476542550047331,
+        -0.07695449504467519,
+        0.1866085144591486
+      ],
+      "intercept": -0.05436232413367262,
+      "target": 0,
+      "probability": 0.465008808741155,
+      "prediction": 0,
+      "training_prior": 0.5
+    },
+    {
+      "held_alias": "P07",
+      "held_person": "P07",
+      "training_people": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "training_means": [
+        0.1982868361217542,
+        0.03764521866775077,
+        0.19978564319061698,
+        0.2156390956432571,
+        0.2785540300360978,
+        0.11826814013951259
+      ],
+      "training_scales": [
+        0.040384500895025155,
+        0.08140783104902294,
+        0.10427398414285899,
+        0.11805514638200879,
+        0.1751748546153354,
+        0.11302298083879411
+      ],
+      "enabled_features": [
+        "taking-in",
+        "remembering",
+        "working-out",
+        "wording",
+        "following",
+        "mixed"
+      ],
+      "coefficients": [
+        0.5284016123486771,
+        -0.4134993759082988,
+        -0.5355292673571539,
+        0.6945037013352245,
+        -0.19476602116831088,
+        -0.19615708342247465
+      ],
+      "intercept": -0.004273650896737464,
+      "target": 0,
+      "probability": 0.16865362205768145,
+      "prediction": 0,
+      "training_prior": 0.5
+    }
+  ]
+}

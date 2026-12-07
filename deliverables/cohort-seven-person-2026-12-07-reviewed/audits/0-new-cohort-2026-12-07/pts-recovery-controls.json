@@ -1,0 +1,239 @@
+{
+  "status": "passed",
+  "synthetic_guard_controls": 5,
+  "actual_first_decoded_frames_checked": 41,
+  "actual_first_presented_intervals": 40,
+  "actual_full_presented_intervals": 3990,
+  "strictly_positive_exposure": true,
+  "retained_actual_frame32": true,
+  "discarded_actual_frame31": true,
+  "source_sha256_unchanged": "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2",
+  "source_timing_recovery": {
+    "policy": "exact-duplicate-video-PTS-quarantine-v1",
+    "source_sha256": "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2",
+    "decoded_video_frames": 3991,
+    "presented_video_frames": 3990,
+    "discarded_zero_exposure_frame_indices": [
+      31
+    ],
+    "retained_duplicate_frame_index": 32,
+    "duplicate_pts_seconds": 1.09986,
+    "masked_visual_windows": [
+      [
+        0,
+        5
+      ]
+    ],
+    "original_media_status": "fail",
+    "original_media_issues": [
+      "Nonmonotonic video PTS"
+    ],
+    "no_source_bytes_changed": true,
+    "no_clock_shift": true,
+    "runtime_trace_sha256": "a6f4ecb4396db6978e7694d9b46a8ec3650c808741625abfa101997147e9765a",
+    "runtime_full_trace_checked": true
+  },
+  "recovery_code_fingerprint": "73b4282e8fe8680afbfc6d3d896087ea93538889802cf6c06044533888ee94ec",
+  "first41_presented_trace": [
+    {
+      "start": 0.0,
+      "end": 0.0333,
+      "pts": 0
+    },
+    {
+      "start": 0.0333,
+      "end": 0.06663,
+      "pts": 3330
+    },
+    {
+      "start": 0.06663,
+      "end": 0.09996,
+      "pts": 6663
+    },
+    {
+      "start": 0.09996,
+      "end": 0.19995,
+      "pts": 9996
+    },
+    {
+      "start": 0.19995,
+      "end": 0.23328,
+      "pts": 19995
+    },
+    {
+      "start": 0.23328,
+      "end": 0.26661,
+      "pts": 23328
+    },
+    {
+      "start": 0.26661,
+      "end": 0.29994,
+      "pts": 26661
+    },
+    {
+      "start": 0.29994,
+      "end": 0.33327,
+      "pts": 29994
+    },
+    {
+      "start": 0.33327,
+      "end": 0.3666,
+      "pts": 33327
+    },
+    {
+      "start": 0.3666,
+      "end": 0.39993,
+      "pts": 36660
+    },
+    {
+      "start": 0.39993,
+      "end": 0.43326,
+      "pts": 39993
+    },
+    {
+      "start": 0.43326,
+      "end": 0.46659,
+      "pts": 43326
+    },
+    {
+      "start": 0.46659,
+      "end": 0.49992,
+      "pts": 46659
+    },
+    {
+      "start": 0.49992,
+      "end": 0.53325,
+      "pts": 49992
+    },
+    {
+      "start": 0.53325,
+      "end": 0.56658,
+      "pts": 53325
+    },
+    {
+      "start": 0.56658,
+      "end": 0.59991,
+      "pts": 56658
+    },
+    {
+      "start": 0.59991,
+      "end": 0.63324,
+      "pts": 59991
+    },
+    {
+      "start": 0.63324,
+      "end": 0.66657,
+      "pts": 63324
+    },
+    {
+      "start": 0.66657,
+      "end": 0.6999,
+      "pts": 66657
+    },
+    {
+      "start": 0.6999,
+      "end": 0.73323,
+      "pts": 69990
+    },
+    {
+      "start": 0.73323,
+      "end": 0.76656,
+      "pts": 73323
+    },
+    {
+      "start": 0.76656,
+      "end": 0.79989,
+      "pts": 76656
+    },
+    {
+      "start": 0.79989,
+      "end": 0.83322,
+      "pts": 79989
+    },
+    {
+      "start": 0.83322,
+      "end": 0.86655,
+      "pts": 83322
+    },
+    {
+      "start": 0.86655,
+      "end": 0.89988,
+      "pts": 86655
+    },
+    {
+      "start": 0.89988,
+      "end": 0.93321,
+      "pts": 89988
+    },
+    {
+      "start": 0.93321,
+      "end": 0.96654,
+      "pts": 93321
+    },
+    {
+      "start": 0.96654,
+      "end": 0.99987,
+      "pts": 96654
+    },
+    {
+      "start": 0.99987,
+      "end": 1.0332,
+      "pts": 99987
+    },
+    {
+      "start": 1.0332,
+      "end": 1.06653,
+      "pts": 103320
+    },
+    {
+      "start": 1.06653,
+      "end": 1.09986,
+      "pts": 106653
+    },
+    {
+      "start": 1.09986,
+      "end": 1.13319,
+      "pts": 109986
+    },
+    {
+      "start": 1.13319,
+      "end": 1.16652,
+      "pts": 113319
+    },
+    {
+      "start": 1.16652,
+      "end": 1.19985,
+      "pts": 116652
+    },
+    {
+      "start": 1.19985,
+      "end": 1.23318,
+      "pts": 119985
+    },
+    {
+      "start": 1.23318,
+      "end": 1.26651,
+      "pts": 123318
+    },
+    {
+      "start": 1.26651,
+      "end": 1.29984,
+      "pts": 126651
+    },
+    {
+      "start": 1.29984,
+      "end": 1.33317,
+      "pts": 129984
+    },
+    {
+      "start": 1.33317,
+      "end": 1.3665,
+      "pts": 133317
+    },
+    {
+      "start": 1.3665,
+      "end": 1.39983,
+      "pts": 136650
+    }
+  ]
+}

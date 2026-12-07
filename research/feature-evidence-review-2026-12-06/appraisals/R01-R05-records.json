@@ -1,0 +1,501 @@
+{
+  "reviewed_utc": "2026-12-07T03:03:22.713455+00:00",
+  "records": [
+    {
+      "id": "R01",
+      "modality": "visual_gaze_eyes_head",
+      "citation": "Glenberg, A. M., Schroeder, J. L., & Robertson, D. A. (1998). Averting the gaze disengages the environment and facilitates remembering. Memory & Cognition, 26(4), 651–658.",
+      "doi": "10.3758/BF03211385",
+      "primary_url": "https://link.springer.com/content/pdf/10.3758/BF03211385.pdf",
+      "access": {
+        "version": "Publisher version of record, eight pages, full numbered primary web extraction.",
+        "local_fulltext": "sources/R01.web-extract.txt",
+        "local_pdf": null,
+        "retrieval_limit": "Direct PDF request yielded publisher HTML challenge, archived as R01.download-failed.html. Web extraction contains all 569 lines, no missing numbered lines. No local original PDF archived; web screenshot produced no inspectable image payload.",
+        "full_text_read": true,
+        "read_sections": [
+          "pp.651–652: introduction and Experiment1 methods",
+          "p.653: Experiment1 results and Experiment2",
+          "p.654: Experiment3 and Experiment4 rationale",
+          "pp.655–656: Experiment4 and Experiment5 methods/results",
+          "p.657: Experiment5 results and General Discussion",
+          "p.658: references and all four notes"
+        ],
+        "visual_inspection": "Figures1–3 read through publisher extraction/captions; graph bar heights not digitized or reported as exact means."
+      },
+      "aim_construct": "Whether gaze aversion accompanies demanding retrieval and whether reducing visual input benefits remembering. This is a memory/distraction mechanism study; planning is theorized rather than directly tested.",
+      "design_unit_sample": "Five experiments; person × question or word-list trial. Tested/retained N: E1 19/19; E2 18/17; E3 17/16; E4 29/28; E5 33/33. Mainly Wisconsin introductory-psychology students; E4 also campus community. Tasks: autobiographical/general-knowledge questions, arithmetic, free recall.",
+      "feature_operationalization": [
+        "E1–E3: binary gaze aversion within a fixed10-second question-to-answer delay: eyes/head toward floor, wall or ceiling, eye closure, or eye covering. Frequency is proportion of trials, not blinks/minute or time fraction.",
+        "E4: instructed eyes closed versus gaze fixed on experimenter nose. E5: fixation required during simple sunset versus complex silent-film recall display. These manipulations do not estimate a natural gaze-event detector."
+      ],
+      "label_reference": "Retention interval or observed question accuracy indexed difficulty; objective correct answers/free-recall words indexed performance. E3 used independent video coding (95% agreement). No independent momentary thinking label, no participant thought reports, no observer-rated thinking-display corpus.",
+      "verified_results": [
+        {
+          "finding": "E1 aversion proportions .37/.40/.53 across short/intermediate/long intervals; F(2,36)=4.39.",
+          "locator": "p.653; web lines145–157"
+        },
+        {
+          "finding": "E2 r=-.83 on nine questions with accuracy>.70; all27 questions r=-.25,p=.23.",
+          "locator": "p.653 and p.658 Note2; web lines177–181,557–560"
+        },
+        {
+          "finding": "E4 condition effect for subject-defined medium items F(1,27)=7.36,MSe=.03. E5 midlist recall .28(simple) versus .23(complex),F(1,32)=7.41,MSe=.03.",
+          "locator": "pp.655–657; web lines319–339,415–422"
+        }
+      ],
+      "statistics_not_extracted": "No standardized effect sizes or classifier metrics extracted. E4 bar means not printed numerically and not estimated. Statistical significance is not a detection accuracy.",
+      "critical_appraisal": [
+        "The strongest contribution is intervention evidence for a visual-interference mechanism. Randomized/counterbalanced instructions in E4 improve causal leverage, while E5 changes visual complexity with fixation constant. Neither design identifies which naturally occurring aversion means thinking, nor whether an observer uses it as a display.",
+        "The all-item null in Note2 is essential. A monotonic rule that greater aversion means greater difficulty is not supported across the full item range. Very hard questions can elicit little productive search; an unknown answer need not entail sustained effort. Selecting easier items by observed accuracy narrows the estimand and makes the striking item-level correlation unsuitable as a universal threshold.",
+        "Different ocular and manual actions were pooled into one binary trial outcome. That supports a broad disengagement family, not equivalence of a short blink, prolonged closure, head turn, and sustained off-target gaze. The fixed delay controls opportunity to observe an aversion, but also creates behavior unlike an unconstrained interview response.",
+        "E3 removes the visible experimenter and reduces an embarrassment-only account, yet computer questions also change targets and response mode. E4 nose fixation is an unusual social demand. The experiments cannot eliminate arousal, task compliance, turn management, room layout, or strategic disengagement as contributors in ordinary interaction.",
+        "Inter-coder percentage agreement establishes some physical coding reproducibility, not construct specificity. The study does not report a held-out prediction model, sensitivity/specificity, person-independent decision threshold, or test on new interaction settings. Multiple tasks and cohorts broaden mechanism evidence but do not constitute detector validation."
+      ],
+      "generalization": "Within this paper, associations/interventions recur across several memory and arithmetic tasks and separate cohorts. No person-held-out, task-held-out, cultural, age-stratified or prospective display detector validation. Participants and task format constrain transfer.",
+      "evidence_level": "Experimental support for a visual-disengagement/performance mechanism plus task-conditioned associations; not a validated detector of thinking/planning or an interactional display.",
+      "feature_decision": {
+        "decision": "Retain observable off-target gaze/eye-closure/eye-covering episodes as separate descriptive features; make question/response phase and task context explicit. Do not map a directional gaze or a blink directly to thinking, memory correctness, or planning.",
+        "candidate_features": [
+          "proportion of response-preparation time directed away from a mapped partner/task target",
+          "latency from question offset to aversion onset",
+          "duration and return-to-target timing",
+          "separate sustained closure and eye-covering indicators"
+        ],
+        "capture_prerequisites": [
+          "calibrated gaze-to-target mapping plus synchronized head/eye video",
+          "audio/question timing and conversational roles",
+          "separate event definitions, missingness and valid-exposure denominators",
+          "new independent human labels for publicly observable display/function and participant/task-held-out validation"
+        ],
+        "not_supported": [
+          "left/right gaze as thought type or hemisphere inference",
+          "blink rate as a substitute for pooled aversion",
+          "nod/shake/stillness as thinking markers based on this paper alone"
+        ]
+      },
+      "source_locator_paraphrases": [
+        {
+          "locator": "p.652–653, Experiment1 Procedure",
+          "paraphrase": "A fixed ten-second delay controlled the opportunity to observe a gaze aversion before answering."
+        },
+        {
+          "locator": "p.658, Note2",
+          "paraphrase": "The full item set did not reproduce the strong correlation seen in the easier-item subset."
+        },
+        {
+          "locator": "pp.655–657, Experiments4–5",
+          "paraphrase": "Manipulations tested the consequences of visual input for performance, rather than classification of hidden cognitive states."
+        }
+      ],
+      "quoted_words": 0,
+      "reviewed_utc": "2026-12-07T03:03:22.713455+00:00",
+      "reviewer_scope": "Independent full-paper critical appraisal; no current pipeline/data availability used as evidence.",
+      "evidence_profile": {
+        "evidence_kind": "Associational experiments plus controlled visual-input interventions.",
+        "target_directness": "Direct for observed aversion/performance under laboratory tasks; indirect for thinking/planning display and not observer-validated.",
+        "measurement": "Binary pooled aversion, fixed observation interval; limited agreement checks; interventions differ from natural events.",
+        "confounding": "Item-range restriction, moderate-difficulty selection, unnatural fixation demand and multiple possible social functions limit interpretation.",
+        "generalization": "Several tasks/cohorts; no portable state/display detector validation."
+      }
+    },
+    {
+      "id": "R02",
+      "modality": "visual_gaze_eyes_head",
+      "citation": "Doherty-Sneddon, G., & Phelps, F. G. (2005). Gaze aversion: A response to cognitive or social difficulty? Memory & Cognition, 33(4), 727–733.",
+      "doi": "10.3758/BF03195338",
+      "primary_url": "https://link.springer.com/content/pdf/10.3758/BF03195338.pdf",
+      "access": {
+        "version": "Publisher version of record, seven pages, full numbered primary web extraction.",
+        "local_fulltext": "sources/R02.web-extract.txt",
+        "local_pdf": null,
+        "retrieval_limit": "Publisher returned HTML challenge to direct download; retained separately as R02.download-failed.html. Complete web extraction570/570 lines read; no local original PDF. Web screenshot returned no inspectable image payload.",
+        "full_text_read": true,
+        "read_sections": [
+          "pp.727–729: introduction, rival social/cognitive hypotheses",
+          "pp.729–730: all methods including video-tunnel apparatus and reliability",
+          "pp.730–731: accuracy and gaze analyses; Tables1–2",
+          "pp.731–733: full discussion and references"
+        ],
+        "visual_inspection": "Both tables checked as complete row/column text in publisher extraction; no graph estimates used."
+      },
+      "aim_construct": "Separate effects of question difficulty from effects of face-to-face versus live-video social context on gaze away from an interviewer.",
+      "design_unit_sample": "36 analyzed English-first-language children (16boys,20girls; mean8y5m); 19 face-to-face,17 live-video, randomized; two additional live-video allocations did not yield data. Person × question;108 arithmetic, verbal, autobiographical and paired-associate episodic questions; three teacher-rated difficulty levels.",
+      "feature_operationalization": [
+        "Video-coded percentage of time gaze was averted in the interval from question offset to response onset, including pauses/hesitations/repetition requests, divided by total interval duration. The phase is called thinking; that term is a temporal task label, not direct access to thought.",
+        "Frontal head/shoulder video; same questioner maintained gaze. Live-video tunnels enabled direct eye contact and roughly life-sized face/upper-body images. No camera-coordinate angular threshold is specified."
+      ],
+      "label_reference": "Teacher-rated question difficulty, answer accuracy, randomized interview medium; no direct self-consciousness measure or independent thinking-display label. Reliability on1,296 episodes from11.11% of participants:87.04% agreement; duration r=.62.",
+      "verified_results": [
+        {
+          "finding": "Thinking-phase aversion46.10%/67.03%/72.26% for easy/medium/hard; difficulty F(2,66)=156.04,p<.0001.",
+          "locator": "p.731, Gaze Aversion During Thinking Stage; web lines330–349"
+        },
+        {
+          "finding": "Face-to-face65.86% versus live-video56.59%;F(1,33)=4.58,p<.05. Difficulty×medium interaction F(2,66)=.082,p=.92.",
+          "locator": "p.731; web lines349–368"
+        },
+        {
+          "finding": "Autobiographical questions elicited more aversion than verbal questions despite comparable response accuracy.",
+          "locator": "p.732; web lines396–410"
+        }
+      ],
+      "statistics_not_extracted": "No standardized effects or detector performance extracted. The reported nonsignificant interaction is not treated as proof of equivalence or complete absence of social influence.",
+      "critical_appraisal": [
+        "The factorial design is directly useful because it treats social setting as a cause of baseline gaze behavior rather than assuming that all departures reflect difficulty. Difficulty is manipulated within child and interview medium randomized between children. Both should be retained when interpreting an observable episode.",
+        "The temporal interval is observable; its name does not establish the presence or type of internal thought. Repetition, uncertainty, remembering, planning speech, and waiting can occupy the same interval. Thus the findings support conditional use of gaze during response preparation, not a frame-level thinking truth label.",
+        "The medium manipulation is not a pure manipulation of self-consciousness. Two-dimensional display properties, depth, monitoring affordances and conversational norms also change; reduced intimidation is inferred partly from earlier research, not independently measured here. A strong difficulty effect in both settings weakens a social-only account but cannot identify each aversion’s cause.",
+        "Personally relevant questions remain a competing social explanation: comparable accuracy does not imply equal cognitive processing, emotional salience, retrieval strategy, or interpersonal stakes. Deliberate turn holding is discussed but not behaviorally distinguished or experimentally labeled in this study.",
+        "Repeated participant-level averages and one interviewer do not demonstrate a portable detector. Moderate duration-coding correlation also cautions against treating event boundaries as exact. There is no prospective threshold, held-out participant/task/interviewer test, or sensitivity/specificity for observed displays. Cultural and age generalizations require independent evidence, rather than the discussion’s broad examples."
+      ],
+      "generalization": "Evidence spans four question categories within an eight-year-old sample and two delivery settings. No trained detector, new-person/task validation, multiple-interviewer validation or independent adult/cross-cultural replication within this study.",
+      "evidence_level": "Randomized social-context comparison plus within-person difficulty association. Supports context-sensitive gaze measurement; does not validate thinking, understanding, learning readiness or social-emotion detection.",
+      "feature_decision": {
+        "decision": "Prioritize partner-relative gaze aversion measured within labeled response-preparation intervals, with interview medium/task type as context. Keep interpretation at the observable level until separately validated.",
+        "candidate_features": [
+          "averted fraction of question-to-response interval",
+          "phase-specific aversion onset, dwell, return and transition counts",
+          "baseline-adjusted partner-versus-task gaze by conversational role"
+        ],
+        "capture_prerequisites": [
+          "interlocutor and task target locations; synchronized eye/head video and audio",
+          "annotated question offset/response onset with explicit repetition rules",
+          "within-person baselines and task difficulty/context",
+          "independent sequential human coding of display function; age/context-aware held-out evaluation"
+        ],
+        "not_supported": [
+          "gaze aversion as unambiguous cognitive load or embarrassment",
+          "reading gaze avoidance as disengagement or deception",
+          "treating webcam non-eye-contact as equivalent to partner aversion"
+        ]
+      },
+      "source_locator_paraphrases": [
+        {
+          "locator": "pp.729–730, Participants/Procedure",
+          "paraphrase": "Children were randomized to interview medium, and aversion was normalized by the response-preparation interval."
+        },
+        {
+          "locator": "p.731, Table2 and gaze analyses",
+          "paraphrase": "Question difficulty affected aversion in both media, while face-to-face interaction raised its overall level."
+        },
+        {
+          "locator": "p.732, Discussion",
+          "paraphrase": "Personal relevance and deliberate social signaling remain possible contributors to gaze aversion."
+        }
+      ],
+      "quoted_words": 0,
+      "reviewed_utc": "2026-12-07T03:03:22.713455+00:00",
+      "reviewer_scope": "Independent full-paper critical appraisal; no current pipeline/data availability used as evidence.",
+      "evidence_profile": {
+        "evidence_kind": "Randomized medium comparison with repeated difficulty/task contrasts.",
+        "target_directness": "Direct for partner-relative gaze during response preparation; proposed cognitive/social function not individually identified.",
+        "measurement": "Manual phase-normalized duration,87.04% agreement and moderate duration correlation; no state-label reference.",
+        "confounding": "Social distance inferred from delivery medium; visual affordances and personal relevance also vary.",
+        "generalization": "One child age band and interviewer; four question categories, no external/person-held-out display validation."
+      }
+    },
+    {
+      "id": "R03",
+      "modality": "visual_gaze_eyes_head",
+      "citation": "Doherty-Sneddon, G., Bruce, V., Bonner, L., Longbotham, S., & Doyle, C. (2002). Development of gaze aversion as disengagement from visual information. Developmental Psychology, 38(3), 438–445.",
+      "doi": "10.1037/0012-1649.38.3.438",
+      "primary_url": "https://storre.stir.ac.uk/bitstream/1893/361/1/gazeaversionpaper9.pdf",
+      "repository_record": "https://dspace.stir.ac.uk/handle/1893/361?mode=full",
+      "access": {
+        "version": "Author accepted manuscript,27 physical PDF pages; cover explicitly says not copy of record.",
+        "local_fulltext": "sources/R03.txt",
+        "local_pdf": "sources/R03.pdf",
+        "retrieval_limit": "Accepted-manuscript cover incorrectly prints438–455; final citation438–445 verified from repository canonical fields and primary cross-citations. Manuscript page numbers differ from final journal pages.",
+        "full_text_read": true,
+        "read_sections": [
+          "physicalPDF1–3: cover/title/abstract",
+          "PDF4–10 (manuscriptpp.3–9): full introduction/hypotheses",
+          "PDF11–12 (manuscriptpp.10–11): methods/reliability",
+          "PDF12–15 (manuscriptpp.11–14): all results",
+          "PDF15–18 (manuscriptpp.14–17): full discussion",
+          "PDF19–23: references and question appendix",
+          "PDF24–27: both tables, author note and all footnotes"
+        ],
+        "visual_inspection": "Rendered methods pages11–12 and Table1 physicalPDF24; table cells verified visually."
+      },
+      "aim_construct": "Whether gaze aversion’s relation to task difficulty and question/answer phase differs developmentally between five- and eight-year-olds.",
+      "design_unit_sample": "51 recruited (25older,26younger); three older children excluded(two recording failures,one non-first-language English), leaving48 analyzed:22older,26younger. Cross-sectional age comparison; person × verbal/arithmetic question episode; age-appropriate easy/hard items; difficulty within person.",
+      "feature_operationalization": [
+        "Frontal head/shoulder video; experimenter maintained gaze; children received no gaze instruction. Percentage duration averted over question episode, separately during listening, response-preparation(thinking), and speaking. No numerical eye-angle threshold supplied.",
+        "Episode spans experimenter speech onset through child response end, including pauses, hesitations and repetition. Appendix specifies vocabulary/spelling/list recall and mental-arithmetic tasks."
+      ],
+      "label_reference": "Difficulty chosen from age-appropriate test/school items with teacher consultation; response accuracy verifies difficulty. Temporal phases and age are references, not independently verified internal-state labels. Reliability:457 double-coded episodes;92% agreement on160 positive episodes; duration r=.847.",
+      "verified_results": [
+        {
+          "finding": "Older children: overall arithmetic aversion43%easy/64%hard; younger38%/40%. Age×difficulty F(1,46)=10.2,p<.01.",
+          "locator": "manuscriptpp.11–12 and Table1p.23; physicalPDF12–13,24"
+        },
+        {
+          "finding": "Arithmetic aversion by phase: listening26%,thinking76%,speaking32%;F(2,92)=92.8,p<.001.",
+          "locator": "manuscriptp.12; physicalPDF13"
+        },
+        {
+          "finding": "Younger children showed a verbal difficulty effect F(1,25)=4.56,p<.05, but no corresponding arithmetic difficulty effect.",
+          "locator": "manuscriptpp.13–14; physicalPDF14–15"
+        }
+      ],
+      "statistics_not_extracted": "No standardized effect sizes or detector metrics extracted. The92% figure is agreement on originally positive episodes, not overall classification accuracy, sensitivity, specificity or kappa.",
+      "critical_appraisal": [
+        "The developmental moderation is more useful for design than an undifferentiated gaze–difficulty claim. Similar physical aversion can have different conditional meanings at different ages, and failure to look away cannot be read as absence of effort. Young children may instead seek assistance or monitor an adult.",
+        "The abstract’s51 children is a recruitment count, not the analysis denominator. The age comparison is cross-sectional with age-adjusted tasks; developmental change is therefore not established longitudinally. Differences can reflect language, task demands, classroom experience or interaction expectations as well as an acquired gaze strategy.",
+        "Phase normalization avoids simply counting more opportunities during long responses. However, the label thinking is assigned through interaction timing and includes heterogeneous activity. The manuscript gives no independent thought-content measure, planning label, or observer judgment that the behavior publicly displays thinking to a partner.",
+        "The investigators did not manipulate natural aversion. Mixed and sometimes negative accuracy correlations therefore cannot establish either benefit or harm. The paper itself recognizes that more difficult items can prompt aversion while remaining difficult, making simple aversion–accuracy correlations causally ambiguous.",
+        "Physical coding reliability is incomplete as a detector validation: positive-episode agreement omits the negative class, correlation does not measure absolute timing agreement, and no held-out classification is attempted. The discussion’s claims about concentration or readiness to learn are stronger than the direct references measured here; the latter remains a proposal, not a validated outcome."
+      ],
+      "generalization": "Two age groups and two broad task types provide internal moderation tests. No longitudinal, adult, new-school, new-interviewer, cultural, person-held-out or task-held-out detector validation.",
+      "evidence_level": "Developmentally moderated observational task association. It motivates phase-aware descriptive features and warns against universal inference; it is not a validated cognition/display detector.",
+      "feature_decision": {
+        "decision": "Retain phase-specific gaze aversion with developmental/task context and person baselines. Preserve looking toward the questioner as an observable alternative behavior, not a negative thinking label.",
+        "candidate_features": [
+          "averted duration fraction by listening/response preparation/speaking",
+          "within-person easy–hard/context contrast",
+          "partner gaze versus aversion transitions around questions and responses"
+        ],
+        "capture_prerequisites": [
+          "reliable gaze-to-partner mapping and synchronized speech/turn segmentation",
+          "explicit duration denominators and ambiguous-phase annotations",
+          "age-appropriate task references and independently labeled display function",
+          "separate physical-event reliability and construct-label reliability; held-out-person/task evaluation"
+        ],
+        "not_supported": [
+          "one gaze threshold across developmental groups",
+          "absence of aversion as proof of disengagement",
+          "gaze aversion as a validated readiness-to-learn or accuracy predictor"
+        ]
+      },
+      "source_locator_paraphrases": [
+        {
+          "locator": "manuscriptpp.10–11; physicalPDF11–12",
+          "paraphrase": "Three older children were excluded; aversion was coded separately within listening, preparation and speaking."
+        },
+        {
+          "locator": "manuscriptpp.12–14 and Table1; physicalPDF13–15,24",
+          "paraphrase": "Difficulty changed older children’s aversion more consistently than younger children’s, particularly across arithmetic tasks."
+        },
+        {
+          "locator": "manuscriptp.16; physicalPDF17",
+          "paraphrase": "Natural aversion–accuracy correlations cannot establish whether looking away causally benefits performance."
+        }
+      ],
+      "quoted_words": 0,
+      "reviewed_utc": "2026-12-07T03:03:22.713455+00:00",
+      "reviewer_scope": "Independent full-paper critical appraisal; no current pipeline/data availability used as evidence.",
+      "evidence_profile": {
+        "evidence_kind": "Cross-sectional developmental moderation of task associations.",
+        "target_directness": "Direct for physical gaze and temporal phase; indirect for thought/function and developmental learning mechanism.",
+        "measurement": "Manual duration percentages, incomplete positive-class reliability summary; no predictive classifier.",
+        "confounding": "Age-adjusted questions and cross-sectional groups do not isolate maturation; scaffolding and interactional expectations remain alternatives.",
+        "generalization": "Two developmental groups/two task families; no adult/longitudinal/new-context detector validation."
+      }
+    },
+    {
+      "id": "R04",
+      "modality": "visual_gaze_eyes_head",
+      "citation": "Servais, A., Préa, N., Hurter, C., & Barbeau, E. J. (2023). Why and when do you look away when trying to remember? Gaze aversion as a marker of the attentional switch to the internal world during memory retrieval. Acta Psychologica, 240, 104041.",
+      "doi": "10.1016/j.actpsy.2023.104041",
+      "primary_url": "https://orbi.uliege.be/bitstream/2268/308572/1/Manuscript.pdf",
+      "repository_record": "https://orbi.uliege.be/handle/2268/308572",
+      "access": {
+        "version": "ORBi labels the28-page file Author postprint. Final citation/abstract verified from institutional repository; full published version not accessible through web DOI/ScienceDirect/API attempts.",
+        "local_fulltext": "sources/R04.txt",
+        "local_pdf": "sources/R04.pdf",
+        "retrieval_limit": "Postprint title omits final title’s concluding phrase. Postprint abstract says onset<1s, whereas results give median1.09s; final abstract in ORBi correctly uses median1.09s. Appraisal uses results and explicitly labels all detailed numerical results as postprint.",
+        "full_text_read": true,
+        "read_sections": [
+          "PDF1–5 (manuscripttitle,pp.1–4): abstract/introduction",
+          "PDF5–10 (manuscriptpp.4–9): all methods/subsections2.1–2.5.8",
+          "PDF11–20 (manuscriptpp.10–19): all results3.1–3.7 and Figures1–10",
+          "PDF20–23 (manuscriptpp.19–22): full discussion, limitations, open practices",
+          "PDF24–28: author contributions/funding/references"
+        ],
+        "visual_inspection": "Rendered PDF7–8 methods,PDF11 timing/results,PDF18–19 effort/vividness statistics; inspected Figures1–8 in contact sheet and Figures9–10 at full page size."
+      },
+      "aim_construct": "Test whether aversion’s timing and eye–head relation fit an internal-attention switch during autobiographical retrieval. The attentional switch is a hypothesized mechanism, not independently observed ground truth.",
+      "design_unit_sample": "33 recruited;32 analyzed healthy French-speaking adults(age19–44), without glasses.48 positive-valence autobiographical prompts/person;1,274/1,536 trials retained. Silent access phase(keypress or12s timeout),10s elaboration, then verbal report and subjective effort/vividness ratings. Experimenter behind participant; no face-to-face partner.",
+      "feature_operationalization": [
+        "Head-free binocular EyeLink1000Plus500Hz,13-point/block calibration plus frontal1080p video. Aversion: signal absent and/or outside screen>500ms; baseline/question signal-loss trials excluded. Record onset relative question offset, duration, phase and eight-direction bin.",
+        "Head/eye angle changes measured between baseline and aversion screenshot; head contribution=head angle/(head+eye angle). Subjective head-motion coding790 trials; only186 qualified masked-face trials retained for quantitative OpenFace eye–head analysis.",
+        "Vergence calculated only in no-aversion trials relative to fixation baseline; fixation-level z>1/<-1 and>70% consistent fixations defined divergence/convergence."
+      ],
+      "label_reference": "Keypress defines memory access; trained scorer checks autobiographical criteria/detail count; three-level retrospective effort and vividness ratings. Video checks physical gaze/direction. No independent neural/behavioral timestamp of attentional switch; no interactional display label.",
+      "verified_results": [
+        {
+          "finding": "Postprint: access aversion492trials(38.62%);median onset1.09s,duration6.12s;participant trial prevalence5–91%.",
+          "locator": "manuscriptp.10; physicalPDF11,Figure2"
+        },
+        {
+          "finding": "Postprint: effort relation in access phase,reported Friedman F(2,60)=26.16,p<.001,W=.46;elaboration p=.26,W=.05.",
+          "locator": "manuscriptp.17; physicalPDF18,Figure9 onPDF19"
+        },
+        {
+          "finding": "Postprint: memory detail count6.42 versus6.38;Wilcoxon T=211,p=.66,rpb=.09. Quantitative head contribution<35% in74.59% of analyzed horizontal aversions.",
+          "locator": "manuscriptpp.11,18; physicalPDF12,19"
+        }
+      ],
+      "statistics_not_extracted": "No sensitivity/specificity or cross-validated thinking-detector accuracy reported. Friedman statistics are reproduced using the postprint’s F notation, not silently reinterpreted. No exact graph-derived means estimated.",
+      "critical_appraisal": [
+        "Time-resolved access versus elaboration is a stronger design for hypothesizing when an aversion occurs than a single whole-session average. Nevertheless, keypress and self-report effort define task phases/experience, not an independent measurement of an attentional switch. Early occurrence is consistent with the mechanism but does not verify it causally.",
+        "The setup deliberately removes an interlocutor from the visual field. It therefore cannot show that an aversion is a publicly interpretable conversational thinking display, turn-holding signal, or planning act. The positive-valence retrieval task also provides no direct reading or general problem-solving validation.",
+        "Signal loss is an unusual event definition: it can arise from off-screen gaze but also eyelid closure, head displacement, tracking failure or occlusion. Video corroboration improves plausibility, but the reported methods do not provide a full independent event-level confusion matrix. A500ms cutoff by itself is not a universal separation of aversion from closure; transfer requires event validation.",
+        "Eye–head dissociation is valuable evidence against substituting head pose for gaze. Its quantitative estimate is highly selected: masks impaired landmark fitting,234/790 trials had acceptable detections and only186 met all criteria. Missingness may depend on pose, facial visibility and aversion amplitude; these retained trials need not represent all aversions. The subjective head coding has only modest rank agreement(tau=.37), even though statistically nonzero.",
+        "The negative aversion–vergence relationship deserves caution because vergence is measured only in no-aversion trials. The opportunities for the two measures are structurally constrained; apparent strategy exclusivity is not independently established by that correlation. Relative-to-baseline z/70% cutoffs are operational choices, not validated physiological state boundaries.",
+        "The paper acknowledges absent preregistration, individual variability, one task family, potential cultural/context influences and unresolved causal direction. No unseen-person/task display detector is fitted. Null detail-count results caution against equating aversion with better retrieval or successful thought."
+      ],
+      "generalization": "Within-task within-person effort/vividness associations plus exploratory participant clusters; no held-out participant/task prediction, external replication, natural conversation validation or causal manipulation of attention/aversion. Open data/code aid reproducibility but do not substitute for these validations.",
+      "evidence_level": "Mechanistic temporal/behavioral association in autobiographical retrieval; exploratory eye–head measurement. Not a validated general attentional-switch, thinking-display, planning, reading or clinical detector.",
+      "feature_decision": {
+        "decision": "Retain separately measured eye-in-head gaze, head orientation, aversion onset/dwell/return and mapped direction as descriptive candidates. Evaluate eye–head dissociation only with calibrated geometry and validated event labels. Do not infer thought from one directional or head-pose pattern.",
+        "candidate_features": [
+          "target-relative aversion latency and duration by task phase",
+          "eye-angle versus head-angle change and uncertainty",
+          "within-person aversion direction distribution",
+          "separate valid-tracking, eye-closure and off-screen states"
+        ],
+        "capture_prerequisites": [
+          "calibrated binocular eye tracking plus synchronized full-face/head video",
+          "known target/room geometry and calibration quality",
+          "independent manual event validation including signal-loss controls",
+          "unambiguous phase/reference labels, participant/task held-out validation, missingness audit"
+        ],
+        "not_supported": [
+          "head stillness alone as absence of internal activity",
+          "universal upward/leftward thinking rule",
+          "signal loss as automatic cognitive event",
+          "vergence as a low-cost uncalibrated webcam substitute"
+        ]
+      },
+      "source_locator_paraphrases": [
+        {
+          "locator": "manuscriptpp.5–8; physicalPDF6–9",
+          "paraphrase": "The task separates access and elaboration; aversion is operationalized from sustained off-screen or missing tracker signal."
+        },
+        {
+          "locator": "manuscriptpp.7,10–11; physicalPDF8,11–12",
+          "paraphrase": "Eye–head estimates use a selected trackable subset, while aversion prevalence varies greatly across participants."
+        },
+        {
+          "locator": "manuscriptpp.21–22; physicalPDF22–23",
+          "paraphrase": "The authors acknowledge unresolved causality, task specificity, individual variation and lack of preregistration."
+        }
+      ],
+      "quoted_words": 0,
+      "replacement_for": {
+        "citation": "Ehrlichman, H., Micic, D., Sousa, A., & Zhu, J.(2007). Looking for answers: Eye movements in non-visual cognitive tasks. Brain and Cognition64(1),7–20.",
+        "doi": "10.1016/j.bandc.2006.10.001",
+        "reason": "No legal primary full text obtained; publisher snippets/abstract excluded from full-read count. Root approved nonduplicating2023 primary replacement."
+      },
+      "reviewed_utc": "2026-12-07T03:03:22.713455+00:00",
+      "reviewer_scope": "Independent full-paper critical appraisal; no current pipeline/data availability used as evidence.",
+      "evidence_profile": {
+        "evidence_kind": "Time-resolved observational retrieval associations and exploratory eye–head/vergence profiles.",
+        "target_directness": "Direct for operational off-screen events in cued retrieval; attentional switch inferred, and interactional thinking display not studied.",
+        "measurement": "Calibrated500Hz binocular tracker plus video; missing-signal definition and selected eye–head subset constrain event validity.",
+        "confounding": "Single positively cued memory task, retrospective ratings, tracking selection and conditional vergence opportunities.",
+        "generalization": "Healthy French-speaking adults without glasses, masked in experiment; no external/person/task prediction validation."
+      }
+    },
+    {
+      "id": "R05",
+      "modality": "visual_gaze_eyes_head",
+      "citation": "Smilek, D., Carriere, J. S. A., & Cheyne, J. A. (2010). Out of mind, out of sight: Eye blinking as indicator and embodiment of mind wandering. Psychological Science, 21(6), 786–789.",
+      "doi": "10.1177/0956797610368063",
+      "primary_url": "https://watarts.uwaterloo.ca/~oops/publish/psys368063.pdf",
+      "repository_record": "https://www.arts.uwaterloo.ca/~oops/publications.php",
+      "access": {
+        "version": "Five-page full article print-to-PDF hosted by author’s Waterloo laboratory; online date7April2010. Journal pagination verified separately; physical PDF pages do not correspond one-to-one to786–789.",
+        "local_fulltext": "sources/R05.txt",
+        "local_pdf": "sources/R05.pdf",
+        "retrieval_limit": "Read author-hosted full text, not publisher paywall abstract. Figure is an image and was rendered to inspect axes/caption.",
+        "full_text_read": true,
+        "read_sections": [
+          "physicalPDF1: complete introduction",
+          "PDF2: complete Method/Results",
+          "PDF3: Figure1 image and caption",
+          "PDF4: complete Discussion and start of references",
+          "PDF5: remaining references"
+        ],
+        "visual_inspection": "Figure1 physicalPDF3 viewed at1600px. Blink rate axis is number/5seconds; no numeric aggregate mean inferred from bars."
+      },
+      "aim_construct": "Whether probe-caught mind wandering while reading is associated with increased blinking and reduced fixation frequency. Mind wandering is a self-reported attentional condition, not an observable thinking/planning display.",
+      "design_unit_sample": "15 Waterloo graduate students tested;12 analyzed(7male,5female);three with<4 mind-wandering reports excluded. Two15-minute on-screen Bryson passages/person, ten random auditory thought probes/passage; within-person5-second preprobe intervals.",
+      "feature_operationalization": [
+        "EyeLink1000 desk-mounted pupil/corneal-reflection recording1000Hz. Blink means pupil undetected for≥3 consecutive samples. Figure1 expresses count/5seconds; this is an instrument loss-based event definition, not independently video-verified eyelid closure.",
+        "Fixation frequency calculated over eyes-open time; its numeric unit is not explicitly stated in the report text. Average fixation duration separately analyzed. Blink duration, wink and prolonged closure were not evaluated as distinct predictors."
+      ],
+      "label_reference": "Immediate probe report: on-task versus mind wandering, including earlier/text-related thoughts and unrelated thoughts. No independent task-error, comprehension or observer display label provides ground truth for the preprobe interval.",
+      "verified_results": [
+        {
+          "finding": "Blink count higher during reported mind wandering;one-tailed t(11)=4.25,p=.001;direction in11/12 participants.",
+          "locator": "physicalPDF2 Results;PDF3 Figure1"
+        },
+        {
+          "finding": "Reported fixation rates4.13(mind wandering) versus4.24(on task),numeric unit not explicitly stated;one-tailed t(11)=2.90,p=.007. Fixation-duration difference t(11)=1.14,p=.36.",
+          "locator": "physicalPDF2 Results"
+        },
+        {
+          "finding": "Probe mind-wandering proportions32.5% and37.5% across the two passages.",
+          "locator": "physicalPDF2 Results"
+        }
+      ],
+      "statistics_not_extracted": "No exact aggregate blink mean/rate difference printed; bars not digitized. No standardized effects or classification accuracy extracted. Counts/5seconds are not silently relabeled blinks/second.",
+      "critical_appraisal": [
+        "This is a useful counterexample to a generic more-blinking-means-more-task-thinking rule. The same physical closure family may accompany reduced engagement with the current text. Moreover, the probe definition includes thinking about prior text, so it does not cleanly separate productive reflection from unrelated distraction.",
+        "Within-person contrasts reduce stable baseline differences, but do not establish a transferable absolute threshold. Excluding participants with few mind-wandering reports enriches the analysis for people and sessions in which both classes can be observed; generalization to low-frequency reporters is untested. The small graduate-student sample and two texts leave person/task diversity narrow.",
+        "The probe is a retrospective subjective report about immediate experience, whereas physiology is averaged over the preceding five seconds. Exact onset/duration of the reported state is unknown. Probe response reliability, meta-awareness and elapsed time can affect the label; this is not frame-level independent ground truth.",
+        "Pupil loss can mark a blink but also tracking failure. The≥3ms acquisition rule should not be copied into ordinary video as a biological eyelid-duration threshold. Independent synchronized eyelid video and tracker-quality controls would be needed to establish event validity and distinguish normal blinking from occlusion or prolonged closure.",
+        "Reading changes visual sampling demands and opportunities to blink; time on task, fatigue, ocular conditions, text difficulty and environmental conditions are plausible alternative contributors that this short report does not isolate. These are reviewer confounds to evaluate, not claims that the reported contrast is spurious.",
+        "The Discussion explicitly states that causal direction remains unclear. More blinking could be cause, consequence or fellow traveler of attention changes. No blink manipulation, independent observer display study, or held-out classifier was performed; statistical association is not a validated cognition detector."
+      ],
+      "generalization": "Within-person association over two reading passages;11/12 directional consistency is not unseen-person prediction. No participant-held-out/task-held-out classification, external interview/planning validation or observer-rated display interpretation.",
+      "evidence_level": "Small-sample, probe-labeled within-person association. Useful as a competing explanation and exploratory reading-state correlate; not causal evidence or a validated thinking/mind-wandering detector.",
+      "feature_decision": {
+        "decision": "Retain validated blink count/rate as a descriptive auxiliary measurement with task phase and valid-eye exposure. For observable thinking-display work, do not assign cognitive meaning from blinking alone; require converging sequential/contextual labels.",
+        "candidate_features": [
+          "blink count and rate per valid observation interval",
+          "eyes-open-normalized fixation frequency with known text AOIs",
+          "within-person task/context baseline contrast"
+        ],
+        "capture_prerequisites": [
+          "high-quality eye tracking or independently validated eyelid video",
+          "explicit units and valid-eye/missingness denominators",
+          "text/display mapping and synchronized thought-probe/task labels for replication",
+          "separate observer labels if studying public displays; held-out-person/text/context evaluation"
+        ],
+        "not_supported": [
+          "more blinks as proof of deeper thinking or planning",
+          "blink duration/winks as validated features from this paper",
+          "mind-wandering report as equivalent to observable disengagement or AI use"
+        ]
+      },
+      "source_locator_paraphrases": [
+        {
+          "locator": "physicalPDF2, Method",
+          "paraphrase": "Pupil-signal absence defines blinks; randomly timed probes supply subjective on-task and mind-wandering labels."
+        },
+        {
+          "locator": "physicalPDF2, Results;PDF3,Figure1",
+          "paraphrase": "Preprobe blink counts differ within participants, while fixation rate is normalized by eyes-open exposure."
+        },
+        {
+          "locator": "physicalPDF4, Discussion",
+          "paraphrase": "The authors explicitly leave the causal relation between blinking and mind wandering unresolved."
+        }
+      ],
+      "quoted_words": 0,
+      "reviewed_utc": "2026-12-07T03:03:22.713455+00:00",
+      "reviewer_scope": "Independent full-paper critical appraisal; no current pipeline/data availability used as evidence.",
+      "evidence_profile": {
+        "evidence_kind": "Small within-person probe-labeled observational contrast.",
+        "target_directness": "Direct for instrument-defined blink counts around reported reading attention; indirect for public displays and not a task-thinking label.",
+        "measurement": "1000Hz pupil-loss event rule, five-second preprobe windows; physical eyelid ground truth and precise state boundaries absent.",
+        "confounding": "Few-report exclusions, introspection/probe timing, ocular factors and changing reading demands.",
+        "generalization": "Twelve analyzed graduate students/two passages; no unseen-person/text/context detector validation."
+      }
+    }
+  ]
+}

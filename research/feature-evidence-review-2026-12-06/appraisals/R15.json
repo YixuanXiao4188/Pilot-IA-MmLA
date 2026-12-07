@@ -1,0 +1,106 @@
+{
+  "id": "R15",
+  "citation": "Bixler, R., & D’Mello, S. (2016). Automatic gaze-based user-independent detection of mind wandering during computerized reading. User Modeling and User-Adapted Interaction,26,33–68.",
+  "doi": "10.1007/s11257-015-9167-1",
+  "year": 2016,
+  "title": "Automatic gaze-based user-independent detection of mind wandering during computerized reading",
+  "source_url": "https://www.dropbox.com/scl/fi/bs5cmfz19r8gnir022dvf/bixler-umuai16.pdf?rlkey=7hccz2oh13o2b47gyogh0dqa3&dl=1",
+  "landing_url": "https://www.sidneydmello.com/papers",
+  "publisher_url": "https://link.springer.com/article/10.1007/s11257-015-9167-1",
+  "source_file": "R15-Bixler-DMello-2016.pdf",
+  "text_file": "R15-Bixler-DMello-2016.txt",
+  "source_type": "author-distributed preprint,29 manuscript pages",
+  "rights": "author copyright notice; most works may not be reposted; do not assume open license",
+  "design": "supervised detection of probe-reported mind wandering with repeated person-disjoint splits",
+  "independent_empirical_sample": true,
+  "n_participants": 178,
+  "n_final_eligible_people": "NR; varies with eligibility/configuration",
+  "task": "four research-method texts with difficulty/value conditions;binary auditory thought probes",
+  "unit": "4–10s pre-probe windows,4977 eligible reports in Table1",
+  "reference_standard": "participant yes/no mind-wandering probe response; hidden-state report,not observed display",
+  "operational_features": [
+    "global fixation/saccade geometry/timing and pupil descriptives",
+    "blink count and elapsed/proportional duration definition ambiguous",
+    "word-aligned fixation classes and skipping",
+    "reading-time ratio: actual versus200ms×words-covered",
+    "context timing/difficulty/value;80 initial features"
+  ],
+  "verified_results": [
+    {
+      "finding": "best end-page accuracy/kappa/sensitivity/FPR/negative-prior",
+      "value": [
+        0.72,
+        0.31,
+        0.57,
+        0.23,
+        0.77
+      ],
+      "anchor": "manuscript Tables5–6 p.14"
+    },
+    {
+      "finding": "best within-page accuracy/kappa/sensitivity/FPR/negative-prior",
+      "value": [
+        0.67,
+        0.18,
+        0.37,
+        0.2,
+        0.69
+      ],
+      "anchor": "manuscript Tables5–6 p.14"
+    },
+    {
+      "finding": "eligible report total",
+      "value": 4977,
+      "anchor": "Table1 p.7"
+    },
+    {
+      "finding": "repeated people-disjoint train/test proportions",
+      "value": [
+        0.66,
+        0.34
+      ],
+      "repeats": 20,
+      "anchor": "pp.12–13"
+    }
+  ],
+  "validation": {
+    "held_out_people": "yes,per candidate;20 repeated random66/34participant splits",
+    "feature_selection": "training-only;rankings averaged across5training-person resamples",
+    "sampling": "training-only;5resamples",
+    "hyperparameter_selection": "best configuration chosen from test-score comparison across many configurations;no final untouched test established",
+    "outlier_cutoffs": "pseudocode preprocesses before split;training-only estimation not established",
+    "held_out_tasks": "not reported",
+    "held_out_sites": "not reported;two universities pooled",
+    "external_accuracy": "NR"
+  },
+  "equipment": "TobiiTX300/T60 remote binocular gaze;60-second calibration;large36-point CourierNew text;registered word coordinates;participant pupilzscore baseline",
+  "limitations": [
+    "self-report hidden-state target differs from observable display",
+    "probe window onset/duration uncertain",
+    "best-model selection optimism",
+    "outlier fitting scope uncertain",
+    "majority-class accuracy≈.77/.69 versus reported.72/.67;Cohen chance.60/.59 is different",
+    "small positive sensitivity .57/.37",
+    "no external task/site test",
+    "reading difficulty/skill/lighting/tracking alternatives",
+    "conference precursor not independent replication",
+    "authorpreprint not finalpaginatedversion"
+  ],
+  "decision": "Candidate observation families only;do not transfer mind-wandering label/accuracy to planning,recall or visible reading displays; require independent annotations,quality context and external people/tasks",
+  "evidence_role_and_applicability": "Person-disjoint probe-response detection in reading; hidden-state label; indirect for observable displays; no direct target validation",
+  "read_anchors": [
+    "manuscriptpp.1–6 background",
+    "pp.6–8 data",
+    "pp.8–13 feature definitions and validation,Tables1–3,Figure3",
+    "pp.14–19 results,Tables4–9",
+    "pp.19–22 discussion/limitations",
+    "p.23 Appendix;pp.24–29 references"
+  ],
+  "review_date_local": "2026-12-06",
+  "target_scope": "observable thinking/planning/reading interactional displays; current software/data intentionally ignored",
+  "full_text_reviewed": true,
+  "production_code_changed": false,
+  "source_sha256": "f55f31c11bfb9be5832e48c50371185012e4fff23ab92b51f863fbcf3b5bf4fd",
+  "source_bytes": 705037,
+  "appraisal_file": "appraisals/R15.md"
+}

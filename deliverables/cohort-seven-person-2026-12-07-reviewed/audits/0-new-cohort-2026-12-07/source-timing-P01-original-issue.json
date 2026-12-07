@@ -1,0 +1,37 @@
+{
+  "created_utc": "2026-12-07T12:37:58.098702+00:00",
+  "status": "source_timing_issue_detected",
+  "source_audit_sha256": "826a6bae379ddc5bf39bbd012bd8b0c60d3103d7905675376ab8009b6e135a77",
+  "participant_uuid_prefix": "P01",
+  "all_manifest_files_hash_verified": true,
+  "audit_integrity_pass": false,
+  "affected_responses": [
+    {
+      "response_id": "B480614D-2852-430A-89F9-89CD0E0B1525",
+      "question_id": "logic-02",
+      "role": "interview",
+      "duration_seconds": 133.02416,
+      "issues": [
+        "Nonmonotonic video PTS"
+      ],
+      "decoded": {
+        "0": {
+          "frames": 3991,
+          "first_t": 0.0,
+          "last_t": 133.02,
+          "nonmonotonic": 1,
+          "largest_gap_seconds": 0.09999
+        },
+        "1": {
+          "frames": 6187,
+          "first_t": 0.0,
+          "last_t": 131.92520833333333,
+          "nonmonotonic": 0,
+          "largest_gap_seconds": 0.021333333333359406
+        }
+      },
+      "source_media_status": "fail"
+    }
+  ],
+  "interpretation": "Exactly one nonpositive adjacent decoded video-PTS delta is reported by the saved audit. The summary does not distinguish duplicate from reversed timestamp. No additional decode or repair was performed; no clip was silently removed or called timing-valid."
+}

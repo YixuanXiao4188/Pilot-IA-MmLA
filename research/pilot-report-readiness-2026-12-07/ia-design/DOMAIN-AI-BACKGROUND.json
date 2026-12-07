@@ -1,0 +1,35 @@
+{
+  "checked": "2026-12-07",
+  "scope": "Targeted4sources; not systematic review; no new data analysis",
+  "sources": [
+    {
+      "doi": "10.1016/j.tics.2016.07.002",
+      "type": "conceptual_review",
+      "year": 2016,
+      "read": "definition/framework/conclusion, authorfulltext PDFpp1,7–10"
+    },
+    {
+      "doi": "10.1126/science.adh2586",
+      "type": "published_RCT_bibliography_plus_author_preprint_fulltext",
+      "year": 2023,
+      "read": "MITMarch2preprint methods/results pp2–5",
+      "version_limit": "Fulltext read was444person preprint, not finalScience article; avoid mixing estimates"
+    },
+    {
+      "doi": "10.1287/orsc.2025.21838",
+      "type": "published_randomized_experiment",
+      "year": 2026,
+      "read": "Published abstract/methods and selected discussion passages",
+      "citation_update": "Use2026OrganizationScience37(2):403–423 in placeof2023workingpaper"
+    },
+    {
+      "doi": "10.48550/arXiv.2609.30388",
+      "type": "preprint_qualitative_first_interviewer_assistance_study",
+      "year": 2026,
+      "read": "arxivv1 prototype/study design, selected§5findings and§6discussion passages",
+      "role_limit": "interviewer assistance, not interviewee response assistance"
+    }
+  ],
+  "matching_respondent_cluely_detector_established": false,
+  "novelty_claim_supported": false
+}

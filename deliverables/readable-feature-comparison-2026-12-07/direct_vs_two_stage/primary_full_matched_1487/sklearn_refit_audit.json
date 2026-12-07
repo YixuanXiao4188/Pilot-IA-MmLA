@@ -1,0 +1,72 @@
+[
+  {
+    "held_person": "P01",
+    "sklearn_probability": 0.916556284183879,
+    "implementation_probability": 0.9165562821877383,
+    "absolute_error": 1.9961406971802376e-09,
+    "sklearn_iterations": 12,
+    "warning_count": 0,
+    "coefficient_max_abs_error": 1.0424313190426915e-08,
+    "intercept_absolute_error": 5.61090925804697e-09
+  },
+  {
+    "held_person": "P02",
+    "sklearn_probability": 0.3625263144049289,
+    "implementation_probability": 0.36252631571433946,
+    "absolute_error": 1.30941057996381e-09,
+    "sklearn_iterations": 14,
+    "warning_count": 0,
+    "coefficient_max_abs_error": 4.165415012913343e-09,
+    "intercept_absolute_error": 5.050916795923399e-09
+  },
+  {
+    "held_person": "P03",
+    "sklearn_probability": 0.6481754489585104,
+    "implementation_probability": 0.6481754464094647,
+    "absolute_error": 2.549045752253676e-09,
+    "sklearn_iterations": 12,
+    "warning_count": 0,
+    "coefficient_max_abs_error": 4.408223341911821e-09,
+    "intercept_absolute_error": 1.6225002261865962e-09
+  },
+  {
+    "held_person": "P04",
+    "sklearn_probability": 0.06576866136640143,
+    "implementation_probability": 0.0657686595257283,
+    "absolute_error": 1.840673127806447e-09,
+    "sklearn_iterations": 14,
+    "warning_count": 0,
+    "coefficient_max_abs_error": 5.8025010074569394e-09,
+    "intercept_absolute_error": 5.71834890550349e-09
+  },
+  {
+    "held_person": "P05",
+    "sklearn_probability": 0.08664932385970846,
+    "implementation_probability": 0.08664932384648563,
+    "absolute_error": 1.3222825612224653e-11,
+    "sklearn_iterations": 14,
+    "warning_count": 0,
+    "coefficient_max_abs_error": 1.8991688777170168e-10,
+    "intercept_absolute_error": 2.3035129359527673e-10
+  },
+  {
+    "held_person": "P06",
+    "sklearn_probability": 0.11597971266826539,
+    "implementation_probability": 0.11597970954395875,
+    "absolute_error": 3.124306632851237e-09,
+    "sklearn_iterations": 13,
+    "warning_count": 0,
+    "coefficient_max_abs_error": 8.922075522832529e-09,
+    "intercept_absolute_error": 1.3868776678298278e-08
+  },
+  {
+    "held_person": "P07",
+    "sklearn_probability": 0.8216923386900247,
+    "implementation_probability": 0.8216923393680722,
+    "absolute_error": 6.78047507030044e-10,
+    "sklearn_iterations": 14,
+    "warning_count": 0,
+    "coefficient_max_abs_error": 2.3774351098904134e-09,
+    "intercept_absolute_error": 2.821350063297867e-09
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "path": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P05/.media-cache/clip-kvludgrb/source.mov",
+  "size_bytes": 67255398,
+  "timestamp_basis": "decoded PTS minus container start (seconds)",
+  "full_decode_requested": true,
+  "issues": [],
+  "streams": [
+    {
+      "index": 0,
+      "type": "video",
+      "codec": "h264",
+      "start_seconds": 0.0,
+      "duration_seconds": 35.16315,
+      "width": 1920,
+      "height": 1080,
+      "nominal_fps": 30.003000300030003,
+      "display_rotation_counterclockwise_degrees": 0.0,
+      "model_input_orientation": {
+        "counterclockwise_quarter_turns": 0,
+        "horizontal_flip_after_rotation": false
+      },
+      "display_width": 1920,
+      "display_height": 1080
+    },
+    {
+      "index": 1,
+      "type": "audio",
+      "codec": "aac",
+      "start_seconds": 0.2204375,
+      "duration_seconds": 35.050666666666665,
+      "sample_rate": 48000,
+      "channels": 1
+    }
+  ],
+  "origin_seconds": 0.0,
+  "container_duration_seconds": 35.271105,
+  "decoded": {
+    "0": {
+      "frames": 1055,
+      "first_t": 0.0,
+      "last_t": 35.12982,
+      "nonmonotonic": 0,
+      "largest_gap_seconds": 0.03333000000000652
+    },
+    "1": {
+      "frames": 1638,
+      "first_t": 0.2204375,
+      "last_t": 35.14310416666667,
+      "nonmonotonic": 0,
+      "largest_gap_seconds": 0.02133333333333809
+    }
+  },
+  "first_audio_minus_video_seconds": 0.2204375,
+  "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+  "status": "pass"
+}

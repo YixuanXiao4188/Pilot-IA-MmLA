@@ -1,0 +1,27 @@
+{
+  "checks": 1596,
+  "failures": 0,
+  "failure_details": [],
+  "max_absolute_differences": {
+    "recordings": 0.0,
+    "numeric": 0.0,
+    "participants": 0.0,
+    "effects": 0.0,
+    "permutations": 0.0,
+    "sensitivity": 0.0,
+    "multiplicity": 1.1102230246251565e-16,
+    "moments": 5.551115123125783e-17,
+    "predictions": 2.5772648293287403e-08,
+    "coefficients": 6.934571450400995e-08,
+    "metrics": 3.426056993660609e-09
+  },
+  "independent_source": "Separate original-ZIP six-mode support reconstruction; no production imports",
+  "independent_support_sha256": "fab4ae6242b46a1fbcd2b6aec0f11d8d64f16633313d0703cab44d65b1473ce5",
+  "refit_engine": "SciPy trust-exact analytic Hessian, C1 sum BCE +0.5 beta^2, unpenalized intercept",
+  "independent_refits": 7,
+  "recordings": 84,
+  "people": 7,
+  "permutations_per_mode": 35,
+  "multiple_test_family": 6,
+  "code_sha256": "64fb3c64a642e1d8d9b1a87ee3be3d40d12e72b64547b5a794a814f60d3681a9"
+}

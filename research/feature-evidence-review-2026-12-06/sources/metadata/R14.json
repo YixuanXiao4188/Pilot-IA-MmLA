@@ -1,0 +1,170 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          26
+        ]
+      ],
+      "date-time": "2026-09-26T00:16:34Z",
+      "timestamp": 1790381794362,
+      "version": "4.1.0"
+    },
+    "reference-count": 0,
+    "publisher": "MDPI AG",
+    "issue": "1",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "JEMR"
+    ],
+    "abstract": "<jats:p>Eye movements during regular reading, thorough reading, skimming, and spell checking of single pages of text were measured, to investigate how high-level reading tasks elicited by instructions affect reading behavior. Word frequency and word length effects were found. All results were compared to regular reading. Thorough reading involved longer total reading times and more rereading, and resulted in higher comprehension scores. Skimming involved longer saccades, shorter average fixation durations, more word skipping, shorter total reading times evenly distributed across the page, and resulted in lower comprehension scores. Spell checking involved shorter saccades, longer average fixation durations, less word skipping, longer total reading times evenly distributed across the entire page, and resulted in lower comprehension scores. Replicating local effects shows that paragraphs maintain sufficient experimental rigor, while also enabling reading analyses from a global perspective. Compared to regular reading, thorough reading was more elaborate and less uniform, skimming was faster and more uniform, and spell checking was slower and more uniform.</jats:p>",
+    "DOI": "10.16910/jemr.11.1.1",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2021,
+          2,
+          27
+        ]
+      ],
+      "date-time": "2021-02-27T06:24:52Z",
+      "timestamp": 1614407092000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 45,
+    "title": [
+      "One page of text: Eye movements during regular and thorough reading, skimming, and spell checking."
+    ],
+    "prefix": "10.3390",
+    "volume": "11",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-4965-5353",
+        "authenticated-orcid": false,
+        "given": "Alexander",
+        "family": "Strukelj",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4672-8756",
+        "authenticated-orcid": false,
+        "given": "Diederick C",
+        "family": "Niehorster",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "1968",
+    "published-online": {
+      "date-parts": [
+        [
+          2018,
+          2,
+          26
+        ]
+      ]
+    },
+    "container-title": [
+      "Journal of Eye Movement Research"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "https://bop.unibe.ch/JEMR/article/download/Strukelj/Strukelj_final_pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://bop.unibe.ch/JEMR/article/download/Strukelj/Strukelj_final_pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          3,
+          4
+        ]
+      ],
+      "date-time": "2025-03-04T09:51:27Z",
+      "timestamp": 1741081887000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.mdpi.com/1995-8692/11/1/1"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          2,
+          26
+        ]
+      ]
+    },
+    "references-count": 0,
+    "journal-issue": {
+      "issue": "1",
+      "published-online": {
+        "date-parts": [
+          [
+            2018,
+            2,
+            12
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.16910/jemr.11.1.1",
+    "relation": {},
+    "ISSN": [
+      "1995-8692"
+    ],
+    "issn-type": [
+      {
+        "value": "1995-8692",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          2,
+          26
+        ]
+      ]
+    }
+  }
+}

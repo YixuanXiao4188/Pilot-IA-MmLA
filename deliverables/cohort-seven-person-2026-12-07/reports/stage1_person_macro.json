@@ -1,0 +1,661 @@
+{
+  "development_participants": [
+    "P07"
+  ],
+  "new_people": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06"
+  ],
+  "person_independent_evaluation": true,
+  "results": [
+    {
+      "population": "all_people",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "participant_count": 7,
+      "label": "taking-in",
+      "status": "complete",
+      "model": {
+        "soft_cross_entropy": 0.5173331319358929,
+        "expected_brier": 0.1586017432592239,
+        "f1_at_half": 0.07636361055696111,
+        "balanced_accuracy_at_half": 0.5093870273641498
+      },
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.5090576131962666,
+        "expected_brier": 0.16334384086009976,
+        "f1_at_half": 0.0,
+        "balanced_accuracy_at_half": 0.5
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "new_people_only",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "participant_count": 6,
+      "label": "taking-in",
+      "status": "complete",
+      "model": {
+        "soft_cross_entropy": 0.4645470994712577,
+        "expected_brier": 0.14507278587007874,
+        "f1_at_half": 0.05795386818913415,
+        "balanced_accuracy_at_half": 0.5112148341597547
+      },
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.4857828099273412,
+        "expected_brier": 0.1533803867113263,
+        "f1_at_half": 0.0,
+        "balanced_accuracy_at_half": 0.5
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "all_people",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "participant_count": 7,
+      "label": "remembering",
+      "status": "complete",
+      "model": {
+        "soft_cross_entropy": 0.238076751903563,
+        "expected_brier": 0.05377111163224647,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.23614103346770993,
+        "expected_brier": 0.05161706216885852,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "new_people_only",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "participant_count": 6,
+      "label": "remembering",
+      "status": "complete",
+      "model": {
+        "soft_cross_entropy": 0.1981412554486424,
+        "expected_brier": 0.041398172086970865,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.19409771889653993,
+        "expected_brier": 0.03856821605235598,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "all_people",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "participant_count": 7,
+      "label": "working-out",
+      "status": "complete",
+      "model": {
+        "soft_cross_entropy": 0.5805446125485696,
+        "expected_brier": 0.187160143615727,
+        "f1_at_half": 0.22139826060563564,
+        "balanced_accuracy_at_half": 0.572148211442525
+      },
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.578078577369227,
+        "expected_brier": 0.19217336502722626,
+        "f1_at_half": 0.0,
+        "balanced_accuracy_at_half": 0.5
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "new_people_only",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "participant_count": 6,
+      "label": "working-out",
+      "status": "complete",
+      "model": {
+        "soft_cross_entropy": 0.5055928202452368,
+        "expected_brier": 0.16073925563511415,
+        "f1_at_half": 0.2140325303362496,
+        "balanced_accuracy_at_half": 0.5782154991977886
+      },
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.5096370276470461,
+        "expected_brier": 0.16260373629915495,
+        "f1_at_half": 0.0,
+        "balanced_accuracy_at_half": 0.5
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "all_people",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "participant_count": 7,
+      "label": "wording",
+      "status": "complete",
+      "model": {
+        "soft_cross_entropy": 0.56029309336516,
+        "expected_brier": 0.17594490314285427,
+        "f1_at_half": 0.004597080052366844,
+        "balanced_accuracy_at_half": 0.4968940692059614
+      },
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.5054369649697089,
+        "expected_brier": 0.1602548748944523,
+        "f1_at_half": 0.0,
+        "balanced_accuracy_at_half": 0.5
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "new_people_only",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "participant_count": 6,
+      "label": "wording",
+      "status": "complete",
+      "model": {
+        "soft_cross_entropy": 0.5930902310722681,
+        "expected_brier": 0.1882419337465822,
+        "f1_at_half": 0.005363260061094652,
+        "balanced_accuracy_at_half": 0.4985929769862797
+      },
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.5364181743547151,
+        "expected_brier": 0.17355896330801274,
+        "f1_at_half": 0.0,
+        "balanced_accuracy_at_half": 0.5
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "all_people",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "participant_count": 7,
+      "label": "following",
+      "status": "complete",
+      "model": {
+        "soft_cross_entropy": 0.5896965814824792,
+        "expected_brier": 0.1946611934016094,
+        "f1_at_half": 0.10812181120145688,
+        "balanced_accuracy_at_half": null
+      },
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.5843178263768374,
+        "expected_brier": 0.19419691259849456,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "new_people_only",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "participant_count": 6,
+      "label": "following",
+      "status": "complete",
+      "model": {
+        "soft_cross_entropy": 0.6302877113933352,
+        "expected_brier": 0.20921061676672273,
+        "f1_at_half": 0.12614211306836637,
+        "balanced_accuracy_at_half": null
+      },
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.6277075081397047,
+        "expected_brier": 0.21379934530859027,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "all_people",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "participant_count": 7,
+      "label": "mixed",
+      "status": "complete",
+      "model": {
+        "soft_cross_entropy": 0.36479723921540663,
+        "expected_brier": 0.09603020126097174,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.3311162648305044,
+        "expected_brier": 0.08515593791592736,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "new_people_only",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "participant_count": 6,
+      "label": "mixed",
+      "status": "complete",
+      "model": {
+        "soft_cross_entropy": 0.3821734333316271,
+        "expected_brier": 0.09940756078797744,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.3679887744192897,
+        "expected_brier": 0.097543866399144,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "all_people",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "participant_count": 7,
+      "label": "custom:Prompting",
+      "status": "unavailable_or_incomplete_no_successful_fold_only_average",
+      "model": null,
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.04456552101069147,
+        "expected_brier": 0.0012550530112774468,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "new_people_only",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "participant_count": 6,
+      "label": "custom:Prompting",
+      "status": "unavailable_or_incomplete_no_successful_fold_only_average",
+      "model": null,
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.051745827879574734,
+        "expected_brier": 0.0014638621727348176,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "all_people",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "participant_count": 7,
+      "label": "custom:done",
+      "status": "unavailable_or_incomplete_no_successful_fold_only_average",
+      "model": null,
+      "fold_training_prior": {
+        "soft_cross_entropy": 1.0000000000000032e-15,
+        "expected_brier": 0.0,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "new_people_only",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "participant_count": 6,
+      "label": "custom:done",
+      "status": "unavailable_or_incomplete_no_successful_fold_only_average",
+      "model": null,
+      "fold_training_prior": {
+        "soft_cross_entropy": 1.0000000000000036e-15,
+        "expected_brier": 0.0,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "all_people",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "participant_count": 7,
+      "label": "custom:irrelevant",
+      "status": "unavailable_or_incomplete_no_successful_fold_only_average",
+      "model": null,
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.03528087883514916,
+        "expected_brier": 0.0009932669377062137,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "new_people_only",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "participant_count": 6,
+      "label": "custom:irrelevant",
+      "status": "unavailable_or_incomplete_no_successful_fold_only_average",
+      "model": null,
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.04096529226501709,
+        "expected_brier": 0.0011585818285523614,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "all_people",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "participant_count": 7,
+      "label": "custom:paraphrasing ai answer",
+      "status": "unavailable_or_incomplete_no_successful_fold_only_average",
+      "model": null,
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.3316881667649949,
+        "expected_brier": 0.009431733282387327,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "new_people_only",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "participant_count": 6,
+      "label": "custom:paraphrasing ai answer",
+      "status": "unavailable_or_incomplete_no_successful_fold_only_average",
+      "model": null,
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.38512049834509415,
+        "expected_brier": 0.010983401481997303,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "all_people",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "participant_count": 7,
+      "label": "custom:used cluely strucure but my own answer",
+      "status": "unavailable_or_incomplete_no_successful_fold_only_average",
+      "model": null,
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.11546918514827302,
+        "expected_brier": 0.003259643044711621,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "new_people_only",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "participant_count": 6,
+      "label": "custom:used cluely strucure but my own answer",
+      "status": "unavailable_or_incomplete_no_successful_fold_only_average",
+      "model": null,
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.13407261172943613,
+        "expected_brier": 0.0038004577118775943,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "all_people",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "participant_count": 7,
+      "label": "custom:used cluely strucutre to make an answer",
+      "status": "unavailable_or_incomplete_no_successful_fold_only_average",
+      "model": null,
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.2822809684799572,
+        "expected_brier": 0.008013528457641868,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "new_people_only",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "participant_count": 6,
+      "label": "custom:used cluely strucutre to make an answer",
+      "status": "unavailable_or_incomplete_no_successful_fold_only_average",
+      "model": null,
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.3277554578543903,
+        "expected_brier": 0.00933442221253601,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "all_people",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "participant_count": 7,
+      "label": "custom:used cluelys structure answer but had to figure out eveyrthing by myself",
+      "status": "unavailable_or_incomplete_no_successful_fold_only_average",
+      "model": null,
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.3528634182709024,
+        "expected_brier": 0.010040979484906674,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    },
+    {
+      "population": "new_people_only",
+      "participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "participant_count": 6,
+      "label": "custom:used cluelys structure answer but had to figure out eveyrthing by myself",
+      "status": "unavailable_or_incomplete_no_successful_fold_only_average",
+      "model": null,
+      "fold_training_prior": {
+        "soft_cross_entropy": 0.40970623588488797,
+        "expected_brier": 0.011691516188568979,
+        "f1_at_half": null,
+        "balanced_accuracy_at_half": null
+      },
+      "weighting": "Within-person equal-recording metrics, then equal mean over EVERY declared member; null if any member lacks complete eligible predictions."
+    }
+  ]
+}

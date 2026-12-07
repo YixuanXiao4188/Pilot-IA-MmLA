@@ -1,0 +1,16 @@
+role,left,right,n_people,pearson,spearman,interpretation
+interview,research_visual.model_gaze_pitch_mean_deg,research_visual.head_pitch_mean_deg,7,0.006545048043561138,0.03571428571428572,Descriptive only; repeated tasks do not add independent participants
+interview,research_visual.model_gaze_speed_mean_deg_s,research_visual.head_speed_mean_deg_s,7,0.7226641380015513,0.7500000000000002,Descriptive only; repeated tasks do not add independent participants
+interview,research_visual.model_gaze_pitch_mean_deg,research_visual.relative_gaze_excursion_occupancy,7,0.11928501788567973,0.0,Descriptive only; repeated tasks do not add independent participants
+interview,research_visual.relative_gaze_excursion_during_nonvad_fraction,research_speech.silent_pause_fraction,7,0.6576250177292893,0.5357142857142858,Descriptive only; repeated tasks do not add independent participants
+interview,research_speech.silent_pause_fraction,research_speech.recognized_tokens_per_speech_second,7,-0.29432724947415817,-0.5714285714285715,Descriptive only; repeated tasks do not add independent participants
+reading,research_visual.model_gaze_pitch_mean_deg,research_visual.head_pitch_mean_deg,7,-0.15740869574420777,-0.25,Descriptive only; repeated tasks do not add independent participants
+reading,research_visual.model_gaze_speed_mean_deg_s,research_visual.head_speed_mean_deg_s,7,0.7608804060208383,0.9285714285714288,Descriptive only; repeated tasks do not add independent participants
+reading,research_visual.model_gaze_pitch_mean_deg,research_visual.relative_gaze_excursion_occupancy,7,-0.1374857036458603,-0.42857142857142866,Descriptive only; repeated tasks do not add independent participants
+reading,research_visual.relative_gaze_excursion_during_nonvad_fraction,research_speech.silent_pause_fraction,7,0.2127186419708594,0.14285714285714288,Descriptive only; repeated tasks do not add independent participants
+reading,research_speech.silent_pause_fraction,research_speech.recognized_tokens_per_speech_second,7,-0.7100633931775643,-0.642857142857143,Descriptive only; repeated tasks do not add independent participants
+practice,research_visual.model_gaze_pitch_mean_deg,research_visual.head_pitch_mean_deg,6,0.40201197403969713,0.6,Descriptive only; repeated tasks do not add independent participants
+practice,research_visual.model_gaze_speed_mean_deg_s,research_visual.head_speed_mean_deg_s,6,-0.19128278317528358,-0.2571428571428572,Descriptive only; repeated tasks do not add independent participants
+practice,research_visual.model_gaze_pitch_mean_deg,research_visual.relative_gaze_excursion_occupancy,6,-0.9346616675423763,-0.8804062740424288,Descriptive only; repeated tasks do not add independent participants
+practice,research_visual.relative_gaze_excursion_during_nonvad_fraction,research_speech.silent_pause_fraction,6,0.36972772697563155,0.3946648814672956,Descriptive only; repeated tasks do not add independent participants
+practice,research_speech.silent_pause_fraction,research_speech.recognized_tokens_per_speech_second,7,0.06409053576294467,0.03571428571428572,Descriptive only; repeated tasks do not add independent participants

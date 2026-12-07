@@ -1,0 +1,39 @@
+{"participant_id": "FD23B35F-54D4-4594-A3E6-1A49EACF05AA", "condition": "unassisted", "responses": 14, "roles": {"practice": 1, "interview": 12, "reading": 1}, "durations": {"practice": 31.16355, "interview": 845.0154900000001, "reading": 59.79402}, "annotations": 74, "uncertain": 0, "labels": {"remembering": {"label_text": "Remembering information", "all": 9, "substantive": 9, "uncertain": 0}, "taking-in": {"label_text": "Taking in information", "all": 22, "substantive": 22, "uncertain": 0}, "wording": {"label_text": "Choosing wording", "all": 2, "substantive": 2, "uncertain": 0}, "working-out": {"label_text": "Working out an answer", "all": 41, "substantive": 41, "uncertain": 0}}, "issues": []}
+{"participant_id": "F96DD595-86D8-4DED-B0FD-6F48A1023AE5", "condition": "unassisted", "responses": 14, "roles": {"practice": 1, "interview": 12, "reading": 1}, "durations": {"practice": 37.76289, "interview": 1006.8993, "reading": 67.3266}, "annotations": 123, "uncertain": 3, "labels": {"following": {"label_text": "Following existing wording", "all": 26, "substantive": 26, "uncertain": 0}, "mixed": {"label_text": "Mixed / concurrent activity", "all": 33, "substantive": 33, "uncertain": 0}, "taking-in": {"label_text": "Taking in information", "all": 11, "substantive": 11, "uncertain": 0}, "uncertain": {"label_text": "Cannot remember", "all": 3, "substantive": 0, "uncertain": 3}, "wording": {"label_text": "Choosing wording", "all": 15, "substantive": 15, "uncertain": 0}, "working-out": {"label_text": "Working out an answer", "all": 35, "substantive": 35, "uncertain": 0}}, "issues": []}
+{"participant_id": "0B684993-339F-4F23-B613-A829F83BEED6", "condition": "unassisted", "responses": 14, "roles": {"practice": 1, "interview": 12, "reading": 1}, "durations": {"practice": 16.53168, "interview": 1296.00785, "reading": 56.42769}, "annotations": 146, "uncertain": 0, "labels": {"following": {"label_text": "Following existing wording", "all": 81, "substantive": 81, "uncertain": 0}, "mixed": {"label_text": "Mixed / concurrent activity", "all": 1, "substantive": 1, "uncertain": 0}, "remembering": {"label_text": "Remembering information", "all": 2, "substantive": 2, "uncertain": 0}, "taking-in": {"label_text": "Taking in information", "all": 20, "substantive": 20, "uncertain": 0}, "wording": {"label_text": "Choosing wording", "all": 27, "substantive": 27, "uncertain": 0}, "working-out": {"label_text": "Working out an answer", "all": 15, "substantive": 15, "uncertain": 0}}, "issues": []}
+{"participant_id": "2363F25E-28CF-4EE9-97B7-A499EFCF669E", "condition": "assisted", "responses": 14, "roles": {"practice": 1, "interview": 12, "reading": 1}, "durations": {"practice": 33.09669, "interview": 1202.37975, "reading": 105.78942}, "annotations": 140, "uncertain": 0, "labels": {"custom:done": {"label_text": "done", "all": 1, "substantive": 1, "uncertain": 0}, "custom:irrelevant": {"label_text": "irrelevant", "all": 1, "substantive": 1, "uncertain": 0}, "custom:used cluely strucure but my own answer": {"label_text": "used cluely strucure but my own answer", "all": 3, "substantive": 3, "uncertain": 0}, "custom:used cluely strucutre to make an answer": {"label_text": "used cluely strucutre to make an answer", "all": 7, "substantive": 7, "uncertain": 0}, "custom:used cluelys structure answer but had to figure out eveyrthing by myself": {"label_text": "used cluelys structure answer but had to figure out eveyrthing by myself", "all": 11, "substantive": 11, "uncertain": 0}, "following": {"label_text": "Following existing wording", "all": 25, "substantive": 25, "uncertain": 0}, "mixed": {"label_text": "Mixed / concurrent activity", "all": 8, "substantive": 8, "uncertain": 0}, "taking-in": {"label_text": "Taking in information", "all": 24, "substantive": 24, "uncertain": 0}, "wording": {"label_text": "Choosing wording", "all": 43, "substantive": 43, "uncertain": 0}, "working-out": {"label_text": "Working out an answer", "all": 17, "substantive": 17, "uncertain": 0}}, "issues": []}
+{"participant_id": "415CB34E-E557-4488-95D2-9536EEB107A4", "condition": "unassisted", "responses": 14, "roles": {"practice": 1, "interview": 12, "reading": 1}, "durations": {"practice": 14.06526, "interview": 1290.8709, "reading": 72.39276}, "annotations": 162, "uncertain": 0, "labels": {"mixed": {"label_text": "Mixed / concurrent activity", "all": 39, "substantive": 39, "uncertain": 0}, "remembering": {"label_text": "Remembering information", "all": 30, "substantive": 30, "uncertain": 0}, "taking-in": {"label_text": "Taking in information", "all": 34, "substantive": 34, "uncertain": 0}, "wording": {"label_text": "Choosing wording", "all": 11, "substantive": 11, "uncertain": 0}, "working-out": {"label_text": "Working out an answer", "all": 48, "substantive": 48, "uncertain": 0}}, "issues": []}
+{"participant_id": "5D5031CD-C0D8-4ED4-A214-D72D846B077B", "condition": "assisted", "responses": 14, "roles": {"practice": 1, "interview": 12, "reading": 1}, "durations": {"practice": 24.1425, "interview": 874.7577, "reading": 51.1821}, "annotations": 103, "uncertain": 0, "labels": {"following": {"label_text": "Following existing wording", "all": 36, "substantive": 36, "uncertain": 0}, "mixed": {"label_text": "Mixed / concurrent activity", "all": 3, "substantive": 3, "uncertain": 0}, "taking-in": {"label_text": "Taking in information", "all": 20, "substantive": 20, "uncertain": 0}, "wording": {"label_text": "Choosing wording", "all": 33, "substantive": 33, "uncertain": 0}, "working-out": {"label_text": "Working out an answer", "all": 11, "substantive": 11, "uncertain": 0}}, "issues": []}
+{"participant_id": "99621976-06F9-42C3-8FE3-83B36C2C1A11", "condition": "assisted", "responses": 14, "roles": {"practice": 1, "interview": 12, "reading": 1}, "durations": {"practice": 31.16355, "interview": 1121.98779, "reading": 35.16315}, "annotations": 127, "uncertain": 0, "labels": {"custom:Prompting": {"label_text": "Prompting", "all": 2, "substantive": 2, "uncertain": 0}, "custom:paraphrasing ai answer": {"label_text": "paraphrasing ai answer", "all": 6, "substantive": 6, "uncertain": 0}, "following": {"label_text": "Following existing wording", "all": 57, "substantive": 57, "uncertain": 0}, "mixed": {"label_text": "Mixed / concurrent activity", "all": 1, "substantive": 1, "uncertain": 0}, "taking-in": {"label_text": "Taking in information", "all": 20, "substantive": 20, "uncertain": 0}, "wording": {"label_text": "Choosing wording", "all": 26, "substantive": 26, "uncertain": 0}, "working-out": {"label_text": "Working out an answer", "all": 15, "substantive": 15, "uncertain": 0}}, "issues": []}
+{
+  "inventory": "/Users/yixuanxiao/Downloads/Pilot-IA-MmLA-main/.local-data/extraction-audit/new-cohort-2026-12-07/inventory.json",
+  "counts": {
+    "direct_study_exports": 7,
+    "unique_participant_uuids": 7,
+    "conditions_by_unique_participant": {
+      "unassisted": 4,
+      "assisted": 3
+    },
+    "completed_response_records": 98,
+    "media_files_manifest_declared": 105,
+    "unique_latest_response_records": 98,
+    "unique_latest_media_files": 105,
+    "unique_latest_roles": {
+      "practice": 7,
+      "interview": 84,
+      "reading": 7
+    },
+    "unique_latest_duration_seconds_by_role": {
+      "practice": 187.92611999999997,
+      "interview": 7637.918780000001,
+      "reading": 448.07574
+    }
+  },
+  "duplicates": {
+    "repeated_participant_uuid_groups": 0,
+    "participant_code_reused_across_uuids": false,
+    "participant_ids_with_matching_private_code": [],
+    "declared_media_sha_reused_across_participant_uuids": [],
+    "participant_codes_and_names_not_persisted": true
+  }
+}

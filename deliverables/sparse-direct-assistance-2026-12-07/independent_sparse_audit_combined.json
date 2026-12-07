@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "total_actual_models_independently_sklearn_refitted": 876,
+  "exact_pair_rank_rows": 2664,
+  "outer_folds": 56,
+  "inner_folds": 91,
+  "independent_sklearn_tuning_choices": 15,
+  "audits": {
+    "independent_sparse_audit.json": "89ffe2d2e0cfbcf94600e8038f69c1a04ad044e9446530106477c31eced68710",
+    "selected_window_sensitivity/independent_sparse_audit.json": "97b4c49bbe12a61d577a354119c7744ebb435549b57089db826e74860389e2ee"
+  },
+  "interpretation": "No split/rank/preprocessing/tuning leakage found. Primary3/7 versus separately posthoc selected-scope5/7 is scope sensitivity, not independent replication. No source results/models were modified."
+}

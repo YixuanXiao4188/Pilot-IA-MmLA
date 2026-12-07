@@ -1,0 +1,56 @@
+{
+  "path": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P03/.media-cache/clip-0qpp1d0z/source.mov",
+  "size_bytes": 163353607,
+  "timestamp_basis": "decoded PTS minus container start (seconds)",
+  "full_decode_requested": true,
+  "issues": [],
+  "streams": [
+    {
+      "index": 0,
+      "type": "video",
+      "codec": "h264",
+      "start_seconds": 0.0,
+      "duration_seconds": 78.35883,
+      "width": 1920,
+      "height": 1080,
+      "nominal_fps": 30.003000300030003,
+      "display_rotation_counterclockwise_degrees": 0.0,
+      "model_input_orientation": {
+        "counterclockwise_quarter_turns": 0,
+        "horizontal_flip_after_rotation": false
+      },
+      "display_width": 1920,
+      "display_height": 1080
+    },
+    {
+      "index": 1,
+      "type": "audio",
+      "codec": "aac",
+      "start_seconds": 0.14577083333333332,
+      "duration_seconds": 78.35733333333333,
+      "sample_rate": 48000,
+      "channels": 1
+    }
+  ],
+  "origin_seconds": 0.0,
+  "container_duration_seconds": 78.503104,
+  "decoded": {
+    "1": {
+      "frames": 3667,
+      "first_t": 0.14577083333333332,
+      "last_t": 78.35377083333333,
+      "nonmonotonic": 0,
+      "largest_gap_seconds": 0.021333333333345195
+    },
+    "0": {
+      "frames": 2351,
+      "first_t": 0.0,
+      "last_t": 78.3255,
+      "nonmonotonic": 0,
+      "largest_gap_seconds": 0.03333000000000652
+    }
+  },
+  "first_audio_minus_video_seconds": 0.14577083333333332,
+  "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+  "status": "pass"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "H01",
+  "title": "Embodied displays of “doing thinking”: Epistemic and interactive functions of thinking displays in children’s argumentative activities",
+  "authors": [
+    "Vivien Heller"
+  ],
+  "year": 2021,
+  "doi": "10.3389/fpsyg.2021.636671",
+  "citation": "Heller, Vivien. 2021. “Embodied Displays of ‘Doing Thinking.’ Epistemic and Interactive Functions of Thinking Displays in Children’s Argumentative Activities.” Frontiers in Psychology 12:636671.",
+  "full_text_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.636671/full",
+  "source_files": [
+    "sources/F01_Heller.pdf",
+    "sources/F01_Heller.txt"
+  ],
+  "read_scope": "Methods PDF pp.4–5; analyses and five extracts pp.5–17; Tables 1–2 pp.13/18 and discussion pp.18–19, with source-text verification of the relevant sequences.",
+  "evidence_kind": "qualitative multimodal sequential interaction analysis",
+  "construct": "Publicly performed thinking displays and their interactional/epistemic functions",
+  "sample": "32 children aged10–13 in10groups;58minutes;57displays(29speaker/28recipient). Frontal-camera-visible conduct selected.",
+  "features": [
+    "gaze target/change and wandering relative to talk",
+    "mobile-to-held postural contrast",
+    "head/chin support or self-touch",
+    "silence/hesitation/epistemic wording",
+    "speaker/recipient role and turn position",
+    "recipient orientation and subsequent conduct"
+  ],
+  "reference_label": "Emic sequential interpretation of conduct and co-participants’ responses; no independently measured private thought or validated classifier.",
+  "verified_results": [
+    "Five practices are reconstructed from57episodes, with five prototypical extracts.",
+    "A steady gaze toward a handout can help present a position as already thought-through; away gaze is not a necessary component of every display.",
+    "Tables1–2 distinguish the same-looking resources by speech alignment, role and action sequence, not by a universal posture type."
+  ],
+  "critical_assessment": [
+    "Directly relevant to the observable target, but an interpretive corpus analysis is not a sensitivity/specificity or event-frequency validation. Pre-coding thinking faces and selecting frontal cases constrain the negative/comparison set.",
+    "57episodes are not57independent people;32children occur in10groups. Adult, solitary and prerecording contexts require fresh transfer evidence.",
+    "Treating chin touch or a frown as thought would erase the author’s central distinction between public display and internal process. Context and recipient uptake cannot be replaced by a feature mean."
+  ],
+  "feature_decision": "Prioritize temporally aligned gaze–speech–posture configurations and role/sequence context. Self-touch/stillness are conditional display components, never standalone thinking labels.",
+  "locators": [
+    "PDFpp.4–5 Participants/Data and Analytical Approach",
+    "PDFpp.8–11 Extract2: gaze changes aligned with hesitation/then/return",
+    "PDFp.13 Table1; p.18 Table2 and Discussion"
+  ],
+  "limits": [
+    "No automatic detector or held-out adult/task evaluation",
+    "No source corpus released for unrestricted reuse",
+    "No statistical estimate of a universal thinking marker"
+  ],
+  "review_date": "2026-12-06",
+  "reviewer_inference_label": "Critical assessment and feature decisions are this review’s interpretation, not author-tested detector claims.",
+  "source_sha256": {
+    "sources/F01_Heller.pdf": "ab1fbab3d76834960c70c54203250dbfb5cc9450f16902c69cc899f71fc44fbc",
+    "sources/F01_Heller.txt": "02be546dd91f48a3c23dbbc88e95c92dde31b13e47b07a0d2dd58db49cf34833"
+  }
+}

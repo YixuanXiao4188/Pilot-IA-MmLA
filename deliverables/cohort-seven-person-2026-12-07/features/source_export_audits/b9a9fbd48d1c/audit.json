@@ -1,0 +1,1500 @@
+{
+  "source": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+  "issues": [],
+  "warnings": [],
+  "files": [
+    {
+      "path": "events.jsonl",
+      "size_bytes": 98502,
+      "sha256": "e1b879ceea25f45ab78c8fc51f1fa277d028687dbb6cc90301fc05cb3b7ae41a",
+      "verified": true
+    },
+    {
+      "path": "recordings/device-test-2008FFD9-D7DF-4D9E-9449-E0D4CCE2D392.mov",
+      "size_bytes": 26485396,
+      "sha256": "981e76ae79f1529449ffbbf0cde7048a23a04a057e14171c05b19abfaae3f8c0",
+      "verified": true
+    },
+    {
+      "path": "recordings/interview-19A044B4-BAAA-4BC3-9E65-681A273BA2E5.mov",
+      "size_bytes": 202816950,
+      "sha256": "36d8d0994b2689c47d9a4273b1598a626914fd005effe062b2f2a9513d8bcf3a",
+      "verified": true
+    },
+    {
+      "path": "recordings/interview-30FE0CDF-4D6E-4BE9-81EF-7F62E8A67839.mov",
+      "size_bytes": 177364475,
+      "sha256": "0194dcd019eed2af4cebd6fe53ed9344fdf15c36aac19cb1b2cd859154d0e2b3",
+      "verified": true
+    },
+    {
+      "path": "recordings/interview-355F48BD-89C7-4B5A-9FDF-DEA0B1296EDB.mov",
+      "size_bytes": 239237976,
+      "sha256": "e7722b0a779d888133e46e2a05ca052e5205caf08018fa4f6b32547c358eeddc",
+      "verified": true
+    },
+    {
+      "path": "recordings/interview-42016FCE-B05A-4639-B3C5-8271574650A3.mov",
+      "size_bytes": 95630974,
+      "sha256": "94ad03f6848bb760e9d2fa25b372a6d25eec16174cfc641fdec937d6b4ee10a7",
+      "verified": true
+    },
+    {
+      "path": "recordings/interview-4ECB66F2-3EE8-4B43-A2A6-82143ABA9EED.mov",
+      "size_bytes": 165693914,
+      "sha256": "fb532214d6bc9d3b3db145e19586621d6a8fcc94a7c47f6f6c73e15b014cf362",
+      "verified": true
+    },
+    {
+      "path": "recordings/interview-52A6D40D-6944-4A14-9FEB-AFB9D0DF64E6.mov",
+      "size_bytes": 160767984,
+      "sha256": "1e692e366bc7613b1be1b6a11de34b333f0e350296a94dffed63d57e35102dfc",
+      "verified": true
+    },
+    {
+      "path": "recordings/interview-56DA5524-4E62-4738-A891-843FB5603934.mov",
+      "size_bytes": 105621104,
+      "sha256": "2c35b136b44b5956a869cbd35f80e607311fc9aee5732dd65a35dd71fe385041",
+      "verified": true
+    },
+    {
+      "path": "recordings/interview-6C299934-D90F-471F-B943-4D8D4D0CEC2D.mov",
+      "size_bytes": 202584863,
+      "sha256": "d3f1eb0246ab8f5dce9fe770de01e97fdefd425f1660f64cd157ef388043feae",
+      "verified": true
+    },
+    {
+      "path": "recordings/interview-91A672AA-6FFA-45AB-B841-E845511E383F.mov",
+      "size_bytes": 372822898,
+      "sha256": "d6adc55f7fd3cabf94869c7c9d5071e4e075372321d767a79959bf767650ab6d",
+      "verified": true
+    },
+    {
+      "path": "recordings/interview-A472C848-BAAC-429D-B7B3-C918E1FE518D.mov",
+      "size_bytes": 210765491,
+      "sha256": "2d998ef0a7eab40a43746cd9ecf125d7072555dd566558ae64d534ac40842031",
+      "verified": true
+    },
+    {
+      "path": "recordings/interview-E8D5A171-805A-4C86-B62B-2AA607942C87.mov",
+      "size_bytes": 157949888,
+      "sha256": "b4edd3bda8f5f8d79201e414e5d92d2e9ce26986e3915400ab602f82f946820c",
+      "verified": true
+    },
+    {
+      "path": "recordings/interview-FE72037F-2678-474A-8F66-02885D6FE1AD.mov",
+      "size_bytes": 240115226,
+      "sha256": "124e6be38a84fad26df10acb3d872f65b3d6baf34c242577d17945a8e41fbaca",
+      "verified": true
+    },
+    {
+      "path": "recordings/practice-36578734-857E-409E-B2FC-FF8816C735FF.mov",
+      "size_bytes": 62126362,
+      "sha256": "bd2691c7af11990812e04d3214931dbae992db705c2a0760cf69c93874ac62a6",
+      "verified": true
+    },
+    {
+      "path": "recordings/reading-BBF1E7F5-355E-443D-99F5-F89762FB1385.mov",
+      "size_bytes": 207746379,
+      "sha256": "7bfb7713bab8313499007628f9f150d6f08a3dc6590f13835d279f318f171f3f",
+      "verified": true
+    },
+    {
+      "path": "session.json",
+      "size_bytes": 65184,
+      "sha256": "5614bd69f4a87e9bdb06055daee59678253b7d802d3472d18b62196d0df6a2f4",
+      "verified": true
+    }
+  ],
+  "responses": [
+    {
+      "id": "36578734-857E-409E-B2FC-FF8816C735FF",
+      "questionID": "practice",
+      "role": "practice",
+      "relativeFile": "recordings/practice-36578734-857E-409E-B2FC-FF8816C735FF.mov",
+      "duration": 33.09669,
+      "annotations": {
+        "selections": 1,
+        "covered_seconds": 10.0,
+        "substantive_seconds": 10.0,
+        "uncertain_only_seconds": 0,
+        "coverage_fraction": 0.30214501812719036
+      },
+      "media": {
+        "path": "recordings/practice-36578734-857E-409E-B2FC-FF8816C735FF.mov",
+        "size_bytes": 62126362,
+        "timestamp_basis": "decoded PTS minus container start (seconds)",
+        "full_decode_requested": true,
+        "issues": [],
+        "streams": [
+          {
+            "index": 0,
+            "type": "video",
+            "codec": "h264",
+            "start_seconds": 0.0,
+            "duration_seconds": 33.09669,
+            "width": 1920,
+            "height": 1080,
+            "nominal_fps": 30.003000300030003,
+            "display_rotation_counterclockwise_degrees": 0.0,
+            "model_input_orientation": {
+              "counterclockwise_quarter_turns": 0,
+              "horizontal_flip_after_rotation": false
+            },
+            "display_width": 1920,
+            "display_height": 1080
+          },
+          {
+            "index": 1,
+            "type": "audio",
+            "codec": "aac",
+            "start_seconds": 0.22972916666666668,
+            "duration_seconds": 32.896,
+            "sample_rate": 48000,
+            "channels": 1
+          }
+        ],
+        "origin_seconds": 0.0,
+        "container_duration_seconds": 33.125729,
+        "decoded": {
+          "0": {
+            "frames": 993,
+            "first_t": 0.0,
+            "last_t": 33.06336,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.03333000000000652
+          },
+          "1": {
+            "frames": 1541,
+            "first_t": 0.22972916666666668,
+            "last_t": 33.0830625,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.02133333333333809
+          }
+        },
+        "first_audio_minus_video_seconds": 0.22972916666666668,
+        "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+        "status": "pass"
+      },
+      "media_metadata_checks": [
+        {
+          "field": "videoWidth",
+          "saved": 1920,
+          "decoded": 1920,
+          "match": true
+        },
+        {
+          "field": "videoHeight",
+          "saved": 1080,
+          "decoded": 1080,
+          "match": true
+        },
+        {
+          "field": "audioSampleRate",
+          "saved": 48000,
+          "decoded": 48000,
+          "match": true
+        },
+        {
+          "field": "audioChannels",
+          "saved": 1,
+          "decoded": 1,
+          "match": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "30FE0CDF-4D6E-4BE9-81EF-7F62E8A67839",
+      "questionID": "case-01",
+      "role": "interview",
+      "relativeFile": "recordings/interview-30FE0CDF-4D6E-4BE9-81EF-7F62E8A67839.mov",
+      "duration": 90.6576,
+      "annotations": {
+        "selections": 10,
+        "covered_seconds": 90.6576,
+        "substantive_seconds": 90.6576,
+        "uncertain_only_seconds": 0,
+        "coverage_fraction": 1.0
+      },
+      "media": {
+        "path": "recordings/interview-30FE0CDF-4D6E-4BE9-81EF-7F62E8A67839.mov",
+        "size_bytes": 177364475,
+        "timestamp_basis": "decoded PTS minus container start (seconds)",
+        "full_decode_requested": true,
+        "issues": [],
+        "streams": [
+          {
+            "index": 0,
+            "type": "video",
+            "codec": "h264",
+            "start_seconds": 0.0,
+            "duration_seconds": 90.6576,
+            "width": 1920,
+            "height": 1080,
+            "nominal_fps": 30.003000300030003,
+            "display_rotation_counterclockwise_degrees": 0.0,
+            "model_input_orientation": {
+              "counterclockwise_quarter_turns": 0,
+              "horizontal_flip_after_rotation": false
+            },
+            "display_width": 1920,
+            "display_height": 1080
+          },
+          {
+            "index": 1,
+            "type": "audio",
+            "codec": "aac",
+            "start_seconds": 0.2325625,
+            "duration_seconds": 90.496,
+            "sample_rate": 48000,
+            "channels": 1
+          }
+        ],
+        "origin_seconds": 0.0,
+        "container_duration_seconds": 90.728563,
+        "decoded": {
+          "0": {
+            "frames": 2720,
+            "first_t": 0.0,
+            "last_t": 90.62427,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.03333000000000652
+          },
+          "1": {
+            "frames": 4239,
+            "first_t": 0.2325625,
+            "last_t": 90.64322916666667,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.021333333333345195
+          }
+        },
+        "first_audio_minus_video_seconds": 0.2325625,
+        "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+        "status": "pass"
+      },
+      "media_metadata_checks": [
+        {
+          "field": "videoWidth",
+          "saved": 1920,
+          "decoded": 1920,
+          "match": true
+        },
+        {
+          "field": "videoHeight",
+          "saved": 1080,
+          "decoded": 1080,
+          "match": true
+        },
+        {
+          "field": "audioSampleRate",
+          "saved": 48000,
+          "decoded": 48000,
+          "match": true
+        },
+        {
+          "field": "audioChannels",
+          "saved": 1,
+          "decoded": 1,
+          "match": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "FE72037F-2678-474A-8F66-02885D6FE1AD",
+      "questionID": "case-02",
+      "role": "interview",
+      "relativeFile": "recordings/interview-FE72037F-2678-474A-8F66-02885D6FE1AD.mov",
+      "duration": 122.42109,
+      "annotations": {
+        "selections": 13,
+        "covered_seconds": 122.42109,
+        "substantive_seconds": 122.42109,
+        "uncertain_only_seconds": 0,
+        "coverage_fraction": 1.0
+      },
+      "media": {
+        "path": "recordings/interview-FE72037F-2678-474A-8F66-02885D6FE1AD.mov",
+        "size_bytes": 240115226,
+        "timestamp_basis": "decoded PTS minus container start (seconds)",
+        "full_decode_requested": true,
+        "issues": [],
+        "streams": [
+          {
+            "index": 0,
+            "type": "video",
+            "codec": "h264",
+            "start_seconds": 0.0,
+            "duration_seconds": 122.42109,
+            "width": 1920,
+            "height": 1080,
+            "nominal_fps": 30.003000300030003,
+            "display_rotation_counterclockwise_degrees": 0.0,
+            "model_input_orientation": {
+              "counterclockwise_quarter_turns": 0,
+              "horizontal_flip_after_rotation": false
+            },
+            "display_width": 1920,
+            "display_height": 1080
+          },
+          {
+            "index": 1,
+            "type": "audio",
+            "codec": "aac",
+            "start_seconds": 0.23741666666666666,
+            "duration_seconds": 122.26133333333334,
+            "sample_rate": 48000,
+            "channels": 1
+          }
+        ],
+        "origin_seconds": 0.0,
+        "container_duration_seconds": 122.49875,
+        "decoded": {
+          "0": {
+            "frames": 3673,
+            "first_t": 0.0,
+            "last_t": 122.38776,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.03333000000000652
+          },
+          "1": {
+            "frames": 5728,
+            "first_t": 0.23741666666666666,
+            "last_t": 122.41341666666666,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.021333333333345195
+          }
+        },
+        "first_audio_minus_video_seconds": 0.23741666666666666,
+        "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+        "status": "pass"
+      },
+      "media_metadata_checks": [
+        {
+          "field": "videoWidth",
+          "saved": 1920,
+          "decoded": 1920,
+          "match": true
+        },
+        {
+          "field": "videoHeight",
+          "saved": 1080,
+          "decoded": 1080,
+          "match": true
+        },
+        {
+          "field": "audioSampleRate",
+          "saved": 48000,
+          "decoded": 48000,
+          "match": true
+        },
+        {
+          "field": "audioChannels",
+          "saved": 1,
+          "decoded": 1,
+          "match": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "6C299934-D90F-471F-B943-4D8D4D0CEC2D",
+      "questionID": "case-03",
+      "role": "interview",
+      "relativeFile": "recordings/interview-6C299934-D90F-471F-B943-4D8D4D0CEC2D.mov",
+      "duration": 104.05626,
+      "annotations": {
+        "selections": 12,
+        "covered_seconds": 104.0,
+        "substantive_seconds": 104.0,
+        "uncertain_only_seconds": 0,
+        "coverage_fraction": 0.9994593309427036
+      },
+      "media": {
+        "path": "recordings/interview-6C299934-D90F-471F-B943-4D8D4D0CEC2D.mov",
+        "size_bytes": 202584863,
+        "timestamp_basis": "decoded PTS minus container start (seconds)",
+        "full_decode_requested": true,
+        "issues": [],
+        "streams": [
+          {
+            "index": 0,
+            "type": "video",
+            "codec": "h264",
+            "start_seconds": 0.0,
+            "duration_seconds": 104.05626,
+            "width": 1920,
+            "height": 1080,
+            "nominal_fps": 30.003000300030003,
+            "display_rotation_counterclockwise_degrees": 0.0,
+            "model_input_orientation": {
+              "counterclockwise_quarter_turns": 0,
+              "horizontal_flip_after_rotation": false
+            },
+            "display_width": 1920,
+            "display_height": 1080
+          },
+          {
+            "index": 1,
+            "type": "audio",
+            "codec": "aac",
+            "start_seconds": 0.2285,
+            "duration_seconds": 103.936,
+            "sample_rate": 48000,
+            "channels": 1
+          }
+        ],
+        "origin_seconds": 0.0,
+        "container_duration_seconds": 104.1645,
+        "decoded": {
+          "0": {
+            "frames": 3122,
+            "first_t": 0.0,
+            "last_t": 104.02293,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.03333000000000652
+          },
+          "1": {
+            "frames": 4867,
+            "first_t": 0.2285,
+            "last_t": 104.0365,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.021333333333345195
+          }
+        },
+        "first_audio_minus_video_seconds": 0.2285,
+        "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+        "status": "pass"
+      },
+      "media_metadata_checks": [
+        {
+          "field": "videoWidth",
+          "saved": 1920,
+          "decoded": 1920,
+          "match": true
+        },
+        {
+          "field": "videoHeight",
+          "saved": 1080,
+          "decoded": 1080,
+          "match": true
+        },
+        {
+          "field": "audioSampleRate",
+          "saved": 48000,
+          "decoded": 48000,
+          "match": true
+        },
+        {
+          "field": "audioChannels",
+          "saved": 1,
+          "decoded": 1,
+          "match": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "E8D5A171-805A-4C86-B62B-2AA607942C87",
+      "questionID": "fermi-01",
+      "role": "interview",
+      "relativeFile": "recordings/interview-E8D5A171-805A-4C86-B62B-2AA607942C87.mov",
+      "duration": 82.02513,
+      "annotations": {
+        "selections": 9,
+        "covered_seconds": 82.02513,
+        "substantive_seconds": 82.02513,
+        "uncertain_only_seconds": 0,
+        "coverage_fraction": 1.0
+      },
+      "media": {
+        "path": "recordings/interview-E8D5A171-805A-4C86-B62B-2AA607942C87.mov",
+        "size_bytes": 157949888,
+        "timestamp_basis": "decoded PTS minus container start (seconds)",
+        "full_decode_requested": true,
+        "issues": [],
+        "streams": [
+          {
+            "index": 0,
+            "type": "video",
+            "codec": "h264",
+            "start_seconds": 0.0,
+            "duration_seconds": 82.02513,
+            "width": 1920,
+            "height": 1080,
+            "nominal_fps": 30.003000300030003,
+            "display_rotation_counterclockwise_degrees": 0.0,
+            "model_input_orientation": {
+              "counterclockwise_quarter_turns": 0,
+              "horizontal_flip_after_rotation": false
+            },
+            "display_width": 1920,
+            "display_height": 1080
+          },
+          {
+            "index": 1,
+            "type": "audio",
+            "codec": "aac",
+            "start_seconds": 0.21366666666666667,
+            "duration_seconds": 81.856,
+            "sample_rate": 48000,
+            "channels": 1
+          }
+        ],
+        "origin_seconds": 0.0,
+        "container_duration_seconds": 82.069667,
+        "decoded": {
+          "0": {
+            "frames": 2461,
+            "first_t": 0.0,
+            "last_t": 81.9918,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.03333000000000652
+          },
+          "1": {
+            "frames": 3835,
+            "first_t": 0.21366666666666667,
+            "last_t": 82.00566666666667,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.021333333333345195
+          }
+        },
+        "first_audio_minus_video_seconds": 0.21366666666666667,
+        "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+        "status": "pass"
+      },
+      "media_metadata_checks": [
+        {
+          "field": "videoWidth",
+          "saved": 1920,
+          "decoded": 1920,
+          "match": true
+        },
+        {
+          "field": "videoHeight",
+          "saved": 1080,
+          "decoded": 1080,
+          "match": true
+        },
+        {
+          "field": "audioSampleRate",
+          "saved": 48000,
+          "decoded": 48000,
+          "match": true
+        },
+        {
+          "field": "audioChannels",
+          "saved": 1,
+          "decoded": 1,
+          "match": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "52A6D40D-6944-4A14-9FEB-AFB9D0DF64E6",
+      "questionID": "fermi-02",
+      "role": "interview",
+      "relativeFile": "recordings/interview-52A6D40D-6944-4A14-9FEB-AFB9D0DF64E6.mov",
+      "duration": 82.85838,
+      "annotations": {
+        "selections": 9,
+        "covered_seconds": 82.85838,
+        "substantive_seconds": 82.85838,
+        "uncertain_only_seconds": 0,
+        "coverage_fraction": 1.0
+      },
+      "media": {
+        "path": "recordings/interview-52A6D40D-6944-4A14-9FEB-AFB9D0DF64E6.mov",
+        "size_bytes": 160767984,
+        "timestamp_basis": "decoded PTS minus container start (seconds)",
+        "full_decode_requested": true,
+        "issues": [],
+        "streams": [
+          {
+            "index": 0,
+            "type": "video",
+            "codec": "h264",
+            "start_seconds": 0.0,
+            "duration_seconds": 82.85838,
+            "width": 1920,
+            "height": 1080,
+            "nominal_fps": 30.003000300030003,
+            "display_rotation_counterclockwise_degrees": 0.0,
+            "model_input_orientation": {
+              "counterclockwise_quarter_turns": 0,
+              "horizontal_flip_after_rotation": false
+            },
+            "display_width": 1920,
+            "display_height": 1080
+          },
+          {
+            "index": 1,
+            "type": "audio",
+            "codec": "aac",
+            "start_seconds": 0.22389583333333332,
+            "duration_seconds": 82.688,
+            "sample_rate": 48000,
+            "channels": 1
+          }
+        ],
+        "origin_seconds": 0.0,
+        "container_duration_seconds": 82.911896,
+        "decoded": {
+          "0": {
+            "frames": 2486,
+            "first_t": 0.0,
+            "last_t": 82.82505,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.03333000000000652
+          },
+          "1": {
+            "frames": 3874,
+            "first_t": 0.22389583333333332,
+            "last_t": 82.84789583333334,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.021333333333345195
+          }
+        },
+        "first_audio_minus_video_seconds": 0.22389583333333332,
+        "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+        "status": "pass"
+      },
+      "media_metadata_checks": [
+        {
+          "field": "videoWidth",
+          "saved": 1920,
+          "decoded": 1920,
+          "match": true
+        },
+        {
+          "field": "videoHeight",
+          "saved": 1080,
+          "decoded": 1080,
+          "match": true
+        },
+        {
+          "field": "audioSampleRate",
+          "saved": 48000,
+          "decoded": 48000,
+          "match": true
+        },
+        {
+          "field": "audioChannels",
+          "saved": 1,
+          "decoded": 1,
+          "match": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "4ECB66F2-3EE8-4B43-A2A6-82143ABA9EED",
+      "questionID": "fermi-03",
+      "role": "interview",
+      "relativeFile": "recordings/interview-4ECB66F2-3EE8-4B43-A2A6-82143ABA9EED.mov",
+      "duration": 84.39156,
+      "annotations": {
+        "selections": 9,
+        "covered_seconds": 84.39156,
+        "substantive_seconds": 84.39156,
+        "uncertain_only_seconds": 0,
+        "coverage_fraction": 1.0
+      },
+      "media": {
+        "path": "recordings/interview-4ECB66F2-3EE8-4B43-A2A6-82143ABA9EED.mov",
+        "size_bytes": 165693914,
+        "timestamp_basis": "decoded PTS minus container start (seconds)",
+        "full_decode_requested": true,
+        "issues": [],
+        "streams": [
+          {
+            "index": 0,
+            "type": "video",
+            "codec": "h264",
+            "start_seconds": 0.0,
+            "duration_seconds": 84.39156,
+            "width": 1920,
+            "height": 1080,
+            "nominal_fps": 30.003000300030003,
+            "display_rotation_counterclockwise_degrees": 0.0,
+            "model_input_orientation": {
+              "counterclockwise_quarter_turns": 0,
+              "horizontal_flip_after_rotation": false
+            },
+            "display_width": 1920,
+            "display_height": 1080
+          },
+          {
+            "index": 1,
+            "type": "audio",
+            "codec": "aac",
+            "start_seconds": 0.2366875,
+            "duration_seconds": 84.20266666666667,
+            "sample_rate": 48000,
+            "channels": 1
+          }
+        ],
+        "origin_seconds": 0.0,
+        "container_duration_seconds": 84.439355,
+        "decoded": {
+          "0": {
+            "frames": 2532,
+            "first_t": 0.0,
+            "last_t": 84.35823,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.03333000000000652
+          },
+          "1": {
+            "frames": 3945,
+            "first_t": 0.2366875,
+            "last_t": 84.37535416666667,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.021333333333345195
+          }
+        },
+        "first_audio_minus_video_seconds": 0.2366875,
+        "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+        "status": "pass"
+      },
+      "media_metadata_checks": [
+        {
+          "field": "videoWidth",
+          "saved": 1920,
+          "decoded": 1920,
+          "match": true
+        },
+        {
+          "field": "videoHeight",
+          "saved": 1080,
+          "decoded": 1080,
+          "match": true
+        },
+        {
+          "field": "audioSampleRate",
+          "saved": 48000,
+          "decoded": 48000,
+          "match": true
+        },
+        {
+          "field": "audioChannels",
+          "saved": 1,
+          "decoded": 1,
+          "match": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "42016FCE-B05A-4639-B3C5-8271574650A3",
+      "questionID": "logic-01",
+      "role": "interview",
+      "relativeFile": "recordings/interview-42016FCE-B05A-4639-B3C5-8271574650A3.mov",
+      "duration": 50.26164,
+      "annotations": {
+        "selections": 5,
+        "covered_seconds": 50.0,
+        "substantive_seconds": 50.0,
+        "uncertain_only_seconds": 0,
+        "coverage_fraction": 0.9947944396561672
+      },
+      "media": {
+        "path": "recordings/interview-42016FCE-B05A-4639-B3C5-8271574650A3.mov",
+        "size_bytes": 95630974,
+        "timestamp_basis": "decoded PTS minus container start (seconds)",
+        "full_decode_requested": true,
+        "issues": [],
+        "streams": [
+          {
+            "index": 0,
+            "type": "video",
+            "codec": "h264",
+            "start_seconds": 0.0,
+            "duration_seconds": 50.26164,
+            "width": 1920,
+            "height": 1080,
+            "nominal_fps": 30.003000300030003,
+            "display_rotation_counterclockwise_degrees": 0.0,
+            "model_input_orientation": {
+              "counterclockwise_quarter_turns": 0,
+              "horizontal_flip_after_rotation": false
+            },
+            "display_width": 1920,
+            "display_height": 1080
+          },
+          {
+            "index": 1,
+            "type": "audio",
+            "codec": "aac",
+            "start_seconds": 0.22904166666666667,
+            "duration_seconds": 50.112,
+            "sample_rate": 48000,
+            "channels": 1
+          }
+        ],
+        "origin_seconds": 0.0,
+        "container_duration_seconds": 50.341042,
+        "decoded": {
+          "0": {
+            "frames": 1508,
+            "first_t": 0.0,
+            "last_t": 50.22831,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.03333000000000652
+          },
+          "1": {
+            "frames": 2346,
+            "first_t": 0.22904166666666667,
+            "last_t": 50.25570833333333,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.02133333333333809
+          }
+        },
+        "first_audio_minus_video_seconds": 0.22904166666666667,
+        "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+        "status": "pass"
+      },
+      "media_metadata_checks": [
+        {
+          "field": "videoWidth",
+          "saved": 1920,
+          "decoded": 1920,
+          "match": true
+        },
+        {
+          "field": "videoHeight",
+          "saved": 1080,
+          "decoded": 1080,
+          "match": true
+        },
+        {
+          "field": "audioSampleRate",
+          "saved": 48000,
+          "decoded": 48000,
+          "match": true
+        },
+        {
+          "field": "audioChannels",
+          "saved": 1,
+          "decoded": 1,
+          "match": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "56DA5524-4E62-4738-A891-843FB5603934",
+      "questionID": "logic-02",
+      "role": "interview",
+      "relativeFile": "recordings/interview-56DA5524-4E62-4738-A891-843FB5603934.mov",
+      "duration": 56.22771,
+      "annotations": {
+        "selections": 6,
+        "covered_seconds": 56.22771,
+        "substantive_seconds": 56.22771,
+        "uncertain_only_seconds": 0,
+        "coverage_fraction": 1.0
+      },
+      "media": {
+        "path": "recordings/interview-56DA5524-4E62-4738-A891-843FB5603934.mov",
+        "size_bytes": 105621104,
+        "timestamp_basis": "decoded PTS minus container start (seconds)",
+        "full_decode_requested": true,
+        "issues": [],
+        "streams": [
+          {
+            "index": 0,
+            "type": "video",
+            "codec": "h264",
+            "start_seconds": 0.0,
+            "duration_seconds": 56.22771,
+            "width": 1920,
+            "height": 1080,
+            "nominal_fps": 30.003000300030003,
+            "display_rotation_counterclockwise_degrees": 0.0,
+            "model_input_orientation": {
+              "counterclockwise_quarter_turns": 0,
+              "horizontal_flip_after_rotation": false
+            },
+            "display_width": 1920,
+            "display_height": 1080
+          },
+          {
+            "index": 1,
+            "type": "audio",
+            "codec": "aac",
+            "start_seconds": 0.20770833333333333,
+            "duration_seconds": 56.128,
+            "sample_rate": 48000,
+            "channels": 1
+          }
+        ],
+        "origin_seconds": 0.0,
+        "container_duration_seconds": 56.335708,
+        "decoded": {
+          "0": {
+            "frames": 1687,
+            "first_t": 0.0,
+            "last_t": 56.19438,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.03333000000000652
+          },
+          "1": {
+            "frames": 2626,
+            "first_t": 0.20770833333333333,
+            "last_t": 56.207708333333336,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.02133333333333809
+          }
+        },
+        "first_audio_minus_video_seconds": 0.20770833333333333,
+        "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+        "status": "pass"
+      },
+      "media_metadata_checks": [
+        {
+          "field": "videoWidth",
+          "saved": 1920,
+          "decoded": 1920,
+          "match": true
+        },
+        {
+          "field": "videoHeight",
+          "saved": 1080,
+          "decoded": 1080,
+          "match": true
+        },
+        {
+          "field": "audioSampleRate",
+          "saved": 48000,
+          "decoded": 48000,
+          "match": true
+        },
+        {
+          "field": "audioChannels",
+          "saved": 1,
+          "decoded": 1,
+          "match": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "91A672AA-6FFA-45AB-B841-E845511E383F",
+      "questionID": "logic-03",
+      "role": "interview",
+      "relativeFile": "recordings/interview-91A672AA-6FFA-45AB-B841-E845511E383F.mov",
+      "duration": 188.71446,
+      "annotations": {
+        "selections": 19,
+        "covered_seconds": 188.71446,
+        "substantive_seconds": 188.71446,
+        "uncertain_only_seconds": 0,
+        "coverage_fraction": 1.0
+      },
+      "media": {
+        "path": "recordings/interview-91A672AA-6FFA-45AB-B841-E845511E383F.mov",
+        "size_bytes": 372822898,
+        "timestamp_basis": "decoded PTS minus container start (seconds)",
+        "full_decode_requested": true,
+        "issues": [],
+        "streams": [
+          {
+            "index": 0,
+            "type": "video",
+            "codec": "h264",
+            "start_seconds": 0.0,
+            "duration_seconds": 188.71446,
+            "width": 1920,
+            "height": 1080,
+            "nominal_fps": 30.003000300030003,
+            "display_rotation_counterclockwise_degrees": 0.0,
+            "model_input_orientation": {
+              "counterclockwise_quarter_turns": 0,
+              "horizontal_flip_after_rotation": false
+            },
+            "display_width": 1920,
+            "display_height": 1080
+          },
+          {
+            "index": 1,
+            "type": "audio",
+            "codec": "aac",
+            "start_seconds": 0.22714583333333332,
+            "duration_seconds": 188.58666666666667,
+            "sample_rate": 48000,
+            "channels": 1
+          }
+        ],
+        "origin_seconds": 0.0,
+        "container_duration_seconds": 188.813813,
+        "decoded": {
+          "0": {
+            "frames": 5662,
+            "first_t": 0.0,
+            "last_t": 188.68113,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.03333000000000652
+          },
+          "1": {
+            "frames": 8836,
+            "first_t": 0.22714583333333332,
+            "last_t": 188.70714583333333,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.021333333333359406
+          }
+        },
+        "first_audio_minus_video_seconds": 0.22714583333333332,
+        "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+        "status": "pass"
+      },
+      "media_metadata_checks": [
+        {
+          "field": "videoWidth",
+          "saved": 1920,
+          "decoded": 1920,
+          "match": true
+        },
+        {
+          "field": "videoHeight",
+          "saved": 1080,
+          "decoded": 1080,
+          "match": true
+        },
+        {
+          "field": "audioSampleRate",
+          "saved": 48000,
+          "decoded": 48000,
+          "match": true
+        },
+        {
+          "field": "audioChannels",
+          "saved": 1,
+          "decoded": 1,
+          "match": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "355F48BD-89C7-4B5A-9FDF-DEA0B1296EDB",
+      "questionID": "behavioral-01",
+      "role": "interview",
+      "relativeFile": "recordings/interview-355F48BD-89C7-4B5A-9FDF-DEA0B1296EDB.mov",
+      "duration": 124.22091,
+      "annotations": {
+        "selections": 13,
+        "covered_seconds": 124.22091,
+        "substantive_seconds": 124.22091,
+        "uncertain_only_seconds": 0,
+        "coverage_fraction": 1.0
+      },
+      "media": {
+        "path": "recordings/interview-355F48BD-89C7-4B5A-9FDF-DEA0B1296EDB.mov",
+        "size_bytes": 239237976,
+        "timestamp_basis": "decoded PTS minus container start (seconds)",
+        "full_decode_requested": true,
+        "issues": [],
+        "streams": [
+          {
+            "index": 0,
+            "type": "video",
+            "codec": "h264",
+            "start_seconds": 0.0,
+            "duration_seconds": 124.22091,
+            "width": 1920,
+            "height": 1080,
+            "nominal_fps": 30.003000300030003,
+            "display_rotation_counterclockwise_degrees": 0.0,
+            "model_input_orientation": {
+              "counterclockwise_quarter_turns": 0,
+              "horizontal_flip_after_rotation": false
+            },
+            "display_width": 1920,
+            "display_height": 1080
+          },
+          {
+            "index": 1,
+            "type": "audio",
+            "codec": "aac",
+            "start_seconds": 0.20310416666666667,
+            "duration_seconds": 124.11733333333333,
+            "sample_rate": 48000,
+            "channels": 1
+          }
+        ],
+        "origin_seconds": 0.0,
+        "container_duration_seconds": 124.320437,
+        "decoded": {
+          "0": {
+            "frames": 3727,
+            "first_t": 0.0,
+            "last_t": 124.18758,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.03333000000000652
+          },
+          "1": {
+            "frames": 5814,
+            "first_t": 0.20310416666666667,
+            "last_t": 124.21377083333333,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.021333333333345195
+          }
+        },
+        "first_audio_minus_video_seconds": 0.20310416666666667,
+        "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+        "status": "pass"
+      },
+      "media_metadata_checks": [
+        {
+          "field": "videoWidth",
+          "saved": 1920,
+          "decoded": 1920,
+          "match": true
+        },
+        {
+          "field": "videoHeight",
+          "saved": 1080,
+          "decoded": 1080,
+          "match": true
+        },
+        {
+          "field": "audioSampleRate",
+          "saved": 48000,
+          "decoded": 48000,
+          "match": true
+        },
+        {
+          "field": "audioChannels",
+          "saved": 1,
+          "decoded": 1,
+          "match": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "19A044B4-BAAA-4BC3-9E65-681A273BA2E5",
+      "questionID": "behavioral-02",
+      "role": "interview",
+      "relativeFile": "recordings/interview-19A044B4-BAAA-4BC3-9E65-681A273BA2E5.mov",
+      "duration": 106.55601,
+      "annotations": {
+        "selections": 12,
+        "covered_seconds": 106.55601,
+        "substantive_seconds": 106.55601,
+        "uncertain_only_seconds": 0,
+        "coverage_fraction": 1.0
+      },
+      "media": {
+        "path": "recordings/interview-19A044B4-BAAA-4BC3-9E65-681A273BA2E5.mov",
+        "size_bytes": 202816950,
+        "timestamp_basis": "decoded PTS minus container start (seconds)",
+        "full_decode_requested": true,
+        "issues": [],
+        "streams": [
+          {
+            "index": 0,
+            "type": "video",
+            "codec": "h264",
+            "start_seconds": 0.0,
+            "duration_seconds": 106.55601,
+            "width": 1920,
+            "height": 1080,
+            "nominal_fps": 30.003000300030003,
+            "display_rotation_counterclockwise_degrees": 0.0,
+            "model_input_orientation": {
+              "counterclockwise_quarter_turns": 0,
+              "horizontal_flip_after_rotation": false
+            },
+            "display_width": 1920,
+            "display_height": 1080
+          },
+          {
+            "index": 1,
+            "type": "audio",
+            "codec": "aac",
+            "start_seconds": 0.202,
+            "duration_seconds": 106.432,
+            "sample_rate": 48000,
+            "channels": 1
+          }
+        ],
+        "origin_seconds": 0.0,
+        "container_duration_seconds": 106.634,
+        "decoded": {
+          "0": {
+            "frames": 3197,
+            "first_t": 0.0,
+            "last_t": 106.52268,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.03333000000000652
+          },
+          "1": {
+            "frames": 4986,
+            "first_t": 0.202,
+            "last_t": 106.54866666666666,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.021333333333345195
+          }
+        },
+        "first_audio_minus_video_seconds": 0.202,
+        "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+        "status": "pass"
+      },
+      "media_metadata_checks": [
+        {
+          "field": "videoWidth",
+          "saved": 1920,
+          "decoded": 1920,
+          "match": true
+        },
+        {
+          "field": "videoHeight",
+          "saved": 1080,
+          "decoded": 1080,
+          "match": true
+        },
+        {
+          "field": "audioSampleRate",
+          "saved": 48000,
+          "decoded": 48000,
+          "match": true
+        },
+        {
+          "field": "audioChannels",
+          "saved": 1,
+          "decoded": 1,
+          "match": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "A472C848-BAAC-429D-B7B3-C918E1FE518D",
+      "questionID": "behavioral-03",
+      "role": "interview",
+      "relativeFile": "recordings/interview-A472C848-BAAC-429D-B7B3-C918E1FE518D.mov",
+      "duration": 109.989,
+      "annotations": {
+        "selections": 11,
+        "covered_seconds": 109.989,
+        "substantive_seconds": 109.989,
+        "uncertain_only_seconds": 0,
+        "coverage_fraction": 1.0
+      },
+      "media": {
+        "path": "recordings/interview-A472C848-BAAC-429D-B7B3-C918E1FE518D.mov",
+        "size_bytes": 210765491,
+        "timestamp_basis": "decoded PTS minus container start (seconds)",
+        "full_decode_requested": true,
+        "issues": [],
+        "streams": [
+          {
+            "index": 0,
+            "type": "video",
+            "codec": "h264",
+            "start_seconds": 0.0,
+            "duration_seconds": 109.989,
+            "width": 1920,
+            "height": 1080,
+            "nominal_fps": 30.003000300030003,
+            "display_rotation_counterclockwise_degrees": 0.0,
+            "model_input_orientation": {
+              "counterclockwise_quarter_turns": 0,
+              "horizontal_flip_after_rotation": false
+            },
+            "display_width": 1920,
+            "display_height": 1080
+          },
+          {
+            "index": 1,
+            "type": "audio",
+            "codec": "aac",
+            "start_seconds": 0.207375,
+            "duration_seconds": 109.84533333333333,
+            "sample_rate": 48000,
+            "channels": 1
+          }
+        ],
+        "origin_seconds": 0.0,
+        "container_duration_seconds": 110.052708,
+        "decoded": {
+          "0": {
+            "frames": 3300,
+            "first_t": 0.0,
+            "last_t": 109.95567,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.03333000000000652
+          },
+          "1": {
+            "frames": 5147,
+            "first_t": 0.207375,
+            "last_t": 109.98870833333334,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.021333333333345195
+          }
+        },
+        "first_audio_minus_video_seconds": 0.207375,
+        "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+        "status": "pass"
+      },
+      "media_metadata_checks": [
+        {
+          "field": "videoWidth",
+          "saved": 1920,
+          "decoded": 1920,
+          "match": true
+        },
+        {
+          "field": "videoHeight",
+          "saved": 1080,
+          "decoded": 1080,
+          "match": true
+        },
+        {
+          "field": "audioSampleRate",
+          "saved": 48000,
+          "decoded": 48000,
+          "match": true
+        },
+        {
+          "field": "audioChannels",
+          "saved": 1,
+          "decoded": 1,
+          "match": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "BBF1E7F5-355E-443D-99F5-F89762FB1385",
+      "questionID": "reading",
+      "role": "reading",
+      "relativeFile": "recordings/reading-BBF1E7F5-355E-443D-99F5-F89762FB1385.mov",
+      "duration": 105.78942,
+      "annotations": {
+        "selections": 11,
+        "covered_seconds": 105.78942,
+        "substantive_seconds": 105.78942,
+        "uncertain_only_seconds": 0,
+        "coverage_fraction": 1.0
+      },
+      "media": {
+        "path": "recordings/reading-BBF1E7F5-355E-443D-99F5-F89762FB1385.mov",
+        "size_bytes": 207746379,
+        "timestamp_basis": "decoded PTS minus container start (seconds)",
+        "full_decode_requested": true,
+        "issues": [],
+        "streams": [
+          {
+            "index": 0,
+            "type": "video",
+            "codec": "h264",
+            "start_seconds": 0.0,
+            "duration_seconds": 105.78942,
+            "width": 1920,
+            "height": 1080,
+            "nominal_fps": 30.003000300030003,
+            "display_rotation_counterclockwise_degrees": 0.0,
+            "model_input_orientation": {
+              "counterclockwise_quarter_turns": 0,
+              "horizontal_flip_after_rotation": false
+            },
+            "display_width": 1920,
+            "display_height": 1080
+          },
+          {
+            "index": 1,
+            "type": "audio",
+            "codec": "aac",
+            "start_seconds": 0.23808333333333334,
+            "duration_seconds": 105.64266666666667,
+            "sample_rate": 48000,
+            "channels": 1
+          }
+        ],
+        "origin_seconds": 0.0,
+        "container_duration_seconds": 105.88075,
+        "decoded": {
+          "0": {
+            "frames": 3174,
+            "first_t": 0.0,
+            "last_t": 105.75609,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.03333000000000652
+          },
+          "1": {
+            "frames": 4948,
+            "first_t": 0.23808333333333334,
+            "last_t": 105.77408333333334,
+            "nonmonotonic": 0,
+            "largest_gap_seconds": 0.021333333333345195
+          }
+        },
+        "first_audio_minus_video_seconds": 0.23808333333333334,
+        "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+        "status": "pass"
+      },
+      "media_metadata_checks": [
+        {
+          "field": "videoWidth",
+          "saved": 1920,
+          "decoded": 1920,
+          "match": true
+        },
+        {
+          "field": "videoHeight",
+          "saved": 1080,
+          "decoded": 1080,
+          "match": true
+        },
+        {
+          "field": "audioSampleRate",
+          "saved": 48000,
+          "decoded": 48000,
+          "match": true
+        },
+        {
+          "field": "audioChannels",
+          "saved": 1,
+          "decoded": 1,
+          "match": true
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "check_scope": "manifest_session_and_full_media_decode",
+  "media_decode_requested": true,
+  "participant_id": "P02",
+  "missing_files": [],
+  "unexpected_files": [],
+  "schema_version": 1,
+  "assignment": {
+    "condition": "assisted",
+    "source": "researcherAssigned",
+    "assignedAt": "2026-12-05T23:16:42Z"
+  },
+  "interrupted_recordings": 0,
+  "active_recording": false,
+  "missing_questions": [],
+  "unexpected_questions": [],
+  "main_interview": {
+    "clips": 12,
+    "duration_seconds": 1202.37975,
+    "covered_seconds": 1202.06185,
+    "coverage_fraction": 0.9997356076563997
+  },
+  "event_count": 279,
+  "unreferenced_media": [
+    "recordings/device-test-2008FFD9-D7DF-4D9E-9449-E0D4CCE2D392.mov"
+  ],
+  "integrity_pass": true,
+  "extraction_accuracy_verified": false,
+  "limitations": [
+    "Integrity/decoding is distinct from detector accuracy.",
+    "Audiovisual synchronization and behavioral measurements require independent review."
+  ]
+}

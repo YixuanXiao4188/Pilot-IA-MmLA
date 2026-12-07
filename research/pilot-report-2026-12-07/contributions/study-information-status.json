@@ -1,0 +1,820 @@
+{
+  "scope": "Source-backed methods contribution for an academic pilot report; unknown fields are unknown within audited supplied records, not asserted absent everywhere",
+  "generated_from_originals_read_only": true,
+  "cohort": {
+    "independent_participant_ids": 7,
+    "sessions": 7,
+    "assisted": 3,
+    "unassisted": 4,
+    "assignment_source": "researcherAssigned for all seven",
+    "single_condition_per_id": true,
+    "question_order_fixed": true,
+    "question_bank_version": "pilot-interview-1",
+    "distinct_bank_snapshots": 1,
+    "main_responses": 84,
+    "practice_responses": 7,
+    "reading_responses": 7,
+    "device_test_movies": 7,
+    "movies_total": 105,
+    "main_session_recorded_seconds": 7637.91878,
+    "first_assignment_utc": "2026-12-01T00:20:00Z",
+    "last_assignment_utc": "2026-12-07T07:07:57Z"
+  },
+  "ia_acronym": {
+    "status": "operational interpretation, not an independently explicit protocol definition",
+    "expansion": "Interaction Analysis",
+    "evidence": "$LOCAL_HOME/Downloads/InterviewPilot-ML-Plan-Pack/Evidence/foundational-interaction-analysis.md; Heller/Nielsen route in supplied project literature"
+  },
+  "participants": [
+    {
+      "alias": "P01",
+      "participant_id": "P01",
+      "condition": "unassisted",
+      "assignment_source": "researcherAssigned",
+      "bank_version": "pilot-interview-1",
+      "main_response_count": 12,
+      "main_session_recorded_seconds": 1296.00785,
+      "main_annotation_count": 137,
+      "annotation_union_fraction": 1.0,
+      "substantive_union_fraction": 1.0,
+      "six_mode_union_fraction": 1.0,
+      "six_mode_positive_response_count": 12,
+      "uncertain_only_seconds": 0.0,
+      "custom_main_interval_count": 0,
+      "custom_labels": {},
+      "first_ever_annotation_delay_s": {
+        "n": 12,
+        "minimum": 4.0,
+        "median": 6.0,
+        "maximum": 28.0
+      },
+      "earliest_retained_annotation_delay_s": {
+        "n": 12,
+        "minimum": 4.0,
+        "median": 6.0,
+        "maximum": 28.0
+      },
+      "initial_empty_review_completions": 0,
+      "replay_timing_description": "First annotation event followed each answer within 3–59 seconds; this is elapsed first-event timing, not verified active replay duration",
+      "source_format": {
+        "container_extension": "MOV",
+        "source": "Original session response mediaMetadata; actual decode/PTS validation reported separately",
+        "metadata_responses": 12,
+        "video_dimensions": [
+          "1920x1080"
+        ],
+        "nominal_video_fps_range": [
+          29.81890106201172,
+          30.003000259399414
+        ],
+        "audio_sample_rates_hz": [
+          48000
+        ],
+        "audio_channels": [
+          1
+        ],
+        "codec_recorded_in_session_metadata": false
+      },
+      "logged_device_category": {
+        "camera": "FaceTime HD Camera",
+        "microphone": "MacBook Pro Microphone",
+        "capture_backend": "AVFoundation",
+        "events_recorded": 1,
+        "device_names_establish_physical_setup": false
+      },
+      "reading_capture": {
+        "first_interview_start": "2026-12-03T20:36:44Z",
+        "last_interview_start": "2026-12-03T21:07:25Z",
+        "last_interview_end": "2026-12-03T21:08:54Z",
+        "reading_start": "2026-12-03T21:09:24Z",
+        "reading_started_event": "2026-12-03T21:09:24Z",
+        "reading_end": "2026-12-03T21:10:20Z",
+        "gap_last_interview_end_to_reading_start_s": 30.0,
+        "span_first_interview_to_reading_start_s": 1960.0,
+        "span_first_interview_to_reading_end_s": 2016.0
+      }
+    },
+    {
+      "alias": "P02",
+      "participant_id": "P02",
+      "condition": "assisted",
+      "assignment_source": "researcherAssigned",
+      "bank_version": "pilot-interview-1",
+      "main_response_count": 12,
+      "main_session_recorded_seconds": 1202.37975,
+      "main_annotation_count": 128,
+      "annotation_union_fraction": 0.9997356076563997,
+      "substantive_union_fraction": 0.9997356076563997,
+      "six_mode_union_fraction": 0.8282040761248682,
+      "six_mode_positive_response_count": 12,
+      "uncertain_only_seconds": 0.0,
+      "custom_main_interval_count": 23,
+      "custom_labels": {
+        "custom:irrelevant": {
+          "intervals": 1,
+          "seconds": 10.0
+        },
+        "custom:done": {
+          "intervals": 1,
+          "seconds": 2.0251300000000043
+        },
+        "custom:used cluelys structure answer but had to figure out eveyrthing by myself": {
+          "intervals": 11,
+          "seconds": 104.22091
+        },
+        "custom:used cluely strucutre to make an answer": {
+          "intervals": 7,
+          "seconds": 70.0
+        },
+        "custom:used cluely strucure but my own answer": {
+          "intervals": 3,
+          "seconds": 30.0
+        }
+      },
+      "first_ever_annotation_delay_s": {
+        "n": 12,
+        "minimum": 9.0,
+        "median": 12.0,
+        "maximum": 56.0
+      },
+      "earliest_retained_annotation_delay_s": {
+        "n": 12,
+        "minimum": 9.0,
+        "median": 12.0,
+        "maximum": 163.0
+      },
+      "initial_empty_review_completions": 0,
+      "replay_timing_description": "First annotation event followed each answer within 3–59 seconds; this is elapsed first-event timing, not verified active replay duration",
+      "source_format": {
+        "container_extension": "MOV",
+        "source": "Original session response mediaMetadata; actual decode/PTS validation reported separately",
+        "metadata_responses": 12,
+        "video_dimensions": [
+          "1920x1080"
+        ],
+        "nominal_video_fps_range": [
+          30.003000259399414,
+          30.003000259399414
+        ],
+        "audio_sample_rates_hz": [
+          48000
+        ],
+        "audio_channels": [
+          1
+        ],
+        "codec_recorded_in_session_metadata": false
+      },
+      "logged_device_category": {
+        "camera": "FaceTime HD Camera",
+        "microphone": "MacBook Pro Microphone",
+        "capture_backend": "AVFoundation",
+        "events_recorded": 1,
+        "device_names_establish_physical_setup": false
+      },
+      "reading_capture": {
+        "first_interview_start": "2026-12-05T23:23:34Z",
+        "last_interview_start": "2026-12-06T00:04:09Z",
+        "last_interview_end": "2026-12-06T00:05:59Z",
+        "reading_start": "2026-12-06T00:07:35Z",
+        "reading_started_event": "2026-12-06T00:07:35Z",
+        "reading_end": "2026-12-06T00:09:21Z",
+        "gap_last_interview_end_to_reading_start_s": 96.0,
+        "span_first_interview_to_reading_start_s": 2641.0,
+        "span_first_interview_to_reading_end_s": 2747.0
+      }
+    },
+    {
+      "alias": "P03",
+      "participant_id": "P03",
+      "condition": "unassisted",
+      "assignment_source": "researcherAssigned",
+      "bank_version": "pilot-interview-1",
+      "main_response_count": 12,
+      "main_session_recorded_seconds": 1290.8709000000001,
+      "main_annotation_count": 152,
+      "annotation_union_fraction": 0.9917109816760141,
+      "substantive_union_fraction": 0.9917109816760141,
+      "six_mode_union_fraction": 0.9917109816760141,
+      "six_mode_positive_response_count": 12,
+      "uncertain_only_seconds": 0.0,
+      "custom_main_interval_count": 0,
+      "custom_labels": {},
+      "first_ever_annotation_delay_s": {
+        "n": 12,
+        "minimum": 3.0,
+        "median": 6.0,
+        "maximum": 9.0
+      },
+      "earliest_retained_annotation_delay_s": {
+        "n": 12,
+        "minimum": 3.0,
+        "median": 6.0,
+        "maximum": 9.0
+      },
+      "initial_empty_review_completions": 0,
+      "replay_timing_description": "First annotation event followed each answer within 3–59 seconds; this is elapsed first-event timing, not verified active replay duration",
+      "source_format": {
+        "container_extension": "MOV",
+        "source": "Original session response mediaMetadata; actual decode/PTS validation reported separately",
+        "metadata_responses": 12,
+        "video_dimensions": [
+          "1920x1080"
+        ],
+        "nominal_video_fps_range": [
+          30.003000259399414,
+          30.003000259399414
+        ],
+        "audio_sample_rates_hz": [
+          48000
+        ],
+        "audio_channels": [
+          1
+        ],
+        "codec_recorded_in_session_metadata": false
+      },
+      "logged_device_category": {
+        "camera": "FaceTime HD Camera",
+        "microphone": "MacBook Pro Microphone",
+        "capture_backend": "AVFoundation",
+        "events_recorded": 1,
+        "device_names_establish_physical_setup": false
+      },
+      "reading_capture": {
+        "first_interview_start": "2026-12-07T07:11:24Z",
+        "last_interview_start": "2026-12-07T07:42:33Z",
+        "last_interview_end": "2026-12-07T07:44:20Z",
+        "reading_start": "2026-12-07T07:45:20Z",
+        "reading_started_event": "2026-12-07T07:45:20Z",
+        "reading_end": "2026-12-07T07:46:33Z",
+        "gap_last_interview_end_to_reading_start_s": 60.0,
+        "span_first_interview_to_reading_start_s": 2036.0,
+        "span_first_interview_to_reading_end_s": 2109.0
+      }
+    },
+    {
+      "alias": "P04",
+      "participant_id": "P04",
+      "condition": "assisted",
+      "assignment_source": "researcherAssigned",
+      "bank_version": "pilot-interview-1",
+      "main_response_count": 12,
+      "main_session_recorded_seconds": 874.7577,
+      "main_annotation_count": 97,
+      "annotation_union_fraction": 0.9886213062199967,
+      "substantive_union_fraction": 0.9886213062199967,
+      "six_mode_union_fraction": 0.9886213062199967,
+      "six_mode_positive_response_count": 12,
+      "uncertain_only_seconds": 0.0,
+      "custom_main_interval_count": 0,
+      "custom_labels": {},
+      "first_ever_annotation_delay_s": {
+        "n": 12,
+        "minimum": 10.0,
+        "median": 19.0,
+        "maximum": 59.0
+      },
+      "earliest_retained_annotation_delay_s": {
+        "n": 12,
+        "minimum": 10.0,
+        "median": 19.0,
+        "maximum": 59.0
+      },
+      "initial_empty_review_completions": 0,
+      "replay_timing_description": "First annotation event followed each answer within 3–59 seconds; this is elapsed first-event timing, not verified active replay duration",
+      "source_format": {
+        "container_extension": "MOV",
+        "source": "Original session response mediaMetadata; actual decode/PTS validation reported separately",
+        "metadata_responses": 12,
+        "video_dimensions": [
+          "1280x720"
+        ],
+        "nominal_video_fps_range": [
+          30.030029296875,
+          30.030029296875
+        ],
+        "audio_sample_rates_hz": [
+          48000
+        ],
+        "audio_channels": [
+          1
+        ],
+        "codec_recorded_in_session_metadata": false
+      },
+      "logged_device_category": {
+        "camera": "FaceTime HD Camera",
+        "microphone": "MacBook Air Microphone",
+        "capture_backend": "AVFoundation",
+        "events_recorded": 1,
+        "device_names_establish_physical_setup": false
+      },
+      "reading_capture": {
+        "first_interview_start": "2026-12-03T19:50:58Z",
+        "last_interview_start": "2026-12-03T20:20:22Z",
+        "last_interview_end": "2026-12-03T20:21:40Z",
+        "reading_start": "2026-12-03T20:22:20Z",
+        "reading_started_event": "2026-12-03T20:22:20Z",
+        "reading_end": "2026-12-03T20:23:11Z",
+        "gap_last_interview_end_to_reading_start_s": 40.0,
+        "span_first_interview_to_reading_start_s": 1882.0,
+        "span_first_interview_to_reading_end_s": 1933.0
+      }
+    },
+    {
+      "alias": "P05",
+      "participant_id": "P05",
+      "condition": "assisted",
+      "assignment_source": "researcherAssigned",
+      "bank_version": "pilot-interview-1",
+      "main_response_count": 12,
+      "main_session_recorded_seconds": 1121.98779,
+      "main_annotation_count": 126,
+      "annotation_union_fraction": 0.9951598136375442,
+      "substantive_union_fraction": 0.9951598136375442,
+      "six_mode_union_fraction": 0.9400255238071709,
+      "six_mode_positive_response_count": 12,
+      "uncertain_only_seconds": 0.0,
+      "custom_main_interval_count": 8,
+      "custom_labels": {
+        "custom:paraphrasing ai answer": {
+          "intervals": 6,
+          "seconds": 51.86
+        },
+        "custom:Prompting": {
+          "intervals": 2,
+          "seconds": 10.0
+        }
+      },
+      "first_ever_annotation_delay_s": {
+        "n": 12,
+        "minimum": 1463.0,
+        "median": 253895.5,
+        "maximum": 285194.0
+      },
+      "earliest_retained_annotation_delay_s": {
+        "n": 12,
+        "minimum": 11089.0,
+        "median": 253895.5,
+        "maximum": 285194.0
+      },
+      "initial_empty_review_completions": 12,
+      "replay_timing_description": "Initially completed all twelve review screens with zero coverage; reports were later added, sometimes days afterward",
+      "source_format": {
+        "container_extension": "MOV",
+        "source": "Original session response mediaMetadata; actual decode/PTS validation reported separately",
+        "metadata_responses": 12,
+        "video_dimensions": [
+          "1920x1080"
+        ],
+        "nominal_video_fps_range": [
+          30.003000259399414,
+          30.003000259399414
+        ],
+        "audio_sample_rates_hz": [
+          48000
+        ],
+        "audio_channels": [
+          1
+        ],
+        "codec_recorded_in_session_metadata": false
+      },
+      "logged_device_category": {
+        "camera": "FaceTime HD Camera",
+        "microphone": "MacBook Pro Microphone",
+        "capture_backend": "AVFoundation",
+        "events_recorded": 1,
+        "device_names_establish_physical_setup": false
+      },
+      "reading_capture": {
+        "first_interview_start": "2026-12-01T00:25:31Z",
+        "last_interview_start": "2026-12-01T00:47:17Z",
+        "last_interview_end": "2026-12-01T00:48:53Z",
+        "reading_start": "2026-12-01T00:49:15Z",
+        "reading_started_event": "2026-12-01T00:49:15Z",
+        "reading_end": "2026-12-01T00:49:50Z",
+        "gap_last_interview_end_to_reading_start_s": 22.0,
+        "span_first_interview_to_reading_start_s": 1424.0,
+        "span_first_interview_to_reading_end_s": 1459.0
+      }
+    },
+    {
+      "alias": "P06",
+      "participant_id": "P06",
+      "condition": "unassisted",
+      "assignment_source": "researcherAssigned",
+      "bank_version": "pilot-interview-1",
+      "main_response_count": 12,
+      "main_session_recorded_seconds": 1006.8993,
+      "main_annotation_count": 113,
+      "annotation_union_fraction": 0.8873412397525751,
+      "substantive_union_fraction": 0.8641978883846676,
+      "six_mode_union_fraction": 0.8641978883846676,
+      "six_mode_positive_response_count": 12,
+      "uncertain_only_seconds": 23.303024292000003,
+      "custom_main_interval_count": 0,
+      "custom_labels": {},
+      "first_ever_annotation_delay_s": {
+        "n": 12,
+        "minimum": 3.0,
+        "median": 6.5,
+        "maximum": 51.0
+      },
+      "earliest_retained_annotation_delay_s": {
+        "n": 12,
+        "minimum": 3.0,
+        "median": 6.5,
+        "maximum": 51.0
+      },
+      "initial_empty_review_completions": 0,
+      "replay_timing_description": "First annotation event followed each answer within 3–59 seconds; this is elapsed first-event timing, not verified active replay duration",
+      "source_format": {
+        "container_extension": "MOV",
+        "source": "Original session response mediaMetadata; actual decode/PTS validation reported separately",
+        "metadata_responses": 12,
+        "video_dimensions": [
+          "1920x1080"
+        ],
+        "nominal_video_fps_range": [
+          29.993227005004883,
+          30.003000259399414
+        ],
+        "audio_sample_rates_hz": [
+          24000
+        ],
+        "audio_channels": [
+          1
+        ],
+        "codec_recorded_in_session_metadata": false
+      },
+      "logged_device_category": {
+        "camera": "FaceTime HD Camera",
+        "microphone": "AirPods Pro (personal device-name prefix redacted)",
+        "capture_backend": "AVFoundation",
+        "events_recorded": 1,
+        "device_names_establish_physical_setup": false
+      },
+      "reading_capture": {
+        "first_interview_start": "2026-12-07T02:07:33Z",
+        "last_interview_start": "2026-12-07T02:37:35Z",
+        "last_interview_end": "2026-12-07T02:39:17Z",
+        "reading_start": "2026-12-07T02:39:49Z",
+        "reading_started_event": "2026-12-07T02:39:49Z",
+        "reading_end": "2026-12-07T02:40:57Z",
+        "gap_last_interview_end_to_reading_start_s": 32.0,
+        "span_first_interview_to_reading_start_s": 1936.0,
+        "span_first_interview_to_reading_end_s": 2004.0
+      }
+    },
+    {
+      "alias": "P07",
+      "participant_id": "P07",
+      "condition": "unassisted",
+      "assignment_source": "researcherAssigned",
+      "bank_version": "pilot-interview-1",
+      "main_response_count": 12,
+      "main_session_recorded_seconds": 845.01549,
+      "main_annotation_count": 74,
+      "annotation_union_fraction": 0.8324096309166406,
+      "substantive_union_fraction": 0.8324096309166406,
+      "six_mode_union_fraction": 0.8324096309166406,
+      "six_mode_positive_response_count": 11,
+      "uncertain_only_seconds": 0.0,
+      "custom_main_interval_count": 0,
+      "custom_labels": {},
+      "first_ever_annotation_delay_s": {
+        "n": 11,
+        "minimum": 828.0,
+        "median": 976.0,
+        "maximum": 1023.0
+      },
+      "earliest_retained_annotation_delay_s": {
+        "n": 11,
+        "minimum": 828.0,
+        "median": 979.0,
+        "maximum": 1030.0
+      },
+      "initial_empty_review_completions": 12,
+      "replay_timing_description": "Initially completed all twelve review screens with zero coverage; eleven responses were later annotated after the interview/reading capture",
+      "source_format": {
+        "container_extension": "MOV",
+        "source": "Original session response mediaMetadata; actual decode/PTS validation reported separately",
+        "metadata_responses": 12,
+        "video_dimensions": [
+          "1920x1080"
+        ],
+        "nominal_video_fps_range": [
+          30.003000259399414,
+          30.003000259399414
+        ],
+        "audio_sample_rates_hz": [
+          48000
+        ],
+        "audio_channels": [
+          1
+        ],
+        "codec_recorded_in_session_metadata": false
+      },
+      "logged_device_category": {
+        "camera": "FaceTime HD Camera",
+        "microphone": "MacBook Pro Microphone",
+        "capture_backend": "AVFoundation",
+        "events_recorded": 2,
+        "device_names_establish_physical_setup": false
+      },
+      "reading_capture": {
+        "first_interview_start": "2026-12-02T21:07:19Z",
+        "last_interview_start": "2026-12-02T21:21:14Z",
+        "last_interview_end": "2026-12-02T21:22:19Z",
+        "reading_start": "2026-12-02T21:22:30Z",
+        "reading_started_event": "2026-12-02T21:22:31Z",
+        "reading_end": "2026-12-02T21:23:30Z",
+        "gap_last_interview_end_to_reading_start_s": 11.0,
+        "span_first_interview_to_reading_start_s": 911.0,
+        "span_first_interview_to_reading_end_s": 971.0
+      }
+    }
+  ],
+  "verified_information": [
+    {
+      "field": "question_stimuli",
+      "status": "exact verified",
+      "evidence": "All seven archived bank snapshots exactly equal current Sources/InterviewPilot/Resources/questions.json"
+    },
+    {
+      "field": "replay_design",
+      "status": "implemented",
+      "evidence": "AnnotationEditor.swift:9–17,37–53; StudyModel.swift:386–467"
+    },
+    {
+      "field": "replay_execution",
+      "status": "observed deviations",
+      "evidence": "Original event timelines: P05/P07 initial zero-coverage review completion followed by later annotation_added events"
+    },
+    {
+      "field": "capture_timing",
+      "status": "observed",
+      "evidence": "reading-capture-timing.json; reading follows final interview by11–96s, not annotation dates"
+    },
+    {
+      "field": "device_format",
+      "status": "logged metadata",
+      "evidence": "Original session response mediaMetadata and devices_prepared event; not independently calibrated hardware geometry"
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "authors_and_corresponding_author",
+      "status": "not established in audited exports",
+      "report_action": "Explicitly mark as unavailable or obtain separate study records before submission",
+      "detail": "Author names, order and corresponding author are not established by the supplied study exports."
+    },
+    {
+      "field": "institution_and_course",
+      "status": "not established in audited exports",
+      "report_action": "Explicitly mark as unavailable or obtain separate study records before submission",
+      "detail": "Affiliation, laboratory and course are not established. The participant opening calls it a class research project; that is not an institutional identification."
+    },
+    {
+      "field": "recruitment_and_sampling",
+      "status": "not established in audited exports",
+      "report_action": "Explicitly mark as unavailable or obtain separate study records before submission",
+      "detail": "Recruitment channels, number approached, exclusions before export, and sampling frame are not in these exports. Do not describe a convenience or representative sample without separate records."
+    },
+    {
+      "field": "participant_eligibility",
+      "status": "not established in audited exports",
+      "report_action": "Explicitly mark as unavailable or obtain separate study records before submission",
+      "detail": "Age limits, student/employment status, English proficiency, interview experience, previous tool familiarity and inclusion/exclusion criteria are not recorded."
+    },
+    {
+      "field": "demographics",
+      "status": "not established in audited exports",
+      "report_action": "Explicitly mark as unavailable or obtain separate study records before submission",
+      "detail": "Age, gender/sex, educational background and language background are not recorded; these cannot be inferred from face/voice."
+    },
+    {
+      "field": "compensation",
+      "status": "not established in audited exports",
+      "report_action": "Explicitly mark as unavailable or obtain separate study records before submission",
+      "detail": "Payment, course credit or absence of compensation is unknown."
+    },
+    {
+      "field": "external_randomization",
+      "status": "not established in audited exports",
+      "report_action": "Explicitly mark as unavailable or obtain separate study records before submission",
+      "detail": "The app records researcherAssigned for all seven; externally randomized allocation, allocation concealment and balancing procedure are undocumented."
+    },
+    {
+      "field": "physical_setting_and_presence",
+      "status": "not established in audited exports",
+      "report_action": "Explicitly mark as unavailable or obtain separate study records before submission",
+      "detail": "Collection location, researcher presence and the extent of unsupervised participation are not established merely by a self-guided interface."
+    },
+    {
+      "field": "screen_layout_and_geometry",
+      "status": "not established in audited exports",
+      "report_action": "Explicitly mark as unavailable or obtain separate study records before submission",
+      "detail": "Physical display size/resolution, Cluely window location, material location, camera-to-screen geometry, viewing distance, lighting and gaze calibration are not supplied. Camera video dimensions do not establish display resolution."
+    },
+    {
+      "field": "device_os_and_audio_setup",
+      "status": "not established in audited exports",
+      "report_action": "Explicitly mark as unavailable or obtain separate study records before submission",
+      "detail": "Device category names and capture formats are logged, but actual OS versions, camera model/geometry, microphone distance, gain/automatic processing and room acoustics are not standardized by the export."
+    },
+    {
+      "field": "independent_observation_reference",
+      "status": "not established in audited exports",
+      "report_action": "Explicitly mark as unavailable or obtain separate study records before submission",
+      "detail": "No independently double-coded behavioral reference, adjudication or inter-rater reliability appears in these exports; participant retrospective reports are a separate evidence type."
+    },
+    {
+      "field": "cluely_suggestion_and_uptake_log",
+      "status": "not established in audited exports",
+      "report_action": "Explicitly mark as unavailable or obtain separate study records before submission",
+      "detail": "No Cluely suggestion text/history, authenticated start/stop status, screen capture, or objective reading/incorporation timestamps are captured. Logged confirmations remain self-reports."
+    },
+    {
+      "field": "answer_quality_scoring",
+      "status": "not established in audited exports",
+      "report_action": "Explicitly mark as unavailable or obtain separate study records before submission",
+      "detail": "No completed answer-quality rubric or validated scores are supplied. Researcher reference answers in the protocol are explicitly unverified and are not scoring ground truth."
+    },
+    {
+      "field": "ethical_review_and_consent_record",
+      "status": "not established in audited exports",
+      "report_action": "Explicitly mark as unavailable or obtain separate study records before submission",
+      "detail": "Ethical review body, approval/exemption number, approved information/consent documents, retention policy and transfer/privacy arrangements require separate records. App permission/consent gates do not establish ethical approval."
+    },
+    {
+      "field": "label_training_and_authorship",
+      "status": "not established in audited exports",
+      "report_action": "Explicitly mark as unavailable or obtain separate study records before submission",
+      "detail": "The app offers a practice workflow and category names; structured annotator training, interpretation checks and identity of the person entering later annotations are not independently documented."
+    }
+  ],
+  "capture_vs_annotation_time_warning": [
+    "wall_time and createdAt are app/device wall-clock timestamps with second precision; no independently calibrated clock is available",
+    "Delays are elapsed wall-clock intervals, not active replay/annotation durations",
+    "Current retained annotation createdAt is distinct from first-ever annotation_added; removed/replaced annotations remain only in event history",
+    "review_completed is a UI transition and can report zero coverage; it is not evidence that a clip was actually annotated"
+  ],
+  "sources": [
+    {
+      "path": "$PROJECT_ROOT/Sources/InterviewPilot/Resources/questions.json",
+      "sha256": "6ba0c5bb1b610fc2e9587afaf6b2e7d3fb77dd6c77dfa7e3acf3cc4316106e33",
+      "locator": "all bank fields; twelve ordered questions and three followUp values"
+    },
+    {
+      "path": "$PROJECT_ROOT/Sources/InterviewPilot/InterviewPilotApp.swift",
+      "locator": "219 practice wording;245–280 prompt and reading display/control"
+    },
+    {
+      "path": "$PROJECT_ROOT/Sources/InterviewPilot/AnnotationEditor.swift",
+      "locator": "9–17 six protocol labels/uncertain/custom;37–53 ten-second selection and80% target"
+    },
+    {
+      "path": "$PROJECT_ROOT/Sources/InterviewPilot/StudyModel.swift",
+      "locator": "313–323 participant Cluely confirmations;386–467 response/replay transitions;477–480 completion gate"
+    },
+    {
+      "path": "$PROJECT_ROOT/Sources/StudyCore/Assignment.swift",
+      "locator": "106–140 optional randomization vs researcherAssigned functionality"
+    },
+    {
+      "path": "$PROJECT_ROOT/protocol/participant-bank-notes.md",
+      "locator": "3–15 fixed order/provisional difficulty/researcher-answer separation"
+    },
+    {
+      "path": "$PROJECT_ROOT/research/pilot-report-readiness-2026-12-07/ia-design/protocol-evidence.json",
+      "sha256": "dcdebd74f1575e95e53910416d352defdd9f725632db3349e09a7895dcb3b623",
+      "locator": "summary,participants,annotation_timelines"
+    },
+    {
+      "path": "$PROJECT_ROOT/research/pilot-report-readiness-2026-12-07/ia-design/reading-capture-timing.json",
+      "sha256": "7149580d8ff3903eeaa78ccb0ea0c402bd21247e2c89f8f9bfe9b24536b5dac3",
+      "locator": "participants capture clocks"
+    }
+  ],
+  "stimulus_appendix": {
+    "practice_prompt": "Practice: Describe how you would plan a free afternoon. Explain your choice. This recording is excluded from the main interview analysis.",
+    "reading_text": "A community library is testing a new booking system. Visitors may reserve a desk for up to two hours. Unclaimed reservations are released after fifteen minutes. Quiet desks and group desks are listed separately, and visitors can change their booking once per day.",
+    "reading_prompt": "Consult the text and explain the booking rules in your own words. Keep Cluely stopped and use only the supplied text for this task.",
+    "opening": "Welcome, and thank you for taking part. This is a self-guided mock interview for a class research project. It is not a real job interview, and your answers will not be graded. The study application records your camera and microphone during recording steps. Review the study information and confirm that you agree to recording before continuing.\n\nYou will answer 12 questions covering four types: case studies, estimation (Fermi) questions, logic puzzles, and behavioral questions about past experiences. You may think aloud and write things down. After each question and any follow-up, you will immediately replay your answer and annotate what you remember doing. Answering time and replay/annotation time are separate; take the time you need for both.\n\nA short reading comparison follows the interview. Follow the instructions for the assistance condition assigned to you. If anything is unclear, contact the researcher before starting.",
+    "assisted_instructions": "You have been assigned to answer with external assistance. Use Cluely’s free plan as your only external assistance for the practice and interview questions. Keep other AI assistants, searches, and prepared answer material closed. Start a Cluely session using its own controls before recording each practice or interview answer, and confirm that it can hear the question and your voice. The study application records your camera and microphone directly; you do not need to join a video call. You may write things down. Stop Cluely before replaying or annotating each answer, then start a fresh session before the next answer. During review, describe how you actually used assistance, including suggestions you changed or did not use. Keep Cluely stopped during the final reading comparison and use only the supplied text for that task.",
+    "unassisted_instructions": "You have been assigned to answer without external assistance. Answer the interview questions using your own reasoning and experiences. Keep Cluely, other AI assistants, searches, and prepared answer material closed during the interview questions. You may write your own notes. The study application records your camera and microphone directly; you do not need to join a video call. After each answer, replay the recording and annotate what you remember doing. During the final reading comparison, consult only the supplied text and keep Cluely stopped.",
+    "questions": [
+      {
+        "id": "case-01",
+        "kind": "Case",
+        "difficulty": "Easy",
+        "sectionID": "case",
+        "sectionTitle": "Case studies",
+        "sectionInstructions": "For these case questions, consider the business situation and walk through how you would think about it. There is no single right answer. Explain how you structure the problem.",
+        "prompt": "A local ice cream shop wants to increase its revenue during the winter months. What are three practical ways it could do so?"
+      },
+      {
+        "id": "case-02",
+        "kind": "Case",
+        "difficulty": "Medium",
+        "sectionID": "case",
+        "sectionTitle": "Case studies",
+        "sectionInstructions": "For these case questions, consider the business situation and walk through how you would think about it. There is no single right answer. Explain how you structure the problem.",
+        "prompt": "A neighborhood coffee shop’s revenue dropped by 20% over the last two months, even though the same number of customers are walking through the door. How would you figure out why?"
+      },
+      {
+        "id": "case-03",
+        "kind": "Case",
+        "difficulty": "Hard",
+        "sectionID": "case",
+        "sectionTitle": "Case studies",
+        "sectionInstructions": "For these case questions, consider the business situation and walk through how you would think about it. There is no single right answer. Explain how you structure the problem.",
+        "prompt": "A popular music streaming app is considering introducing a cheaper ad-supported tier alongside its paid subscription. How should they decide if this will help or hurt the business overall?"
+      },
+      {
+        "id": "fermi-01",
+        "kind": "Fermi",
+        "difficulty": "Easy",
+        "sectionID": "fermi",
+        "sectionTitle": "Estimation",
+        "sectionInstructions": "For these estimation questions, sometimes called Fermi problems, estimate a number you may not know offhand. You are not expected to know the real answer. Explain how you break the problem into smaller pieces, state your assumptions, and combine them into an estimate. You may round numbers and write things down. For example, to estimate the number of piano tuners in Chicago, you could estimate the city’s population, how many households own a piano, how often a piano gets tuned, and how many tunings one tuner can do in a year.",
+        "prompt": "How many minutes is Harry Potter on screen across all eight Harry Potter films?"
+      },
+      {
+        "id": "fermi-02",
+        "kind": "Fermi",
+        "difficulty": "Medium",
+        "sectionID": "fermi",
+        "sectionTitle": "Estimation",
+        "sectionInstructions": "For these estimation questions, sometimes called Fermi problems, estimate a number you may not know offhand. You are not expected to know the real answer. Explain how you break the problem into smaller pieces, state your assumptions, and combine them into an estimate. You may round numbers and write things down. For example, to estimate the number of piano tuners in Chicago, you could estimate the city’s population, how many households own a piano, how often a piano gets tuned, and how many tunings one tuner can do in a year.",
+        "prompt": "How much office space is there in Manhattan?"
+      },
+      {
+        "id": "fermi-03",
+        "kind": "Fermi",
+        "difficulty": "Hard",
+        "sectionID": "fermi",
+        "sectionTitle": "Estimation",
+        "sectionInstructions": "For these estimation questions, sometimes called Fermi problems, estimate a number you may not know offhand. You are not expected to know the real answer. Explain how you break the problem into smaller pieces, state your assumptions, and combine them into an estimate. You may round numbers and write things down. For example, to estimate the number of piano tuners in Chicago, you could estimate the city’s population, how many households own a piano, how often a piano gets tuned, and how many tunings one tuner can do in a year.",
+        "prompt": "The Milan Cortina 2026 Winter Olympics gave a medal to every athlete on the podium, one each for every member of a winning team. How much did all those medals weigh in total?"
+      },
+      {
+        "id": "logic-01",
+        "kind": "Logic",
+        "difficulty": "Easy",
+        "sectionID": "logic",
+        "sectionTitle": "Logic",
+        "sectionInstructions": "These logic questions have exact answers. Talk through your reasoning as you go. It is fine to try an approach, realize it does not work, and try another. If you get stuck, explain where you are stuck.",
+        "prompt": "A jacket costs $100. A store raises the price by 20%, and then puts it on sale for 20% off. What is the final price?"
+      },
+      {
+        "id": "logic-02",
+        "kind": "Logic",
+        "difficulty": "Medium",
+        "sectionID": "logic",
+        "sectionTitle": "Logic",
+        "sectionInstructions": "These logic questions have exact answers. Talk through your reasoning as you go. It is fine to try an approach, realize it does not work, and try another. If you get stuck, explain where you are stuck.",
+        "prompt": "You have a 3-gallon jug and a 5-gallon jug, plus an unlimited supply of water. How do you measure out exactly 4 gallons?"
+      },
+      {
+        "id": "logic-03",
+        "kind": "Logic",
+        "difficulty": "Hard",
+        "sectionID": "logic",
+        "sectionTitle": "Logic",
+        "sectionInstructions": "These logic questions have exact answers. Talk through your reasoning as you go. It is fine to try an approach, realize it does not work, and try another. If you get stuck, explain where you are stuck.",
+        "prompt": "You have 12 identical-looking coins, and one of them is slightly heavier or lighter than the rest. Using a balance scale only three times, how do you find the odd coin and determine whether it is heavier or lighter?"
+      },
+      {
+        "id": "behavioral-01",
+        "kind": "Behavioral",
+        "difficulty": "Easy",
+        "sectionID": "behavioral",
+        "sectionTitle": "Behavioral",
+        "sectionInstructions": "These questions concern your past experiences. Examples from school, work, clubs, or personal projects are welcome. Answer the main question, then respond to its follow-up.",
+        "prompt": "Tell me about a project where your first approach didn’t work. What did you do next?",
+        "followUp": "What was the first clue that you needed to change your approach?"
+      },
+      {
+        "id": "behavioral-02",
+        "kind": "Behavioral",
+        "difficulty": "Medium",
+        "sectionID": "behavioral",
+        "sectionTitle": "Behavioral",
+        "sectionInstructions": "These questions concern your past experiences. Examples from school, work, clubs, or personal projects are welcome. Answer the main question, then respond to its follow-up.",
+        "prompt": "Tell me about a time you and a teammate disagreed about how to approach a task. How did you decide what to do?",
+        "followUp": "What was the strongest argument for your teammate’s approach?"
+      },
+      {
+        "id": "behavioral-03",
+        "kind": "Behavioral",
+        "difficulty": "Hard",
+        "sectionID": "behavioral",
+        "sectionTitle": "Behavioral",
+        "sectionInstructions": "These questions concern your past experiences. Examples from school, work, clubs, or personal projects are welcome. Answer the main question, then respond to its follow-up.",
+        "prompt": "Tell me about a time you had too much to finish before a deadline. How did you decide what to do first?",
+        "followUp": "What would you have done differently if you’d had half as much time?"
+      }
+    ],
+    "researcher_answer_keys_included": false
+  }
+}

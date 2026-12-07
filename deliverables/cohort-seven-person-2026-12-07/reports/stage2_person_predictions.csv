@@ -1,0 +1,8 @@
+participant_id,development_person,target,probability,prediction,training_prior_probability,abstention_reason,fold_status
+P01,False,0,0.3056059838462156,0,0.5,,complete
+P02,False,1,0.5473272302963339,1,0.3333333333333333,,complete
+P03,False,0,0.20568117860995389,0,0.5,,complete
+P04,False,1,0.21638735739775777,0,0.3333333333333333,,complete
+P05,False,1,0.3904858864183041,0,0.3333333333333333,,complete
+P06,False,0,0.3464488080077424,0,0.5,,complete
+P07,True,0,0.08476213921250207,0,0.5,,complete

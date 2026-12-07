@@ -1,0 +1,42 @@
+[
+  {
+    "id": "R11",
+    "path": "research/feature-evidence-review-2026-12-06/sources/R11-Rayner-1998.pdf",
+    "url": "https://andrewd.ces.clemson.edu/courses/cpsc881/papers/reading/Ray98_readingSurvey.pdf",
+    "retrieved_utc": "2026-12-07T02:53:39.745579+00:00",
+    "status": "failed",
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (60) SSL certificate problem: certificate has expired\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the web page mentioned above.\n"
+  },
+  {
+    "id": "R12",
+    "path": "research/feature-evidence-review-2026-12-06/sources/R12-Just-Carpenter-1980.pdf",
+    "url": "https://s3-eu-west-1.amazonaws.com/pstorage-cmu-348901238291901/12105926/file.pdf",
+    "retrieved_utc": "2026-12-07T02:53:40.767856+00:00",
+    "status": "pdf",
+    "bytes": 2386167,
+    "sha256": "ae7dab50ea2b60076bce176d83a7ee10a80e4f3d8a2222f44885653eea89ff09",
+    "error": ""
+  },
+  {
+    "id": "R14",
+    "path": "research/feature-evidence-review-2026-12-06/sources/R14-Strukelj-Niehorster-2018.pdf",
+    "url": "https://bop.unibe.ch/JEMR/article/download/Strukelj/Strukelj_final_pdf/15159",
+    "retrieved_utc": "2026-12-07T02:53:41.219221+00:00",
+    "status": "pdf",
+    "bytes": 535922,
+    "sha256": "eb5563e6f720d1530f78dfcba0ade8ead77604d5eb1f2abe34121c656152e1a5",
+    "error": ""
+  },
+  {
+    "id": "R15",
+    "path": "research/feature-evidence-review-2026-12-06/sources/R15-Bixler-DMello-2016.pdf",
+    "url": "https://www.dropbox.com/scl/fi/bs5cmfz19r8gnir022dvf/bixler-umuai16.pdf?rlkey=7hccz2oh13o2b47gyogh0dqa3&dl=1",
+    "retrieved_utc": "2026-12-07T02:53:41.007778+00:00",
+    "status": "pdf",
+    "bytes": 705037,
+    "sha256": "f55f31c11bfb9be5832e48c50371185012e4fff23ab92b51f863fbcf3b5bf4fd",
+    "error": ""
+  }
+]

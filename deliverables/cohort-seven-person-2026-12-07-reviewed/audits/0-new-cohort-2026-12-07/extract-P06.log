@@ -1,0 +1,1241 @@
+Starting recording 7DF8B827-22EC-4EA6-824D-8714E84B0264 (interview)
+Starting recording 91ECA88B-8EB2-4C82-854F-07A39292CF25 (interview)
+Extracting visual landmarks...
+objc[57107]: Class AVFFrameReceiver is implemented in both /Users/yixuanxiao/Downloads/Pilot-IA-MmLA-main/.local-data/ml-env/lib/python3.12/site-packages/av/.dylibs/libavdevice.63.1.102.dylib (0x101fd83a8) and /Users/yixuanxiao/Downloads/Pilot-IA-MmLA-main/.local-data/ml-env/lib/python3.12/site-packages/cv2/.dylibs/libavdevice.63.1.102.dylib (0x1077ac328). One of the two will be used. Which one is undefined.
+objc[57107]: Class AVFAudioReceiver is implemented in both /Users/yixuanxiao/Downloads/Pilot-IA-MmLA-main/.local-data/ml-env/lib/python3.12/site-packages/av/.dylibs/libavdevice.63.1.102.dylib (0x101fd83f8) and /Users/yixuanxiao/Downloads/Pilot-IA-MmLA-main/.local-data/ml-env/lib/python3.12/site-packages/cv2/.dylibs/libavdevice.63.1.102.dylib (0x1077ac378). One of the two will be used. Which one is undefined.
+E0000 00:00:1796642867.879273 7406930 engine_factory.h:258] Failed to register engine: ALREADY_EXISTS: Engine type already exists: 3
+=== Source Location Trace: === 
+./third_party/odml/litert_lm/runtime/engine/engine_factory.h:170
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x1268fb210, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x1020c52f0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x127422a90, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x127f1a4e0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x127f0d410, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x127fe1830, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x168942e90, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+W0000 00:00:1796642868.183787 7407284 landmark_projection_calculator.cc:81] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+Extracting visual landmarks...
+objc[57106]: Class AVFFrameReceiver is implemented in both /Users/yixuanxiao/Downloads/Pilot-IA-MmLA-main/.local-data/ml-env/lib/python3.12/site-packages/av/.dylibs/libavdevice.63.1.102.dylib (0x103f683a8) and /Users/yixuanxiao/Downloads/Pilot-IA-MmLA-main/.local-data/ml-env/lib/python3.12/site-packages/cv2/.dylibs/libavdevice.63.1.102.dylib (0x139c14328). One of the two will be used. Which one is undefined.
+objc[57106]: Class AVFAudioReceiver is implemented in both /Users/yixuanxiao/Downloads/Pilot-IA-MmLA-main/.local-data/ml-env/lib/python3.12/site-packages/av/.dylibs/libavdevice.63.1.102.dylib (0x103f683f8) and /Users/yixuanxiao/Downloads/Pilot-IA-MmLA-main/.local-data/ml-env/lib/python3.12/site-packages/cv2/.dylibs/libavdevice.63.1.102.dylib (0x139c14378). One of the two will be used. Which one is undefined.
+E0000 00:00:1796642872.336480 7406926 engine_factory.h:258] Failed to register engine: ALREADY_EXISTS: Engine type already exists: 3
+=== Source Location Trace: === 
+./third_party/odml/litert_lm/runtime/engine/engine_factory.h:170
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x14a70f5c0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x149efe620, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x14a7c8ed0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x1497480e0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x14a8fd3a0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x14bc686d0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x14bca93e0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+W0000 00:00:1796642872.572082 7407379 landmark_projection_calculator.cc:81] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x127fe1830, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x168942e90, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x127f1a4e0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x127f0d410, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x1268fb210, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x1020c52f0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x127422a90, name=CpuAccelerator
+Extracting gaze and action-unit scores...
+/Users/yixuanxiao/Downloads/Pilot-IA-MmLA-main/.local-data/ml-env/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+/Users/yixuanxiao/Downloads/Pilot-IA-MmLA-main/.local-data/ml-env/lib/python3.12/site-packages/timm/models/_factory.py:126: UserWarning: Mapping deprecated model name tf_efficientnet_b0_ns to current tf_efficientnet_b0.ns_jft_in1k.
+  model = create_fn(
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x14bc686d0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x14bca93e0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x1497480e0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x14a8fd3a0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x14a70f5c0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x149efe620, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x14a7c8ed0, name=CpuAccelerator
+Extracting gaze and action-unit scores...
+/Users/yixuanxiao/Downloads/Pilot-IA-MmLA-main/.local-data/ml-env/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+/Users/yixuanxiao/Downloads/Pilot-IA-MmLA-main/.local-data/ml-env/lib/python3.12/site-packages/timm/models/_factory.py:126: UserWarning: Mapping deprecated model name tf_efficientnet_b0_ns to current tf_efficientnet_b0.ns_jft_in1k.
+  model = create_fn(
+Extracting speech, pitch, amplitude, and draft transcript...
+[2026-12-07 05:34:21.362] [ctranslate2] [thread 7406930] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+Deriving eye, head, posture and hand events...
+Deriving extended acoustics and speech/language events...
+Deriving literature-backed observational features and qualification masks...
+Finished recording 7DF8B827-22EC-4EA6-824D-8714E84B0264: False
+Starting recording 122431C1-5368-46BB-BC95-4F9ABB5BBC97 (interview)
+Extracting visual landmarks...
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x3033169c0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x303347530, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x302768540, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x3032795f0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x302fb7510, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x301fbe300, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x301fc1f30, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+Extracting speech, pitch, amplitude, and draft transcript...
+[2026-12-07 05:36:43.166] [ctranslate2] [thread 7406926] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+Deriving eye, head, posture and hand events...
+Deriving extended acoustics and speech/language events...
+Deriving literature-backed observational features and qualification masks...
+Finished recording 91ECA88B-8EB2-4C82-854F-07A39292CF25: True
+Starting recording 8CBED6A3-3B99-4071-A604-8683386B164F (interview)
+Extracting visual landmarks...
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x14a731800, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x13ad18520, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x13a4dc280, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x13ae65f90, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x302328430, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x13ada7b90, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x303761370, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x301fbe300, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x301fc1f30, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x3032795f0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x302fb7510, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x3033169c0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x303347530, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x302768540, name=CpuAccelerator
+Extracting gaze and action-unit scores...
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x13ada7b90, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x303761370, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x13ae65f90, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x302328430, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x14a731800, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x13ad18520, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x13a4dc280, name=CpuAccelerator
+Extracting gaze and action-unit scores...
+Extracting speech, pitch, amplitude, and draft transcript...
+Deriving eye, head, posture and hand events...
+Deriving extended acoustics and speech/language events...
+Deriving literature-backed observational features and qualification masks...
+Finished recording 122431C1-5368-46BB-BC95-4F9ABB5BBC97: False
+Starting recording 329CBE53-1ADD-4CC6-ACFB-DC5487905446 (interview)
+Extracting visual landmarks...
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x303005ee0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x303089890, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x3027db1a0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x302f2d250, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x30ee4a5f0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x300dc27c0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x300db91c0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+Extracting speech, pitch, amplitude, and draft transcript...
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x300dc27c0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x300db91c0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x302f2d250, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x30ee4a5f0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x303005ee0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x303089890, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x3027db1a0, name=CpuAccelerator
+Extracting gaze and action-unit scores...
+Deriving eye, head, posture and hand events...
+Deriving extended acoustics and speech/language events...
+Preserving whole-recording event and descriptive tracks...
+Deriving literature-backed observational features and qualification masks...
+Finished recording 8CBED6A3-3B99-4071-A604-8683386B164F: True
+Starting recording 3BC4A4AE-7E89-4E80-A00A-23F67B0EF723 (interview)
+Extracting visual landmarks...
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x149b33190, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x3037d3730, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x13ae47b40, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x30388e160, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x3038d76e0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x300cc3780, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x303907330, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+Extracting speech, pitch, amplitude, and draft transcript...
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x300cc3780, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x303907330, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x30388e160, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x3038d76e0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x149b33190, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x3037d3730, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x13ae47b40, name=CpuAccelerator
+Extracting gaze and action-unit scores...
+Deriving eye, head, posture and hand events...
+Deriving extended acoustics and speech/language events...
+Deriving literature-backed observational features and qualification masks...
+Finished recording 329CBE53-1ADD-4CC6-ACFB-DC5487905446: False
+Starting recording 3BD1DFF0-2903-43F4-A8DA-1E57CECA4690 (interview)
+Extracting visual landmarks...
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x3030e64d0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x3030541f0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x3020fc850, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x106c29420, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x3028ab500, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x30458b080, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x3045cc5a0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x30458b080, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x3045cc5a0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x106c29420, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x3028ab500, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x3030e64d0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x3030541f0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x3020fc850, name=CpuAccelerator
+Extracting gaze and action-unit scores...
+Extracting speech, pitch, amplitude, and draft transcript...
+Deriving eye, head, posture and hand events...
+Deriving extended acoustics and speech/language events...
+Deriving literature-backed observational features and qualification masks...
+Finished recording 3BC4A4AE-7E89-4E80-A00A-23F67B0EF723: False
+Starting recording BE25365F-F5C5-4D9C-8100-8DAE999157B1 (interview)
+Extracting visual landmarks...
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x13ad33610, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x316172d80, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x13ad28290, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x13aece070, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x356c083e0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x3038ded50, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x13ac9a820, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+Extracting speech, pitch, amplitude, and draft transcript...
+Deriving eye, head, posture and hand events...
+Deriving extended acoustics and speech/language events...
+Deriving literature-backed observational features and qualification masks...
+Finished recording 3BD1DFF0-2903-43F4-A8DA-1E57CECA4690: False
+Starting recording 89640D2E-86B4-4BAB-BDAF-9899BE251D55 (interview)
+Extracting visual landmarks...
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x104f82520, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x106c46960, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x300d6b640, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x106cbb810, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x105046b90, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x304516f70, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x106abe510, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x3038ded50, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x13ac9a820, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x13aece070, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x356c083e0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x13ad33610, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x316172d80, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x13ad28290, name=CpuAccelerator
+Extracting gaze and action-unit scores...
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x304516f70, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x106abe510, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x106cbb810, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x105046b90, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x104f82520, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x106c46960, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x300d6b640, name=CpuAccelerator
+Extracting gaze and action-unit scores...
+Extracting speech, pitch, amplitude, and draft transcript...
+Deriving eye, head, posture and hand events...
+Deriving extended acoustics and speech/language events...
+Deriving literature-backed observational features and qualification masks...
+Finished recording BE25365F-F5C5-4D9C-8100-8DAE999157B1: False
+Starting recording 2D03BB90-728D-446C-A03F-B0D6364D0258 (reading)
+Extracting visual landmarks...
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x13a4d9a70, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x356c9eaa0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x300dc3810, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x300051600, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x300c5e380, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x3002156a0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x13ad4e370, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+Extracting speech, pitch, amplitude, and draft transcript...
+Deriving eye, head, posture and hand events...
+Deriving extended acoustics and speech/language events...
+Deriving literature-backed observational features and qualification masks...
+Finished recording 89640D2E-86B4-4BAB-BDAF-9899BE251D55: False
+Starting recording 91F1E0E6-4705-4A33-9E74-C0D55F12D4CA (interview)
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x3002156a0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x13ad4e370, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x300051600, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x300c5e380, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x13a4d9a70, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x356c9eaa0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x300dc3810, name=CpuAccelerator
+Extracting gaze and action-unit scores...
+Extracting visual landmarks...
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x105049060, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x104f68780, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x302fb7e40, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x106c6f2e0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x302f42fb0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x106a88f00, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x106a84380, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x106a88f00, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x106a84380, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x106c6f2e0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x302f42fb0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x105049060, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x104f68780, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x302fb7e40, name=CpuAccelerator
+Extracting gaze and action-unit scores...
+Extracting speech, pitch, amplitude, and draft transcript...
+Deriving eye, head, posture and hand events...
+Deriving extended acoustics and speech/language events...
+Deriving literature-backed observational features and qualification masks...
+Finished recording 2D03BB90-728D-446C-A03F-B0D6364D0258: False
+Starting recording 59DE75D3-E739-4484-89FC-2968714EFFDF (interview)
+Extracting visual landmarks...
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x13ac89230, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x3002301b0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x303911a30, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x13ae67510, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x3037cd100, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x3002bfe10, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x303b55d50, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+Extracting speech, pitch, amplitude, and draft transcript...
+Deriving eye, head, posture and hand events...
+Deriving extended acoustics and speech/language events...
+Deriving literature-backed observational features and qualification masks...
+Finished recording 91F1E0E6-4705-4A33-9E74-C0D55F12D4CA: False
+Starting recording A0C35E88-15A4-47E2-A653-9EFF8F7AAE12 (practice)
+Extracting visual landmarks...
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x30ee3fdb0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x3033117a0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x303335160, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x106abdc60, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x300fb32b0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x300ffab50, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x30337b460, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x3002bfe10, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x303b55d50, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x13ae67510, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x3037cd100, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x13ac89230, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x3002301b0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x303911a30, name=CpuAccelerator
+Extracting gaze and action-unit scores...
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x300ffab50, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x30337b460, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x106abdc60, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x300fb32b0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x30ee3fdb0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x3033117a0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x303335160, name=CpuAccelerator
+Extracting gaze and action-unit scores...
+Extracting speech, pitch, amplitude, and draft transcript...
+Extracting speech, pitch, amplitude, and draft transcript...
+Deriving eye, head, posture and hand events...
+Deriving extended acoustics and speech/language events...
+Deriving literature-backed observational features and qualification masks...
+Finished recording A0C35E88-15A4-47E2-A653-9EFF8F7AAE12: True
+Starting recording 8977E40A-FC6A-4940-B09D-A5F0959692FD (interview)
+Extracting visual landmarks...
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x105059240, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x106b45930, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x30ee2c6c0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x104f82520, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x30ee709f0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x105064da0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x3032d8230, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+Deriving eye, head, posture and hand events...
+Deriving extended acoustics and speech/language events...
+Deriving literature-backed observational features and qualification masks...
+Finished recording 59DE75D3-E739-4484-89FC-2968714EFFDF: False
+Starting recording unreferenced-f691e8c923b70aab (unreferenced)
+Extracting visual landmarks...
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x303b6c1b0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x300012ea0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x13ac5b400, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x3000a5a70, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+WARNING: [model_load.cc:438] Sparsity tensors may not yet be fully supported.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x303b62790, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x13acfffa0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x303729950, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x13acfffa0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x303729950, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x3000a5a70, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x303b62790, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x303b6c1b0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x300012ea0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x13ac5b400, name=CpuAccelerator
+Extracting gaze and action-unit scores...
+Extracting speech, pitch, amplitude, and draft transcript...
+Deriving eye, head, posture and hand events...
+Deriving extended acoustics and speech/language events...
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x105064da0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x3032d8230, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x104f82520, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x30ee709f0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x105059240, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x106b45930, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x30ee2c6c0, name=CpuAccelerator
+Extracting gaze and action-unit scores...
+Deriving literature-backed observational features and qualification masks...
+Finished recording unreferenced-f691e8c923b70aab: True
+Extracting speech, pitch, amplitude, and draft transcript...
+Deriving eye, head, posture and hand events...
+Deriving extended acoustics and speech/language events...
+Deriving literature-backed observational features and qualification masks...
+Finished recording 8977E40A-FC6A-4940-B09D-A5F0959692FD: True
+Processed 15 recordings; see .local-data/results/new-cohort-2026-12-07/P167/batch.json

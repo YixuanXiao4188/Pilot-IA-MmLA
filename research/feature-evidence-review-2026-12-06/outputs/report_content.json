@@ -1,0 +1,347 @@
+[
+  {
+    "kind": "heading",
+    "text": "Conclusion and recommended scope"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The defensible feature set is organized around observable events and their task-relative temporal configuration: gaze withdrawal and return, speech delay and repair, directly evidenced engagement with materials, and the coordination of concurrent actions. For reading, text-registered fixation, dwell, skipping and revisit sequences deserve priority when their spatial mapping is valid. No reviewed paper establishes a universal signature that diagnoses private thinking from an isolated face, gaze direction, pause or physiological response.",
+    "sources": [
+      "H01",
+      "N01",
+      "R11",
+      "R16"
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "This document critically appraises20 distinct papers: Heller and Nielsen plus18 supplementary papers. It proposes18 feature families, not18 mandatory predictors or18 independently validated biomarkers. Its selections were made from the literature and target construct, without using the current extractor’s availability or participant feature distributions. The purpose is to support a future paper’s measurement rationale, codebook and validation design; no new classifier or participant result is reported.",
+    "sources": []
+  },
+  {
+    "kind": "heading",
+    "text": "Review method and evidential boundaries"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The question is recognition and interpretation of publicly observable thinking, planning and reading-related conduct. We separate an action’s visible form, its sequential interactional function, and an inferred internal process. Reading, answering, listening, writing and planning-related displays can overlap. A claim about a public display is different from a self-report of task-unrelated thought, an experimentally assigned difficulty condition, or clinical diagnosis.",
+    "sources": [
+      "H01",
+      "N01"
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "This is a targeted, AI-assisted critical review, not an exhaustive systematic review, preregistered review or new meta-analysis. Searches used public web indexes, primary publisher/DOI records, author and institutional repositories, citation following, and a recent-synthesis horizon search. Three parallel reading streams covered gaze/eyes, speech/planning and reading; the synthesis stage checked source-specific claims and operational implications. These are not two independent human screening/coding teams. The protocol and actual retrieval/substitution logs are preserved.",
+    "sources": []
+  },
+  {
+    "kind": "paragraph",
+    "text": "Full papers or accessible author versions were examined for design, sample/unit, operational definition, reference labels, results, negative findings and transfer limitations. Abstract-only retrieval was not counted as a full read. Two gaze papers were read from complete primary-publisher text extractions; one reading paper was read from complete author-uploaded text because its PDF request failed. Oviatt’s accessible author manuscript lacks the referenced figures: conclusions were restricted to its body and available table, and no missing graph values were reconstructed. Version and access limits are explicit in each appraisal.",
+    "sources": [
+      "R01",
+      "R02",
+      "R09",
+      "R13"
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "A paper count is not a replication count. Narrative reviews introduce no new independent cohort; some detector papers and the meta-analysis reuse earlier reading datasets. We do not pool heterogeneous outcomes or average a quality score. Instead, the evidence matrix distinguishes qualitative sequential evidence, experiments/associations, explanatory reading models, person-held-out detection and synthesis. A significance test, regression R², classification accuracy, balanced accuracy and ROC AUC answer different questions.",
+    "sources": [
+      "R11",
+      "R12",
+      "R15",
+      "R16",
+      "R17"
+    ]
+  },
+  {
+    "kind": "heading",
+    "text": "What should be labeled"
+  },
+  {
+    "kind": "table",
+    "headers": [
+      "Track",
+      "Reference and justified claim"
+    ],
+    "rows": [
+      [
+        "Observable component",
+        "A visible/audible event such as target-relative gaze, a pause, repair, contact or demonstrable typing. Validate physical event accuracy separately."
+      ],
+      [
+        "Public configuration or activity",
+        "A contextual sequence such as withdrawal with a held posture and delayed continuation, or talk coordinated with material action. Retain multiple labels and uncertainty; interpret locally."
+      ],
+      [
+        "Reported experience",
+        "A participant’s report of effort, access, attention or thought. Preserve its provenance and uncertain temporal extent; do not relabel it as an observer-validated display."
+      ],
+      [
+        "Task manipulation/outcome",
+        "Instructions, difficulty, recall or comprehension offer context and consequences. They do not certify the mental state of every preceding instant."
+      ]
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "Human coding should distinguish the physical components from the interpreted display. If a target is defined as “pause plus gaze withdrawal,” recognizing it from those same measurements largely recovers its definition. That may establish useful operational recognition, but not independent access to thought or a new cognitive mechanism. A transparent rule/component baseline and explicit label provenance are therefore essential. This is our design inference from the different evidence types, not an author-validated diagnosis protocol.",
+    "sources": [
+      "H01",
+      "N01",
+      "R15",
+      "R17"
+    ]
+  },
+  {
+    "kind": "heading",
+    "text": "Critical synthesis: embodiment and gaze"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Heller’s57 episodes in32 children describe multimodal gestalts: bodily holds and self-touch acquire meaning through gaze, wording, speech timing, speaker/recipient role and others’ subsequent conduct. A fixed gaze toward the handout can help present a position as already thought through, while other episodes involve wandering gaze during searching or imagining. The type of posture is not sufficient to identify the function. The study is directly relevant to public displays, but it is not a positive/negative detector benchmark and does not establish adult, task-independent thresholds.",
+    "sources": [
+      "H01"
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "Nielsen’s four institutional visits show how talk and note-taking are jointly sustained, suspended and resumed. Typing sounds, minimal response tokens and brief reorientation are meaningful because of what happens next in the interaction. Thus material engagement need not be an alternative to participation. The camera did not reveal typed content; looking downward alone would not recreate the action evidence. A setting without reciprocal partner uptake cannot inherit that function merely by copying the same gaze metric.",
+    "sources": [
+      "N01"
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "Gaze-aversion studies support separating task phases and visual targets. Glenberg and colleagues’ visual-input manipulations provide evidence about interference and memory performance, not a generic thinking classifier. Their striking item correlation in a selected easier-item subset does not hold across all27 items (r=−.25,p=.23). Doherty-Sneddon and colleagues distinguish question reception, thinking and speaking phases, while developmental variation cautions against a single form or rate across ages.",
+    "sources": [
+      "R01",
+      "R02",
+      "R03"
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "Servais and colleagues improve the temporal description of autobiographical access, yet an access keypress and retrospective effort rating remain proxies rather than direct timestamps of an attentional switch. The quantitative eye–head analysis uses a highly selected186-trial subset. Tracker signal loss is not uniquely off-screen gaze, and a head angle is not an eye angle. Retain eye direction, head orientation, closures, target changes and uncertainty separately; do not turn up/left/down direction into a type of thought.",
+    "sources": [
+      "R04"
+    ]
+  },
+  {
+    "kind": "heading",
+    "text": "Critical synthesis: speech organization and acoustic specificity"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Fillers, silence, prolongations, restarts, repetitions and repairs should not be collapsed into one “cognitive load” number. Clark and Fox Tree show that filler type, length and placement relate to local delay and discourse organization; most pauses need not be marked by fillers. Their rhythmic pause units are not interchangeable with seconds. Opportunity, utterance position, speaker preference and language/register matter.",
+    "sources": [
+      "R06"
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "Bortfeld and colleagues found more total disfluency in tangram descriptions, yet more fillers in the easier children-photo topic (2.74 versus2.38 per100 words). Role and utterance length also mattered. Schnadt and Corley found that visual blur increased pre-name prolongations but not fillers or repairs reliably; their first manipulation combined lexical frequency and name agreement. These are substantive counterexamples to “more filler equals more planning/difficulty” and to identifying a unique processing stage from one surface subtype.",
+    "sources": [
+      "R07",
+      "R08"
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "Oviatt shows that interface structure and utterance length alter disfluency rates. Its reported .77 is a relation between aggregate rate and length, not77% cognitive-state classification accuracy; the accessible manuscript’s absent figures further limit reconstruction. These results motivate covariates and opportunity denominators, not a universal rate threshold.",
+    "sources": [
+      "R09"
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "Prosody is less specific than an automatic feature list may suggest. In Lively and colleagues’ production sample, phrase-mean F0 increased significantly for only one of five speakers, and no measured acoustic variable changed consistently in all five. The task combined tracking with fixed-phrase speech, not spontaneous conceptual planning. F0 contours, intensity and duration may describe an episode after speaker/recording controls, but this corpus does not justify a general monotonic planning score. F0-contour variability is also not jitter; amplitude measures from different time scales are not interchangeable.",
+    "sources": [
+      "R10"
+    ]
+  },
+  {
+    "kind": "heading",
+    "text": "Critical synthesis: reading requires a text-linked account"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Reading research supports distinctions among first fixation, first-pass gaze duration, later visits, total dwell and scan direction—not an undifferentiated gaze-variability feature. Rayner’s benchmarks describe reading behavior; they are not diagnostic cutoffs. Just and Carpenter’s high regression fits concern text-linked averages and are not state-classification accuracies; sector length alone already explains much of the sector-duration variance. Word/text registration and lexical structure are part of the measurement.",
+    "sources": [
+      "R11",
+      "R12"
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "Reading goal is a major competing explanation. Kaakinen and Hyönä show different fixation and saccade patterns for comprehension and proofreading, but everyone performed comprehension first, leaving an order confound. Strukelj and Niehorster counterbalanced four task conditions and separated first-pass and later scanning; thorough reading and spell checking can both take longer while comprehension changes in opposite directions. Their fourth assigned task is spell checking, not rereading. Longer dwell, regressions or vertical motion cannot be translated directly into deeper understanding or recall.",
+    "sources": [
+      "R13",
+      "R14"
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "The recent meta-analysis gives a useful correction to selective citation: its pooled blink-count estimate is d=.01,95%CI[−.21,.23], whereas skipping and word-level fixation count show differences. The word-fixation effect is highly heterogeneous (I²=89%), with few datasets per outcome; window sizes and references vary. Some included eye-pattern labels were themselves assigned from gaze visualizations, raising an incorporation/circularity concern. This does not prove the pooled associations false, but it prevents treating them as independently validated diagnostic signatures. The exploratory lexical-coupling extension needs independent confirmation.",
+    "sources": [
+      "R16"
+    ]
+  },
+  {
+    "kind": "heading",
+    "text": "What detector studies do and do not establish"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Bixler and D’Mello’s person-disjoint gaze detector is relevant methodological evidence, but its label is a probe report of mind wandering during reading. Best end-of-page sensitivity=.57 and false-positive rate=.23 imply balanced accuracy≈.67, derived from the reported rates. Its .72 raw accuracy must be read alongside a .77 negative test prior: a majority-negative rule has higher raw accuracy but detects no positives. Neither fact erases the detector’s tradeoff. Configuration selection and lack of a final external task/site test limit the headline estimate’s transfer to public displays.",
+    "sources": [
+      "R15"
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "Bosch and D’Mello report machineAUC=.598, nine-observerAUC=.589 and fusionAUC=.644 in controlled reading videos. These are ROC areas, not percentages correct. Positives include self-caught task-evaluative/feeling and other thoughts; negatives are sampled no-report intervals. Clips avoid page turns and need at least1second of detected face within10seconds, not continuous face visibility. Person-independent nested evaluation is a strength, but a canonical thinking face, a reading-versus-planning label and continuous natural-interaction accuracy do not follow.",
+    "sources": [
+      "R17"
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "Pupillometry illustrates the difference between physiological measurability and target specificity. Light, near fixation, arousal and effort share pupil responses; the review’s illustrative self-recordings are not a multi-person detector validation. Blinking and pupillary changes may be auxiliary context under appropriate capture and controls. Generic expression labels, raw loudness/F0 cutoffs, left/right thought rules, or unrelated object/color/physiological features should not be promoted as primary thinking/reading markers on the evidence reviewed here. Lack of support in this selected corpus is not proof that no future association can exist.",
+    "sources": [
+      "R05",
+      "R16",
+      "R18"
+    ]
+  },
+  {
+    "kind": "heading",
+    "text": "Recommended feature framework"
+  },
+  {
+    "kind": "paragraph",
+    "text": "The accompanying feature_framework.csv/JSON is the controlling operational proposal. Each row states the feature family, unit/denominator, supporting sources, ideal capture, missingness, alternatives, validation and claim boundary. Definitions and priorities are our synthesis unless a published definition is specifically identified. There is no inherited five-second grid, fixed12+2 budget, universal threshold or assumption that current software can measure the proposed quantities.",
+    "sources": []
+  },
+  {
+    "kind": "table",
+    "headers": [
+      "Role",
+      "Families and rationale"
+    ],
+    "rows": [
+      [
+        "Priority candidate observations/configurations",
+        "FE01 phase-linked gaze; FE03 gaze–speech alignment; FE04 response/resumption latency; FE05 silent-pause placement; FE06 filler type/timing; FE07 repair/restart/repetition/prolongation. Preserve task and language context; these describe conduct, not hidden-state intensity."
+      ],
+      [
+        "Priority activity/reading measurements, conditional on capture",
+        "FE11 directly evidenced material actions; FE12 overlap/suspension/resumption; FE13 text-registered fixation/dwell/visits; FE14 scanning/skipping/regression/line-return sequences. Reading measurements require valid text geometry, gaze mapping and opportunity."
+      ],
+      [
+        "Measurement/context requirement",
+        "FE02 separately measured eye and head contributions; shared quality, role, task, lexical and temporal context. These prevent construct substitution rather than supply a thought score."
+      ],
+      [
+        "Qualitative or exploratory components",
+        "FE08 epistemic wording/stance; FE09 postural hold/release; FE10 visible self-touch/support; FE15 lexical coupling/corrective-regression profile. Useful hypotheses/configuration components, not standalone validated detectors."
+      ],
+      [
+        "Auxiliary nonspecific descriptors",
+        "FE16 blink/closure; FE17 pupil response; FE18 prosody/acoustic context. Require event accuracy, optical/recording controls, opportunity and independent incremental-value tests."
+      ]
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "Keep four levels separate in the dataset: raw signal; physically defined event; contextual configuration; interpreted/report label. Record temporal uncertainty, eligibility and whether a value is absent, unobservable or merely has no relevant opportunity. Do not encode tracker failure as a blink, missing hand observations as no contact, an unvoiced segment as zero pitch, or unknown activity as a negative target. These are proposed safeguards derived from the source measurement and reference limitations, not claims that a single event algorithm has been validated.",
+    "sources": [
+      "H01",
+      "N01",
+      "R04",
+      "R06",
+      "R15",
+      "R16"
+    ]
+  },
+  {
+    "kind": "heading",
+    "text": "Independent validation needed before detector claims"
+  },
+  {
+    "kind": "paragraph",
+    "text": "First validate the measurements themselves: gaze-to-target/spatial error relative to AOI size; segmentation and timing of pauses/fillers/repairs; visible activity/contact assessability; and event matching, missed/false detections, temporal error and censoring. Use representative data plus a separately identified challenge set. Reporting only successful or frontal/fully trackable examples changes the operating domain.",
+    "sources": [
+      "R01",
+      "R04",
+      "R11",
+      "R14",
+      "R17"
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "Next develop the contextual codebook on development material. Preserve independent original annotations, multiple simultaneous activities, explicit uncertain/unassessable intervals and adjudication history. Assess agreement appropriate to the unit, prevalence and multilabel structure; do not treat a high percentage agreement on a physical cue as validation of a mental construct. For sequential functions, retain local participant conduct that supports the interpretation.",
+    "sources": [
+      "H01",
+      "N01",
+      "R06",
+      "R08"
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "Then test recognition on genuinely unseen people and, when the claim requires it, unseen tasks, texts and settings. Fit feature selection, thresholds, normalization and tuning within training data; keep any person used for feature/codebook revision in development or inside the appropriate training fold. Report performance per person and relevant activity, class/support counts, uncertainty, failure/abstention coverage and a transparent component baseline. No universal minimum sample or safe feature count is supplied by this review.",
+    "sources": [
+      "R15",
+      "R17"
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "Finally test what the combination adds. Compare individual modalities, an explicit conjunction/sequence baseline and the combined model on the same independent reference. Check whether apparent improvement is due to task duration, lexical content, missingness, text difficulty or a genuinely useful temporal relation. Report class-sensitive metrics and operating tradeoffs; do not substitute R², AUC or chance agreement for each other. Label interpretations should remain bounded to the validated task and reference.",
+    "sources": [
+      "R07",
+      "R09",
+      "R12",
+      "R15",
+      "R17"
+    ]
+  },
+  {
+    "kind": "heading",
+    "text": "Manuscript-ready rationale and reporting limits"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Suggested feature-rationale wording: “We operationalize observable conduct at multiple levels: gaze-to-task/partner behavior, temporally located speech disruptions, text-linked reading sequences, and the coordination of material actions with talk. We preserve event opportunity, interactional role and sequential context. These measurements are candidate resources for recognizing public configurations; they are not treated as direct readouts of private cognition.”",
+    "sources": [
+      "H01",
+      "N01",
+      "R06",
+      "R13",
+      "R14"
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "Suggested limitation wording: “The evidence base spans qualitative interaction analysis, controlled task contrasts and self-report-based detection. These references are not interchangeable ground truth. Some measures have uncertain or context-dependent associations, and several commonly used signals lack specific support for our target. Our review is targeted rather than exhaustive, and it includes author-version/access limitations and shared datasets. Recommendations therefore define a measurement and validation programme, rather than an already validated universal detector.”",
+    "sources": [
+      "R01",
+      "R07",
+      "R09",
+      "R10",
+      "R15",
+      "R16",
+      "R17",
+      "R18"
+    ]
+  },
+  {
+    "kind": "paragraph",
+    "text": "The review should be cited and described transparently as AI-assisted literature appraisal with source verification, not as independently double-screened human systematic review. Before submission, authors should choose the precise target claims and cite the original papers for empirical results; the matrices and appraisals make that verification traceable. The reading-specific feature families should be retained only where their capture prerequisites can be demonstrated, rather than replaced silently with convenient but different measurements.",
+    "sources": []
+  }
+]

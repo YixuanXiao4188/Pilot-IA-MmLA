@@ -1,0 +1,95 @@
+{
+  "stage": "package_results",
+  "feature_counts": {
+    "participants": 7,
+    "clips": 105,
+    "all_source_windows": 1614,
+    "analysis_windows": 1537,
+    "interview_windows": 1410,
+    "research_numeric_features": 79,
+    "events": 18197,
+    "ml_available_features": 26,
+    "ml_core_features": 20,
+    "ml_joint_complete_windows": 1272,
+    "ml_all_measured_features": 64,
+    "speech_voiced_windows": 1133,
+    "speech_voiced_features": 8
+  },
+  "stage2": {
+    "status": "fit_complete_no_validation_claim",
+    "support": {
+      "people": 7,
+      "recordings": 84,
+      "negative_people": 4,
+      "positive_people": 3,
+      "classes": [
+        0,
+        1
+      ]
+    },
+    "trained": true,
+    "target": "recorded assigned assistance condition, not verified actual use",
+    "mode_policy": {
+      "modes": [
+        "taking-in",
+        "remembering",
+        "working-out",
+        "wording",
+        "following",
+        "mixed"
+      ],
+      "features": [
+        "taking-in.probability_mean",
+        "taking-in.probability_std",
+        "taking-in.consecutive_absolute_change_mean",
+        "remembering.probability_mean",
+        "remembering.probability_std",
+        "remembering.consecutive_absolute_change_mean",
+        "working-out.probability_mean",
+        "working-out.probability_std",
+        "working-out.consecutive_absolute_change_mean",
+        "wording.probability_mean",
+        "wording.probability_std",
+        "wording.consecutive_absolute_change_mean",
+        "following.probability_mean",
+        "following.probability_std",
+        "following.consecutive_absolute_change_mean",
+        "mixed.probability_mean",
+        "mixed.probability_std",
+        "mixed.consecutive_absolute_change_mean"
+      ],
+      "feature_count": 18,
+      "configured_modes_present": [
+        "taking-in",
+        "remembering",
+        "working-out",
+        "wording",
+        "following",
+        "mixed"
+      ],
+      "configured_modes_absent": [],
+      "excluded_custom_labels": [
+        "custom:Prompting",
+        "custom:done",
+        "custom:irrelevant",
+        "custom:paraphrasing ai answer",
+        "custom:used cluely strucure but my own answer",
+        "custom:used cluely strucutre to make an answer",
+        "custom:used cluelys structure answer but had to figure out eveyrthing by myself"
+      ],
+      "selection": "Fixed six configured protocol modes and three descriptors each; custom-label availability and assignment metadata never select Stage2 predictors",
+      "missing_mode_policy": "Absent/unsupported probabilities remain null; no hard labels or zeros are substituted",
+      "stage1_export_policy": "All source-schema labels remain in Stage1 models and the original recording probability sequences"
+    },
+    "nested_stage1_models": {
+      "schema_version": "nested-stage1-generators-v1",
+      "index_file": "$PROJECT_ROOT/.local-data/models/cohort-seven-person-2026-12-07/nested_stage1_models/index.json",
+      "index_sha256": "e58304e7fb06535de17889aa16dca5795573fb1812a42eb397cb83cce3c07890",
+      "persistence_only": true,
+      "additional_fits": 0,
+      "features_sha256": "cde6c721540bc05192a9901ffa40fd0a182c71df472243ec95da9c3584b2b129",
+      "input_rows_sha256": "3191ed7eef85e2908da71435614c8b9964604b79aacffdf046d0782a7a295c74"
+    },
+    "nested_evaluation_status": "complete_provenance_checked_nested_evaluation"
+  }
+}

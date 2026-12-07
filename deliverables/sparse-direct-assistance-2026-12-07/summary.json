@@ -1,0 +1,266 @@
+{
+  "version": "sparse-direct-assistance-1.0",
+  "completed_utc": "2026-12-07T16:51:04.171664+00:00",
+  "exploratory": true,
+  "target": "assigned condition; not independently verified use",
+  "independent_people": 7,
+  "candidate_features": [
+    "research_speech.conditional_phrase_candidate_count",
+    "research_speech.immediate_repetition_count",
+    "research_speech.phrase_repetition_count",
+    "research_speech.silent_pause_count",
+    "research_speech.silent_pause_fraction",
+    "research_speech.silent_pause_rate_per_valid_minute",
+    "research_speech.tentative_phrase_candidate_count",
+    "research_visual.head_pitch_mean_deg",
+    "research_visual.head_relative_hold_fraction",
+    "research_visual.head_speed_mean_deg_s",
+    "research_visual.head_yaw_mean_deg",
+    "research_visual.model_gaze_pitch_mean_deg",
+    "research_visual.model_gaze_speed_mean_deg_s",
+    "research_visual.model_gaze_yaw_mean_deg",
+    "research_visual.relative_gaze_excursion_count",
+    "research_visual.relative_gaze_excursion_during_nonvad_fraction",
+    "research_visual.relative_gaze_excursion_occupancy",
+    "research_visual.relative_gaze_return_count"
+  ],
+  "source_participant_rows_sha256": "8db80d6ca863a0dc2a29ed7590bee1d000b8187e4ebe48988a6d01f66b421795",
+  "code_sha256": "01b0f28ee6fa110e5ffda97c7f7b88ad7258af7277a238975d6a437661437d0b",
+  "policy_sha256": "648119bea93912e0a3c264b93935b9ade4d0e33e2ffb24ebfafb4ab35fa81ab4",
+  "results": {
+    "fixed_k1_C1": {
+      "metrics": {
+        "n": 7,
+        "accuracy": 0.42857142857142855,
+        "balanced_accuracy": 0.375,
+        "assisted_recall": 0.0,
+        "unassisted_recall": 0.75,
+        "auc": 0.5833333333333334,
+        "brier": 0.27493396471147263,
+        "cross_entropy": 0.7359999203304207,
+        "tp": 0,
+        "fp": 1,
+        "tn": 3,
+        "fn": 3
+      },
+      "selected_feature_frequency": {
+        "research_visual.model_gaze_pitch_mean_deg": 5,
+        "research_visual.head_relative_hold_fraction": 1,
+        "research_speech.conditional_phrase_candidate_count": 1
+      },
+      "chosen_k_by_outer_fold": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "chosen_C_by_outer_fold": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "fixed_k2_C1": {
+      "metrics": {
+        "n": 7,
+        "accuracy": 0.42857142857142855,
+        "balanced_accuracy": 0.375,
+        "assisted_recall": 0.0,
+        "unassisted_recall": 0.75,
+        "auc": 0.3333333333333333,
+        "brier": 0.3953642858592747,
+        "cross_entropy": 1.251919027855141,
+        "tp": 0,
+        "fp": 1,
+        "tn": 3,
+        "fn": 3
+      },
+      "selected_feature_frequency": {
+        "research_visual.model_gaze_pitch_mean_deg": 5,
+        "research_speech.conditional_phrase_candidate_count": 3,
+        "research_visual.model_gaze_yaw_mean_deg": 1,
+        "research_visual.head_relative_hold_fraction": 2,
+        "research_visual.head_speed_mean_deg_s": 1,
+        "research_speech.immediate_repetition_count": 2
+      },
+      "chosen_k_by_outer_fold": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "chosen_C_by_outer_fold": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "fixed_k3_C1": {
+      "metrics": {
+        "n": 7,
+        "accuracy": 0.42857142857142855,
+        "balanced_accuracy": 0.375,
+        "assisted_recall": 0.0,
+        "unassisted_recall": 0.75,
+        "auc": 0.5,
+        "brier": 0.3108424725118213,
+        "cross_entropy": 0.9437613300752529,
+        "tp": 0,
+        "fp": 1,
+        "tn": 3,
+        "fn": 3
+      },
+      "selected_feature_frequency": {
+        "research_visual.model_gaze_pitch_mean_deg": 7,
+        "research_speech.conditional_phrase_candidate_count": 6,
+        "research_visual.head_relative_hold_fraction": 3,
+        "research_visual.model_gaze_yaw_mean_deg": 1,
+        "research_speech.immediate_repetition_count": 3,
+        "research_visual.head_speed_mean_deg_s": 1
+      },
+      "chosen_k_by_outer_fold": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "chosen_C_by_outer_fold": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "nested_k_C": {
+      "metrics": {
+        "n": 7,
+        "accuracy": 0.42857142857142855,
+        "balanced_accuracy": 0.375,
+        "assisted_recall": 0.0,
+        "unassisted_recall": 0.75,
+        "auc": 0.0,
+        "brier": 0.42176012851101025,
+        "cross_entropy": 1.213542175831842,
+        "tp": 0,
+        "fp": 1,
+        "tn": 3,
+        "fn": 3
+      },
+      "selected_feature_frequency": {
+        "research_visual.model_gaze_pitch_mean_deg": 6,
+        "research_visual.model_gaze_yaw_mean_deg": 1,
+        "research_visual.head_relative_hold_fraction": 1,
+        "research_visual.head_speed_mean_deg_s": 1,
+        "research_speech.conditional_phrase_candidate_count": 1,
+        "research_speech.immediate_repetition_count": 1
+      },
+      "chosen_k_by_outer_fold": [
+        1,
+        2,
+        1,
+        3,
+        2,
+        1,
+        1
+      ],
+      "chosen_C_by_outer_fold": [
+        0.01,
+        0.1,
+        0.01,
+        1.0,
+        1.0,
+        0.01,
+        1.0
+      ]
+    }
+  },
+  "references": {
+    "fixed_half": {
+      "n": 7,
+      "accuracy": 0.42857142857142855,
+      "balanced_accuracy": 0.5,
+      "assisted_recall": 1.0,
+      "unassisted_recall": 0.0,
+      "auc": 0.5,
+      "brier": 0.25,
+      "cross_entropy": 0.6931471805599453,
+      "tp": 3,
+      "fp": 4,
+      "tn": 0,
+      "fn": 0
+    },
+    "training_prior": {
+      "n": 7,
+      "accuracy": 0.0,
+      "balanced_accuracy": 0.0,
+      "assisted_recall": 0.0,
+      "unassisted_recall": 0.0,
+      "auc": 0.0,
+      "brier": 0.33333333333333337,
+      "cross_entropy": 0.8669179411777301,
+      "tp": 0,
+      "fp": 4,
+      "tn": 0,
+      "fn": 3
+    },
+    "old_direct18": {
+      "people": 7,
+      "accuracy": 0.14285714285714285,
+      "balanced_accuracy": 0.125,
+      "assisted_recall": 0.0,
+      "unassisted_recall": 0.25,
+      "brier": 0.5803152535227377,
+      "cross_entropy": 1.6511259646844347,
+      "auc": 0.08333333333333333,
+      "tp": 0,
+      "fp": 3,
+      "tn": 1,
+      "fn": 3
+    },
+    "old_two_stage": {
+      "people": 7,
+      "accuracy": 0.7142857142857143,
+      "balanced_accuracy": 0.6666666666666666,
+      "assisted_recall": 0.3333333333333333,
+      "unassisted_recall": 1.0,
+      "brier": 0.20762571802048527,
+      "cross_entropy": 0.5975212620313497,
+      "auc": 0.8333333333333334,
+      "tp": 1,
+      "fp": 0,
+      "tn": 4,
+      "fn": 2
+    }
+  },
+  "final_selected_features": [
+    "research_visual.model_gaze_pitch_mean_deg"
+  ],
+  "final_chosen_k_C": {
+    "k": 1,
+    "C": 1.0,
+    "mean_brier": 0.27493396471147263
+  },
+  "threshold": 0.5,
+  "scope": "Same1487interviewwindows83nonemptyrecordings; equalrecordingparticipantmeans; oldfixed18candidateuniverse",
+  "limitation": "Previously inspected seven people; training-only nested feature selection does not create an untouched external validation set."
+}

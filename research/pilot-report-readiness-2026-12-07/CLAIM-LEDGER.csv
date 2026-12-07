@@ -1,0 +1,13 @@
+claim_id,claim,evidence,status,boundary
+C01,"Seven people,3assisted/4unassisted;researcherAssigned;externalrandomizationundocumented",ia-design/protocol-evidence.json,verified_design_fact,No causal assignment effect
+C02,"105recordings,84interview,83withfull5sgrid;1487full/1410selectedinterviewwindows",data-diagnostics/results.json,verified_inventory,People—not windows—are independent
+C03,827retainedintervals;678atleast9.9s;unevenannotationtiming,ia-design/protocol-audit.md,verified_instrument_finding,Wall-clock gaps not active work or private cognition
+C04,31of32prompt/followupTTSrequestsfromtwoassistedpeople,ia-design/protocol-evidence.json,verified_request_logs,Requests not proof of playback
+C05,Interviewgazecontrast3.610736degrees;finalreadingcontrast1.679456,data-diagnostics/results.json,descriptive_model_output,"Uncalibrated,not target reading or psychology"
+C06,Interview-minus-readingcontrast1.93128;omitP05=-.10336,data-diagnostics/gaze_task_contrast_leave_one_person.csv,exploratory_influence_diagnostic,KeepP05;not calibrated baseline correction
+C07,Normalizedconditionalpatternreversesbetweenquestionfamilies,data-diagnostics/task_token_normalized_groups.csv,posthoc_description,Task/order/ASR/promptconfounding;no significance test
+C08,Head/gazespeedpersonmeanscovaryr.7227n7,data-diagnostics/feature_relationships.csv,exploratory_description,No psychological mechanism or eye-in-head inference
+C09,"ActualOpenFace3tool5Hz,indexandangleconversionverified105sources",mmla-gaze/angular_mapping_audit.json,verified_provenance,Not independently validated measurement accuracy
+C10,Participantcustomreportsdistinguishstructure/paraphrase/prompting,ia-design/protocol-audit.md,verified_report_content,Accountsnotactualusegroundtruth;caseanalysispending
+C11,Direct18full1/7;sparsefull3/7;sparseresponse5/7;two-stagefull5/7,../../deliverables/sparse-direct-assistance-2026-12-07/README-ZH.md,previous_exploratory_prediction,Scopesdiffer;not independent winner confirmation
+C12,"117locatedcandidates=7repetitions+110conditionals,unreviewed",validation-packet/packet_receipt.json,prepared_validation_material,"No human truth,recallorprevalence estimate"

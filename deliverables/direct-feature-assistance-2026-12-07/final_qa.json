@@ -1,0 +1,17 @@
+{
+  "feature_rows": 79,
+  "participant_feature_rows": 553,
+  "original_univariate_folds": 350,
+  "tested_associations": 63,
+  "unit_tests": "8 passed",
+  "independent_statistics_audit": "passed;350 independent sklearn refits; hard predictions identical",
+  "predictive_permutation_fits": 12250,
+  "native_denominator_source_hashes_verified": 173,
+  "raw_media_modified": false,
+  "previous_feature_and_model_manifests_unchanged": true,
+  "protected_manifest_hashes": {
+    ".local-data/results/cohort-seven-person-features-2026-12-07/run.json": "b205af65ed234fd07235fbd22f1b2f6ffda33b926ec5a863aa12f6e64d9da739",
+    ".local-data/models/cohort-seven-person-2026-12-07/run.json": "0157ad2706e87dcafc05d9153c38ca5df59ebda4a6613d36e9d44267836a7134"
+  },
+  "figure": "participant_patterns.png visually inspected; seven participant dots per panel, means and units present"
+}

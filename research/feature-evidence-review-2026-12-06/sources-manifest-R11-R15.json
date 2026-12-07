@@ -1,0 +1,86 @@
+{
+  "created_utc": "2026-12-07T03:02:45.735172+00:00",
+  "scope": "reading sources,hashes for reproducibility;not a redistribution license",
+  "files": [
+    {
+      "path": "sources/R11-Rayner-2009.pdf",
+      "bytes": 168165,
+      "sha256": "25190312d5fbe6ae5d133354bd3e5d8b6cb98cf9bc49e290ab36db8a1ab82c33"
+    },
+    {
+      "path": "sources/R11-Rayner-2009.txt",
+      "bytes": 45579,
+      "sha256": "33b6669d2035c87e5e94014becf6aab4658ac010150f03f4d8083bea2023df7d"
+    },
+    {
+      "path": "sources/R11-verification.png",
+      "bytes": 65059,
+      "sha256": "1550d773df9beba711252bb2b921c3f66b895b66f838cb90bbb6e47d61de1fe6"
+    },
+    {
+      "path": "sources/R12-Just-Carpenter-1980.pdf",
+      "bytes": 2386167,
+      "sha256": "ae7dab50ea2b60076bce176d83a7ee10a80e4f3d8a2222f44885653eea89ff09"
+    },
+    {
+      "path": "sources/R12-Just-Carpenter-1980.txt",
+      "bytes": 111779,
+      "sha256": "95925ea7bea3ab7f391d2e8a2e414c38247cd042f31b4da4e4cfe2ad684933f0"
+    },
+    {
+      "path": "sources/R12-verification.png",
+      "bytes": 23512,
+      "sha256": "fbb2f28e09f543b2245f3b3d5fe681263420e3b283d05f642d2e0d2639865164"
+    },
+    {
+      "path": "sources/R13-Kaakinen-Hyona-2010-web-fulltext.txt",
+      "bytes": 77509,
+      "sha256": "d9a88e30e11fdbeb19285e1dc5d14b8898480ebd69acfb750832f16ad73fd88f"
+    },
+    {
+      "path": "sources/R13-Kaakinen-Hyona-2010.txt",
+      "bytes": 56101,
+      "sha256": "4c92f966b396b591b956de14c58ce64ae6cd28979d53ce92f841993d5de4b88c"
+    },
+    {
+      "path": "sources/R14-Strukelj-Niehorster-2018.pdf",
+      "bytes": 535922,
+      "sha256": "eb5563e6f720d1530f78dfcba0ade8ead77604d5eb1f2abe34121c656152e1a5"
+    },
+    {
+      "path": "sources/R14-Strukelj-Niehorster-2018.txt",
+      "bytes": 83382,
+      "sha256": "0ec3f9e8a723a00c3c543365e989aeaef05bd13be5b46009642983c57a45a946"
+    },
+    {
+      "path": "sources/R14-Table2.png",
+      "bytes": 39966,
+      "sha256": "52a97ce5a2f37baca329c44a687de893b17ebea46664aa05981ef7d3cf6300eb"
+    },
+    {
+      "path": "sources/R14-verification.png",
+      "bytes": 32028,
+      "sha256": "3e1999e4ce6f0e2f9901ae80faefcbefbccac405c219f98f51463a8f78a6acfd"
+    },
+    {
+      "path": "sources/R15-Bixler-DMello-2016.pdf",
+      "bytes": 705037,
+      "sha256": "f55f31c11bfb9be5832e48c50371185012e4fff23ab92b51f863fbcf3b5bf4fd"
+    },
+    {
+      "path": "sources/R15-Bixler-DMello-2016.txt",
+      "bytes": 114478,
+      "sha256": "9d28c1c957497c8709f702b6a3293f2d44cfc2de93252ac3bde514f503c8a763"
+    },
+    {
+      "path": "sources/R15-Tables4-6.png",
+      "bytes": 71979,
+      "sha256": "85741bbf7eab91541afc33f5e141b06f10430d2a576592ea60060ee78d1a0cdd"
+    },
+    {
+      "path": "sources/R15-verification.png",
+      "bytes": 63286,
+      "sha256": "9ee92655ddacfeab73a9da86de67cd042d6790a3c82f89be39713586172c0442"
+    }
+  ]
+}

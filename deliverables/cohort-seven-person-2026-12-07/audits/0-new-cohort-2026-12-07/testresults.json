@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "started_utc": "2026-12-07T12:52:42.021822+00:00",
+  "completed_utc": "2026-12-07T12:52:49.288269+00:00",
+  "command": [
+    "$PROJECT_ROOT/.local-data/ml-env/bin/python",
+    "-m",
+    "pytest",
+    "analysis/tests",
+    "-q"
+  ],
+  "working_directory": "$PROJECT_ROOT",
+  "returncode": 0,
+  "tests_passed": 472,
+  "subtests_passed": 154,
+  "code_fingerprint": "528328a33053188a7a3a8bb0bb6e52312da264d33dac4f5032bd70b9e81cc84b",
+  "code_unchanged_during_tests": true,
+  "log": "$PROJECT_ROOT/.local-data/extraction-audit/new-cohort-2026-12-07/recording-unit-integrated-tests.log",
+  "previous_test_receipt": "$PROJECT_ROOT/.local-data/extraction-audit/new-cohort-2026-12-07/445-before-recording-unit.json",
+  "change_scope": "Predeclared secondary recording-unit model; strict no-full-window source reuse; known-source timing quarantine and visual history reset; source-participant metadata counting. Existing person-aggregate model and Stage1 fitting rules unchanged."
+}

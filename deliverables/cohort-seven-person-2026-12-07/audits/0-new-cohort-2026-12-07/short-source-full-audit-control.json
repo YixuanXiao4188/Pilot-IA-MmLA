@@ -1,0 +1,81 @@
+{
+  "status": "pass",
+  "parent_receipt_sha256": "c36331c7890b7248c22d506459b46cbbe56883c37f78aa0caa09e27fbebaa4a4",
+  "full_derived_seal_hash_verification": true,
+  "checks_total": 32,
+  "failed_checks": [],
+  "receipt": {
+    "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/C8CF761F-6F2A-4421-8A05-1C92B686C057/extraction.json",
+    "parent_receipt_sha256": "c36331c7890b7248c22d506459b46cbbe56883c37f78aa0caa09e27fbebaa4a4",
+    "source_sha256": "5b415f0d27440846025274057e3fa02b86eb9c0ae8b9b58b021173ef63710891",
+    "participant_id": "P04",
+    "response_id": "C8CF761F-6F2A-4421-8A05-1C92B686C057",
+    "role": "interview",
+    "question_id": "fermi-03",
+    "profile": "research",
+    "assigned_condition": "assisted",
+    "duration_seconds": 2.935354,
+    "assignment_source": "researcherAssigned",
+    "video_frames": 84,
+    "requested_component_statuses": {
+      "visual": "complete",
+      "openface": "ok",
+      "audio": "complete",
+      "visual_events": "complete",
+      "openface_summaries": "ok",
+      "acoustics": "complete",
+      "language": "unavailable",
+      "research": "partial",
+      "all_content.visual_events": "complete",
+      "all_content.openface_summaries": "ok",
+      "all_content.acoustics": "complete",
+      "all_content.language": "unavailable"
+    },
+    "not_requested_components": {
+      "gesture_tracks": "not_requested_by_research_profile",
+      "gestures": "not_requested_by_research_profile",
+      "ez": "not_requested_by_research_profile"
+    },
+    "reports": 1,
+    "raw_partial_derivation": {
+      "eligible_known_timing_partial": true,
+      "reasons": [],
+      "policy": "successful-raw-inference-with-no-full-window-v1",
+      "selected_region_boundary_word_count": null,
+      "selected_boundary_word_profile": null,
+      "no_full_window_proof": {
+        "duration_seconds": 2.935354,
+        "speech_union_seconds": 0.4159999999999999,
+        "raw_full_window_count": 0,
+        "all_ASR_artifacts_empty": true,
+        "no_window_or_target_created": true
+      },
+      "original_suite_steps_finished": false,
+      "original_component_statuses": {
+        "visual": "complete",
+        "openface": "ok",
+        "audio": "complete",
+        "visual_events": "complete",
+        "openface_summaries": "ok",
+        "acoustics": "complete",
+        "language": "unavailable",
+        "research": "partial",
+        "all_content.visual_events": "complete",
+        "all_content.openface_summaries": "ok",
+        "all_content.acoustics": "complete",
+        "all_content.language": "unavailable"
+      },
+      "original_ASR_status": "insufficient_speech",
+      "sealed_input_rows": {
+        "words_file": 0,
+        "untimed_words_file": 0,
+        "transcript_segments_file": 0
+      }
+    },
+    "uncertain_reports": 0,
+    "report_labels": {
+      "mixed": 1
+    },
+    "code_fingerprint": "e3d30015f661b964ddce9265b89343bd35fce130082da52646a6a4873cd6b691"
+  }
+}

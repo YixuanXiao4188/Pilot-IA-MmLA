@@ -1,0 +1,30 @@
+{
+  "status": "complete_with_explicit_study_readiness_gaps",
+  "date": "2026-12-07",
+  "audit_started_utc": "2026-12-07T17:02:27Z",
+  "report_words": 4892,
+  "original_models_and_feature_manifests_unchanged": true,
+  "model_refits_this_audit": 0,
+  "claims": 12,
+  "prioritized_work_items": 12,
+  "unreviewed_candidates": 117,
+  "new_figures": [
+    "data-diagnostics/gaze_interview_reading.png",
+    "data-diagnostics/conditional_by_task.png"
+  ],
+  "rendered_figures_visually_inspected": true,
+  "local_report_links": "all_resolve",
+  "independent_reviews": [
+    "IA/protocol/domain source and conclusions: no material errors found",
+    "Numeric tables, scopes and class counts: no material errors found",
+    "Context diagnostics independently recomputed",
+    "117 candidate locators independently checked"
+  ],
+  "limits": [
+    "Independent physical measurement accuracy is not established",
+    "Quantitative actual-use truth is absent",
+    "IA episode collection is not yet completed",
+    "Recruitment/external assignment/ethics records remain unknown from supplied exports",
+    "Seven repeatedly inspected people do not give untouched external validation"
+  ]
+}

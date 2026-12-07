@@ -1,0 +1,8 @@
+alias,target,raw_response_prediction,reported_mode_reference_prediction,estimated_mode_pipeline_prediction,raw_probability,reported_probability,estimated_probability,scope_warning
+P01,0,1,1,0,0.557049969254884,0.9165020826431889,0.3056059838462156,"Representations and recording/time support differ; descriptive error comparison, not paired superiority or a selected fusion rule"
+P02,1,1,1,1,0.5091634484391657,0.890322323457617,0.5473272302963339,"Representations and recording/time support differ; descriptive error comparison, not paired superiority or a selected fusion rule"
+P03,0,0,0,0,0.4153697612479489,0.07488486213242311,0.20568117860995389,"Representations and recording/time support differ; descriptive error comparison, not paired superiority or a selected fusion rule"
+P04,1,1,0,0,0.7622958197318507,0.42426616032833225,0.21638735739775777,"Representations and recording/time support differ; descriptive error comparison, not paired superiority or a selected fusion rule"
+P05,1,0,1,0,0.3507367288020373,0.5719870032481131,0.3904858864183041,"Representations and recording/time support differ; descriptive error comparison, not paired superiority or a selected fusion rule"
+P06,0,0,0,0,0.11112917544723852,0.465008808741155,0.3464488080077424,"Representations and recording/time support differ; descriptive error comparison, not paired superiority or a selected fusion rule"
+P07,0,0,0,0,0.2443724139188833,0.16865362205768145,0.08476213921250207,"Representations and recording/time support differ; descriptive error comparison, not paired superiority or a selected fusion rule"

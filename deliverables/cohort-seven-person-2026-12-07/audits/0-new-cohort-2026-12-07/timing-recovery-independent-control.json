@@ -1,0 +1,76 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "check": "PTS_recovery:module_bytes_and_exact_change_scope",
+      "passed": true
+    },
+    {
+      "check": "PTS_recovery:independent_code_fingerprint",
+      "passed": true
+    },
+    {
+      "check": "PTS_recovery:wrapper_and_controls_hashes",
+      "passed": true
+    },
+    {
+      "check": "PTS_recovery:independent_original_trace_hash",
+      "passed": true
+    },
+    {
+      "check": "PTS_recovery:exact_source_accounting_and_quarantine_block",
+      "passed": true
+    },
+    {
+      "check": "PTS_recovery:full_original_clock_trace",
+      "passed": true
+    },
+    {
+      "check": "PTS_recovery:presented_interval_controls",
+      "passed": true
+    },
+    {
+      "check": "PTS_recovery:original_failed_audit_preserved_and_14_safe_admitted",
+      "passed": true
+    }
+  ],
+  "independent_recovery_proof": {
+    "valid": true,
+    "freeze_sha256": "3aab44bc2702594c2d774e43410a6a3c145a094c52d2d7d2cbfb75349bd0f148",
+    "controls_sha256": "6481c66bcec83f841394001cde1905c0f01098729c7b2fedc63741af22c210c3",
+    "code_fingerprint": "73b4282e8fe8680afbfc6d3d896087ea93538889802cf6c06044533888ee94ec",
+    "block": {
+      "policy": "exact-duplicate-video-PTS-quarantine-v1",
+      "source_sha256": "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2",
+      "decoded_video_frames": 3991,
+      "presented_video_frames": 3990,
+      "discarded_zero_exposure_frame_indices": [
+        31
+      ],
+      "retained_duplicate_frame_index": 32,
+      "duplicate_pts_seconds": 1.09986,
+      "masked_visual_windows": [
+        [
+          0,
+          5
+        ]
+      ],
+      "original_media_status": "fail",
+      "original_media_issues": [
+        "Nonmonotonic video PTS"
+      ],
+      "no_source_bytes_changed": true,
+      "no_clock_shift": true,
+      "runtime_trace_sha256": "a6f4ecb4396db6978e7694d9b46a8ec3650c808741625abfa101997147e9765a",
+      "runtime_full_trace_checked": true
+    },
+    "runtime_trace_sha256": "a6f4ecb4396db6978e7694d9b46a8ec3650c808741625abfa101997147e9765a",
+    "original_audit_remains_failed": true,
+    "module_changes": [
+      "media.py",
+      "pipeline.py"
+    ],
+    "original_decoded_frames": 3991,
+    "positive_presented_frames": 3990
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "status": "pass",
+  "actual_receipts_considered": 105,
+  "receipts_with_first_valid_sample_checked": 105,
+  "official_commit": "662a555a8566ae3aec8139cb8c72acf6d06e0eb3",
+  "official_sources": {
+    "README": "https://github.com/CMU-MultiComp-Lab/OpenFace-3.0/blob/662a555a8566ae3aec8139cb8c72acf6d06e0eb3/README.md#multitasking-predictions",
+    "demo": "https://github.com/CMU-MultiComp-Lab/OpenFace-3.0/blob/662a555a8566ae3aec8139cb8c72acf6d06e0eb3/demo2.py#L108",
+    "training": "https://github.com/CMU-MultiComp-Lab/OpenFace-3.0/blob/662a555a8566ae3aec8139cb8c72acf6d06e0eb3/train_mix_au_dev_tune.py#L445"
+  },
+  "source_inspection": {
+    "installed_MTL": "gaze_regressor has2outputs and forward returns emotion,gaze,AU; no unit conversion occurs there.",
+    "README": "Documents gaze tupleYaw,Pitch.",
+    "official_gazeto3d": "componentx=-cos(gaze[1])*sin(gaze[0]),y=-sin(gaze[1]),z=-cos(gaze[1])*cos(gaze[0]); directly uses torch trig, establishing radians and yaw0/pitch1 convention.",
+    "adapter": "prediction_fields maps index0yaw,index1pitch and uses math.degrees exactly once; native radians also persisted."
+  },
+  "synthetic_control": {
+    "input_radians": [
+      0.5235987755982988,
+      -0.2617993877991494
+    ],
+    "expected_degrees": [
+      30,
+      -15
+    ],
+    "actual_degrees": [
+      29.999999999999996,
+      -14.999999999999998
+    ]
+  },
+  "limits": [
+    "Correct software index/unit mapping does not validate anatomical sign, physical mirroring, gaze accuracy or screen mapping.",
+    "OpenFace pitch cannot be subtracted from separately estimated MediaPipe head Euler pitch to create calibrated eye-in-head orientation."
+  ],
+  "inspected_file_hashes": {
+    "$PROJECT_ROOT/analysis/pilot_features/openface.py": "444ea8dfd80fbf213534ef7770de8de19396d2d75668960953902e01af84d95f",
+    "$PROJECT_ROOT/.local-data/ml-env/lib/python3.12/site-packages/openface/model/MTL.py": "39d7287f06c208dba851463a277e179dbccb4bccbbaa22fb99cd74fc084703f9",
+    "$PROJECT_ROOT/.local-data/tools/OpenFace-3.0/README.md": "a8044d11201d40bf2c0cd0634529c61dde3a4f815491f57d01c2ec8b63f65a38",
+    "$PROJECT_ROOT/.local-data/tools/OpenFace-3.0/demo2.py": "090ed7b2a4feccee01379b213e551234c8d10060ea9bfdc09ca253dd4691965f",
+    "$PROJECT_ROOT/.local-data/tools/OpenFace-3.0/train_mix_au_dev_tune.py": "2884893d7966820822b749e25ed754de764e085a538446dd71911a3b79756fef"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "independent_original_archive_checks": 61,
+  "failures": [],
+  "main_intervals": 827,
+  "near10s": 678,
+  "main_TTS_requests": 32,
+  "first_ever_annotation_delays": {
+    "P01": {
+      "count": 12,
+      "median_s": 6.0,
+      "min_s": 4.0,
+      "max_s": 28.0
+    },
+    "P02": {
+      "count": 12,
+      "median_s": 12.0,
+      "min_s": 9.0,
+      "max_s": 56.0
+    },
+    "P03": {
+      "count": 12,
+      "median_s": 6.0,
+      "min_s": 3.0,
+      "max_s": 9.0
+    },
+    "P04": {
+      "count": 12,
+      "median_s": 19.0,
+      "min_s": 10.0,
+      "max_s": 59.0
+    },
+    "P05": {
+      "count": 12,
+      "median_s": 253895.5,
+      "min_s": 1463.0,
+      "max_s": 285194.0
+    },
+    "P06": {
+      "count": 12,
+      "median_s": 6.5,
+      "min_s": 3.0,
+      "max_s": 51.0
+    },
+    "P07": {
+      "count": 11,
+      "median_s": 976.0,
+      "min_s": 828.0,
+      "max_s": 1023.0
+    }
+  },
+  "scope": "Independently re-read original session/events ZIP bytes; SHA, assignment, order, retained annotation counts, earliest event order and TTS text matches. Does not establish external randomization or cognitive validity."
+}

@@ -1,0 +1,25 @@
+{
+  "policy": "exact-duplicate-video-PTS-quarantine-v1",
+  "source_sha256": "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2",
+  "decoded_video_frames": 3991,
+  "presented_video_frames": 3990,
+  "discarded_zero_exposure_frame_indices": [
+    31
+  ],
+  "retained_duplicate_frame_index": 32,
+  "duplicate_pts_seconds": 1.09986,
+  "masked_visual_windows": [
+    [
+      0,
+      5
+    ]
+  ],
+  "original_media_status": "fail",
+  "original_media_issues": [
+    "Nonmonotonic video PTS"
+  ],
+  "no_source_bytes_changed": true,
+  "no_clock_shift": true,
+  "runtime_trace_sha256": "a6f4ecb4396db6978e7694d9b46a8ec3650c808741625abfa101997147e9765a",
+  "runtime_full_trace_checked": true
+}

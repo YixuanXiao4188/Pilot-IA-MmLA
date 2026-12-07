@@ -1,0 +1,52 @@
+[
+  {
+    "path": "$PROJECT_ROOT/research/pilot-report-readiness-2026-12-07/mmla-gaze/sources/OchoaWorsley2016.pdf",
+    "bytes": 361636,
+    "sha256": "172e277c06a22698539524897e4e099402d425d58eacbb0c64b12313ebc3fd94"
+  },
+  {
+    "path": "$PROJECT_ROOT/research/pilot-report-readiness-2026-12-07/mmla-gaze/sources/OchoaWorsley2016.txt",
+    "bytes": 25497,
+    "sha256": "456177e2c96f6b7cc830d0d23bcbde25e1fd91c80a04f30b7962a0518c7eb4ff"
+  },
+  {
+    "path": "$PROJECT_ROOT/research/pilot-report-readiness-2026-12-07/mmla-gaze/sources/OpenFace3_2025.html",
+    "bytes": 241735,
+    "sha256": "002839c69819be085178122eb994a63c30b17030551bc83b91166ebce4c8033f"
+  },
+  {
+    "path": "$PROJECT_ROOT/research/pilot-report-readiness-2026-12-07/mmla-gaze/sources/Suzuki2025.html",
+    "bytes": 181246,
+    "sha256": "21cec6402c7d17e9ea7b600a5609c9d3a12819da4bf12f2c70067986d58a78d6"
+  },
+  {
+    "path": "$PROJECT_ROOT/research/pilot-report-readiness-2026-12-07/mmla-gaze/sources/WebcamValidation2024.pdf",
+    "bytes": 1309748,
+    "sha256": "2361c69f71f1ce9db6af50b37252d1a175875336b5ffb98c291d980336949500"
+  },
+  {
+    "path": "$PROJECT_ROOT/research/pilot-report-readiness-2026-12-07/mmla-gaze/sources/WebcamValidation2024.txt",
+    "bytes": 66441,
+    "sha256": "c6ed09d7d7d9985fbdd7e0ddcc46914ed5ab98ae58a0040a09415353d717591b"
+  },
+  {
+    "path": "$PROJECT_ROOT/research/pilot-report-readiness-2026-12-07/mmla-gaze/sources/Yan2024.pdf",
+    "bytes": 3184224,
+    "sha256": "89a4bfaae01724600b86d0bfde8ad987895911b57b3ada0ea266305d855d46f9"
+  },
+  {
+    "path": "$PROJECT_ROOT/research/pilot-report-readiness-2026-12-07/mmla-gaze/sources/Yan2024.txt",
+    "bytes": 109246,
+    "sha256": "67364a3de670f45c784790e9d3d40a80a020b648ff94dd9b44eb142922dfb7ee"
+  },
+  {
+    "path": "$PROJECT_ROOT/research/pilot-report-readiness-2026-12-07/mmla-gaze/sources/Zhang2019_MPIIGaze.pdf",
+    "bytes": 1017086,
+    "sha256": "b2061e53b87f8aa1594288b6326d0f2e4af094a1515fe83e72c2de82b4195df8"
+  },
+  {
+    "path": "$PROJECT_ROOT/research/pilot-report-readiness-2026-12-07/mmla-gaze/sources/Zhang2019_MPIIGaze.txt",
+    "bytes": 89330,
+    "sha256": "7064b3fab5d7d8379a6d702718b619c9ef5084236aa323139c4c0ffb4b333493"
+  }
+]

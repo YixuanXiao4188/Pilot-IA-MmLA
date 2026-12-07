@@ -1,0 +1,106 @@
+{
+  "objective": "IA foundations and actual design readiness; no slide creation",
+  "acronym_scope": "Operational interpretation of IA as Interaction Analysis, based on existing project Evidence/foundational-interaction-analysis.md and Heller/Nielsen lineage. No separate original study acronym expansion found in top-level README; not evidence of introspective analysis.",
+  "study_records_expected": "protocol-audit.md and protocol-evidence.json, annotation-timing.csv, reading-capture-timing.json generated from original archives by protocol audit subagent",
+  "sources": [
+    {
+      "id": "IA-Heller2021",
+      "authors": [
+        "Vivien Heller"
+      ],
+      "year": 2021,
+      "title": "Embodied Displays of “Doing Thinking.” Epistemic and Interactive Functions of Thinking Displays in Children’s Argumentative Activities",
+      "venue": "Frontiers in Psychology 12:636671",
+      "doi": "10.3389/fpsyg.2021.636671",
+      "primary_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.636671/full",
+      "local_pdf": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/F01_Heller.pdf",
+      "local_text": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/F01_Heller.txt",
+      "read_scope": "Local primary fulltext: methods pp4–5, five-practice analysis and discussion; visually verified Tables1–2 pp13/18. Publisher fulltext verified online this audit.",
+      "evidence_type": "Qualitative multimodal sequential interaction analysis",
+      "sample": "32 children aged10–13 in10 groups;58minutes;57displays (29speaker,28recipient)",
+      "supported_use": "Motivates temporally coordinated gaze/posture/talk/silence and epistemic wording; the same posture can have different functions by speech alignment and sequence.",
+      "does_not_establish": "Private cognition truth, universal feature direction, adult solitary-interview transfer, automatic detector validity, or AI-use identification.",
+      "pilot_mapping": "Three speaker and two recipient practices are not equivalent to our six replay-report modes. Speaker-oriented temporal configurations may motivate new close case analysis; recipient-uptake claims cannot transfer to a self-guided prompt task.",
+      "locators": [
+        "PDFpp4–5 methods",
+        "PDFp13 Table1",
+        "PDFp18 Table2 and discussion"
+      ],
+      "local_pdf_sha256": "ab1fbab3d76834960c70c54203250dbfb5cc9450f16902c69cc899f71fc44fbc"
+    },
+    {
+      "id": "IA-Nielsen2021",
+      "authors": [
+        "Søren Beck Nielsen"
+      ],
+      "year": 2021,
+      "title": "Interactional integration of talk and note-taking",
+      "venue": "Psychology of Language and Communication25(1):145–167",
+      "doi": "10.2478/plc-2021-0007",
+      "primary_url": "https://sciendo.com/2/v2/download/article/10.2478/plc-2021-0007.pdf",
+      "local_pdf": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/F02_Nielsen.pdf",
+      "local_text": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/F02_Nielsen.txt",
+      "read_scope": "Local full primarytext; online internal PDF title/author/DOI verified, journalpp148–160 methods/results/conclusion; Table1 visually verified p150.",
+      "metadata_warning": "External web extractor incorrectly titles this PDF as a grammatical-gender paper; internal title,author,DOI and content identify Nielsen.",
+      "evidence_type": "Naturalistic conversation analysis of multiactivity",
+      "sample": "Five Danish monitoring visits filmed, one handwriting visit excluded; four included visits/381.86minutes/439typingsequences/61.32minutes writing.",
+      "supported_use": "Direct material action evidence and temporal coordination/overlap/suspension/resumption, preserving concurrent activity.",
+      "does_not_establish": "Downward gaze as reading/writing, cognition capacity, typed content, universal percentages, or automated detector performance.",
+      "pilot_mapping": "Typing/reading/tool display are not recorded directly in these face-camera exports; source-bound material-activity references remain unavailable. No reciprocal interviewer uptake exists.",
+      "locators": [
+        "Journalpp148–150 data/method/Table1",
+        "Journalpp154–160 analyses/conclusion"
+      ],
+      "local_pdf_sha256": "9cd679a5b1d9af8b6722c1f0ee55933dded2aa0f1f0c19805b162e0be3c065d9"
+    },
+    {
+      "id": "IA-Goodwin2000",
+      "authors": [
+        "Charles Goodwin"
+      ],
+      "year": 2000,
+      "title": "Action and embodiment within situated human interaction",
+      "venue": "Journal of Pragmatics32(10):1489–1522",
+      "doi": "10.1016/S0378-2166(99)00096-X",
+      "primary_url": "https://doi.org/10.1016/S0378-2166(99)00096-X",
+      "fulltext_url": "https://www.ida.liu.se/~729G12/mtrl/action_and_embodiment.pdf",
+      "local_pdf": "$PROJECT_ROOT/research/pilot-report-readiness-2026-12-07/ia-design/sources/Goodwin-2000.pdf",
+      "read_scope": "Primary article PDF retrieved; visually read abstract/introduction pp1489–1490 and concluding argument p1519. Scanned PDF has no extractable text; do not claim all34pages independently read.",
+      "evidence_type": "Foundational multimodal situated-action analysis",
+      "sample": "Video examples of girls playing hopscotch and archaeologists classifying color; not a heldout classifier study.",
+      "supported_use": "Treat language, body, sequential position and material surroundings as dynamically coordinated resources; contextual relevance must be observable.",
+      "does_not_establish": "A fixed dictionary of mind states inferred from isolated bodily signals.",
+      "pilot_mapping": "The study can use synchronized description and bounded contextual episodes, but current feature means alone are not a completed interaction analysis.",
+      "locators": [
+        "Journalpp1489–1490",
+        "Journalp1519"
+      ],
+      "local_pdf_sha256": "3176917fad74d4b079e7f34a5b5bb9dd45497edffe06c674735c171ccd735b14"
+    },
+    {
+      "id": "IA-JordanHenderson1995",
+      "authors": [
+        "Brigitte Jordan",
+        "Austin Henderson"
+      ],
+      "year": 1995,
+      "title": "Interaction Analysis: Foundations and Practice",
+      "venue": "Journal of the Learning Sciences4(1):39–103",
+      "doi": "10.1207/s15327809jls0401_2",
+      "primary_url": "https://doi.org/10.1207/s15327809jls0401_2",
+      "metadata_url": "https://www.tandfonline.com/doi/permissions/10.1207/s15327809jls0401_2?scroll=top",
+      "read_scope": "Publisher title/authors/journal/pages/year verified; author-uploaded ResearchGate existence verified. Fulltext download attempts blocked403/unavailable. Not counted as a fulltext-read foundational source in this audit.",
+      "evidence_type": "Bibliographic anchor only until fulltext accessible",
+      "supported_use": "Accurate reference for the established Interaction Analysis tradition.",
+      "does_not_establish": "This audit cannot attribute detailed method requirements to inaccessible fulltext.",
+      "pilot_mapping": "Optional classic foundation citation; Heller,Nielsen,Goodwin provide actually read arguments."
+    }
+  ],
+  "claim_boundaries": [
+    "observable measurement is not cognitive diagnosis",
+    "replay self-report is not independent interaction-analysis coding",
+    "assigned condition is not verified actual assistance use",
+    "automated extraction availability is not independently established measurement accuracy",
+    "statistical sample group differences do not establish replicable prediction or causal effects"
+  ]
+}

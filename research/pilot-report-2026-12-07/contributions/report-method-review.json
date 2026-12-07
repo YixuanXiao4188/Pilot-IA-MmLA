@@ -1,0 +1,99 @@
+{
+  "review": "Independent academic content/method/reference review",
+  "reviewed_files": {
+    "research/pilot-report-2026-12-07/manuscript.md": "76547d7ff19731940d639baa0320f4f3421768a6a75f573fccc71986f5a97626",
+    "research/pilot-report-2026-12-07/compose_report.py": "18e29879eccfce6929be1362386721554cff7e4c94b95ad1fdb21dcdb7605c53"
+  },
+  "new_analysis_performed": false,
+  "main_source_edits": false,
+  "blocking_errors": [],
+  "fix_suggestions": [
+    {
+      "priority": "P1",
+      "id": "bibliography_generation",
+      "location": "compose_report.py bibliography loop near lines291–293; manuscript References",
+      "demonstrated_issue": "The reference list sorts by the authors string/list when entry is absent, yielding given-name order; URL membership is tested against absent entry instead of the citation actually rendered, so existing DOI/URLs are appended again. Duplicated URLs are visible in every DOI entry in the reviewed mirror.",
+      "supported_fix": "Resolve one chosen entry = entry or citation or title; sort by the family-first chosen citation (or explicit family name); append URL only when absent from that chosen text.",
+      "status": "resolved",
+      "resolution_verification": "Current generated source and/or final-v3 displayed pages inspected; parent applied supported correction."
+    },
+    {
+      "priority": "P1",
+      "id": "markdown_citation_mirror",
+      "location": "compose_report.py p() near lines50–54; manuscript background and References",
+      "demonstrated_issue": "Native footnote markers are appended to DOCX paragraphs but not to the Markdown mirror. The Markdown body therefore loses the source-to-claim references present in Word.",
+      "supported_fix": "Emit stable Markdown footnote markers or author-date reference keys into md alongside native notes, and supply matching definitions.",
+      "status": "resolved",
+      "resolution_verification": "Current generated source and/or final-v3 displayed pages inspected; parent applied supported correction."
+    },
+    {
+      "priority": "P1",
+      "id": "reading_actual_use_wording",
+      "location": "manuscript section7.3",
+      "demonstrated_issue": "Calling the comparison a final non-assisted task states tool absence more strongly than the logs establish. The procedure instructed stopping Cluely; actual use/off state was not authenticated.",
+      "supported_fix": "Use final reading/paraphrasing task under instructions to stop assistance, or simply final reference task.",
+      "status": "resolved",
+      "resolution_verification": "Current generated source and/or final-v3 displayed pages inspected; parent applied supported correction."
+    },
+    {
+      "priority": "P1",
+      "id": "baseline_term",
+      "location": "manuscript section9.2",
+      "demonstrated_issue": "The proposed condition-only baseline is ambiguous because condition is the prediction target. Existing valid baselines are no-feature/intercept-only or fixed/training-prior references.",
+      "supported_fix": "Replace condition-only baseline with no-information/intercept-only baseline using training-only class prevalence, while retaining fixed p=.5 reference.",
+      "status": "resolved",
+      "resolution_verification": "Current generated source and/or final-v3 displayed pages inspected; parent applied supported correction."
+    },
+    {
+      "priority": "P1",
+      "id": "report_denominator_comparison",
+      "location": "manuscript sections5.3/6.2 and retrospective reference in6.8",
+      "demonstrated_issue": "The six-profile denominator is correctly specified, but its deliberate difference from the original Stage1 all-substantive denominator is not stated directly. The latter included custom reports as known substantive time.",
+      "supported_fix": "Add one sentence: The six-protocol denominator differs from the Stage1 target denominator, which included all substantive reports including custom categories; profile/reference and predicted-mode results therefore do not isolate a single information bottleneck.",
+      "status": "resolved",
+      "resolution_verification": "Current generated source and/or final-v3 displayed pages inspected; parent applied supported correction."
+    }
+  ],
+  "verified_boundaries": [
+    "Researcher-assigned app path; external randomization unknown; no crossover/live responsive interviewer",
+    "Immediate replay not uniformly followed; first-ever-add versus retained creation timing distinguished",
+    "Final task is reading plus paraphrasing and occurred soon after interview capture; it is not pretreatment calibration",
+    "Six-reported-mode profiles, six-predicted-mode trajectories, raw18 ranking and actual assistance truth kept separate",
+    "Conditional report shares can overlap and do not measure private thinking quantity",
+    "Reported six-mode group values/p/BH agree with audited outputs; no corrected significant mode association",
+    "Raw18 ranking is marginal ordering, not accuracy/confidence or permanent irrelevance",
+    "Seven-person unit retained; corrections scoped to relevant exploratory families; no untouched external-validation claim",
+    "Sparse scope sensitivity and differently failing5/7representations not treated as superior or an ensemble validation",
+    "Task/TTS confounding, geometry, source clocks and annotation-interface effects disclosed without asserting a sole cause",
+    "Author/recruitment/demographic/ethics/actual-use/learning/quality facts explicitly unavailable",
+    "IAcase collection, modality ablation, calibrated pupil/gaze targets and measurement validation explicitly unfinished",
+    "Literature read scopes and versions transparent; no additive20+14replication claim"
+  ],
+  "render_review": {
+    "status": "PASS",
+    "assigned_pages": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "receipt": "$PROJECT_ROOT/research/pilot-report-2026-12-07/contributions/report-render-method-review-v3.json",
+    "blocking_errors": []
+  },
+  "overall": "No demonstrated core statistical or construct blocker. All five prior P1 suggestions are resolved in current generated source. Assigned rendered-v3 pages16–29 inspected in full images and passed.",
+  "final_reviewed_files": {
+    "research/pilot-report-2026-12-07/manuscript.md": "37dadb44c4510c4c4687b3d9cc0589c7a09fe2a57ea79821b54317f818fca42c",
+    "research/pilot-report-2026-12-07/compose_report.py": "a6bd1435d80cc21ce8695545b3960cae7c63ebb14a3900514886c11be6812971"
+  },
+  "last_reviewed_utc": "2026-12-07T20:30:38.270105+00:00"
+}

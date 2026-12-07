@@ -1,0 +1,54 @@
+{
+  "id": "N01",
+  "title": "Interactional integration of talk and note-taking",
+  "authors": [
+    "Søren Beck Nielsen"
+  ],
+  "year": 2021,
+  "doi": "10.2478/plc-2021-0007",
+  "citation": "Nielsen, Søren Beck. 2021. “Interactional Integration of Talk and Note-Taking.” Psychology of Language and Communication25(1):145–167.",
+  "full_text_url": "https://reference-global.com/download/article/10.2478/plc-2021-0007.pdf",
+  "source_files": [
+    "sources/F02_Nielsen.pdf",
+    "sources/F02_Nielsen.txt"
+  ],
+  "read_scope": "Data/methods pp.148–150;Table1p.150; typing/talk and recipiency analyses pp.150–159;concluding remarks pp.159–160 and transcription appendixp.161.",
+  "evidence_kind": "naturalistic conversation analysis of multiactivity",
+  "construct": "How participants coordinate talking/listening and computer note-taking",
+  "sample": "FiveDanish monitoring visits filmed;one handwriting visit excluded because action boundaries were difficult to establish;fourvisits/381.86minutes,439writingsequences;fourfemale representatives.",
+  "features": [
+    "typing/writing onset and cessation",
+    "overlap with another person’s talk",
+    "minimal response tokens during writing",
+    "brief writing suspension and reorientation to speaker",
+    "resumption and sequential position"
+  ],
+  "reference_label": "Observable typing sound/body orientation and the other participant’s subsequent actions; computer text content was not visible.",
+  "verified_results": [
+    "Table1 reports439writingsequences across381.86minutes and61.32minutes writing.",
+    "The reported17% is the rounded mean of recording-level writing percentages, not a universal attention allocation or a cognitive-capacity score.",
+    "Minimal tokens and temporary suspensions of typing can sustain concurrent participation; writing and listening are not treated as mutually exclusive."
+  ],
+  "critical_assessment": [
+    "Strong evidence for temporal, publicly accountable coordination in a bounded institution. Four visits do not establish an individual or general activity-classification model.",
+    "Excluded handwriting illustrates an assessability requirement, not an absence of the activity. Preserve unknown intervals and require visible/audible action evidence.",
+    "A downward look does not establish writing, reading or the content/source of information. The source itself lacks access to typed content. A prerecorded question has no live recipient uptake, so that interactional function cannot simply be transferred."
+  ],
+  "feature_decision": "Prioritize directly evidenced material-action episodes, overlap/suspension/resumption and response coordination; retain simultaneous activities and task context.",
+  "locators": [
+    "Journalpp.148–150/PDFpp.4–6 methods and Table1",
+    "Journalpp.154–157 minimal tokens",
+    "Journalpp.157–160 Excerpt5 and conclusions"
+  ],
+  "limits": [
+    "Four institutional visits, not a general population sample",
+    "No typed-content ground truth",
+    "No held-out detector or private cognitive-state measure"
+  ],
+  "review_date": "2026-12-06",
+  "reviewer_inference_label": "Critical assessment and feature decisions are this review’s interpretation, not author-tested detector claims.",
+  "source_sha256": {
+    "sources/F02_Nielsen.pdf": "9cd679a5b1d9af8b6722c1f0ee55933dded2aa0f1f0c19805b162e0be3c065d9",
+    "sources/F02_Nielsen.txt": "d4ee0f4aba801a8f6e3565c923f32c6b55b85a2db7c3eba77b61a91e497247d8"
+  }
+}

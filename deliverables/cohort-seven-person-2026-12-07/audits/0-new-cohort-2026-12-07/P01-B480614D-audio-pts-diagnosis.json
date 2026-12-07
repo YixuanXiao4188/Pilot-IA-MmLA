@@ -1,0 +1,504 @@
+{
+  "status": "diagnosis_complete_no_repair",
+  "started_utc": "2026-12-07T13:06:42.786713+00:00",
+  "completed_utc": "2026-12-07T13:06:44.136485+00:00",
+  "elapsed_seconds": 1.3497840000200085,
+  "source_relative_file": "recordings/interview-B480614D-2852-430A-89F9-89CD0E0B1525.mov",
+  "source_sha256": "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2",
+  "archive_size_mtime_unchanged": true,
+  "native_frame_count": 6187,
+  "native_nonpositive_start_deltas": 0,
+  "native_overlapping_span_count": 3,
+  "resampled_frame_count": 6188,
+  "resampled_overlap_count": 3,
+  "overlaps": [
+    {
+      "current": {
+        "resampled_index": 7,
+        "emitted_from_input_frame": 7,
+        "pts": 2116,
+        "time_base": "1/16000",
+        "source_t": 0.13225,
+        "sample_rate": 16000,
+        "samples": 341,
+        "start_sample_index": 2116,
+        "end_sample_index": 2457,
+        "delta_from_previous_end_samples": -257
+      },
+      "previous": {
+        "resampled_index": 6,
+        "emitted_from_input_frame": 6,
+        "pts": 2032,
+        "time_base": "1/16000",
+        "source_t": 0.127,
+        "sample_rate": 16000,
+        "samples": 341,
+        "start_sample_index": 2032,
+        "end_sample_index": 2373,
+        "delta_from_previous_end_samples": 0
+      },
+      "overlap_samples_16k": 257,
+      "overlap_source_interval": [
+        0.13225,
+        0.1483125
+      ],
+      "overlap_samples_equal": false,
+      "overlap_mean_absolute_amplitude_difference": 0.0027129866648465395,
+      "resampled_neighborhood": [
+        {
+          "resampled_index": 5,
+          "emitted_from_input_frame": 5,
+          "pts": 1690,
+          "time_base": "1/16000",
+          "source_t": 0.105625,
+          "sample_rate": 16000,
+          "samples": 342,
+          "start_sample_index": 1690,
+          "end_sample_index": 2032,
+          "delta_from_previous_end_samples": 0
+        },
+        {
+          "resampled_index": 6,
+          "emitted_from_input_frame": 6,
+          "pts": 2032,
+          "time_base": "1/16000",
+          "source_t": 0.127,
+          "sample_rate": 16000,
+          "samples": 341,
+          "start_sample_index": 2032,
+          "end_sample_index": 2373,
+          "delta_from_previous_end_samples": 0
+        },
+        {
+          "resampled_index": 7,
+          "emitted_from_input_frame": 7,
+          "pts": 2116,
+          "time_base": "1/16000",
+          "source_t": 0.13225,
+          "sample_rate": 16000,
+          "samples": 341,
+          "start_sample_index": 2116,
+          "end_sample_index": 2457,
+          "delta_from_previous_end_samples": -257
+        },
+        {
+          "resampled_index": 8,
+          "emitted_from_input_frame": 8,
+          "pts": 2457,
+          "time_base": "1/16000",
+          "source_t": 0.1535625,
+          "sample_rate": 16000,
+          "samples": 342,
+          "start_sample_index": 2457,
+          "end_sample_index": 2799,
+          "delta_from_previous_end_samples": 0
+        },
+        {
+          "resampled_index": 9,
+          "emitted_from_input_frame": 9,
+          "pts": 2799,
+          "time_base": "1/16000",
+          "source_t": 0.1749375,
+          "sample_rate": 16000,
+          "samples": 341,
+          "start_sample_index": 2799,
+          "end_sample_index": 3140,
+          "delta_from_previous_end_samples": 0
+        }
+      ],
+      "native_neighborhood": [
+        {
+          "input_frame_index": 5,
+          "pts": 5120,
+          "dts": 5120,
+          "time_base": "1/48000",
+          "source_t": 0.10666666666666667,
+          "samples": 1024,
+          "sample_rate": 48000,
+          "source_end": 0.128,
+          "delta_from_previous_end_samples_native": 0.0,
+          "source_end_fraction": "16/125"
+        },
+        {
+          "input_frame_index": 6,
+          "pts": 6144,
+          "dts": 6144,
+          "time_base": "1/48000",
+          "source_t": 0.128,
+          "samples": 1024,
+          "sample_rate": 48000,
+          "source_end": 0.14933333333333335,
+          "delta_from_previous_end_samples_native": 0.0,
+          "source_end_fraction": "56/375"
+        },
+        {
+          "input_frame_index": 7,
+          "pts": 6398,
+          "dts": 6398,
+          "time_base": "1/48000",
+          "source_t": 0.13329166666666667,
+          "samples": 1024,
+          "sample_rate": 48000,
+          "source_end": 0.154625,
+          "delta_from_previous_end_samples_native": -770.0,
+          "source_end_fraction": "1237/8000"
+        },
+        {
+          "input_frame_index": 8,
+          "pts": 7422,
+          "dts": 7422,
+          "time_base": "1/48000",
+          "source_t": 0.154625,
+          "samples": 1024,
+          "sample_rate": 48000,
+          "source_end": 0.17595833333333333,
+          "delta_from_previous_end_samples_native": 0.0,
+          "source_end_fraction": "4223/24000"
+        },
+        {
+          "input_frame_index": 9,
+          "pts": 8446,
+          "dts": 8446,
+          "time_base": "1/48000",
+          "source_t": 0.17595833333333333,
+          "samples": 1024,
+          "sample_rate": 48000,
+          "source_end": 0.19729166666666667,
+          "delta_from_previous_end_samples_native": 0.0,
+          "source_end_fraction": "947/4800"
+        }
+      ]
+    },
+    {
+      "current": {
+        "resampled_index": 15,
+        "emitted_from_input_frame": 15,
+        "pts": 4720,
+        "time_base": "1/16000",
+        "source_t": 0.295,
+        "sample_rate": 16000,
+        "samples": 341,
+        "start_sample_index": 4720,
+        "end_sample_index": 5061,
+        "delta_from_previous_end_samples": -127
+      },
+      "previous": {
+        "resampled_index": 14,
+        "emitted_from_input_frame": 14,
+        "pts": 4505,
+        "time_base": "1/16000",
+        "source_t": 0.2815625,
+        "sample_rate": 16000,
+        "samples": 342,
+        "start_sample_index": 4505,
+        "end_sample_index": 4847,
+        "delta_from_previous_end_samples": 0
+      },
+      "overlap_samples_16k": 127,
+      "overlap_source_interval": [
+        0.295,
+        0.3029375
+      ],
+      "overlap_samples_equal": false,
+      "overlap_mean_absolute_amplitude_difference": 0.0016028992831707,
+      "resampled_neighborhood": [
+        {
+          "resampled_index": 13,
+          "emitted_from_input_frame": 13,
+          "pts": 4164,
+          "time_base": "1/16000",
+          "source_t": 0.26025,
+          "sample_rate": 16000,
+          "samples": 341,
+          "start_sample_index": 4164,
+          "end_sample_index": 4505,
+          "delta_from_previous_end_samples": 0
+        },
+        {
+          "resampled_index": 14,
+          "emitted_from_input_frame": 14,
+          "pts": 4505,
+          "time_base": "1/16000",
+          "source_t": 0.2815625,
+          "sample_rate": 16000,
+          "samples": 342,
+          "start_sample_index": 4505,
+          "end_sample_index": 4847,
+          "delta_from_previous_end_samples": 0
+        },
+        {
+          "resampled_index": 15,
+          "emitted_from_input_frame": 15,
+          "pts": 4720,
+          "time_base": "1/16000",
+          "source_t": 0.295,
+          "sample_rate": 16000,
+          "samples": 341,
+          "start_sample_index": 4720,
+          "end_sample_index": 5061,
+          "delta_from_previous_end_samples": -127
+        },
+        {
+          "resampled_index": 16,
+          "emitted_from_input_frame": 16,
+          "pts": 5061,
+          "time_base": "1/16000",
+          "source_t": 0.3163125,
+          "sample_rate": 16000,
+          "samples": 341,
+          "start_sample_index": 5061,
+          "end_sample_index": 5402,
+          "delta_from_previous_end_samples": 0
+        },
+        {
+          "resampled_index": 17,
+          "emitted_from_input_frame": 17,
+          "pts": 5402,
+          "time_base": "1/16000",
+          "source_t": 0.337625,
+          "sample_rate": 16000,
+          "samples": 342,
+          "start_sample_index": 5402,
+          "end_sample_index": 5744,
+          "delta_from_previous_end_samples": 0
+        }
+      ],
+      "native_neighborhood": [
+        {
+          "input_frame_index": 13,
+          "pts": 12542,
+          "dts": 12542,
+          "time_base": "1/48000",
+          "source_t": 0.26129166666666664,
+          "samples": 1024,
+          "sample_rate": 48000,
+          "source_end": 0.282625,
+          "delta_from_previous_end_samples_native": 0.0,
+          "source_end_fraction": "2261/8000"
+        },
+        {
+          "input_frame_index": 14,
+          "pts": 13566,
+          "dts": 13566,
+          "time_base": "1/48000",
+          "source_t": 0.282625,
+          "samples": 1024,
+          "sample_rate": 48000,
+          "source_end": 0.30395833333333333,
+          "delta_from_previous_end_samples_native": 0.0,
+          "source_end_fraction": "1459/4800"
+        },
+        {
+          "input_frame_index": 15,
+          "pts": 14209,
+          "dts": 14209,
+          "time_base": "1/48000",
+          "source_t": 0.29602083333333334,
+          "samples": 1024,
+          "sample_rate": 48000,
+          "source_end": 0.31735416666666666,
+          "delta_from_previous_end_samples_native": -381.0,
+          "source_end_fraction": "15233/48000"
+        },
+        {
+          "input_frame_index": 16,
+          "pts": 15233,
+          "dts": 15233,
+          "time_base": "1/48000",
+          "source_t": 0.31735416666666666,
+          "samples": 1024,
+          "sample_rate": 48000,
+          "source_end": 0.3386875,
+          "delta_from_previous_end_samples_native": 0.0,
+          "source_end_fraction": "5419/16000"
+        },
+        {
+          "input_frame_index": 17,
+          "pts": 16257,
+          "dts": 16257,
+          "time_base": "1/48000",
+          "source_t": 0.3386875,
+          "samples": 1024,
+          "sample_rate": 48000,
+          "source_end": 0.36002083333333335,
+          "delta_from_previous_end_samples_native": 0.0,
+          "source_end_fraction": "17281/48000"
+        }
+      ]
+    },
+    {
+      "current": {
+        "resampled_index": 52,
+        "emitted_from_input_frame": 52,
+        "pts": 17048,
+        "time_base": "1/16000",
+        "source_t": 1.0655,
+        "sample_rate": 16000,
+        "samples": 341,
+        "start_sample_index": 17048,
+        "end_sample_index": 17389,
+        "delta_from_previous_end_samples": -301
+      },
+      "previous": {
+        "resampled_index": 51,
+        "emitted_from_input_frame": 51,
+        "pts": 17008,
+        "time_base": "1/16000",
+        "source_t": 1.063,
+        "sample_rate": 16000,
+        "samples": 341,
+        "start_sample_index": 17008,
+        "end_sample_index": 17349,
+        "delta_from_previous_end_samples": 0
+      },
+      "overlap_samples_16k": 301,
+      "overlap_source_interval": [
+        1.0655,
+        1.0843125
+      ],
+      "overlap_samples_equal": false,
+      "overlap_mean_absolute_amplitude_difference": 0.002231094054877758,
+      "resampled_neighborhood": [
+        {
+          "resampled_index": 50,
+          "emitted_from_input_frame": 50,
+          "pts": 16666,
+          "time_base": "1/16000",
+          "source_t": 1.041625,
+          "sample_rate": 16000,
+          "samples": 342,
+          "start_sample_index": 16666,
+          "end_sample_index": 17008,
+          "delta_from_previous_end_samples": 0
+        },
+        {
+          "resampled_index": 51,
+          "emitted_from_input_frame": 51,
+          "pts": 17008,
+          "time_base": "1/16000",
+          "source_t": 1.063,
+          "sample_rate": 16000,
+          "samples": 341,
+          "start_sample_index": 17008,
+          "end_sample_index": 17349,
+          "delta_from_previous_end_samples": 0
+        },
+        {
+          "resampled_index": 52,
+          "emitted_from_input_frame": 52,
+          "pts": 17048,
+          "time_base": "1/16000",
+          "source_t": 1.0655,
+          "sample_rate": 16000,
+          "samples": 341,
+          "start_sample_index": 17048,
+          "end_sample_index": 17389,
+          "delta_from_previous_end_samples": -301
+        },
+        {
+          "resampled_index": 53,
+          "emitted_from_input_frame": 53,
+          "pts": 17389,
+          "time_base": "1/16000",
+          "source_t": 1.0868125,
+          "sample_rate": 16000,
+          "samples": 342,
+          "start_sample_index": 17389,
+          "end_sample_index": 17731,
+          "delta_from_previous_end_samples": 0
+        },
+        {
+          "resampled_index": 54,
+          "emitted_from_input_frame": 54,
+          "pts": 17731,
+          "time_base": "1/16000",
+          "source_t": 1.1081875,
+          "sample_rate": 16000,
+          "samples": 341,
+          "start_sample_index": 17731,
+          "end_sample_index": 18072,
+          "delta_from_previous_end_samples": 0
+        }
+      ],
+      "native_neighborhood": [
+        {
+          "input_frame_index": 50,
+          "pts": 50049,
+          "dts": 50049,
+          "time_base": "1/48000",
+          "source_t": 1.0426875,
+          "samples": 1024,
+          "sample_rate": 48000,
+          "source_end": 1.0640208333333334,
+          "delta_from_previous_end_samples_native": 0.0,
+          "source_end_fraction": "51073/48000"
+        },
+        {
+          "input_frame_index": 51,
+          "pts": 51073,
+          "dts": 51073,
+          "time_base": "1/48000",
+          "source_t": 1.0640208333333334,
+          "samples": 1024,
+          "sample_rate": 48000,
+          "source_end": 1.0853541666666666,
+          "delta_from_previous_end_samples_native": 0.0,
+          "source_end_fraction": "52097/48000"
+        },
+        {
+          "input_frame_index": 52,
+          "pts": 51194,
+          "dts": 51194,
+          "time_base": "1/48000",
+          "source_t": 1.0665416666666667,
+          "samples": 1024,
+          "sample_rate": 48000,
+          "source_end": 1.087875,
+          "delta_from_previous_end_samples_native": -903.0,
+          "source_end_fraction": "8703/8000"
+        },
+        {
+          "input_frame_index": 53,
+          "pts": 52218,
+          "dts": 52218,
+          "time_base": "1/48000",
+          "source_t": 1.087875,
+          "samples": 1024,
+          "sample_rate": 48000,
+          "source_end": 1.1092083333333334,
+          "delta_from_previous_end_samples_native": 0.0,
+          "source_end_fraction": "26621/24000"
+        },
+        {
+          "input_frame_index": 54,
+          "pts": 53242,
+          "dts": 53242,
+          "time_base": "1/48000",
+          "source_t": 1.1092083333333334,
+          "samples": 1024,
+          "sample_rate": 48000,
+          "source_end": 1.1305416666666666,
+          "delta_from_previous_end_samples_native": 0.0,
+          "source_end_fraction": "27133/24000"
+        }
+      ]
+    }
+  ],
+  "resampling_errors": [],
+  "metadata_files": {
+    "native": {
+      "path": "$PROJECT_ROOT/.local-data/extraction-audit/new-cohort-2026-12-07/P01-B480614D-audio-native-pts.jsonl.gz",
+      "sha256": "1a4b2829052fe41ab8fb5a67de50192826b3c8b59e9d821132f97dd469b06b99"
+    },
+    "resampled": {
+      "path": "$PROJECT_ROOT/.local-data/extraction-audit/new-cohort-2026-12-07/P01-B480614D-audio-resampled-pts.jsonl.gz",
+      "sha256": "a42a72bc77a27a03d91480ae53cf7c0336f238fbb7496df83e184424716ec2c9"
+    }
+  },
+  "script_sha256": "16009eff7f6b96173b1dc7b40562f76274dda4afc9895d0cc84558b3cbb334d2",
+  "limitations": [
+    "Original source bytes, receipt flags and data were not modified.",
+    "No ASR/VAD/NN or corrected waveform was produced.",
+    "Monotonic frame starts do not establish nonoverlapping sample exposure."
+  ]
+}

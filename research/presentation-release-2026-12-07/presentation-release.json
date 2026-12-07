@@ -1,0 +1,15 @@
+{
+  "status": "ready",
+  "main_slides": 24,
+  "backup_slides": 8,
+  "native_tables": 17,
+  "native_charts": 6,
+  "embedded_workbooks": 6,
+  "speaker_note_slides": 32,
+  "file_sha256": "d53617f3e9cb3ef1a8a92e95f92895367bcc259f67c5a87744cc65e589b4d302",
+  "native_powerpoint_application_tested": false,
+  "structural_font_geometry_workbook_and_first_party_import_checks": "passed",
+  "saved_cloud_artifact_ref": "artifact_external_8480a8d3-073c-4872-9d42-80fd28661852",
+  "saved_cloud_page_id": "page_a89e7bb2c9b88191a5bea8e99f1bfac9",
+  "source_report": "deliverables/pilot-report-2026-12-07/AI-Assistance-Mock-Interview-Pilot-Report.docx"
+}

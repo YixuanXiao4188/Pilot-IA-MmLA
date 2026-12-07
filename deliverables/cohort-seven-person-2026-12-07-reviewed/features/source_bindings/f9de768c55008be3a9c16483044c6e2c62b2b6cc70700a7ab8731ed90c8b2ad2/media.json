@@ -1,0 +1,84 @@
+{
+  "path": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/.media-cache/clip-rab2s102/source.mov",
+  "size_bytes": 239490894,
+  "timestamp_basis": "decoded PTS minus container start (seconds)",
+  "full_decode_requested": true,
+  "issues": [
+    "Nonmonotonic video PTS"
+  ],
+  "streams": [
+    {
+      "index": 0,
+      "type": "video",
+      "codec": "h264",
+      "start_seconds": 0.0,
+      "duration_seconds": 133.02416,
+      "width": 1920,
+      "height": 1080,
+      "nominal_fps": 29.818900808593735,
+      "display_rotation_counterclockwise_degrees": 0.0,
+      "model_input_orientation": {
+        "counterclockwise_quarter_turns": 0,
+        "horizontal_flip_after_rotation": false
+      },
+      "display_width": 1920,
+      "display_height": 1080
+    },
+    {
+      "index": 1,
+      "type": "audio",
+      "codec": "aac",
+      "start_seconds": 0.0,
+      "duration_seconds": 131.96535416666666,
+      "sample_rate": 48000,
+      "channels": 1
+    }
+  ],
+  "origin_seconds": 0.0,
+  "container_duration_seconds": 133.02416,
+  "decoded": {
+    "0": {
+      "frames": 3991,
+      "first_t": 0.0,
+      "last_t": 133.02,
+      "nonmonotonic": 1,
+      "largest_gap_seconds": 0.09999
+    },
+    "1": {
+      "frames": 6187,
+      "first_t": 0.0,
+      "last_t": 131.92520833333333,
+      "nonmonotonic": 0,
+      "largest_gap_seconds": 0.021333333333359406
+    }
+  },
+  "first_audio_minus_video_seconds": 0.0,
+  "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+  "status": "fail",
+  "processing_admissible": true,
+  "source_timing_recovery": {
+    "policy": "exact-duplicate-video-PTS-quarantine-v1",
+    "source_sha256": "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2",
+    "decoded_video_frames": 3991,
+    "presented_video_frames": 3990,
+    "discarded_zero_exposure_frame_indices": [
+      31
+    ],
+    "retained_duplicate_frame_index": 32,
+    "duplicate_pts_seconds": 1.09986,
+    "masked_visual_windows": [
+      [
+        0,
+        5
+      ]
+    ],
+    "original_media_status": "fail",
+    "original_media_issues": [
+      "Nonmonotonic video PTS"
+    ],
+    "no_source_bytes_changed": true,
+    "no_clock_shift": true,
+    "runtime_trace_sha256": "a6f4ecb4396db6978e7694d9b46a8ec3650c808741625abfa101997147e9765a",
+    "runtime_full_trace_checked": true
+  }
+}

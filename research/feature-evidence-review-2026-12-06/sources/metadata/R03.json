@@ -1,0 +1,473 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          4
+        ]
+      ],
+      "date-time": "2026-11-04T23:06:04Z",
+      "timestamp": 1793833564781,
+      "version": "4.6.1"
+    },
+    "reference-count": 39,
+    "publisher": "American Psychological Association (APA)",
+    "issue": "3",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Developmental Psychology"
+    ],
+    "DOI": "10.1037/0012-1649.38.3.438",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2005,
+          10,
+          7
+        ]
+      ],
+      "date-time": "2005-10-07T19:17:25Z",
+      "timestamp": 1128712645000
+    },
+    "page": "438-445",
+    "source": "Crossref",
+    "is-referenced-by-count": 126,
+    "title": [
+      "Development of gaze aversion as disengagement from visual information."
+    ],
+    "prefix": "10.1037",
+    "volume": "38",
+    "author": [
+      {
+        "given": "G.",
+        "family": "Doherty-Sneddon",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "V.",
+        "family": "Bruce",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "L.",
+        "family": "Bonner",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "S.",
+        "family": "Longbotham",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "C.",
+        "family": "Doyle",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "15",
+    "published-online": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "r1_10.1037/0012-1649.38.3.438",
+        "unstructured": "Baron-Cohen. Reading the eyes: Evidence of the role of perception in the development of a theory of mind. 6 173 1992"
+      },
+      {
+        "key": "r2_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "crossref",
+        "first-page": "243",
+        "DOI": "10.1111/j.2044-8309.1981.tb00493.x",
+        "article-title": "A further investigation of the cognitive interference hypothesis of gaze patterns during conversation.",
+        "volume": "20",
+        "author": "Beattie",
+        "year": "1981",
+        "journal-title": "The British Journal of Social Psychology",
+        "ISSN": "https://id.crossref.org/issn/0144-6665",
+        "issn-type": "print"
+      },
+      {
+        "key": "r3_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1177/002383099403700101",
+        "article-title": "The effects of eye-contact on dialogue and performance in a co-operative problem solving task.",
+        "volume": "37",
+        "author": "Boyle",
+        "year": "1994",
+        "journal-title": "Language and Speech",
+        "ISSN": "https://id.crossref.org/issn/0023-8309",
+        "issn-type": "print"
+      },
+      {
+        "key": "r4_10.1037/0012-1649.38.3.438",
+        "first-page": "271",
+        "article-title": "Early social interaction and language acquisition.",
+        "volume-title": "Studies in mother-infant interaction",
+        "author": "Bruner",
+        "year": "1977"
+      },
+      {
+        "key": "r5_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "crossref",
+        "first-page": "127",
+        "DOI": "10.1037/10096-006",
+        "article-title": "Grounding in communication.",
+        "volume-title": "Perspectives on socially shared cognition",
+        "author": "Clark",
+        "year": "1991"
+      },
+      {
+        "key": "r6_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0028-3932(88)90007-3"
+      },
+      {
+        "key": "r7_10.1037/0012-1649.38.3.438",
+        "unstructured": "Doherty-Sneddon. 1995"
+      },
+      {
+        "key": "r8_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "crossref",
+        "first-page": "949",
+        "DOI": "10.1111/j.1469-7610.1996.tb01492.x",
+        "article-title": "Visual signals and the communication abilities of children.",
+        "volume": "37",
+        "author": "Doherty-Sneddon",
+        "year": "1996",
+        "journal-title": "Journal of Child Psychology and Psychiatry, and Allied Disciplines",
+        "ISSN": "https://id.crossref.org/issn/0021-9630",
+        "issn-type": "print"
+      },
+      {
+        "key": "r9_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "crossref",
+        "first-page": "909",
+        "DOI": "10.3758/BF03195753",
+        "article-title": "Cognitive demands of face processing.",
+        "volume": "29",
+        "author": "Doherty-Sneddon",
+        "year": "2001",
+        "journal-title": "Memory & Cognition",
+        "ISSN": "https://id.crossref.org/issn/0090-502X",
+        "issn-type": "print"
+      },
+      {
+        "key": "r10_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1348/026151000165878"
+      },
+      {
+        "key": "r11_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/135062899394920"
+      },
+      {
+        "key": "r12_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "crossref",
+        "first-page": "233",
+        "DOI": "10.1111/j.2044-8309.1981.tb00492.x",
+        "article-title": "From gaze aversion to eye-movement suppression: An investigation of the cognitive interference explanation of gaze patterns during conversation.",
+        "volume": "20",
+        "author": "Ehrlichman",
+        "year": "1981",
+        "journal-title": "The British Journal of Social Psychology",
+        "ISSN": "https://id.crossref.org/issn/0144-6665",
+        "issn-type": "print"
+      },
+      {
+        "key": "r13_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/BF00986133"
+      },
+      {
+        "key": "r14_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "crossref",
+        "first-page": "139",
+        "DOI": "10.1016/S0166-4115(08)60454-9",
+        "article-title": "Relations between components of visual attention.",
+        "volume-title": "The development of attention: Research and theory",
+        "author": "Enns",
+        "year": "1990"
+      },
+      {
+        "key": "r15_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0022-0965(85)90093-1"
+      },
+      {
+        "key": "r16_10.1037/0012-1649.38.3.438",
+        "unstructured": "Feyereisen. Gaze direction in aphasics during speaking: A pilot study. 1 287 1981"
+      },
+      {
+        "key": "r17_10.1037/0012-1649.38.3.438",
+        "volume-title": "Memory enhancing techniques for investigative interviewing: The cognitive interview.",
+        "author": "Fisher",
+        "year": "1992"
+      },
+      {
+        "key": "r18_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1017/S0140525X97000010"
+      },
+      {
+        "key": "r19_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "crossref",
+        "first-page": "651",
+        "DOI": "10.3758/BF03211385",
+        "article-title": "Averting the gaze disengages the environment and facilitates remembering.",
+        "volume": "26",
+        "author": "Glenberg",
+        "year": "1998",
+        "journal-title": "Memory & Cognition",
+        "ISSN": "https://id.crossref.org/issn/0090-502X",
+        "issn-type": "print"
+      },
+      {
+        "key": "r20_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/1467-8624.00138"
+      },
+      {
+        "key": "r21_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1207/s1532690xci0903_2"
+      },
+      {
+        "key": "r22_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Hanley. Impairment of the visuo-spatial sketch pad. 43A 1 101 1991",
+        "DOI": "10.1080/14640749108401001"
+      },
+      {
+        "key": "r23_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0001-6918(67)90005-4"
+      },
+      {
+        "key": "r24_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/027249800410562"
+      },
+      {
+        "key": "r25_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/135062899394939"
+      },
+      {
+        "key": "r26_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1037/0096-1523.26.2.747"
+      },
+      {
+        "key": "r27_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1037/0096-1523.22.6.1357"
+      },
+      {
+        "key": "r28_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1037/h0034929"
+      },
+      {
+        "key": "r29_10.1037/0012-1649.38.3.438",
+        "unstructured": "Longbotham. 2001"
+      },
+      {
+        "key": "r30_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1037/0033-295X.92.3.350"
+      },
+      {
+        "key": "r31_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1037/h0036556"
+      },
+      {
+        "key": "r32_10.1037/0012-1649.38.3.438",
+        "first-page": "281",
+        "article-title": "Dimensions of social sensitivity in two types of learning-disabled children.",
+        "volume-title": "Neuropsychology of learning disabilities: Essentials of subtype analysis",
+        "author": "Ozols",
+        "year": "1985"
+      },
+      {
+        "key": "r33_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0022-0965(91)90039-U"
+      },
+      {
+        "key": "r34_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/1467-9280.00317"
+      },
+      {
+        "key": "r35_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0022-0965(91)90087-9"
+      },
+      {
+        "key": "r36_10.1037/0012-1649.38.3.438",
+        "volume-title": "The first relationship: Infant and mother. London",
+        "author": "Stern",
+        "year": "1977"
+      },
+      {
+        "key": "r37_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1037/11193-000",
+        "volume-title": "Thought and language.",
+        "author": "Vygotsky",
+        "year": "1962"
+      },
+      {
+        "key": "r38_10.1037/0012-1649.38.3.438",
+        "volume-title": "Wechsler Preschool and Primary Scale of Intelligence.",
+        "author": "Wechsler",
+        "year": "1967"
+      },
+      {
+        "key": "r39_10.1037/0012-1649.38.3.438",
+        "doi-asserted-by": "crossref",
+        "first-page": "89",
+        "DOI": "10.1111/j.1469-7610.1976.tb00381.x",
+        "article-title": "The role of tutoring in problem solving.",
+        "volume": "17",
+        "author": "Wood",
+        "year": "1976",
+        "journal-title": "Journal of Child Psychology and Psychiatry, and Allied Disciplines",
+        "ISSN": "https://id.crossref.org/issn/0021-9630",
+        "issn-type": "print"
+      }
+    ],
+    "container-title": [
+      "Developmental Psychology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "http://psycnet.apa.org/journals/dev/38/3/438.pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2024,
+          2,
+          6
+        ]
+      ],
+      "date-time": "2024-02-06T20:21:14Z",
+      "timestamp": 1707250874000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://doi.apa.org/doi/10.1037/0012-1649.38.3.438"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "references-count": 39,
+    "aliases": [
+      "10.1037//0012-1649.38.3.438"
+    ],
+    "journal-issue": {
+      "issue": "3",
+      "published-online": {
+        "date-parts": [
+          [
+            2002
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "2002-12745-009",
+      "12005386"
+    ],
+    "URL": "https://doi.org/10.1037/0012-1649.38.3.438",
+    "relation": {},
+    "ISSN": [
+      "1939-0599",
+      "0012-1649"
+    ],
+    "issn-type": [
+      {
+        "value": "1939-0599",
+        "type": "electronic"
+      },
+      {
+        "value": "0012-1649",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    }
+  }
+}

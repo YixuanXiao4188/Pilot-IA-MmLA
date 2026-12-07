@@ -1,0 +1,159 @@
+{
+  "status": "frozen_audio_only_source_recovery",
+  "created_utc": "2026-12-07T13:17:56.458841+00:00",
+  "code_fingerprint": "5a02616242650f19178883f029d86e9f89c79e042edd6706f44aa5cd88ff8808",
+  "base_visual_parent_fingerprint": "73b4282e8fe8680afbfc6d3d896087ea93538889802cf6c06044533888ee94ec",
+  "frozen_package_path": "$PROJECT_ROOT/.local-data/extraction-audit/new-cohort-2026-12-07/frozen-code-audio-recovery",
+  "changed_modules": [
+    "media.py",
+    "pipeline.py"
+  ],
+  "files": [
+    {
+      "path": "__init__.py",
+      "sha256": "85e9557b0388b611b11d3b1eed24b67be136aa85c7931830efbc18ddc61c0e55"
+    },
+    {
+      "path": "__main__.py",
+      "sha256": "307299fda7b77d22c64cb51430ec75e5f59d78e9c948786afb3b2544fe45e4b7"
+    },
+    {
+      "path": "acoustic_features.py",
+      "sha256": "cc66390d956240d8b61dfb7eb6a5d74507fdf270fadb0137c1101a9bb85f1df2"
+    },
+    {
+      "path": "admission.py",
+      "sha256": "7dce17635dc7d1aaa0d33ddeed23816b46c403d23eb73e70d3ee78ddf6ccc536"
+    },
+    {
+      "path": "assistance_sequence.py",
+      "sha256": "0b44fa92fad7fd97ddcdc092af12281bfc2d4972c1fcb0404b11dc0e62caf3be"
+    },
+    {
+      "path": "audio.py",
+      "sha256": "f243bdf66d9f1f27183e8bcc7459715387fad8c8cc09375c6cd12efa7d08c93f"
+    },
+    {
+      "path": "cli.py",
+      "sha256": "d2fcfa95598b594d46a0a3546676546bbf41379005b829ca5976452be39885ef"
+    },
+    {
+      "path": "common.py",
+      "sha256": "fc70a66d40f918fd4cd0abca5c9ccaa3d55c00b160ad09eb03a22bf3c36d0513"
+    },
+    {
+      "path": "expanded.py",
+      "sha256": "d4d18808bdd9d9c5b376a313e66009e4ded1c2d50cde6c1049fbaec47aa07585"
+    },
+    {
+      "path": "exports.py",
+      "sha256": "90562f25a84a7d36f4e87063d45ea45ab4b2f86bab687b8c3dac670c52cc1759"
+    },
+    {
+      "path": "ez_mmla.py",
+      "sha256": "10eef7ce41be257714f2f7abd0bb0692920e1a5d43712c6c92c444ad55bc81c4"
+    },
+    {
+      "path": "features.py",
+      "sha256": "8fab50c4a99db6032e4715dd04d309ac9bfee75064f76f2a55277dc1e812f138"
+    },
+    {
+      "path": "gestures.py",
+      "sha256": "b8e7aad3396b88b1e3d6cb757c361117e4236df10949b26d515ba6f4703be045"
+    },
+    {
+      "path": "intervals.py",
+      "sha256": "1d497c49efb7bf6cadfda71344efb2cf431f7a059cd4490fb962e7957aeb687b"
+    },
+    {
+      "path": "language_features.py",
+      "sha256": "03072bdf5ceac838156f348f8636c0021e25a2666ddd9b48cfb8bd00983bfa95"
+    },
+    {
+      "path": "learning.py",
+      "sha256": "afbd65685a3984dc84f1c1e105dc78b6478146c3fd04fef5d20c00f39df65a40"
+    },
+    {
+      "path": "media.py",
+      "sha256": "bea9db250b7ee0bca56e88912694f057458887387faa1ed68976dbb3457a5851"
+    },
+    {
+      "path": "openface.py",
+      "sha256": "444ea8dfd80fbf213534ef7770de8de19396d2d75668960953902e01af84d95f"
+    },
+    {
+      "path": "pipeline.py",
+      "sha256": "5d261f3f43284758e1fff13c48c1ecb1fa5a91acfc28d4853d19bc96b4722ae3"
+    },
+    {
+      "path": "quality.py",
+      "sha256": "ae724c56820579f3ca77327fd724eff925e806abf55bbabf84f81f7c13ac2e20"
+    },
+    {
+      "path": "refresh.py",
+      "sha256": "40c99aa10d6a406312fef7d44e1c92ca201a6d74b5c6271ad1eef9e13b6b4eab"
+    },
+    {
+      "path": "registry.py",
+      "sha256": "8eb3779a1fe1a86e1feb659fd7adb5de4f968fe446f2b3ad63256c5457ec977b"
+    },
+    {
+      "path": "research_activity.py",
+      "sha256": "3a1f555207faf1196ee284a034caf148dca95fcde2279db7825b4399aaad67aa"
+    },
+    {
+      "path": "research_pipeline.py",
+      "sha256": "3a558089c131d0d521913165efef70e0e0f51f979a8a485f633554b930a945c3"
+    },
+    {
+      "path": "research_speech.py",
+      "sha256": "37958a11da24cb757d886ea6f524a073940167ee326785ce7547efd300a95e31"
+    },
+    {
+      "path": "research_validation.py",
+      "sha256": "beead6c693e10c8591533bf159989e79862b100fec78aa92426bbb53cfc56a3b"
+    },
+    {
+      "path": "research_visual.py",
+      "sha256": "d8060576a0cca43f37379ce7c2da839fcc4ec1828ea4427c62e4071ef41fe7e5"
+    },
+    {
+      "path": "runner.py",
+      "sha256": "b1dcd3d6f7ee117fed8a84b3868865ddd912b1c6b32b5eacd748528a03c798eb"
+    },
+    {
+      "path": "temporal_labels.py",
+      "sha256": "660e1ca8daa7fafbb81bda844f22e1ea871dfa5fd94008c62e51a74b4bbe68a0"
+    },
+    {
+      "path": "temporal_modes.py",
+      "sha256": "8a257b3be739d595ac5d6df4c8d5d81f3710cf88ffb8bc54780d69cc9a018415"
+    },
+    {
+      "path": "transcript_review.py",
+      "sha256": "aa768330afd1355cd5d144821854a6ab1431f846569012bd7402aa13bcbecff2"
+    },
+    {
+      "path": "two_stage.py",
+      "sha256": "4a478ff889cab9484ccb0309d13d7a02591c9f17850f20e630aee3695453015c"
+    },
+    {
+      "path": "visual.py",
+      "sha256": "0157e1ea84dfc99dbbe48de294466684edbc21dad2cf6bbe7466f738407c55d8"
+    },
+    {
+      "path": "visual_events.py",
+      "sha256": "d548d518ce7079d89979f37ad13a664419f196b8b8157a160fc396d4698ebf46"
+    }
+  ],
+  "wrapper_path": "$PROJECT_ROOT/scripts/extract-0B-audio-recovery.py",
+  "wrapper_sha256": "fbeb4d1cee14fad7e1c8464cba9c1fba044dc17a5ab151566f9bacfd43dadacf",
+  "controls_file": "$PROJECT_ROOT/.local-data/extraction-audit/new-cohort-2026-12-07/audio-recovery-controls.json",
+  "controls_sha256": "748a0baa63b61f6866f92a02898d65416e2c5bbd223251e124cde4b76c1cdb95",
+  "source_sha256": "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2",
+  "original_failed_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/B480614D-2852-430A-89F9-89CD0E0B1525/extraction.json",
+  "original_failed_receipt_sha256": "fb920722ec6830f9fd68c69674911180659a51b58d3b470387bed32a885d9d3f",
+  "original_failed_manifest_sha256": "8a4c79d7729e534efa83e539c401617e95108bbdb157137c7f8b783b10c89618",
+  "original_export_audit_sha256": "826a6bae379ddc5bf39bbd012bd8b0c60d3103d7905675376ab8009b6e135a77",
+  "visual_and_openface_nn_rerun": false
+}

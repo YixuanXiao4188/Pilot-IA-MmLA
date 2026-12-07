@@ -1,6 +1,9 @@
 # Local build products and participant/test data stay on this Mac.
 .build/
 .local-data/
+__pycache__/
+.pytest_cache/
+*.egg-info/
 dist/*
 .DS_Store
 *.xcuserstate

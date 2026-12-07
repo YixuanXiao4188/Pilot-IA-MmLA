@@ -1,0 +1,47 @@
+{
+  "status": "complete",
+  "windows_file": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/unreferenced-2f2e475f3e8b49bb/expanded/complete_windows.jsonl.gz",
+  "csv_file": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/unreferenced-2f2e475f3e8b49bb/expanded/complete_features.csv",
+  "events_file": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/unreferenced-2f2e475f3e8b49bb/expanded/complete_events.jsonl.gz",
+  "window_count": 0,
+  "feature_count": 0,
+  "event_count": 9,
+  "component_statuses": {
+    "primary": "complete",
+    "visual_events": "complete",
+    "acoustics": "complete",
+    "language": "complete",
+    "openface": "ok",
+    "research_visual": "complete",
+    "research_speech": "complete",
+    "research_activity": "complete"
+  },
+  "feature_availability": {},
+  "join_notes": [
+    {
+      "component": "visual_events",
+      "native_windows_outside_primary_grid": 1,
+      "policy": "preserved in native artifact; not silently broadcast"
+    }
+  ],
+  "source_metadata": {
+    "archive": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+    "relative_file": "recordings/device-test-35363F24-D7A0-48FF-A01B-36F6006E28BA.mov",
+    "participant_id": "P01",
+    "response_id": "unreferenced-2f2e475f3e8b49bb",
+    "question_id": null,
+    "role": "unreferenced",
+    "eligible_main_interview": false,
+    "prompt": "",
+    "follow_up": null,
+    "annotation_count": 0,
+    "participant_annotations_are_predictors": false,
+    "participant_reports_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned"
+  },
+  "measurement_accuracy_verified": false,
+  "context_metadata_columns": [],
+  "context_policy": "Native estimator context clocks are retained outside predictors; broader context crossing excluded regions is not admitted into selected-window features.",
+  "interpretation": "Raw measurements, rule-defined candidates and pretrained model scores remain distinct; missing is not absence."
+}

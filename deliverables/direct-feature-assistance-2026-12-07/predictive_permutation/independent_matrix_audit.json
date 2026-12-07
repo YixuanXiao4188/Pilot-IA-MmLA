@@ -1,0 +1,17 @@
+{
+  "all_1750_assignment_feature_results_recomputed_from_12250_folds": true,
+  "all_training_people_exclude_held_person": true,
+  "all_35_assignments_have_3_assisted_of_7": true,
+  "all_50_features_fixed_across_assignments": true,
+  "optimizer_fits": 12250,
+  "all_optimizer_successes_and_finite_parameters": true,
+  "all_gradient_max_abs_at_most_1e_7": true,
+  "metric_max_abs_errors": {
+    "accuracy": 0.0,
+    "balanced_accuracy": 0.0,
+    "auc": 0.0
+  },
+  "search_aware_counts_recomputed": true,
+  "summary_sha256": "ae676a960909b269815b7ec39fb1cc1fde60498fcd83b0189d4fa126c1559ece",
+  "npz_sha256": "d9d9926a879460d24b39bb3f502f3417cab89d90cb70f1fa0783f00dc025640e"
+}

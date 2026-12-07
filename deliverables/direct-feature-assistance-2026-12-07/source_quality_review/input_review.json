@@ -1,0 +1,374 @@
+{
+  "status": "read_only_input_review_complete",
+  "canonical_data": "$PROJECT_ROOT/.local-data/results/cohort-seven-person-features-2026-12-07/all_source_windows.jsonl.gz",
+  "definitions": "$PROJECT_ROOT/.local-data/results/cohort-seven-person-features-2026-12-07/feature_dictionary.json",
+  "assignment_source_file": "$PROJECT_ROOT/.local-data/models/cohort-seven-person-2026-12-07/labels/sources_recordings.json",
+  "recorded_assignment_not_actual_use": true,
+  "counts": {
+    "people": 7,
+    "condition_people": {
+      "unassisted": 4,
+      "assisted": 3
+    },
+    "all_source_windows": 1614,
+    "all_interview_windows": 1487,
+    "selected_interview_windows": 1410,
+    "selected_all_roles": 1537,
+    "interview_sources": 84,
+    "nonempty_interview_sources": 83,
+    "nonempty_selected_interview_sources": 83,
+    "declared_fields": 79,
+    "varying_candidates_selected": 64,
+    "varying_candidates_all": 64,
+    "all_missing_selected": [
+      "research_visual.target_gaze_withdrawal_fraction",
+      "research_visual.eye_in_head_yaw_mean_deg",
+      "research_visual.confirmed_self_touch_seconds",
+      "research_visual.pupil_baseline_corrected_change",
+      "research_speech.first_vocalization_from_region_start_s",
+      "research_speech.first_recognized_token_from_region_start_s",
+      "research_speech.heuristic_content_token_from_region_start_s",
+      "research_speech.substantive_answer_onset_s",
+      "research_speech.self_directed_talk_count",
+      "research_activity.material_activity_fraction",
+      "research_activity.material_speech_overlap_fraction",
+      "research_activity.material_speech_suspensions_per_minute",
+      "research_activity.material_resumption_after_speech_lag_median_s"
+    ],
+    "quality_only": [
+      "research_visual.head_gaze_joint_valid_seconds",
+      "research_visual.valid_bilateral_eye_seconds"
+    ]
+  },
+  "people": [
+    {
+      "participant_id": "P01",
+      "assigned_condition": "unassisted",
+      "assignment_sources": [
+        "researcherAssigned"
+      ],
+      "interview_recordings": 12,
+      "nonempty_all_recordings": 12,
+      "nonempty_selected_recordings": 12,
+      "all_interview_windows": 251,
+      "selected_interview_windows": 249,
+      "excluded_source_windows": 2,
+      "question_ids": [
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03",
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03"
+      ]
+    },
+    {
+      "participant_id": "P02",
+      "assigned_condition": "assisted",
+      "assignment_sources": [
+        "researcherAssigned"
+      ],
+      "interview_recordings": 12,
+      "nonempty_all_recordings": 12,
+      "nonempty_selected_recordings": 12,
+      "all_interview_windows": 235,
+      "selected_interview_windows": 220,
+      "excluded_source_windows": 15,
+      "question_ids": [
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03",
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03"
+      ]
+    },
+    {
+      "participant_id": "P03",
+      "assigned_condition": "unassisted",
+      "assignment_sources": [
+        "researcherAssigned"
+      ],
+      "interview_recordings": 12,
+      "nonempty_all_recordings": 12,
+      "nonempty_selected_recordings": 12,
+      "all_interview_windows": 252,
+      "selected_interview_windows": 246,
+      "excluded_source_windows": 6,
+      "question_ids": [
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03",
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03"
+      ]
+    },
+    {
+      "participant_id": "P04",
+      "assigned_condition": "assisted",
+      "assignment_sources": [
+        "researcherAssigned"
+      ],
+      "interview_recordings": 12,
+      "nonempty_all_recordings": 11,
+      "nonempty_selected_recordings": 11,
+      "all_interview_windows": 170,
+      "selected_interview_windows": 160,
+      "excluded_source_windows": 10,
+      "question_ids": [
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03",
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03"
+      ]
+    },
+    {
+      "participant_id": "P05",
+      "assigned_condition": "assisted",
+      "assignment_sources": [
+        "researcherAssigned"
+      ],
+      "interview_recordings": 12,
+      "nonempty_all_recordings": 12,
+      "nonempty_selected_recordings": 12,
+      "all_interview_windows": 218,
+      "selected_interview_windows": 196,
+      "excluded_source_windows": 22,
+      "question_ids": [
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03",
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03"
+      ]
+    },
+    {
+      "participant_id": "P06",
+      "assigned_condition": "unassisted",
+      "assignment_sources": [
+        "researcherAssigned"
+      ],
+      "interview_recordings": 12,
+      "nonempty_all_recordings": 12,
+      "nonempty_selected_recordings": 12,
+      "all_interview_windows": 197,
+      "selected_interview_windows": 195,
+      "excluded_source_windows": 2,
+      "question_ids": [
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03",
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03"
+      ]
+    },
+    {
+      "participant_id": "P07",
+      "assigned_condition": "unassisted",
+      "assignment_sources": [
+        "researcherAssigned"
+      ],
+      "interview_recordings": 12,
+      "nonempty_all_recordings": 12,
+      "nonempty_selected_recordings": 12,
+      "all_interview_windows": 164,
+      "selected_interview_windows": 144,
+      "excluded_source_windows": 20,
+      "question_ids": [
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03",
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03"
+      ]
+    }
+  ],
+  "question_set_counts_by_condition": {
+    "unassisted": {
+      "logic-03": 4,
+      "behavioral-03": 4,
+      "behavioral-02": 4,
+      "fermi-02": 4,
+      "logic-02": 4,
+      "case-03": 4,
+      "behavioral-01": 4,
+      "case-01": 4,
+      "logic-01": 4,
+      "case-02": 4,
+      "fermi-01": 4,
+      "fermi-03": 4
+    },
+    "assisted": {
+      "behavioral-02": 3,
+      "case-01": 3,
+      "behavioral-01": 3,
+      "logic-01": 3,
+      "fermi-03": 3,
+      "fermi-02": 3,
+      "logic-02": 3,
+      "case-03": 3,
+      "logic-03": 3,
+      "behavioral-03": 3,
+      "fermi-01": 3,
+      "case-02": 3
+    }
+  },
+  "admission_counts": [
+    {
+      "condition": "unassisted",
+      "selection": "full_recording",
+      "recordings": 36
+    },
+    {
+      "condition": "unassisted",
+      "selection": "after_automatically_matched_initial_prompt",
+      "recordings": 12
+    },
+    {
+      "condition": "assisted",
+      "selection": "after_automatically_matched_initial_prompt",
+      "recordings": 22
+    },
+    {
+      "condition": "assisted",
+      "selection": "full_recording",
+      "recordings": 14
+    }
+  ],
+  "low_person_support_candidates": [
+    {
+      "feature": "research_visual.upperbody_relative_hold_fraction",
+      "assisted_people": 2,
+      "unassisted_people": 3,
+      "windows": 326
+    },
+    {
+      "feature": "research_visual.posture_relative_hold_fraction",
+      "assisted_people": 2,
+      "unassisted_people": 3,
+      "windows": 324
+    },
+    {
+      "feature": "research_visual.posture_relative_hold_count",
+      "assisted_people": 2,
+      "unassisted_people": 3,
+      "windows": 324
+    },
+    {
+      "feature": "research_visual.posture_relative_release_count",
+      "assisted_people": 2,
+      "unassisted_people": 3,
+      "windows": 324
+    },
+    {
+      "feature": "research_visual.projected_near_face_fraction",
+      "assisted_people": 2,
+      "unassisted_people": 4,
+      "windows": 106
+    },
+    {
+      "feature": "research_visual.projected_chin_support_fraction",
+      "assisted_people": 2,
+      "unassisted_people": 4,
+      "windows": 82
+    },
+    {
+      "feature": "research_visual.projected_near_face_count",
+      "assisted_people": 2,
+      "unassisted_people": 4,
+      "windows": 106
+    },
+    {
+      "feature": "research_visual.projected_chin_support_count",
+      "assisted_people": 2,
+      "unassisted_people": 4,
+      "windows": 82
+    },
+    {
+      "feature": "research_speech.filled_pause_duration_median_s",
+      "assisted_people": 3,
+      "unassisted_people": 3,
+      "windows": 88
+    },
+    {
+      "feature": "research_speech.filled_pause_preceding_silence_median_s",
+      "assisted_people": 3,
+      "unassisted_people": 3,
+      "windows": 61
+    },
+    {
+      "feature": "research_speech.filled_pause_following_silence_median_s",
+      "assisted_people": 3,
+      "unassisted_people": 3,
+      "windows": 62
+    },
+    {
+      "feature": "research_speech.repair_resumption_gap_median_s",
+      "assisted_people": 1,
+      "unassisted_people": 2,
+      "windows": 5
+    },
+    {
+      "feature": "research_speech.matched_prompt_to_vocalization_s",
+      "assisted_people": 3,
+      "unassisted_people": 3,
+      "windows": 26
+    },
+    {
+      "feature": "research_speech.matched_prompt_to_first_token_s",
+      "assisted_people": 3,
+      "unassisted_people": 2,
+      "windows": 25
+    }
+  ],
+  "opportunity_join": "run.recordings[].research_receipt -> components.research_speech.windows_file; join source_sha256/start/end; native opportunities are not in merged rows",
+  "aggregation": "Mean5s-window measurement then equal-recording then equal-person; normalized rates are mean-window rates, not pooled rates; missing is never0"
+}

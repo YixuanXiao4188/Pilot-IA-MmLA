@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "candidate_rows_independently_replayed": 117,
+  "counts": {
+    "immediate_repetition_candidate": 7,
+    "conditional_phrase_candidate": 110
+  },
+  "unique_source_archives": 7,
+  "source_members_exist_in_original_archives": true,
+  "native_event_index_text_times_and_raw_indices_match": true,
+  "all_ownership_times_within_qualifying_halfopen_windows": true,
+  "repetition_ownership_differs_from_episode_start_rows": 7,
+  "all_human_fields_blank": true,
+  "explicit_assigned_condition_and_predictions_absent": true,
+  "precision_only_packet_not_recall_or_prevalence": true,
+  "inventory_sha256": "e88ecab2f5fc1eabc99516410564e517b072c054ea424edc434d6d6f921db46d",
+  "receipt_sha256": "1bb1bafde8ddd6c96e732931b9a3927a562ed2b48053011a6204a853189640d5",
+  "media_content_rehashed_or_decoded": false,
+  "media_identity_note": "Original member SHA inherited from canonical sealed extraction/source audits; only central-directory membership checked here."
+}

@@ -1,0 +1,16 @@
+{
+  "source": "$PROJECT_ROOT/deliverables/direct-feature-assistance-2026-12-07",
+  "source_csv_sha256": "e7327f6fe6728080f8b6f65cac7e2d0a4537bc6e86bbf0146853939303798ad1",
+  "display_code_sha256": "a30f7714b71a8bf76556c02467e30702c05dd5ed3ad1b4ad146d9813ab484f2b",
+  "rows": 79,
+  "evidence_counts": {
+    "无测值，不能评价": 13,
+    "当前未见预测证据": 47,
+    "探索候选，未确认": 2,
+    "人数不全，预测待评": 14,
+    "稀少事件线索，未确认": 1,
+    "质量项，不作行为判别": 2
+  },
+  "positive_linear_unit_conversion_only": true,
+  "data_and_models_refit_for_unit_conversion": false
+}

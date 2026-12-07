@@ -1,0 +1,160 @@
+{
+  "status": "fourteen_verified_sources_admitted_one_quarantined",
+  "created_utc": "2026-12-07T12:45:13.109772+00:00",
+  "original_audit_file": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/audit.json",
+  "original_audit_sha256": "826a6bae379ddc5bf39bbd012bd8b0c60d3103d7905675376ab8009b6e135a77",
+  "original_integrity_pass": false,
+  "frozen_code_fingerprint": "e3d30015f661b964ddce9265b89343bd35fce130082da52646a6a4873cd6b691",
+  "workers": 3,
+  "safe_sources": [
+    {
+      "response_id": "6770810B-9B8A-440A-B009-E6D6E262CD7C",
+      "relative_file": "recordings/practice-6770810B-9B8A-440A-B009-E6D6E262CD7C.mov",
+      "sha256": "f6d2a5827483eddaa3e77a09c1759ba193c313feae0dbe0dfb7e44985c21316b",
+      "media_status": "pass"
+    },
+    {
+      "response_id": "E07A8592-2A4B-4873-AFE1-E65B06D1EA1A",
+      "relative_file": "recordings/interview-E07A8592-2A4B-4873-AFE1-E65B06D1EA1A.mov",
+      "sha256": "4d2d70ccbc44bff30e70134c341fcfe61a20cfa7d32868ab15dde16d9240db9a",
+      "media_status": "pass"
+    },
+    {
+      "response_id": "E7EDBA61-FD5E-4F13-B5B9-73FE1382AC8B",
+      "relative_file": "recordings/interview-E7EDBA61-FD5E-4F13-B5B9-73FE1382AC8B.mov",
+      "sha256": "ec17b2b180bbd8b5b84b67f6585eded0ed3f3ea3001afff058694b4000d9e587",
+      "media_status": "pass"
+    },
+    {
+      "response_id": "BB2A5635-087C-4747-AB26-308F497E97A0",
+      "relative_file": "recordings/interview-BB2A5635-087C-4747-AB26-308F497E97A0.mov",
+      "sha256": "3303467a1a27eaeceba9f4bc5fe4128552a1b82aa0c0f466c98c53cf40fd6adf",
+      "media_status": "pass"
+    },
+    {
+      "response_id": "F607F63F-C5C8-49D0-A98E-B82ABA744A57",
+      "relative_file": "recordings/interview-F607F63F-C5C8-49D0-A98E-B82ABA744A57.mov",
+      "sha256": "b4d19c7c79992808735c72727909eeabf17b0148b8e3a1627b9c5ef178238445",
+      "media_status": "pass"
+    },
+    {
+      "response_id": "A4DDF796-FA94-428D-B298-DEEBE63B1CA8",
+      "relative_file": "recordings/interview-A4DDF796-FA94-428D-B298-DEEBE63B1CA8.mov",
+      "sha256": "8cd13b2adb5b36ea011fa807ca2715bdc39d2028004a280371cbf7ec91e42b08",
+      "media_status": "pass"
+    },
+    {
+      "response_id": "FF6F22E1-32AD-476A-8701-2F543A2A502E",
+      "relative_file": "recordings/interview-FF6F22E1-32AD-476A-8701-2F543A2A502E.mov",
+      "sha256": "1afc77f46a637cb65b44b7c3b81a1a7947b5f91706358fa62860cb47c76704f6",
+      "media_status": "pass"
+    },
+    {
+      "response_id": "E4F99BC8-5754-4052-B015-FDED65098A06",
+      "relative_file": "recordings/interview-E4F99BC8-5754-4052-B015-FDED65098A06.mov",
+      "sha256": "5470f0473a7f6dba0e50baaa2f2d81d683a167be0bbac7a458b3985c48a9bd5e",
+      "media_status": "pass"
+    },
+    {
+      "response_id": "03A842E6-6286-4509-A49C-DBDDE40B9565",
+      "relative_file": "recordings/interview-03A842E6-6286-4509-A49C-DBDDE40B9565.mov",
+      "sha256": "98af156a6f43f0e332a73bcdf6ddd7558f5652a8587e55b6fcabc18206a9a796",
+      "media_status": "pass"
+    },
+    {
+      "response_id": "BCE36E4A-F1D5-486D-99D7-99134D904776",
+      "relative_file": "recordings/interview-BCE36E4A-F1D5-486D-99D7-99134D904776.mov",
+      "sha256": "416f27c0857e5f2196c62a7022c006822c1b9ebe235f96234d512a4e2d07bdb9",
+      "media_status": "pass"
+    },
+    {
+      "response_id": "801D8882-95CD-4148-87CD-A2DCAB214746",
+      "relative_file": "recordings/interview-801D8882-95CD-4148-87CD-A2DCAB214746.mov",
+      "sha256": "5d44728e69ac2c5f50956cf822f774d85eb7ad4b11753ebbc123b7293d980978",
+      "media_status": "pass"
+    },
+    {
+      "response_id": "774C2F7D-DAC9-4E51-9E7C-BC93F1C8A37D",
+      "relative_file": "recordings/interview-774C2F7D-DAC9-4E51-9E7C-BC93F1C8A37D.mov",
+      "sha256": "d60ebe58e9d3804f38dccc7ceeea53f2173e00f50008f6371b26b616b2d9ef45",
+      "media_status": "pass"
+    },
+    {
+      "response_id": "E8B32738-94FE-4487-A6E6-EE0F60414554",
+      "relative_file": "recordings/reading-E8B32738-94FE-4487-A6E6-EE0F60414554.mov",
+      "sha256": "8dadd8812c6a58fd3fd7a75f13b3c0460bb5ac63985223a7ff18448e4e5696d4",
+      "media_status": "pass"
+    },
+    {
+      "response_id": "unreferenced-2f2e475f3e8b49bb",
+      "relative_file": "recordings/device-test-35363F24-D7A0-48FF-A01B-36F6006E28BA.mov",
+      "sha256": "a3c6030f547ecf8b52f10b4cf9de4e5a38d799b13fce1961091cf851b777c6eb",
+      "media_status": "pass"
+    }
+  ],
+  "pending_bad_source": {
+    "response_id": "B480614D-2852-430A-89F9-89CD0E0B1525",
+    "sha256": "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2",
+    "reason": "One equal decoded video PTS event; no source timing repair/admission in this controller"
+  },
+  "source_policy": "Per-response verified scoped admission; original failed export audit preserved; original worker contexts and assignment/reference binding unchanged",
+  "unreferenced_media_scoped_probes": {
+    "recordings/device-test-35363F24-D7A0-48FF-A01B-36F6006E28BA.mov": {
+      "path": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/.media-cache/clip-sfrv0dsr/source.mov",
+      "size_bytes": 3526594,
+      "timestamp_basis": "decoded PTS minus container start (seconds)",
+      "full_decode_requested": true,
+      "issues": [],
+      "streams": [
+        {
+          "index": 0,
+          "type": "video",
+          "codec": "h264",
+          "start_seconds": 0.0,
+          "duration_seconds": 3.06636,
+          "width": 1920,
+          "height": 1080,
+          "nominal_fps": 30.003000300030003,
+          "display_rotation_counterclockwise_degrees": 0.0,
+          "model_input_orientation": {
+            "counterclockwise_quarter_turns": 0,
+            "horizontal_flip_after_rotation": false
+          },
+          "display_width": 1920,
+          "display_height": 1080
+        },
+        {
+          "index": 1,
+          "type": "audio",
+          "codec": "aac",
+          "start_seconds": 0.13314583333333332,
+          "duration_seconds": 2.986666666666667,
+          "sample_rate": 48000,
+          "channels": 1
+        }
+      ],
+      "origin_seconds": 0.0,
+      "container_duration_seconds": 3.119813,
+      "decoded": {
+        "0": {
+          "frames": 92,
+          "first_t": 0.0,
+          "last_t": 3.03303,
+          "nonmonotonic": 0,
+          "largest_gap_seconds": 0.033330000000000304
+        },
+        "1": {
+          "frames": 138,
+          "first_t": 0.13314583333333332,
+          "last_t": 3.0558125,
+          "nonmonotonic": 0,
+          "largest_gap_seconds": 0.02133333333333365
+        }
+      },
+      "first_audio_minus_video_seconds": 0.13314583333333332,
+      "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+      "status": "pass"
+    }
+  },
+  "writes_terminal_batch": false
+}

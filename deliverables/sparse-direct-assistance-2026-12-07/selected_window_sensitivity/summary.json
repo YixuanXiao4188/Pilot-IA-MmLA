@@ -1,0 +1,170 @@
+{
+  "role": "Posthocresponse-window sensitivity afterprimaryresults; notprimaryorwinnerselection",
+  "independent_people": 7,
+  "windows": 1410,
+  "recordings": 83,
+  "source": "$PROJECT_ROOT/.local-data/analysis/direct-feature-assistance-2026-12-07/direct_vs_two_stage/supplementary_selected_1410/participant_rows.json",
+  "source_sha256": "616c25db228958d1716cab77b37ec7a83a6a4875f908f7231695fc8edb1fe176",
+  "parent_implementation_sha256": "01b0f28ee6fa110e5ffda97c7f7b88ad7258af7277a238975d6a437661437d0b",
+  "policy_sha256": "76759d05e71301dd414c03bdf4fd5aebaf15c80023400aa64b6cf22bdb0ff37e",
+  "results": {
+    "fixed_k1_C1": {
+      "metrics": {
+        "n": 7,
+        "accuracy": 0.7142857142857143,
+        "balanced_accuracy": 0.7083333333333333,
+        "assisted_recall": 0.6666666666666666,
+        "unassisted_recall": 0.75,
+        "auc": 0.8333333333333334,
+        "brier": 0.1586067867369044,
+        "cross_entropy": 0.4791917424095608,
+        "tp": 2,
+        "fp": 1,
+        "tn": 3,
+        "fn": 1
+      },
+      "selected_feature_frequency": {
+        "research_speech.conditional_phrase_candidate_count": 7
+      },
+      "chosen_k_by_outer_fold": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "chosen_C_by_outer_fold": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "fixed_k2_C1": {
+      "metrics": {
+        "n": 7,
+        "accuracy": 0.7142857142857143,
+        "balanced_accuracy": 0.7083333333333333,
+        "assisted_recall": 0.6666666666666666,
+        "unassisted_recall": 0.75,
+        "auc": 0.9166666666666666,
+        "brier": 0.15756755216093307,
+        "cross_entropy": 0.4680930407750853,
+        "tp": 2,
+        "fp": 1,
+        "tn": 3,
+        "fn": 1
+      },
+      "selected_feature_frequency": {
+        "research_speech.conditional_phrase_candidate_count": 7,
+        "research_visual.model_gaze_pitch_mean_deg": 5,
+        "research_visual.head_relative_hold_fraction": 1,
+        "research_speech.immediate_repetition_count": 1
+      },
+      "chosen_k_by_outer_fold": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "chosen_C_by_outer_fold": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "fixed_k3_C1": {
+      "metrics": {
+        "n": 7,
+        "accuracy": 0.7142857142857143,
+        "balanced_accuracy": 0.7083333333333333,
+        "assisted_recall": 0.6666666666666666,
+        "unassisted_recall": 0.75,
+        "auc": 0.8333333333333334,
+        "brier": 0.16892371624465755,
+        "cross_entropy": 0.4976569270004439,
+        "tp": 2,
+        "fp": 1,
+        "tn": 3,
+        "fn": 1
+      },
+      "selected_feature_frequency": {
+        "research_speech.conditional_phrase_candidate_count": 7,
+        "research_visual.model_gaze_pitch_mean_deg": 7,
+        "research_speech.silent_pause_fraction": 1,
+        "research_visual.model_gaze_yaw_mean_deg": 1,
+        "research_speech.immediate_repetition_count": 4,
+        "research_visual.head_relative_hold_fraction": 1
+      },
+      "chosen_k_by_outer_fold": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "chosen_C_by_outer_fold": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "nested_k_C": {
+      "metrics": {
+        "n": 7,
+        "accuracy": 0.7142857142857143,
+        "balanced_accuracy": 0.7083333333333333,
+        "assisted_recall": 0.6666666666666666,
+        "unassisted_recall": 0.75,
+        "auc": 0.75,
+        "brier": 0.1819815528739906,
+        "cross_entropy": 0.5347443123632066,
+        "tp": 2,
+        "fp": 1,
+        "tn": 3,
+        "fn": 1
+      },
+      "selected_feature_frequency": {
+        "research_speech.conditional_phrase_candidate_count": 7,
+        "research_speech.immediate_repetition_count": 1,
+        "research_visual.model_gaze_pitch_mean_deg": 1
+      },
+      "chosen_k_by_outer_fold": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "chosen_C_by_outer_fold": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  }
+}

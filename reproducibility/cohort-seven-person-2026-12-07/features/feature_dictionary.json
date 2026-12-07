@@ -1,0 +1,596 @@
+{
+  "feature_families": {
+    "research_visual.head_yaw_mean_deg": "FE02",
+    "research_visual.head_pitch_mean_deg": "FE02",
+    "research_visual.head_speed_mean_deg_s": "FE02",
+    "research_visual.model_gaze_yaw_mean_deg": "FE02",
+    "research_visual.model_gaze_pitch_mean_deg": "FE02",
+    "research_visual.model_gaze_speed_mean_deg_s": "FE02",
+    "research_visual.head_gaze_joint_valid_seconds": "FE02",
+    "research_visual.relative_gaze_excursion_occupancy": "FE01",
+    "research_visual.relative_gaze_excursion_count": "FE01",
+    "research_visual.relative_gaze_return_count": "FE01",
+    "research_visual.relative_gaze_excursion_duration_mean_s": "FE01",
+    "research_visual.relative_gaze_excursion_during_vad_fraction": "FE03",
+    "research_visual.relative_gaze_excursion_during_nonvad_fraction": "FE03",
+    "research_visual.relative_gaze_excursion_to_next_vad_onset_mean_s": "FE03",
+    "research_visual.relative_gaze_return_to_next_vad_onset_mean_s": "FE03",
+    "research_visual.head_relative_hold_fraction": "FE09",
+    "research_visual.upperbody_relative_hold_fraction": "FE09",
+    "research_visual.posture_relative_hold_fraction": "FE09",
+    "research_visual.posture_relative_hold_count": "FE09",
+    "research_visual.posture_relative_release_count": "FE09",
+    "research_visual.projected_near_face_fraction": "FE10",
+    "research_visual.projected_chin_support_fraction": "FE10",
+    "research_visual.projected_near_face_count": "FE10",
+    "research_visual.projected_chin_support_count": "FE10",
+    "research_visual.valid_bilateral_eye_seconds": "FE16",
+    "research_visual.bilateral_closed_fraction": "FE16",
+    "research_visual.blink_completed_count": "FE16",
+    "research_visual.blink_rate_per_valid_minute": "FE16",
+    "research_visual.blink_duration_mean_s": "FE16",
+    "research_visual.sustained_closure_count": "FE16",
+    "research_visual.target_gaze_withdrawal_fraction": "FE01",
+    "research_visual.eye_in_head_yaw_mean_deg": "FE02",
+    "research_visual.confirmed_self_touch_seconds": "FE10",
+    "research_visual.pupil_baseline_corrected_change": "FE17",
+    "research_speech.silent_pause_count": "FE05",
+    "research_speech.silent_pause_rate_per_valid_minute": "FE05",
+    "research_speech.silent_pause_fraction": "FE05",
+    "research_speech.silent_pause_duration_median_s": "FE05",
+    "research_speech.silent_pause_duration_p90_s": "FE05",
+    "research_speech.pause_sentence_boundary_candidate_fraction": "FE05",
+    "research_speech.pause_within_sentence_candidate_count": "FE05",
+    "research_speech.pause_per_100_asr_sentence_boundaries": "FE05",
+    "research_speech.filled_pause_count": "FE06",
+    "research_speech.filled_pause_per_100_tokens": "FE06",
+    "research_speech.filled_pause_duration_median_s": "FE06",
+    "research_speech.filled_pause_preceding_silence_median_s": "FE06",
+    "research_speech.filled_pause_following_silence_median_s": "FE06",
+    "research_speech.immediate_repetition_count": "FE07",
+    "research_speech.phrase_repetition_count": "FE07",
+    "research_speech.repetition_per_100_tokens": "FE07",
+    "research_speech.restart_candidate_count": "FE07",
+    "research_speech.repair_cue_candidate_count": "FE07",
+    "research_speech.repair_resumption_gap_median_s": "FE04",
+    "research_speech.prolongation_acoustic_candidate_count": "FE07",
+    "research_speech.prolongation_acoustic_candidate_duration_median_s": "FE07",
+    "research_speech.tentative_phrase_candidate_count": "FE08",
+    "research_speech.committed_phrase_candidate_count": "FE08",
+    "research_speech.conditional_phrase_candidate_count": "FE08",
+    "research_speech.metadiscursive_phrase_candidate_count": "FE08",
+    "research_speech.epistemic_phrases_per_100_tokens": "FE08",
+    "research_speech.first_vocalization_from_region_start_s": "FE04",
+    "research_speech.first_recognized_token_from_region_start_s": "FE04",
+    "research_speech.heuristic_content_token_from_region_start_s": "FE04",
+    "research_speech.matched_prompt_to_vocalization_s": "FE04",
+    "research_speech.matched_prompt_to_first_token_s": "FE04",
+    "research_speech.substantive_answer_onset_s": "FE04",
+    "research_speech.self_directed_talk_count": "FE08",
+    "research_speech.f0_speech_median_hz": "FE18",
+    "research_speech.f0_speech_iqr_semitones": "FE18",
+    "research_speech.f0_speech_range_semitones": "FE18",
+    "research_speech.f0_contiguous_slope_median_st_per_s": "FE18",
+    "research_speech.speech_rms_dbfs_median": "FE18",
+    "research_speech.speech_rms_dbfs_range": "FE18",
+    "research_speech.recognized_tokens_per_speech_second": "FE18",
+    "research_speech.aligned_word_duration_median_s": "FE18",
+    "research_activity.material_activity_fraction": "FE11",
+    "research_activity.material_speech_overlap_fraction": "FE12",
+    "research_activity.material_speech_suspensions_per_minute": "FE12",
+    "research_activity.material_resumption_after_speech_lag_median_s": "FE12"
+  },
+  "feature_definitions": {
+    "research_visual.head_yaw_mean_deg": {
+      "family": "FE02",
+      "definition": "Exposure-weighted MediaPipe head yaw; mathematical matrix axes, not target gaze.",
+      "unit": "degrees",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.head_pitch_mean_deg": {
+      "family": "FE02",
+      "definition": "Exposure-weighted MediaPipe head pitch.",
+      "unit": "degrees",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.head_speed_mean_deg_s": {
+      "family": "FE02",
+      "definition": "Exposure-weighted head angular-speed magnitude.",
+      "unit": "degrees/second",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.model_gaze_yaw_mean_deg": {
+      "family": "FE02",
+      "definition": "Exposure-weighted OpenFace camera-relative model gaze yaw.",
+      "unit": "degrees",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.model_gaze_pitch_mean_deg": {
+      "family": "FE02",
+      "definition": "Exposure-weighted OpenFace camera-relative model gaze pitch.",
+      "unit": "degrees",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.model_gaze_speed_mean_deg_s": {
+      "family": "FE02",
+      "definition": "Coarse 5Hz camera-gaze angle-change speed, not a saccade estimate.",
+      "unit": "degrees/second",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.head_gaze_joint_valid_seconds": {
+      "family": "FE02",
+      "definition": "Intersection of independently valid head and camera-gaze exposure.",
+      "unit": "seconds",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.relative_gaze_excursion_occupancy": {
+      "family": "FE01",
+      "definition": "Union of axis-wise relative uncalibrated gaze excursions divided by valid gaze time.",
+      "unit": "fraction",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.relative_gaze_excursion_count": {
+      "family": "FE01",
+      "definition": "Completed uncensored axis-specific gaze excursions, onset assigned once; axes may overlap.",
+      "unit": "events",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.relative_gaze_return_count": {
+      "family": "FE01",
+      "definition": "Axis-specific observed returns to an initial model-angle baseline, not return to a known target.",
+      "unit": "events",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.relative_gaze_excursion_duration_mean_s": {
+      "family": "FE01",
+      "definition": "Mean duration of completed axis-specific relative gaze excursions.",
+      "unit": "seconds",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.relative_gaze_excursion_during_vad_fraction": {
+      "family": "FE03",
+      "definition": "Excursion occupancy within valid model gaze intersected with detected speech.",
+      "unit": "fraction",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.relative_gaze_excursion_during_nonvad_fraction": {
+      "family": "FE03",
+      "definition": "Excursion occupancy within valid model gaze and valid audio without VAD speech; not a planning label.",
+      "unit": "fraction",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.relative_gaze_excursion_to_next_vad_onset_mean_s": {
+      "family": "FE03",
+      "definition": "Next observed VAD speech onset minus completed relative-gaze excursion onset, within declared horizon.",
+      "unit": "seconds",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.relative_gaze_return_to_next_vad_onset_mean_s": {
+      "family": "FE03",
+      "definition": "Next observed VAD speech onset minus observed baseline-return onset, within declared horizon.",
+      "unit": "seconds",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.head_relative_hold_fraction": {
+      "family": "FE09",
+      "definition": "Low head motion relative to preceding local movement, not stillness of unobserved limbs.",
+      "unit": "fraction",
+      "qualifying_rule": "At least80% window exposure with finite motion and a trailing3s reference containing at least1s/5 samples of movement above the stated channel floor; complete observed episode for counts."
+    },
+    "research_visual.upperbody_relative_hold_fraction": {
+      "family": "FE09",
+      "definition": "Low nose-relative-to-shoulders motion relative to preceding local movement.",
+      "unit": "fraction",
+      "qualifying_rule": "At least80% window exposure with finite motion and a trailing3s reference containing at least1s/5 samples of movement above the stated channel floor; complete observed episode for counts."
+    },
+    "research_visual.posture_relative_hold_fraction": {
+      "family": "FE09",
+      "definition": "Concurrent qualified head and upper-body relative holds.",
+      "unit": "fraction",
+      "qualifying_rule": "At least80% window exposure with finite motion and a trailing3s reference containing at least1s/5 samples of movement above the stated channel floor; complete observed episode for counts."
+    },
+    "research_visual.posture_relative_hold_count": {
+      "family": "FE09",
+      "definition": "Completed uncensored joint holds lasting at least declared minimum.",
+      "unit": "events",
+      "qualifying_rule": "At least80% window exposure with finite motion and a trailing3s reference containing at least1s/5 samples of movement above the stated channel floor; complete observed episode for counts."
+    },
+    "research_visual.posture_relative_release_count": {
+      "family": "FE09",
+      "definition": "Observed releases immediately following completed joint holds.",
+      "unit": "events",
+      "qualifying_rule": "At least80% window exposure with finite motion and a trailing3s reference containing at least1s/5 samples of movement above the stated channel floor; complete observed episode for counts."
+    },
+    "research_visual.projected_near_face_fraction": {
+      "family": "FE10",
+      "definition": "Any observed confidently tracked hand near face in 2D projection, among observed-hand exposure; unobserved hands/contact remain unknown.",
+      "unit": "fraction",
+      "qualifying_rule": "At least80% exposure with at least one confidently observed hand and assessable projected geometry, independent of proximity value; unobserved hands and actual contact remain unknown."
+    },
+    "research_visual.projected_chin_support_fraction": {
+      "family": "FE10",
+      "definition": "Any observed hand satisfying projected chin proximity/low-speed proposal, among observed-hand exposure; unobserved hands/support force remain unknown.",
+      "unit": "fraction",
+      "qualifying_rule": "At least80% exposure with at least one confidently observed hand and assessable projected geometry, independent of proximity value; unobserved hands and actual contact remain unknown."
+    },
+    "research_visual.projected_near_face_count": {
+      "family": "FE10",
+      "definition": "Completed uncensored left/right projected near-face proposals; side proposals may overlap.",
+      "unit": "events",
+      "qualifying_rule": "At least80% exposure with at least one confidently observed hand and assessable projected geometry, independent of proximity value; unobserved hands and actual contact remain unknown."
+    },
+    "research_visual.projected_chin_support_count": {
+      "family": "FE10",
+      "definition": "Completed uncensored left/right projected chin-support proposals.",
+      "unit": "events",
+      "qualifying_rule": "At least80% exposure with at least one confidently observed hand and assessable projected geometry, independent of proximity value; unobserved hands and actual contact remain unknown."
+    },
+    "research_visual.valid_bilateral_eye_seconds": {
+      "family": "FE16",
+      "definition": "Duration with both eyelid states assessable, including closed states.",
+      "unit": "seconds",
+      "qualifying_rule": "At least80% source-track exposure; reports diagnostic valid-eye duration even when that duration is zero."
+    },
+    "research_visual.bilateral_closed_fraction": {
+      "family": "FE16",
+      "definition": "Bilateral-closed exposure divided by valid bilateral-eye exposure.",
+      "unit": "fraction",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.blink_completed_count": {
+      "family": "FE16",
+      "definition": "Fully observed version1.2 blink proposals with both-open bookends; never tracker loss.",
+      "unit": "events",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.blink_rate_per_valid_minute": {
+      "family": "FE16",
+      "definition": "Completed blink count divided by valid bilateral-eye time.",
+      "unit": "events/valid minute",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.blink_duration_mean_s": {
+      "family": "FE16",
+      "definition": "Mean duration of complete uncensored blink proposals.",
+      "unit": "seconds",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.sustained_closure_count": {
+      "family": "FE16",
+      "definition": "Completed uncensored sustained-closure proposals, separate from blinks.",
+      "unit": "events",
+      "qualifying_rule": "Declared relevant channel exposure >=80% of window; event duration/lag additionally needs a complete observed event/opportunity."
+    },
+    "research_visual.target_gaze_withdrawal_fraction": {
+      "family": "FE01",
+      "definition": "Target-relative withdrawal is not established by uncalibrated angle change.",
+      "unit": "unavailable",
+      "qualifying_rule": "Unqualified until the stated measurement prerequisite is supplied and validated."
+    },
+    "research_visual.eye_in_head_yaw_mean_deg": {
+      "family": "FE02",
+      "definition": "Separate model angles cannot be subtracted to establish eye-in-head gaze.",
+      "unit": "unavailable",
+      "qualifying_rule": "Unqualified until the stated measurement prerequisite is supplied and validated."
+    },
+    "research_visual.confirmed_self_touch_seconds": {
+      "family": "FE10",
+      "definition": "Contact/support needs independent visible evidence or suitable additional views.",
+      "unit": "unavailable",
+      "qualifying_rule": "Unqualified until the stated measurement prerequisite is supplied and validated."
+    },
+    "research_visual.pupil_baseline_corrected_change": {
+      "family": "FE17",
+      "definition": "No pupillometry is present; MediaPipe iris landmarks are not a calibrated pupil diameter.",
+      "unit": "unavailable",
+      "qualifying_rule": "Unqualified until the stated measurement prerequisite is supplied and validated."
+    },
+    "research_speech.silent_pause_count": {
+      "family": "FE05",
+      "definition": "Observed fully bookended VAD gaps >=0.2s, assigned by onset.",
+      "unit": "count",
+      "qualifying_rule": "complete VAD; >=80% valid source audio",
+      "status": "draft_measurement"
+    },
+    "research_speech.silent_pause_rate_per_valid_minute": {
+      "family": "FE05",
+      "definition": "Pause onsets / valid source minutes; zero is no observed candidate.",
+      "unit": "count/min",
+      "qualifying_rule": "complete VAD; >=80% valid source audio",
+      "status": "draft_measurement"
+    },
+    "research_speech.silent_pause_fraction": {
+      "family": "FE05",
+      "definition": "Overlap of fully observed internal pauses / valid audio duration.",
+      "unit": "fraction",
+      "qualifying_rule": "complete VAD; >=80% valid source audio",
+      "status": "draft_measurement"
+    },
+    "research_speech.silent_pause_duration_median_s": {
+      "family": "FE05",
+      "definition": "Median duration of full pause events with onset in window.",
+      "unit": "s",
+      "qualifying_rule": "VAD prerequisite and >=1 complete internal pause",
+      "status": "draft_measurement"
+    },
+    "research_speech.silent_pause_duration_p90_s": {
+      "family": "FE05",
+      "definition": "Nearest-rank interpolated 90th percentile of full pause durations.",
+      "unit": "s",
+      "qualifying_rule": "VAD prerequisite and >=1 complete internal pause",
+      "status": "draft_measurement"
+    },
+    "research_speech.pause_sentence_boundary_candidate_fraction": {
+      "family": "FE05",
+      "definition": "Fraction of text-assessable pauses after ASR .!? punctuation; punctuation is draft.",
+      "unit": "fraction",
+      "qualifying_rule": "VAD+successfully completed English timed ASR outside timing-uncertain segments and >=1 text-assessable pause",
+      "status": "draft_measurement"
+    },
+    "research_speech.pause_within_sentence_candidate_count": {
+      "family": "FE05",
+      "definition": "Pause onsets with neighboring words but no ASR sentence/clause punctuation.",
+      "unit": "count",
+      "qualifying_rule": "VAD+successfully completed English timed ASR outside timing-uncertain segments; >=5 words",
+      "status": "draft_measurement"
+    },
+    "research_speech.pause_per_100_asr_sentence_boundaries": {
+      "family": "FE05",
+      "definition": "Observed sentence-boundary pause count /100 ASR .!? word boundaries.",
+      "unit": "count/100 boundaries",
+      "qualifying_rule": "VAD+ASR prerequisite and >=1 eligible ASR sentence boundary",
+      "status": "draft_measurement"
+    },
+    "research_speech.filled_pause_count": {
+      "family": "FE06",
+      "definition": "Recognized uh/um/er/erm/hmm/hm tokens; not exhaustive acoustic filler annotation.",
+      "unit": "count",
+      "qualifying_rule": "successfully completed English timed ASR outside timing-uncertain segments; >=80% valid source audio",
+      "status": "draft_measurement"
+    },
+    "research_speech.filled_pause_per_100_tokens": {
+      "family": "FE06",
+      "definition": "Draft filler tokens /100 recognized tokens.",
+      "unit": "count/100 tokens",
+      "qualifying_rule": "ASR prerequisite and >=5 tokens",
+      "status": "draft_measurement"
+    },
+    "research_speech.filled_pause_duration_median_s": {
+      "family": "FE06",
+      "definition": "ASR alignment duration of filler tokens, not phone duration.",
+      "unit": "s",
+      "qualifying_rule": "ASR prerequisite and >=1 filler",
+      "status": "draft_measurement"
+    },
+    "research_speech.filled_pause_preceding_silence_median_s": {
+      "family": "FE06",
+      "definition": "VAD silence immediately preceding a filler near a VAD onset (<=0.2s).",
+      "unit": "s",
+      "qualifying_rule": "ASR+VAD prerequisite and >=1 uncensored flanking-silence opportunity",
+      "status": "draft_measurement"
+    },
+    "research_speech.filled_pause_following_silence_median_s": {
+      "family": "FE06",
+      "definition": "VAD silence after a filler near a VAD offset (<=0.2s).",
+      "unit": "s",
+      "qualifying_rule": "ASR+VAD prerequisite and >=1 uncensored flanking-silence opportunity",
+      "status": "draft_measurement"
+    },
+    "research_speech.immediate_repetition_count": {
+      "family": "FE07",
+      "definition": "Exact adjacent repeated token, longest matching repeated span first.",
+      "unit": "count",
+      "qualifying_rule": "successfully completed English timed ASR outside timing-uncertain segments; >=80% valid source audio",
+      "status": "draft_measurement"
+    },
+    "research_speech.phrase_repetition_count": {
+      "family": "FE07",
+      "definition": "Exact adjacent repeated 2..5-token phrase, longest-first.",
+      "unit": "count",
+      "qualifying_rule": "successfully completed English timed ASR outside timing-uncertain segments; >=80% valid source audio",
+      "status": "draft_measurement"
+    },
+    "research_speech.repetition_per_100_tokens": {
+      "family": "FE07",
+      "definition": "Token/phrase repeat episodes /100 recognized tokens; deliberate emphasis remains possible.",
+      "unit": "count/100 tokens",
+      "qualifying_rule": "ASR prerequisite and >=5 tokens",
+      "status": "draft_measurement"
+    },
+    "research_speech.restart_candidate_count": {
+      "family": "FE07",
+      "definition": "Written cutoff+prefix continuation, or retraced prefix across a filler; not verified syntax.",
+      "unit": "count",
+      "qualifying_rule": "successfully completed English timed ASR outside timing-uncertain segments; >=80% valid source audio",
+      "status": "draft_measurement"
+    },
+    "research_speech.repair_cue_candidate_count": {
+      "family": "FE07",
+      "definition": "Bounded edit-term phrases with context; no inference that a repair actually occurred.",
+      "unit": "count",
+      "qualifying_rule": "successfully completed English timed ASR outside timing-uncertain segments; >=80% valid source audio",
+      "status": "draft_measurement"
+    },
+    "research_speech.repair_resumption_gap_median_s": {
+      "family": "FE04",
+      "definition": "Time from repair cue end to next observed lexical token in same contiguous span.",
+      "unit": "s",
+      "qualifying_rule": "ASR prerequisite and >=1 repair cue with observed following token",
+      "status": "draft_measurement"
+    },
+    "research_speech.prolongation_acoustic_candidate_count": {
+      "family": "FE07",
+      "definition": "Long aligned word with >=0.4s contiguous stable speech voicing; not phonetic truth.",
+      "unit": "count",
+      "qualifying_rule": "ASR+acoustic prerequisite and >=0.5s speech-voiced exposure",
+      "status": "draft_measurement"
+    },
+    "research_speech.prolongation_acoustic_candidate_duration_median_s": {
+      "family": "FE07",
+      "definition": "Duration of stable-voicing run within candidate long word.",
+      "unit": "s",
+      "qualifying_rule": "ASR+acoustic prerequisite and >=1 candidate",
+      "status": "draft_measurement"
+    },
+    "research_speech.tentative_phrase_candidate_count": {
+      "family": "FE08",
+      "definition": "Longest-first English tentative lexical phrases, without semantic stance verification.",
+      "unit": "count",
+      "qualifying_rule": "successfully completed English timed ASR outside timing-uncertain segments; >=80% valid source audio",
+      "status": "draft_measurement"
+    },
+    "research_speech.committed_phrase_candidate_count": {
+      "family": "FE08",
+      "definition": "Longest-first English commitment lexical phrases, without semantic stance verification.",
+      "unit": "count",
+      "qualifying_rule": "successfully completed English timed ASR outside timing-uncertain segments; >=80% valid source audio",
+      "status": "draft_measurement"
+    },
+    "research_speech.conditional_phrase_candidate_count": {
+      "family": "FE08",
+      "definition": "English conditional lexical forms, not validated reasoning clauses.",
+      "unit": "count",
+      "qualifying_rule": "successfully completed English timed ASR outside timing-uncertain segments; >=80% valid source audio",
+      "status": "draft_measurement"
+    },
+    "research_speech.metadiscursive_phrase_candidate_count": {
+      "family": "FE08",
+      "definition": "Explicit metadiscursive phrases; quoted/prompt/rhetorical use remains possible.",
+      "unit": "count",
+      "qualifying_rule": "successfully completed English timed ASR outside timing-uncertain segments; >=80% valid source audio",
+      "status": "draft_measurement"
+    },
+    "research_speech.epistemic_phrases_per_100_tokens": {
+      "family": "FE08",
+      "definition": "Tentative+committed+conditional+metadiscursive phrase hits /100 tokens.",
+      "unit": "count/100 tokens",
+      "qualifying_rule": "ASR prerequisite and >=5 tokens",
+      "status": "draft_measurement"
+    },
+    "research_speech.first_vocalization_from_region_start_s": {
+      "family": "FE04",
+      "definition": "Observed VAD onset minus region start; not exact prompt offset or thought duration.",
+      "unit": "s",
+      "qualifying_rule": "VAD prerequisite; region-start-to-onset fully valid; no left-clipped ongoing speech; onset in window",
+      "status": "draft_measurement"
+    },
+    "research_speech.first_recognized_token_from_region_start_s": {
+      "family": "FE04",
+      "definition": "First aligned ASR token minus region start, when entire latency interval is observed.",
+      "unit": "s",
+      "qualifying_rule": "ASR prerequisite; contiguous observed latency and event onset in window",
+      "status": "draft_measurement"
+    },
+    "research_speech.heuristic_content_token_from_region_start_s": {
+      "family": "FE04",
+      "definition": "First token after frozen filler/discourse prefixes; NOT a substantive-answer onset.",
+      "unit": "s",
+      "qualifying_rule": "ASR prerequisite; contiguous observed latency and event onset in window",
+      "status": "draft_measurement"
+    },
+    "research_speech.matched_prompt_to_vocalization_s": {
+      "family": "FE04",
+      "definition": "First new VAD run after automatically matched prompt end; excludes prompt-spanning run.",
+      "unit": "s",
+      "qualifying_rule": "complete VAD+accepted prompt match; entire intervening source audio valid; event onset in window",
+      "status": "draft_measurement"
+    },
+    "research_speech.matched_prompt_to_first_token_s": {
+      "family": "FE04",
+      "definition": "First observed post-prompt ASR token minus matched prompt end.",
+      "unit": "s",
+      "qualifying_rule": "successfully completed English ASR outside timing-uncertain segments+accepted prompt match; valid source latency; event onset in window",
+      "status": "draft_measurement"
+    },
+    "research_speech.substantive_answer_onset_s": {
+      "family": "FE04",
+      "definition": "Unavailable without independently specified semantic answer reference.",
+      "unit": "s",
+      "qualifying_rule": "independent semantic answer annotation (not supplied by current ASR)",
+      "status": "draft_measurement"
+    },
+    "research_speech.self_directed_talk_count": {
+      "family": "FE08",
+      "definition": "Unavailable without contextual addressee/action reference; lexical self-reference is insufficient.",
+      "unit": "count",
+      "qualifying_rule": "independent addressee/function reference (not supplied)",
+      "status": "draft_measurement"
+    },
+    "research_speech.f0_speech_median_hz": {
+      "family": "FE18",
+      "definition": "Median finite positive F0 in detected speech.",
+      "unit": "Hz",
+      "qualifying_rule": ">=80% source+acoustic coverage; >=0.5s speech-voiced exposure",
+      "status": "draft_measurement"
+    },
+    "research_speech.f0_speech_iqr_semitones": {
+      "family": "FE18",
+      "definition": "IQR of12log2(F0/1Hz) in speech; not cycle jitter.",
+      "unit": "semitones",
+      "qualifying_rule": ">=80% source+acoustic coverage; >=0.5s speech-voiced exposure",
+      "status": "draft_measurement"
+    },
+    "research_speech.f0_speech_range_semitones": {
+      "family": "FE18",
+      "definition": "Range of12log2(F0/1Hz) in speech.",
+      "unit": "semitones",
+      "qualifying_rule": ">=80% source+acoustic coverage; >=0.5s speech-voiced exposure",
+      "status": "draft_measurement"
+    },
+    "research_speech.f0_contiguous_slope_median_st_per_s": {
+      "family": "FE18",
+      "definition": "Median OLS slope across individual contiguous voiced runs >=0.2s; no gap-bridging regression.",
+      "unit": "semitones/s",
+      "qualifying_rule": "pitch prerequisite and >=1 contiguous >=0.2s voiced run",
+      "status": "draft_measurement"
+    },
+    "research_speech.speech_rms_dbfs_median": {
+      "family": "FE18",
+      "definition": "Median20log10(RMS) in VAD speech; uncalibrated full-scale level, not SPL.",
+      "unit": "dBFS",
+      "qualifying_rule": ">=80% source+acoustic coverage; >=0.5s finite RMS in speech",
+      "status": "draft_measurement"
+    },
+    "research_speech.speech_rms_dbfs_range": {
+      "family": "FE18",
+      "definition": "Within-window speech full-scale-level range; not cycle shimmer.",
+      "unit": "dBFS",
+      "qualifying_rule": ">=80% source+acoustic coverage; >=0.5s finite RMS in speech",
+      "status": "draft_measurement"
+    },
+    "research_speech.recognized_tokens_per_speech_second": {
+      "family": "FE18",
+      "definition": "Timed ASR token midpoints in VAD speech / detected-speech seconds; not phonetic articulation rate.",
+      "unit": "tokens/s",
+      "qualifying_rule": "ASR+VAD prerequisite and >=0.5s speech opportunity",
+      "status": "draft_measurement"
+    },
+    "research_speech.aligned_word_duration_median_s": {
+      "family": "FE18",
+      "definition": "Median full ASR word interval assigned by midpoint, not true phoneme duration.",
+      "unit": "s",
+      "qualifying_rule": "ASR prerequisite and >=1 full timed word",
+      "status": "draft_measurement"
+    },
+    "research_activity.material_activity_fraction": {
+      "definition": "Union of directly evidenced material activity seconds / independently observed material seconds",
+      "unit": "fraction",
+      "qualifying_rule": "independent reviewed source-bound direct reference; >=80% observed exposure"
+    },
+    "research_activity.material_speech_overlap_fraction": {
+      "definition": "VAD speech overlapping direct material activity / direct material activity seconds with valid audio",
+      "unit": "fraction",
+      "qualifying_rule": ">=80% jointly observed source audio/material exposure and >=0.5s material activity"
+    },
+    "research_activity.material_speech_suspensions_per_minute": {
+      "definition": "Same-type bounded material gaps >=0.2s containing >=0.2s VAD speech, assigned to gap onset / joint observed minutes; descriptive candidate, not causal suspension label",
+      "unit": "candidates/min",
+      "qualifying_rule": ">=80% joint observation and >=0.5s material activity; no missing-exposure bridge"
+    },
+    "research_activity.material_resumption_after_speech_lag_median_s": {
+      "definition": "Median material resumption minus last VAD speech end within its bounded gap; assigned to resumption window",
+      "unit": "seconds",
+      "qualifying_rule": "joint gate plus at least one observed same-type bounded gap/resumption with speech"
+    }
+  }
+}

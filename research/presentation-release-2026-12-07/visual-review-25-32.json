@@ -1,0 +1,93 @@
+{
+  "scope": "Full-size visual inspection of every backup slide25–32, plus source numerical checks. No live edits or source changes made.",
+  "status": "requires_layout_fixes",
+  "reviewed_slides": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "dimensions_px": [
+    1280,
+    720
+  ],
+  "slide_images_sha256": {
+    "25": "1618b349ab7106956773936669e03925ca373e28ab1c6c7d3b9ec57f73763413",
+    "26": "b24a15cb8b73f62e5ee8d3a2274c6649b022da220b272ad5a17438071d51c3b5",
+    "27": "b5914ef11ef0b26f478b07ec9e128b41dc72015ae50d60e3c776002780af69cb",
+    "28": "f6fd313ba75eaf85dbd20fe1a59f97b44007e84ef2caf3d3435836210677d86d",
+    "29": "3e6751b448e3742720a8621aaa79dc2565a2a1c802e288a08fdec91086081aef",
+    "30": "046dee8be0c5798491a391876dc08412871e9ed915e938dd8b1e40d14d43dab8",
+    "31": "6ba298d65cef4b7eed703b6d4609f4be646b660c9613c43b4d39b612194a3cd5",
+    "32": "2469c3d8fc4640333f6d69d244705a5c73325faf87e7b110a5488b64b100591a"
+  },
+  "source_content_sha256": "0fd8830139a44da55e60a6f9f92647718c794633a055590c67e8a870783911b6",
+  "numerical_checks": [
+    {
+      "check": "slides26–27 rank/score/one-field-count/top3-frequency",
+      "rows": 18,
+      "status": "passed"
+    },
+    {
+      "check": "slide28 expected Brier and cross-entropy against saved six-mode metrics",
+      "rows": 6,
+      "numeric_cells": 24,
+      "status": "passed"
+    },
+    {
+      "check": "slide29 first three model BA/assisted recall/Brier and .5-probability reference",
+      "status": "passed"
+    },
+    {
+      "check": "slide30 unavailable count",
+      "status": "passed"
+    },
+    {
+      "check": "slide25 eligibility populations against completed report",
+      "status": "passed",
+      "values": [
+        "84sourceinterviews",
+        "1487fullwindows83clips",
+        "1410selectedwindows",
+        "1423referenceeligiblewindows82clips",
+        "64unknown/insufficientwindows",
+        "83positive-reportprofiles"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "slides": [
+        32
+      ],
+      "priority": "blocking_layout",
+      "finding": "Q/A table reaches the bottom edge (~718px) and overlaps/hides the source footer and page rail around683px.",
+      "suggestion": "Shorten answers and keep table bottom at650px or higher; use row heights/font permitting all visible lines."
+    },
+    {
+      "slides": [
+        26,
+        27
+      ],
+      "priority": "minor_layout",
+      "finding": "The first header Rank wraps at the final letter: Ran / k.",
+      "suggestion": "Increase first column width toabout90px or shorten label to#."
+    }
+  ],
+  "passed_visual_properties": [
+    "Slides25/28/29/30/31 have readable native tables/text with no clipping",
+    "Allbackupslideheadings fitone visibleline",
+    "Datafontslegibleatfullsize",
+    "Visibleclaims preserve report/assigned-condition scope",
+    "Footers consistent on25–31"
+  ],
+  "notes": [
+    "Numeric checks do not validate human measurement accuracy.",
+    "Native slide-number field internals were not inspected here; visible page numbers were checked.",
+    "Reinspect repaired slides26/27/32 before claiming final visual pass."
+  ]
+}

@@ -1,0 +1,159 @@
+[
+  {
+    "id": "R01",
+    "doi": "10.3758/BF03211385",
+    "url": "https://api.crossref.org/works/10.3758/BF03211385",
+    "status": "retrieved",
+    "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/metadata/R01.json",
+    "error": ""
+  },
+  {
+    "id": "R02",
+    "doi": "10.3758/BF03195338",
+    "url": "https://api.crossref.org/works/10.3758/BF03195338",
+    "status": "failed",
+    "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/metadata/R02.json",
+    "error": "curl: (56) The requested URL returned error: 429\n"
+  },
+  {
+    "id": "R03",
+    "doi": "10.1037/0012-1649.38.3.438",
+    "url": "https://api.crossref.org/works/10.1037/0012-1649.38.3.438",
+    "status": "retrieved",
+    "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/metadata/R03.json",
+    "error": ""
+  },
+  {
+    "id": "R04",
+    "doi": "10.1016/j.actpsy.2023.104041",
+    "url": "https://api.crossref.org/works/10.1016/j.actpsy.2023.104041",
+    "status": "retrieved",
+    "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/metadata/R04.json",
+    "error": ""
+  },
+  {
+    "id": "R05",
+    "doi": "10.1177/0956797610368063",
+    "url": "https://api.crossref.org/works/10.1177/0956797610368063",
+    "status": "failed",
+    "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/metadata/R05.json",
+    "error": "curl: (56) The requested URL returned error: 429\n"
+  },
+  {
+    "id": "R06",
+    "doi": "10.1016/S0010-0277(02)00017-3",
+    "url": "https://api.crossref.org/works/10.1016/S0010-0277%2802%2900017-3",
+    "status": "retrieved",
+    "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/metadata/R06.json",
+    "error": ""
+  },
+  {
+    "id": "R07",
+    "doi": "10.1177/00238309010440020101",
+    "url": "https://api.crossref.org/works/10.1177/00238309010440020101",
+    "status": "retrieved",
+    "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/metadata/R07.json",
+    "error": ""
+  },
+  {
+    "id": "R08",
+    "doi": null,
+    "status": "NoDOIestablished;useoriginalpermalink"
+  },
+  {
+    "id": "R09",
+    "doi": "10.1006/csla.1995.0002",
+    "url": "https://api.crossref.org/works/10.1006/csla.1995.0002",
+    "status": "failed",
+    "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/metadata/R09.json",
+    "error": "curl: (56) The requested URL returned error: 429\n"
+  },
+  {
+    "id": "R10",
+    "doi": "10.1121/1.405815",
+    "url": "https://api.crossref.org/works/10.1121/1.405815",
+    "status": "retrieved",
+    "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/metadata/R10.json",
+    "error": ""
+  },
+  {
+    "id": "R11",
+    "doi": "10.16910/jemr.2.5.2",
+    "url": "https://api.crossref.org/works/10.16910/jemr.2.5.2",
+    "status": "retrieved",
+    "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/metadata/R11.json",
+    "error": ""
+  },
+  {
+    "id": "R12",
+    "doi": "10.1037/0033-295X.87.4.329",
+    "url": "https://api.crossref.org/works/10.1037/0033-295X.87.4.329",
+    "status": "retrieved",
+    "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/metadata/R12.json",
+    "error": ""
+  },
+  {
+    "id": "R13",
+    "doi": "10.1037/a0020693",
+    "url": "https://api.crossref.org/works/10.1037/a0020693",
+    "status": "retrieved",
+    "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/metadata/R13.json",
+    "error": ""
+  },
+  {
+    "id": "R14",
+    "doi": "10.16910/jemr.11.1.1",
+    "url": "https://api.crossref.org/works/10.16910/jemr.11.1.1",
+    "status": "retrieved",
+    "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/metadata/R14.json",
+    "error": ""
+  },
+  {
+    "id": "R15",
+    "doi": "10.1007/s11257-015-9167-1",
+    "url": "https://api.crossref.org/works/10.1007/s11257-015-9167-1",
+    "status": "retrieved",
+    "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/metadata/R15.json",
+    "error": ""
+  },
+  {
+    "id": "R16",
+    "doi": "10.3758/s13421-025-01797-8",
+    "url": "https://api.crossref.org/works/10.3758/s13421-025-01797-8",
+    "status": "failed",
+    "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/metadata/R16.json",
+    "error": "curl: (56) The requested URL returned error: 429\n"
+  },
+  {
+    "id": "R17",
+    "doi": "10.1145/3481889",
+    "url": "https://api.crossref.org/works/10.1145/3481889",
+    "status": "retrieved",
+    "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/metadata/R17.json",
+    "error": ""
+  },
+  {
+    "id": "R18",
+    "doi": "10.5334/joc.18",
+    "url": "https://api.crossref.org/works/10.5334/joc.18",
+    "status": "failed",
+    "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/metadata/R18.json",
+    "error": "curl: (56) The requested URL returned error: 429\n"
+  },
+  {
+    "id": "H01",
+    "doi": "10.3389/fpsyg.2021.636671",
+    "url": "https://api.crossref.org/works/10.3389/fpsyg.2021.636671",
+    "status": "failed",
+    "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/metadata/H01.json",
+    "error": "curl: (56) The requested URL returned error: 429\n"
+  },
+  {
+    "id": "N01",
+    "doi": "10.2478/plc-2021-0007",
+    "url": "https://api.crossref.org/works/10.2478/plc-2021-0007",
+    "status": "failed",
+    "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/metadata/N01.json",
+    "error": "curl: (56) The requested URL returned error: 429\n"
+  }
+]

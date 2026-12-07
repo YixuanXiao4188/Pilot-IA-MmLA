@@ -1,0 +1,18 @@
+{
+  "updated_utc": "2026-12-07T13:28:24.742781+00:00",
+  "status": "all_raw_sources_validated_feature_model_run_active",
+  "finalizer_session_id": 66478,
+  "frozen_model_code": "model-code-freeze-v4",
+  "raw_package": "frozen-code",
+  "one_source_recovery_package": "frozen-code-pts-recovery",
+  "raw_subset_session": 55056,
+  "raw_recovery_session": 93368,
+  "raw_original_queue_session": 40793,
+  "feature_root": "$PROJECT_ROOT/.local-data/results/cohort-seven-person-features-2026-12-07",
+  "model_root": "$PROJECT_ROOT/.local-data/models/cohort-seven-person-2026-12-07",
+  "delivery_root": "$PROJECT_ROOT/deliverables/cohort-seven-person-2026-12-07",
+  "next_steps": "Wait all6new batch.json; finalizer rederives105sources, trains primary and recording-level nested Stage2, independent audits incl model-root, packages. Inspect actual figures/results; fix any failed audit without hiding failed/unsupported cases. No ML metrics have been generated yet.",
+  "audio_recovery_package": "frozen-code-audio-recovery",
+  "canonical_new_sources": 90,
+  "new_receipt_paths": 91
+}

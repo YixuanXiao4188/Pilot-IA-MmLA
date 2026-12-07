@@ -1,0 +1,208 @@
+{
+  "status": "passed",
+  "scope": "Independent stdlib recomputation from canonical selected source CSV and old native-token recording counts; no classifiers or p-values",
+  "source_hashes": {
+    "$PROJECT_ROOT/.local-data/results/cohort-seven-person-features-2026-12-07/all_source_features.csv": "15f666052364642f9ac3662336f7f5929fdddd7ebde9f97c72e607911f69e6e8",
+    "$PROJECT_ROOT/.local-data/analysis/direct-feature-assistance-2026-12-07/run.json": "c3960563977be59c9536a771491a1d9f305cb2d3725b8d6aabf8984a39ce863e",
+    "$PROJECT_ROOT/deliverables/direct-feature-assistance-2026-12-07/native_token_normalization/recording_rates.csv": "8d94603dbb833b2d9a55c848436343dc09cc1ecb2062c7e3dd554feb7904ca0a"
+  },
+  "rows_by_role": {
+    "interview": 1410,
+    "practice": 34,
+    "reading": 87
+  },
+  "unique_recordings_by_role": {
+    "interview": 83,
+    "practice": 7,
+    "reading": 7
+  },
+  "checked_counts": {
+    "recording_feature_rows": 1164,
+    "role_participant_rows": 252,
+    "task_participant_rows": 336,
+    "role_group_rows": 36,
+    "task_group_rows": 48,
+    "paired_participant_rows": 84,
+    "paired_group_rows": 12,
+    "descriptive_relationships": 15,
+    "task_token_normalized_rows": 56
+  },
+  "all_12_role_and_task_features_checked": true,
+  "results_json_and_source_code_hashes_consistent": true,
+  "max_absolute_numeric_error": 7.105427357601002e-15,
+  "gaze_role_results": {
+    "interview": {
+      "n_assisted": 3,
+      "n_unassisted": 4,
+      "assisted_mean": 1.9586032055022362,
+      "unassisted_mean": -1.6521332400479343,
+      "difference": 3.6107364455501703
+    },
+    "reading": {
+      "n_assisted": 3,
+      "n_unassisted": 4,
+      "assisted_mean": -2.0114203826455124,
+      "unassisted_mean": -3.6908763407766023,
+      "difference": 1.67945595813109
+    },
+    "practice": {
+      "n_assisted": 2,
+      "n_unassisted": 4,
+      "assisted_mean": -2.8803574431724384,
+      "unassisted_mean": -1.326456247436609,
+      "difference": -1.5539011957358293
+    }
+  },
+  "gaze_interview_minus_reading": {
+    "n_assisted": 3,
+    "n_unassisted": 4,
+    "assisted_mean": 3.9700235881477486,
+    "unassisted_mean": 2.0387431007286683,
+    "difference": 1.9312804874190803
+  },
+  "paired_gaze_change_by_person": [
+    {
+      "alias": "P01",
+      "target": 0,
+      "change": 2.351783866635426
+    },
+    {
+      "alias": "P02",
+      "target": 1,
+      "change": 2.19481289078606
+    },
+    {
+      "alias": "P03",
+      "target": 0,
+      "change": 0.5200978690561997
+    },
+    {
+      "alias": "P04",
+      "target": 1,
+      "change": 1.6759585887948936
+    },
+    {
+      "alias": "P05",
+      "target": 1,
+      "change": 8.039299284862292
+    },
+    {
+      "alias": "P06",
+      "target": 0,
+      "change": 1.0314791923983493
+    },
+    {
+      "alias": "P07",
+      "target": 0,
+      "change": 4.251611474824697
+    }
+  ],
+  "paired_gaze_change_P05": 8.039299284862292,
+  "gaze_paired_difference_omitting_P05": {
+    "n_assisted": 2,
+    "n_unassisted": 4,
+    "assisted_mean": 1.9353857397904766,
+    "unassisted_mean": 2.0387431007286683,
+    "difference": -0.1033573609381917
+  },
+  "practice_gaze_support_note": "Only2assisted+4unassisted finite participants; not all7",
+  "relationship_sample_sizes": [
+    {
+      "role": "interview",
+      "left": "research_visual.model_gaze_pitch_mean_deg",
+      "right": "research_visual.head_pitch_mean_deg",
+      "n_people": 7
+    },
+    {
+      "role": "interview",
+      "left": "research_visual.model_gaze_speed_mean_deg_s",
+      "right": "research_visual.head_speed_mean_deg_s",
+      "n_people": 7
+    },
+    {
+      "role": "interview",
+      "left": "research_visual.model_gaze_pitch_mean_deg",
+      "right": "research_visual.relative_gaze_excursion_occupancy",
+      "n_people": 7
+    },
+    {
+      "role": "interview",
+      "left": "research_visual.relative_gaze_excursion_during_nonvad_fraction",
+      "right": "research_speech.silent_pause_fraction",
+      "n_people": 7
+    },
+    {
+      "role": "interview",
+      "left": "research_speech.silent_pause_fraction",
+      "right": "research_speech.recognized_tokens_per_speech_second",
+      "n_people": 7
+    },
+    {
+      "role": "reading",
+      "left": "research_visual.model_gaze_pitch_mean_deg",
+      "right": "research_visual.head_pitch_mean_deg",
+      "n_people": 7
+    },
+    {
+      "role": "reading",
+      "left": "research_visual.model_gaze_speed_mean_deg_s",
+      "right": "research_visual.head_speed_mean_deg_s",
+      "n_people": 7
+    },
+    {
+      "role": "reading",
+      "left": "research_visual.model_gaze_pitch_mean_deg",
+      "right": "research_visual.relative_gaze_excursion_occupancy",
+      "n_people": 7
+    },
+    {
+      "role": "reading",
+      "left": "research_visual.relative_gaze_excursion_during_nonvad_fraction",
+      "right": "research_speech.silent_pause_fraction",
+      "n_people": 7
+    },
+    {
+      "role": "reading",
+      "left": "research_speech.silent_pause_fraction",
+      "right": "research_speech.recognized_tokens_per_speech_second",
+      "n_people": 7
+    },
+    {
+      "role": "practice",
+      "left": "research_visual.model_gaze_pitch_mean_deg",
+      "right": "research_visual.head_pitch_mean_deg",
+      "n_people": 6
+    },
+    {
+      "role": "practice",
+      "left": "research_visual.model_gaze_speed_mean_deg_s",
+      "right": "research_visual.head_speed_mean_deg_s",
+      "n_people": 6
+    },
+    {
+      "role": "practice",
+      "left": "research_visual.model_gaze_pitch_mean_deg",
+      "right": "research_visual.relative_gaze_excursion_occupancy",
+      "n_people": 6
+    },
+    {
+      "role": "practice",
+      "left": "research_visual.relative_gaze_excursion_during_nonvad_fraction",
+      "right": "research_speech.silent_pause_fraction",
+      "n_people": 6
+    },
+    {
+      "role": "practice",
+      "left": "research_speech.silent_pause_fraction",
+      "right": "research_speech.recognized_tokens_per_speech_second",
+      "n_people": 7
+    }
+  ],
+  "native_token_recording_rows_recomputed": 168,
+  "interpretation_limits": [
+    "Pearson/Spearman are descriptive with n<=7, not significance tests or causal geometry evidence.",
+    "Reading occurs in a different task/time context and is not a randomized pretreatment baseline.",
+    "No subtraction of gaze and head angle to infer eye-in-head motion.",
+    "P05 leave-one-out sign reversal shows instability of the paired group shift; it does not justify removing P05."
+  ]
+}

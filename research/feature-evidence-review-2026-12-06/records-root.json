@@ -1,0 +1,284 @@
+[
+  {
+    "id": "H01",
+    "title": "Embodied displays of “doing thinking”: Epistemic and interactive functions of thinking displays in children’s argumentative activities",
+    "authors": [
+      "Vivien Heller"
+    ],
+    "year": 2021,
+    "doi": "10.3389/fpsyg.2021.636671",
+    "citation": "Heller, Vivien. 2021. “Embodied Displays of ‘Doing Thinking.’ Epistemic and Interactive Functions of Thinking Displays in Children’s Argumentative Activities.” Frontiers in Psychology 12:636671.",
+    "full_text_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.636671/full",
+    "source_files": [
+      "sources/F01_Heller.pdf",
+      "sources/F01_Heller.txt"
+    ],
+    "read_scope": "Methods PDF pp.4–5; analyses and five extracts pp.5–17; Tables 1–2 pp.13/18 and discussion pp.18–19, with source-text verification of the relevant sequences.",
+    "evidence_kind": "qualitative multimodal sequential interaction analysis",
+    "construct": "Publicly performed thinking displays and their interactional/epistemic functions",
+    "sample": "32 children aged10–13 in10groups;58minutes;57displays(29speaker/28recipient). Frontal-camera-visible conduct selected.",
+    "features": [
+      "gaze target/change and wandering relative to talk",
+      "mobile-to-held postural contrast",
+      "head/chin support or self-touch",
+      "silence/hesitation/epistemic wording",
+      "speaker/recipient role and turn position",
+      "recipient orientation and subsequent conduct"
+    ],
+    "reference_label": "Emic sequential interpretation of conduct and co-participants’ responses; no independently measured private thought or validated classifier.",
+    "verified_results": [
+      "Five practices are reconstructed from57episodes, with five prototypical extracts.",
+      "A steady gaze toward a handout can help present a position as already thought-through; away gaze is not a necessary component of every display.",
+      "Tables1–2 distinguish the same-looking resources by speech alignment, role and action sequence, not by a universal posture type."
+    ],
+    "critical_assessment": [
+      "Directly relevant to the observable target, but an interpretive corpus analysis is not a sensitivity/specificity or event-frequency validation. Pre-coding thinking faces and selecting frontal cases constrain the negative/comparison set.",
+      "57episodes are not57independent people;32children occur in10groups. Adult, solitary and prerecording contexts require fresh transfer evidence.",
+      "Treating chin touch or a frown as thought would erase the author’s central distinction between public display and internal process. Context and recipient uptake cannot be replaced by a feature mean."
+    ],
+    "feature_decision": "Prioritize temporally aligned gaze–speech–posture configurations and role/sequence context. Self-touch/stillness are conditional display components, never standalone thinking labels.",
+    "locators": [
+      "PDFpp.4–5 Participants/Data and Analytical Approach",
+      "PDFpp.8–11 Extract2: gaze changes aligned with hesitation/then/return",
+      "PDFp.13 Table1; p.18 Table2 and Discussion"
+    ],
+    "limits": [
+      "No automatic detector or held-out adult/task evaluation",
+      "No source corpus released for unrestricted reuse",
+      "No statistical estimate of a universal thinking marker"
+    ],
+    "review_date": "2026-12-06",
+    "reviewer_inference_label": "Critical assessment and feature decisions are this review’s interpretation, not author-tested detector claims.",
+    "source_sha256": {
+      "sources/F01_Heller.pdf": "ab1fbab3d76834960c70c54203250dbfb5cc9450f16902c69cc899f71fc44fbc",
+      "sources/F01_Heller.txt": "02be546dd91f48a3c23dbbc88e95c92dde31b13e47b07a0d2dd58db49cf34833"
+    }
+  },
+  {
+    "id": "N01",
+    "title": "Interactional integration of talk and note-taking",
+    "authors": [
+      "Søren Beck Nielsen"
+    ],
+    "year": 2021,
+    "doi": "10.2478/plc-2021-0007",
+    "citation": "Nielsen, Søren Beck. 2021. “Interactional Integration of Talk and Note-Taking.” Psychology of Language and Communication25(1):145–167.",
+    "full_text_url": "https://reference-global.com/download/article/10.2478/plc-2021-0007.pdf",
+    "source_files": [
+      "sources/F02_Nielsen.pdf",
+      "sources/F02_Nielsen.txt"
+    ],
+    "read_scope": "Data/methods pp.148–150;Table1p.150; typing/talk and recipiency analyses pp.150–159;concluding remarks pp.159–160 and transcription appendixp.161.",
+    "evidence_kind": "naturalistic conversation analysis of multiactivity",
+    "construct": "How participants coordinate talking/listening and computer note-taking",
+    "sample": "FiveDanish monitoring visits filmed;one handwriting visit excluded because action boundaries were difficult to establish;fourvisits/381.86minutes,439writingsequences;fourfemale representatives.",
+    "features": [
+      "typing/writing onset and cessation",
+      "overlap with another person’s talk",
+      "minimal response tokens during writing",
+      "brief writing suspension and reorientation to speaker",
+      "resumption and sequential position"
+    ],
+    "reference_label": "Observable typing sound/body orientation and the other participant’s subsequent actions; computer text content was not visible.",
+    "verified_results": [
+      "Table1 reports439writingsequences across381.86minutes and61.32minutes writing.",
+      "The reported17% is the rounded mean of recording-level writing percentages, not a universal attention allocation or a cognitive-capacity score.",
+      "Minimal tokens and temporary suspensions of typing can sustain concurrent participation; writing and listening are not treated as mutually exclusive."
+    ],
+    "critical_assessment": [
+      "Strong evidence for temporal, publicly accountable coordination in a bounded institution. Four visits do not establish an individual or general activity-classification model.",
+      "Excluded handwriting illustrates an assessability requirement, not an absence of the activity. Preserve unknown intervals and require visible/audible action evidence.",
+      "A downward look does not establish writing, reading or the content/source of information. The source itself lacks access to typed content. A prerecorded question has no live recipient uptake, so that interactional function cannot simply be transferred."
+    ],
+    "feature_decision": "Prioritize directly evidenced material-action episodes, overlap/suspension/resumption and response coordination; retain simultaneous activities and task context.",
+    "locators": [
+      "Journalpp.148–150/PDFpp.4–6 methods and Table1",
+      "Journalpp.154–157 minimal tokens",
+      "Journalpp.157–160 Excerpt5 and conclusions"
+    ],
+    "limits": [
+      "Four institutional visits, not a general population sample",
+      "No typed-content ground truth",
+      "No held-out detector or private cognitive-state measure"
+    ],
+    "review_date": "2026-12-06",
+    "reviewer_inference_label": "Critical assessment and feature decisions are this review’s interpretation, not author-tested detector claims.",
+    "source_sha256": {
+      "sources/F02_Nielsen.pdf": "9cd679a5b1d9af8b6722c1f0ee55933dded2aa0f1f0c19805b162e0be3c065d9",
+      "sources/F02_Nielsen.txt": "d4ee0f4aba801a8f6e3565c923f32c6b55b85a2db7c3eba77b61a91e497247d8"
+    }
+  },
+  {
+    "id": "R16",
+    "title": "Eye-movement markers of mind wandering during reading: A meta-analysis",
+    "authors": [
+      "Diane C. Mézière",
+      "Niilo E. Hautala",
+      "Timo T. Heikkilä",
+      "Johanna K. Kaakinen"
+    ],
+    "year": 2026,
+    "online_year": 2025,
+    "doi": "10.3758/s13421-025-01797-8",
+    "citation": "Mézière, Diane C., Niilo E.Hautala, Timo T.Heikkilä, and Johanna K.Kaakinen. 2026 [online17October2025]. “Eye-Movement Markers of Mind Wandering during Reading: A Meta-Analysis.” Memory & Cognition54(3):1064–1089.",
+    "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13132886/",
+    "source_files": [
+      "sources/R16_Meziere.html",
+      "sources/R16_Meziere.txt"
+    ],
+    "read_scope": "Full methods/selection and operational definitions; Tables1–3; meta-analysis results/limitations; exploratory Study2 methods/results Tables4–9 and general discussion. Full HTML archived; requested PDF yielded a challenge page, not a PDF.",
+    "evidence_kind": "systematic meta-analysis plus explicitly exploratory dataset reanalysis",
+    "construct": "Unintentional task-unrelated thought during reading, primarily probe reported; not observable planning displays",
+    "sample": "16extractable datasets; outcome-specific k=3–8. Study2 uses56native Finnish readers. Article/flow counts have several stages; datasets and reused ML articles must not be equated with independent replications.",
+    "features": [
+      "word-skipping rates",
+      "fixations per word",
+      "fixation durations and reading times",
+      "saccade length",
+      "blink counts",
+      "regressions",
+      "exploratory lexical sensitivity/corrective regressions"
+    ],
+    "reference_label": "Primarily prompt-reported on/off-task experience. Variable definitions and analysis windows differ across studies.",
+    "verified_results": [
+      "Table3: skippingd=−.24,95%CI[−.40,−.07],k=7; word-level fixation countd=.90,CI[.30,1.50],k=4. Positive d means greater on-task values.",
+      "Word-fixation effect heterogeneityI²=89%; skippingI²=39%.",
+      "Blink-count pooledd=.01,CI[−.21,.23],k=7; other duration/regression summary intervals includezero. This is not evidence that every such feature is useless.",
+      "The abstract describes nine measures, while methods/Table3 analyze11operational measures; report the actual table definitions rather than silently merging word/trial measures."
+    ],
+    "critical_assessment": [
+      "The newest synthesis prevents cherry-picking one positive blink study. Significant mean differences are not diagnostic operating characteristics and need not generalize to observable planning or deliberate reflection.",
+      "Few datasets per outcome, inconsistent windows and overlapping articles limit certainty; funnel plots withsmallk cannot rule out reporting bias. Nguyen’s included datasets use expert eye-pattern ratings instead of an independent thought probe: the same class of evidence helps define the label and outcome, raising an incorporation/circularity concern, not proving the pooled result false.",
+      "Study2 lexical/corrective-regression findings are exploratory, use dichotomized reports and the same lab dataset already represented in the synthesis; not independent prospective validation. Some prose coefficients/CIs are internally inconsistent, so they are not used as firm numeric evidence here."
+    ],
+    "feature_decision": "Prioritize text-linked skipping/fixation/return patterns with lexical/task controls; treat reduced lexical coupling as exploratory. Keep blinking auxiliary rather than a standalone state marker.",
+    "locators": [
+      "HTMLL0103–0127 selection/measures; L0315–0324 harmonization/window decisions",
+      "HTMLL0625–0689 andTable3L0631–0670",
+      "HTMLL0697–0710 Study2 capture/labels;L0915–0924interpretation/limits"
+    ],
+    "limits": [
+      "Narrow self-report construct and small outcome-specifick",
+      "Heterogeneity and shared datasets",
+      "No individual planning/reading-display classifier is validated"
+    ],
+    "review_date": "2026-12-06",
+    "reviewer_inference_label": "Critical assessment and feature decisions are this review’s interpretation, not author-tested detector claims.",
+    "source_sha256": {
+      "sources/R16_Meziere.html": "b1f78dbad34855f8341a811229ac68398b6add6db908493656eb2cd9a0c74f9f",
+      "sources/R16_Meziere.txt": "db2982ad56b04c1b79091edcca926f243c0a7edbd54903788766356fe043383d"
+    }
+  },
+  {
+    "id": "R17",
+    "title": "Can computers outperform humans in detecting user zone-outs? Implications for intelligent interfaces",
+    "authors": [
+      "Nigel Bosch",
+      "Sidney K. D’Mello"
+    ],
+    "year": 2022,
+    "doi": "10.1145/3481889",
+    "citation": "Bosch, Nigel, and Sidney K.D’Mello. 2022. “Can Computers Outperform Humans in Detecting User Zone-Outs? Implications for Intelligent Interfaces.” ACM Transactions on Computer-Human Interaction29(2),Article10:1–33.",
+    "full_text_url": "https://pnigel.com/papers/bosch-2022-7RQEL85M.pdf",
+    "source_files": [
+      "sources/R17_Bosch.pdf",
+      "sources/R17_Bosch.pdf.txt"
+    ],
+    "read_scope": "Author-distributed35-page version; sections3–4data/features/nested evaluation;section6Tables1–2/AUC;section9interpretation and limitations. Publisher DOI identifies final33-page article.",
+    "evidence_kind": "person-independent nested webcam classifier and human-judgment comparison",
+    "construct": "Self-caught reported zone-outs during solitary reading, including task-evaluative/feeling and other thoughts",
+    "sample": "152recruited,139usable participants;3,437clips,1,031self-caught positives and2,406sampled no-report negatives;ninejudgments/clip from a larger observer pool.",
+    "features": [
+      "gross upper-body motion",
+      "face-textureLBP",
+      "19AUfeatures",
+      "AUco-occurrenceJSD",
+      "AUtime-seriesGaborfeatures(1–12s)"
+    ],
+    "reference_label": "Self-caught positive reports; no-report negative periods are not independently verified on-task states. Ten-second clips omit page-turn overlaps and require at least one second of detected face within the clip, not continuous face visibility.",
+    "verified_results": [
+      "MachineAUC=.598; aggregated nine-observerAUC=.589; differencep=.572. FusionAUC=.644. These are ROC areas, not percent accuracy.",
+      "Earlier head-pose-as-gaze features were minimally effective in this target/task and were not retained among the five tested blocks.",
+      "Person-independent nested training/selection is a strength; task/site-independent performance is not established."
+    ],
+    "critical_assessment": [
+      "This is stronger detector evidence than a raw correlation, but the target is private experience reported by readers, not a displayed thinking/reading action.",
+      "Selected10s, non-page-turn clips with at least1s detected face are a narrower operating domain than continuous interaction. No-report negatives, self-catch latency and exclusions constrain sensitivity/specificity interpretation.",
+      "Fusion improvement is modest and does not prove a canonical face or a causal multimodal mechanism. Many clips from139people are clustered; independent-person uncertainty matters more than the clip count."
+    ],
+    "feature_decision": "Use as a benchmark/negative-control argument. AU/body dynamics can be exploratory contextual inputs; do not install a hidden-state label or substitute head pose for text-registered gaze.",
+    "locators": [
+      "AuthorPDFpp.7–10 §§3–4",
+      "AuthorPDFpp.15–17 §6.1/Tables1–2",
+      "AuthorPDFpp.27–28 §9.3"
+    ],
+    "limits": [
+      "Solitary controlled e-text task",
+      "Labels include inferred no-report negatives",
+      "No external observable-display validation"
+    ],
+    "review_date": "2026-12-06",
+    "reviewer_inference_label": "Critical assessment and feature decisions are this review’s interpretation, not author-tested detector claims.",
+    "source_sha256": {
+      "sources/R17_Bosch.pdf": "3073cffb2418a7f979df1f25ee3cc531b53e028e0058821c1051a95a6324aef4",
+      "sources/R17_Bosch.pdf.txt": "293502f1bbc2b9bf6d603fa8bc8f6f63a08d9d6a5b5eb796b28ca5cdec4a2112"
+    }
+  },
+  {
+    "id": "R18",
+    "title": "Pupillometry: Psychology, physiology, and function",
+    "authors": [
+      "Sebastiaan Mathôt"
+    ],
+    "year": 2018,
+    "doi": "10.5334/joc.18",
+    "citation": "Mathôt, Sebastiaan. 2018. “Pupillometry: Psychology, Physiology, and Function.” Journal of Cognition1(1),Article16.",
+    "full_text_url": "https://journalofcognition.org/articles/10.5334/joc.18",
+    "source_files": [
+      "sources/R18_Mathot.pdf",
+      "sources/R18_Mathot.pdf.txt",
+      "sources/R18_Mathot.html",
+      "sources/R18_Mathot.txt"
+    ],
+    "read_scope": "Review mechanisms of light/near/psychosensory responses, cognitive influences, adaptive-gain caveats and summary; illustrative Figures4–7 checked in full-text/author descriptions.",
+    "evidence_kind": "narrative physiological/mechanistic review with illustrative self-recordings",
+    "construct": "Pupil response to light, near fixation, arousal and effort; not a unique public thinking display",
+    "sample": "No new multi-person detector cohort. Several illustrative traces are from the author; e.g.Fig7 uses25trials per digit-set size, not25participants.",
+    "features": [
+      "event-aligned baseline-corrected pupil change",
+      "tonic versus phasic response",
+      "light/distance/gaze context",
+      "valid eye exposure"
+    ],
+    "reference_label": "Mechanistic/experimental evidence synthesized from other studies; effort/arousal and optical reflexes are not the requested behavior labels.",
+    "verified_results": [
+      "Brightness and near fixation constrict pupils; arousal/effort can dilate them.",
+      "The author distinguishes reviewed findings from tentative functional/exploitation–exploration interpretations and notes correlational alternatives.",
+      "Review illustrations do not establish cross-person cognitive-state classification."
+    ],
+    "critical_assessment": [
+      "A physiologically measurable signal can still be construct-nonspecific. Lighting, viewing distance, arousal, fatigue and content can change pupils during a source glance without identifying a planning process.",
+      "Pupil baseline and time scale must be defined prospectively. Person normalization using future test data would add an unavailable baseline.",
+      "This narrative review supports measurement/confound design, not universal thresholds or another independent replication of its cited experiments."
+    ],
+    "feature_decision": "Conditional secondary effort/arousal covariate only with controlled light, distance/gaze geometry, baseline and task timing. Do not make pupil size a direct thinking/reading label.",
+    "locators": [
+      "HTMLL0048–0050three responses",
+      "HTMLL0157–0187PPR,illustrations and adaptive-gain caveats",
+      "HTMLL0193–0209limits and summary"
+    ],
+    "limits": [
+      "Broad nonspecific physiology",
+      "No independent detector test",
+      "Narrative review/illustrative data not a validation sample"
+    ],
+    "review_date": "2026-12-06",
+    "reviewer_inference_label": "Critical assessment and feature decisions are this review’s interpretation, not author-tested detector claims.",
+    "source_sha256": {
+      "sources/R18_Mathot.pdf": "5c4b2889943a7c7873de59b59cb7a69301539dc203915e61bcc2fbba15e8ca75",
+      "sources/R18_Mathot.pdf.txt": "9f4168f7da64e5cbb8fb36275e93c8072101976dd5b059bd4f94f065cb1876bb",
+      "sources/R18_Mathot.html": "361044c31ac39cf1f111b8e7479306b7e9d5d874fb45ebc28e3eae49ac676b04",
+      "sources/R18_Mathot.txt": "f8ca2b71f419f9c71ac5352633ad5fe6290a9445fb00c2a727fb171669bfe364"
+    }
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "version": "direct-feature-assistance-1.0",
+  "completed_utc": "2026-12-07T15:33:23.142687+00:00",
+  "exploratory": true,
+  "target": "researcher-assigned assistance condition; not verified actual use",
+  "source_files": {
+    "$PROJECT_ROOT/.local-data/results/cohort-seven-person-features-2026-12-07/all_source_windows.jsonl.gz": "daf02f803dd28c831dd43cbb95f3683dc44deca15b6a551428c780daccc20841",
+    "$PROJECT_ROOT/.local-data/models/cohort-seven-person-2026-12-07/labels/sources_recordings.json": "7ba04fb4b3feb0c5a61250e194b0039c669af4e9dec14b89356fd25ed0a82b38",
+    "$PROJECT_ROOT/.local-data/results/cohort-seven-person-features-2026-12-07/feature_dictionary.json": "e3a00e86d9a84fd0b73b132f251b9092d387c9dae420caa9696edd7e1370e4e2"
+  },
+  "analysis_code_sha256": "9aaee47e20d928a3c10cb094c0cb84efbbbf0a314c6b925ebf188cc3ebb55a65",
+  "independent_people": 7,
+  "assisted_people": 3,
+  "unassisted_people": 4,
+  "participants": [
+    {
+      "participant_id": "P01",
+      "alias": "P01",
+      "target": 0
+    },
+    {
+      "participant_id": "P02",
+      "alias": "P02",
+      "target": 1
+    },
+    {
+      "participant_id": "P03",
+      "alias": "P03",
+      "target": 0
+    },
+    {
+      "participant_id": "P04",
+      "alias": "P04",
+      "target": 1
+    },
+    {
+      "participant_id": "P05",
+      "alias": "P05",
+      "target": 1
+    },
+    {
+      "participant_id": "P06",
+      "alias": "P06",
+      "target": 0
+    },
+    {
+      "participant_id": "P07",
+      "alias": "P07",
+      "target": 0
+    }
+  ],
+  "source_interview_recordings": 84,
+  "represented_recordings": 83,
+  "interview_windows": 1487,
+  "selected_interview_windows": 1410,
+  "feature_count": 79,
+  "status_counts": {
+    "unavailable_no_qualified_measurements": 13,
+    "tested": 63,
+    "descriptive_only": 1,
+    "quality_only_not_behavior": 2
+  },
+  "multiplicity_family_size": 63,
+  "bh_below_05": 0,
+  "by_below_05": 0,
+  "policy": "Selected interview response windows regardless of mode annotation; qualified finite values only; equal windows within recording, equal observed recordings within person; no imputation, no covariates, no threshold tuning, no joint feature selection.",
+  "test": "Exact absolute mean-difference permutation tail, including observed assignment; all tested nonconstant behavioral fields form one correction family.",
+  "assumptions": "Participant assignment exchangeability is a null assumption, not established randomization. Correlated recordings/windows are never permutation units.",
+  "predictions": "Univariate L2 logistic C=1 per feature; leave one entire person out; training-only scaling; complete seven-person support required; constant-training folds explicitly use training prior; probability uncalibrated.",
+  "limitations": [
+    "Only seven independent participants; all comparisons exploratory after previous analyses.",
+    "Group assignment is not independently verified actual assistance use.",
+    "Camera angle, physiology, microphone, language and ASR errors can confound group effects.",
+    "Conditional-event features average available opportunities, not absence-coded zeros.",
+    "Rates are means of qualified window rates, not pooled token/event rates; counts are mean count per five-second window.",
+    "Ranking all features is exploratory selection; top-feature LOPO is not an independent winner validation.",
+    "BH depends on correlation assumptions; BY and Holm supplied as conservative sensitivity.",
+    "Selected response regions use extraction provenance; automatic prompt alignment is not independent human reference."
+  ]
+}

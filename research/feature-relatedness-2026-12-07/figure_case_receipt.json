@@ -1,0 +1,13 @@
+{
+  "people": 7,
+  "features": 18,
+  "modes": 6,
+  "case_rows": 7,
+  "no_fusion_trained": true,
+  "source_hashes": {
+    "$PROJECT_ROOT/research/feature-relatedness-2026-12-07/reported-modes/retrospective_report_reference.json": "c9de4dc55455a911ccc19290156e062c56e2620a828e0d2bda98ff9f67d46d93",
+    "$PROJECT_ROOT/deliverables/sparse-direct-assistance-2026-12-07/selected_window_sensitivity/full_results.json": "365298f6a3b125c3aaf365b2cc2c34d6a96c88c650c1437a9ffb57857429d8e3",
+    "$PROJECT_ROOT/.local-data/models/cohort-seven-person-2026-12-07/stage2_evaluation.json": "a14a395765cbc920ec842885bc9079197a8d7768163f2f6ef166d888a0ac5289"
+  },
+  "code_sha256": "bbf76b3ae58f81c4902ddf3a5a6abcc85483ea036e4e5c010cc339607231aac6"
+}

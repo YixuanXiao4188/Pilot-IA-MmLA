@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "started_utc": "2026-12-07T12:09:00.340649+00:00",
+  "completed_utc": "2026-12-07T12:09:15.017008+00:00",
+  "command": [
+    "$PROJECT_ROOT/.local-data/ml-env/bin/python",
+    "-m",
+    "pytest",
+    "analysis/tests",
+    "-q"
+  ],
+  "working_directory": "$PROJECT_ROOT",
+  "returncode": 0,
+  "tests_passed": 440,
+  "subtests_passed": 154,
+  "code_fingerprint": "5787b276ec8182c51d688ec5e7d81edb8d913a397afd83f17af6e627c3390493",
+  "code_unchanged_during_tests": true,
+  "log": "$PROJECT_ROOT/.local-data/extraction-audit/new-cohort-2026-12-07/nested-persistence-tests.log",
+  "previous_test_receipt": "$PROJECT_ROOT/.local-data/extraction-audit/new-cohort-2026-12-07/438-before-nested-persistence.json",
+  "change_scope": "I/O-only persistence of actual already-fitted nested Stage1 objects and input-row provenance; no model policy, parameters or additional fits."
+}

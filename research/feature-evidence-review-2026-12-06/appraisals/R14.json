@@ -1,0 +1,104 @@
+{
+  "id": "R14",
+  "citation": "Strukelj, A., & Niehorster, D. C. (2018). One page of text: Eye movements during regular and thorough reading, skimming, and spell checking. Journal of Eye Movement Research, 11(1), Article1,1–22.",
+  "doi": "10.16910/jemr.11.1.1",
+  "year": 2018,
+  "title": "One page of text: Eye movements during regular and thorough reading, skimming, and spell checking",
+  "source_url": "https://bop.unibe.ch/JEMR/article/download/Strukelj/Strukelj_final_pdf/15159",
+  "landing_url": "https://bop.unibe.ch/JEMR/article/view/Strukelj",
+  "source_file": "R14-Strukelj-Niehorster-2018.pdf",
+  "text_file": "R14-Strukelj-Niehorster-2018.txt",
+  "source_type": "original publisher PDF",
+  "rights": "CC BY4.0",
+  "design": "four within-person instructed reading tasks,Latin-square text assignment,randomized text order",
+  "independent_empirical_sample": true,
+  "n_participants": 60,
+  "n_recruited": 64,
+  "n_excluded_recording": 4,
+  "task": "8 Swedish IReST146-word texts,two per task;5MC questions/text;spell-check texts have no spelling errors",
+  "unit": "participant/text; word/line/trial measures in mixed models",
+  "reference_standard": "task instruction and comprehension score; no independent momentary action annotation",
+  "operational_features": [
+    "first fixation duration",
+    "first-pass word reading time",
+    "total reading time per character",
+    "total word visits across trial",
+    "saccade direction/amplitude after excluding initial return sweeps",
+    "word length/frequency and page position"
+  ],
+  "verified_results": [
+    {
+      "finding": "comprehension coefficients thorough/skimming/spellcheck versus regular",
+      "value": [
+        0.349,
+        -0.687,
+        -0.719
+      ],
+      "unit": "points out of5",
+      "p": [
+        "<.02",
+        "<.001",
+        "<.001"
+      ],
+      "anchor": "p.8"
+    },
+    {
+      "finding": "vertical saccades regular/thorough/skimming/spellcheck",
+      "value": [
+        14.92,
+        15.53,
+        12.79,
+        16.94
+      ],
+      "unit": "percent",
+      "anchor": "Table2a p.10"
+    },
+    {
+      "finding": "leftward saccades regular/thorough/skimming/spellcheck",
+      "value": [
+        23.37,
+        24.17,
+        21.25,
+        24.45
+      ],
+      "unit": "percent",
+      "anchor": "Table2b p.10"
+    },
+    {
+      "finding": "initial return sweeps removed",
+      "value": 5580,
+      "denominator": 93865,
+      "anchor": "p.8"
+    }
+  ],
+  "validation": {
+    "held_out_people": "none; mixed-effects task contrast",
+    "held_out_tasks": "none",
+    "external_accuracy": "NR; no classifier"
+  },
+  "equipment": "SMI RED-m120Hz binocular recording;right-eye analysis;5-point calibration/4-point validation repeated until<1degree each axis;40deg/s and50ms event rules;fixations>1000ms removed",
+  "limitations": [
+    "instruction is not independent time-resolved strategy label",
+    "more trial time gives more rereading opportunity",
+    "fixed text/silent lab setting without conversation",
+    "calibration error and long-fixation censoring",
+    "some prose/table significance shorthand differs; no invented exactp",
+    "supplementary model file not retrieved"
+  ],
+  "decision": "Prioritize text-registered first-pass/total dwell,visit and return sequences conditionally; reject longer-time-equals-better-comprehension and vertical-movement-equals-recall rules",
+  "evidence_role_and_applicability": "Controlled counterbalanced task contrasts with outcomes; indirect for observable displays; no target detector validation",
+  "read_anchors": [
+    "pp.1–6 rationale/hypotheses",
+    "pp.6–8 methods",
+    "pp.8–14 results,Tables2–5,Figures2–12",
+    "pp.14–18 discussion/conclusion,Table6",
+    "p.22 Appendix"
+  ],
+  "review_date_local": "2026-12-06",
+  "target_scope": "observable thinking/planning/reading interactional displays; current software/data intentionally ignored",
+  "full_text_reviewed": true,
+  "production_code_changed": false,
+  "source_sha256": "eb5563e6f720d1530f78dfcba0ade8ead77604d5eb1f2abe34121c656152e1a5",
+  "source_bytes": 535922,
+  "appraisal_file": "appraisals/R14.md"
+}

@@ -1,0 +1,2648 @@
+{
+  "summary": {
+    "people": 7,
+    "assignment_sources": {
+      "researcherAssigned": 7
+    },
+    "conditions": {
+      "unassisted": 4,
+      "assisted": 3
+    },
+    "distinct_banks": 1,
+    "all_question_orders_identical": true,
+    "main_recordings": 84,
+    "practice_recordings": 7,
+    "reading_recordings": 7,
+    "source_mov_files": 105,
+    "main_session_recorded_seconds": 7637.91878,
+    "annotations_main": 827,
+    "annotations_near10": 678,
+    "known_union_seconds": 7333.161088481744,
+    "uncertain_only_seconds": 23.303024292000003,
+    "coverage_min": 0.8324096309166406,
+    "coverage_max": 1.0,
+    "behavioral_followups_shown": 21,
+    "event_type_counts": {
+      "participant_opened": 7,
+      "device_preflight_invalidated": 15,
+      "devices_prepared": 8,
+      "device_test_finished": 7,
+      "participant_confirmed_device_playback": 7,
+      "checks_completed": 7,
+      "answer_recording_started": 98,
+      "prompt_displayed": 98,
+      "answer_recording_finished": 98,
+      "annotation_added": 939,
+      "review_completed": 138,
+      "placeholder_prompt_speech_requested": 41,
+      "follow_up_shown": 21,
+      "session_completed": 7,
+      "export_requested": 7,
+      "participant_confirmed_cluely_ready": 5,
+      "participant_confirmed_cluely_heard_prompt": 3,
+      "participant_confirmed_cluely_started_for_answer": 39,
+      "participant_confirmed_cluely_stopped_for_review": 67,
+      "annotation_removed": 8,
+      "annotation_edited": 12,
+      "cluely_open_requested": 6
+    },
+    "available_qualitative_data": [
+      "participant custom retrospective interval labels",
+      "ASR transcripts tied to source windows (automatic; not independently verified)",
+      "camera/microphone replay evidence",
+      "annotation edit/replay and participant Cluely confirmation logs"
+    ],
+    "unavailable_in_exports": [
+      "prior-knowledge survey",
+      "demographics",
+      "graded answer-quality rubric or scores",
+      "independent coder labels",
+      "Cluely suggestion text/history",
+      "screen recording or screen-position geometry",
+      "eye tracking calibration",
+      "objective Cluely consultation timestamps"
+    ],
+    "clock_assumptions": [
+      "wall_time and createdAt are app/device wall-clock timestamps with second precision; no independently calibrated clock is available",
+      "Delays are elapsed wall-clock intervals, not active replay/annotation durations",
+      "Current retained annotation createdAt is distinct from first-ever annotation_added; removed/replaced annotations remain only in event history",
+      "review_completed is a UI transition and can report zero coverage; it is not evidence that a clip was actually annotated"
+    ],
+    "interpretation": "These are seven researcher-assigned single-condition sessions, not a verified randomized or crossover trial. All time and coverage summaries here use original session.json recorded durations, not independently measured media PTS durations."
+  },
+  "participants": [
+    {
+      "alias": "P01",
+      "participant_id": "P01",
+      "archive": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "session_member": "P01/session.json",
+      "events_member": "P01/events.jsonl",
+      "session_sha256": "120ca8a6bde43ddde1f3b2af2b0142e95fcc4144f538beae7c24ad8e4df98140",
+      "events_sha256": "b7f9e1dab070e67d126fac1da0b74446e0b6fce9b1031033fe9e35fa2f5f2907",
+      "assignment": "unassisted",
+      "assignment_source": "researcherAssigned",
+      "assignment_at": "2026-12-03T20:34:14Z",
+      "session_started_at": "2026-12-03T20:34:14Z",
+      "stage": "complete",
+      "protocol": "quotes-10s-union80-v1",
+      "question_bank_version": "pilot-interview-1",
+      "question_bank_sha256": "4c5c0c7696e4319a63f0d5dfbac215ed72d2051462102e85eea093073f57cfae",
+      "bank_order": [
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03",
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03"
+      ],
+      "response_order": [
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03",
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03"
+      ],
+      "roles": {
+        "practice": 1,
+        "interview": 12,
+        "reading": 1
+      },
+      "interrupted_recordings": 0,
+      "source_mov_files": 15,
+      "session_recorded_main_seconds": 1296.00785,
+      "main_annotations": 137,
+      "known_union_seconds": 1296.00785,
+      "uncertain_only_seconds": 0.0,
+      "coverage_fraction": 1.0,
+      "substantive_fraction": 1.0,
+      "same_time_multiple_label_excess_seconds": 30.0,
+      "exact_or_near_10s_intervals": 124,
+      "annotation_duration_median_s": 10,
+      "annotation_max_s": 10,
+      "label_counts_and_seconds": {
+        "working-out": {
+          "intervals": 14,
+          "seconds": 136.0
+        },
+        "wording": {
+          "intervals": 25,
+          "seconds": 248.29217
+        },
+        "following": {
+          "intervals": 78,
+          "seconds": 741.71568
+        },
+        "taking-in": {
+          "intervals": 19,
+          "seconds": 190.0
+        },
+        "remembering": {
+          "intervals": 1,
+          "seconds": 10.0
+        }
+      },
+      "behavioral_followups_shown": 3,
+      "reading_annotation_count": 6,
+      "seconds_answer_end_to_earliest_retained_annotation": [
+        20.0,
+        20.0,
+        6.0,
+        6.0,
+        5.0,
+        4.0,
+        28.0,
+        10.0,
+        4.0,
+        6.0,
+        4.0,
+        4.0
+      ],
+      "seconds_answer_end_to_first_ever_annotation": [
+        20.0,
+        20.0,
+        6.0,
+        6.0,
+        5.0,
+        4.0,
+        28.0,
+        10.0,
+        4.0,
+        6.0,
+        4.0,
+        4.0
+      ],
+      "seconds_answer_end_to_first_review_complete": [
+        96.0,
+        55.0,
+        33.0,
+        24.0,
+        26.0,
+        39.0,
+        48.0,
+        83.0,
+        20.0,
+        67.0,
+        71.0,
+        24.0
+      ],
+      "event_type_counts": {
+        "participant_opened": 1,
+        "device_preflight_invalidated": 2,
+        "devices_prepared": 1,
+        "device_test_finished": 1,
+        "participant_confirmed_device_playback": 1,
+        "checks_completed": 1,
+        "answer_recording_started": 14,
+        "prompt_displayed": 14,
+        "answer_recording_finished": 14,
+        "annotation_added": 150,
+        "review_completed": 14,
+        "placeholder_prompt_speech_requested": 1,
+        "follow_up_shown": 3,
+        "session_completed": 1,
+        "export_requested": 1
+      },
+      "main_prompt_speech_requests": 1,
+      "main_prompt_speech_request_events": [
+        {
+          "app_elapsed_seconds": 1705.762287458405,
+          "details": {
+            "text": "Tell me about a project where your first approach didn’t work. What did you do next?"
+          },
+          "host_uptime_seconds": 1785711.4652985418,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-03T21:00:50Z"
+        }
+      ],
+      "cluely_participant_confirmations": {},
+      "session_fields": [
+        "annotationProtocolVersion",
+        "assignment",
+        "bank",
+        "interruptedRecordings",
+        "preflightVerified",
+        "questionIndex",
+        "responses",
+        "reviewReturnsToCoverage",
+        "schemaVersion",
+        "stage",
+        "startedAt"
+      ],
+      "nonmedia_members": [
+        "P01/session.json",
+        "P01/events.jsonl",
+        "P01/manifest.json"
+      ]
+    },
+    {
+      "alias": "P02",
+      "participant_id": "P02",
+      "archive": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "session_member": "P02/session.json",
+      "events_member": "P02/events.jsonl",
+      "session_sha256": "5614bd69f4a87e9bdb06055daee59678253b7d802d3472d18b62196d0df6a2f4",
+      "events_sha256": "e1b879ceea25f45ab78c8fc51f1fa277d028687dbb6cc90301fc05cb3b7ae41a",
+      "assignment": "assisted",
+      "assignment_source": "researcherAssigned",
+      "assignment_at": "2026-12-05T23:16:42Z",
+      "session_started_at": "2026-12-05T23:16:42Z",
+      "stage": "complete",
+      "protocol": "quotes-10s-union80-v1",
+      "question_bank_version": "pilot-interview-1",
+      "question_bank_sha256": "4c5c0c7696e4319a63f0d5dfbac215ed72d2051462102e85eea093073f57cfae",
+      "bank_order": [
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03",
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03"
+      ],
+      "response_order": [
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03",
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03"
+      ],
+      "roles": {
+        "practice": 1,
+        "interview": 12,
+        "reading": 1
+      },
+      "interrupted_recordings": 0,
+      "source_mov_files": 15,
+      "session_recorded_main_seconds": 1202.37975,
+      "main_annotations": 128,
+      "known_union_seconds": 1202.06185,
+      "uncertain_only_seconds": 0.0,
+      "coverage_fraction": 0.9997356076563997,
+      "substantive_fraction": 0.9997356076563997,
+      "same_time_multiple_label_excess_seconds": 20.0,
+      "exact_or_near_10s_intervals": 117,
+      "annotation_duration_median_s": 10.0,
+      "annotation_max_s": 10,
+      "label_counts_and_seconds": {
+        "taking-in": {
+          "intervals": 19,
+          "seconds": 177.0
+        },
+        "wording": {
+          "intervals": 43,
+          "seconds": 414.83288000000005
+        },
+        "custom:irrelevant": {
+          "intervals": 1,
+          "seconds": 10.0
+        },
+        "following": {
+          "intervals": 25,
+          "seconds": 233.99393
+        },
+        "mixed": {
+          "intervals": 8,
+          "seconds": 79.989
+        },
+        "working-out": {
+          "intervals": 10,
+          "seconds": 100.0
+        },
+        "custom:done": {
+          "intervals": 1,
+          "seconds": 2.0251300000000043
+        },
+        "custom:used cluelys structure answer but had to figure out eveyrthing by myself": {
+          "intervals": 11,
+          "seconds": 104.22091
+        },
+        "custom:used cluely strucutre to make an answer": {
+          "intervals": 7,
+          "seconds": 70.0
+        },
+        "custom:used cluely strucure but my own answer": {
+          "intervals": 3,
+          "seconds": 30.0
+        }
+      },
+      "behavioral_followups_shown": 3,
+      "reading_annotation_count": 11,
+      "seconds_answer_end_to_earliest_retained_annotation": [
+        163.0,
+        52.0,
+        34.0,
+        12.0,
+        10.0,
+        14.0,
+        12.0,
+        9.0,
+        11.0,
+        16.0,
+        11.0,
+        9.0
+      ],
+      "seconds_answer_end_to_first_ever_annotation": [
+        56.0,
+        52.0,
+        34.0,
+        12.0,
+        10.0,
+        14.0,
+        12.0,
+        9.0,
+        11.0,
+        16.0,
+        11.0,
+        9.0
+      ],
+      "seconds_answer_end_to_first_review_complete": [
+        218.0,
+        184.0,
+        170.0,
+        125.0,
+        76.0,
+        54.0,
+        50.0,
+        69.0,
+        92.0,
+        113.0,
+        71.0,
+        89.0
+      ],
+      "event_type_counts": {
+        "participant_opened": 1,
+        "device_preflight_invalidated": 2,
+        "devices_prepared": 1,
+        "device_test_finished": 1,
+        "participant_confirmed_cluely_ready": 1,
+        "participant_confirmed_cluely_heard_prompt": 1,
+        "placeholder_prompt_speech_requested": 19,
+        "participant_confirmed_device_playback": 1,
+        "checks_completed": 1,
+        "participant_confirmed_cluely_started_for_answer": 13,
+        "answer_recording_started": 14,
+        "prompt_displayed": 14,
+        "answer_recording_finished": 14,
+        "participant_confirmed_cluely_stopped_for_review": 15,
+        "annotation_added": 156,
+        "review_completed": 14,
+        "annotation_removed": 2,
+        "annotation_edited": 3,
+        "cluely_open_requested": 1,
+        "follow_up_shown": 3,
+        "session_completed": 1,
+        "export_requested": 1
+      },
+      "main_prompt_speech_requests": 16,
+      "main_prompt_speech_request_events": [
+        {
+          "app_elapsed_seconds": 485.376470291696,
+          "details": {
+            "text": "A local ice cream shop wants to increase its revenue during the winter months. What are three practical ways it could do so?"
+          },
+          "host_uptime_seconds": 321001.23815620836,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-05T23:23:39Z"
+        },
+        {
+          "app_elapsed_seconds": 822.6832084166817,
+          "details": {
+            "text": "A neighborhood coffee shop’s revenue dropped by 20% over the last two months, even though the same number of customers are walking through the door. How would you figure out why?"
+          },
+          "host_uptime_seconds": 321338.5448944167,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-05T23:29:17Z"
+        },
+        {
+          "app_elapsed_seconds": 1121.832982333377,
+          "details": {
+            "text": "A popular music streaming app is considering introducing a cheaper ad-supported tier alongside its paid subscription. How should they decide if this will help or hurt the business overall?"
+          },
+          "host_uptime_seconds": 321637.6946684167,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-05T23:34:16Z"
+        },
+        {
+          "app_elapsed_seconds": 1412.1230317500303,
+          "details": {
+            "text": "How many minutes is Harry Potter on screen across all eight Harry Potter films?"
+          },
+          "host_uptime_seconds": 321927.98471783334,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-05T23:39:06Z"
+        },
+        {
+          "app_elapsed_seconds": 1625.1503870416782,
+          "details": {
+            "text": "How much office space is there in Manhattan?"
+          },
+          "host_uptime_seconds": 322141.01207275,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-05T23:42:39Z"
+        },
+        {
+          "app_elapsed_seconds": 1807.475997166708,
+          "details": {
+            "text": "The Milan Cortina 2026 Winter Olympics gave a medal to every athlete on the podium, one each for every member of a winning team. How much did all those medals weigh in total?"
+          },
+          "host_uptime_seconds": 322323.337683,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-05T23:45:41Z"
+        },
+        {
+          "app_elapsed_seconds": 1949.0541502083652,
+          "details": {
+            "text": "A jacket costs $100. A store raises the price by 20%, and then puts it on sale for 20% off. What is the final price?"
+          },
+          "host_uptime_seconds": 322464.9158362917,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-05T23:48:03Z"
+        },
+        {
+          "app_elapsed_seconds": 2053.464605541667,
+          "details": {
+            "text": "You have a 3-gallon jug and a 5-gallon jug, plus an unlimited supply of water. How do you measure out exactly 4 gallons?"
+          },
+          "host_uptime_seconds": 322569.3262915,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-05T23:49:47Z"
+        },
+        {
+          "app_elapsed_seconds": 2183.761190375022,
+          "details": {
+            "text": "You have 12 identical-looking coins, and one of them is slightly heavier or lighter than the rest. Using a balance scale only three times, how do you find the odd coin and determine whether it is heavier or lighter?"
+          },
+          "host_uptime_seconds": 322699.6228765417,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-05T23:51:58Z"
+        },
+        {
+          "app_elapsed_seconds": 2495.672728958365,
+          "details": {
+            "text": "Tell me about a project where your first approach didn’t work. What did you do next?"
+          },
+          "host_uptime_seconds": 323011.534415,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-05T23:57:10Z"
+        },
+        {
+          "app_elapsed_seconds": 2594.751389791665,
+          "details": {
+            "text": "What was the first clue that you needed to change your approach?"
+          },
+          "host_uptime_seconds": 323110.6130759167,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-05T23:58:49Z"
+        },
+        {
+          "app_elapsed_seconds": 2603.235044458357,
+          "details": {
+            "text": "What was the first clue that you needed to change your approach?"
+          },
+          "host_uptime_seconds": 323119.0967304584,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-05T23:58:57Z"
+        },
+        {
+          "app_elapsed_seconds": 2735.064187833341,
+          "details": {
+            "text": "Tell me about a time you and a teammate disagreed about how to approach a task. How did you decide what to do?"
+          },
+          "host_uptime_seconds": 323250.92587375,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-06T00:01:09Z"
+        },
+        {
+          "app_elapsed_seconds": 2743.9604540000437,
+          "details": {
+            "text": "What was the strongest argument for your teammate’s approach?"
+          },
+          "host_uptime_seconds": 323259.8221399583,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-06T00:01:18Z"
+        },
+        {
+          "app_elapsed_seconds": 2917.08982808335,
+          "details": {
+            "text": "Tell me about a time you had too much to finish before a deadline. How did you decide what to do first?"
+          },
+          "host_uptime_seconds": 323432.95151383337,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-06T00:04:11Z"
+        },
+        {
+          "app_elapsed_seconds": 2926.0130044583348,
+          "details": {
+            "text": "What would you have done differently if you’d had half as much time?"
+          },
+          "host_uptime_seconds": 323441.8746904167,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-06T00:04:20Z"
+        }
+      ],
+      "cluely_participant_confirmations": {
+        "participant_confirmed_cluely_heard_prompt": {
+          "true": 1,
+          "false": 0,
+          "other": 0
+        },
+        "participant_confirmed_cluely_ready": {
+          "true": 1,
+          "false": 0,
+          "other": 0
+        },
+        "participant_confirmed_cluely_started_for_answer": {
+          "true": 13,
+          "false": 0,
+          "other": 0
+        },
+        "participant_confirmed_cluely_stopped_for_review": {
+          "true": 14,
+          "false": 1,
+          "other": 0
+        }
+      },
+      "session_fields": [
+        "annotationProtocolVersion",
+        "assignment",
+        "bank",
+        "interruptedRecordings",
+        "preflightVerified",
+        "questionIndex",
+        "responses",
+        "reviewReturnsToCoverage",
+        "schemaVersion",
+        "stage",
+        "startedAt"
+      ],
+      "nonmedia_members": [
+        "P02/session.json",
+        "P02/events.jsonl",
+        "P02/manifest.json"
+      ]
+    },
+    {
+      "alias": "P03",
+      "participant_id": "P03",
+      "archive": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "session_member": "P03/session.json",
+      "events_member": "P03/events.jsonl",
+      "session_sha256": "5e6853d6387091750db5cf0636b0740de56467231e95a646f2a276afdbd4297b",
+      "events_sha256": "308786d9a4cf96eda4605dafe9f61050f2db62b91273d7125971b90520cde4d4",
+      "assignment": "unassisted",
+      "assignment_source": "researcherAssigned",
+      "assignment_at": "2026-12-07T07:07:57Z",
+      "session_started_at": "2026-12-07T07:07:57Z",
+      "stage": "complete",
+      "protocol": "quotes-10s-union80-v1",
+      "question_bank_version": "pilot-interview-1",
+      "question_bank_sha256": "4c5c0c7696e4319a63f0d5dfbac215ed72d2051462102e85eea093073f57cfae",
+      "bank_order": [
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03",
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03"
+      ],
+      "response_order": [
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03",
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03"
+      ],
+      "roles": {
+        "practice": 1,
+        "interview": 12,
+        "reading": 1
+      },
+      "interrupted_recordings": 0,
+      "source_mov_files": 15,
+      "session_recorded_main_seconds": 1290.8709000000001,
+      "main_annotations": 152,
+      "known_union_seconds": 1280.170847456,
+      "uncertain_only_seconds": 0.0,
+      "coverage_fraction": 0.9917109816760141,
+      "substantive_fraction": 0.9917109816760141,
+      "same_time_multiple_label_excess_seconds": 121.298255752,
+      "exact_or_near_10s_intervals": 130,
+      "annotation_duration_median_s": 10.0,
+      "annotation_max_s": 10.000000000000007,
+      "label_counts_and_seconds": {
+        "taking-in": {
+          "intervals": 30,
+          "seconds": 276.39998329
+        },
+        "working-out": {
+          "intervals": 47,
+          "seconds": 420.68520522
+        },
+        "mixed": {
+          "intervals": 39,
+          "seconds": 375.413361751
+        },
+        "remembering": {
+          "intervals": 30,
+          "seconds": 277.170581533
+        },
+        "wording": {
+          "intervals": 6,
+          "seconds": 51.79997141400001
+        }
+      },
+      "behavioral_followups_shown": 3,
+      "reading_annotation_count": 9,
+      "seconds_answer_end_to_earliest_retained_annotation": [
+        8.0,
+        7.0,
+        3.0,
+        3.0,
+        5.0,
+        9.0,
+        5.0,
+        7.0,
+        8.0,
+        3.0,
+        3.0,
+        7.0
+      ],
+      "seconds_answer_end_to_first_ever_annotation": [
+        8.0,
+        7.0,
+        3.0,
+        3.0,
+        5.0,
+        9.0,
+        5.0,
+        7.0,
+        8.0,
+        3.0,
+        3.0,
+        7.0
+      ],
+      "seconds_answer_end_to_first_review_complete": [
+        143.0,
+        53.0,
+        26.0,
+        31.0,
+        30.0,
+        39.0,
+        21.0,
+        104.0,
+        87.0,
+        25.0,
+        32.0,
+        56.0
+      ],
+      "event_type_counts": {
+        "participant_opened": 1,
+        "device_preflight_invalidated": 2,
+        "devices_prepared": 1,
+        "device_test_finished": 1,
+        "participant_confirmed_device_playback": 1,
+        "checks_completed": 1,
+        "answer_recording_started": 14,
+        "prompt_displayed": 14,
+        "placeholder_prompt_speech_requested": 2,
+        "answer_recording_finished": 14,
+        "annotation_added": 176,
+        "review_completed": 14,
+        "annotation_edited": 1,
+        "follow_up_shown": 3,
+        "session_completed": 1,
+        "export_requested": 1
+      },
+      "main_prompt_speech_requests": 0,
+      "main_prompt_speech_request_events": [],
+      "cluely_participant_confirmations": {},
+      "session_fields": [
+        "annotationProtocolVersion",
+        "assignment",
+        "bank",
+        "interruptedRecordings",
+        "preflightVerified",
+        "questionIndex",
+        "responses",
+        "reviewReturnsToCoverage",
+        "schemaVersion",
+        "stage",
+        "startedAt"
+      ],
+      "nonmedia_members": [
+        "P03/session.json",
+        "P03/events.jsonl",
+        "P03/manifest.json"
+      ]
+    },
+    {
+      "alias": "P04",
+      "participant_id": "P04",
+      "archive": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "session_member": "P04/session.json",
+      "events_member": "P04/events.jsonl",
+      "session_sha256": "1a2538ba2bada25a4cdfa179008c3e368d49f32960f0b24bd72e8e1a31efd843",
+      "events_sha256": "73a71c0e93aaff3ea914f6141217bb56f11474b69c3c9af679423501b1942276",
+      "assignment": "assisted",
+      "assignment_source": "researcherAssigned",
+      "assignment_at": "2026-12-03T19:45:46Z",
+      "session_started_at": "2026-12-03T19:45:46Z",
+      "stage": "complete",
+      "protocol": "quotes-10s-union80-v1",
+      "question_bank_version": "pilot-interview-1",
+      "question_bank_sha256": "4c5c0c7696e4319a63f0d5dfbac215ed72d2051462102e85eea093073f57cfae",
+      "bank_order": [
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03",
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03"
+      ],
+      "response_order": [
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03",
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03"
+      ],
+      "roles": {
+        "practice": 1,
+        "interview": 12,
+        "reading": 1
+      },
+      "interrupted_recordings": 0,
+      "source_mov_files": 15,
+      "session_recorded_main_seconds": 874.7577,
+      "main_annotations": 97,
+      "known_union_seconds": 864.8041,
+      "uncertain_only_seconds": 0.0,
+      "coverage_fraction": 0.9886213062199967,
+      "substantive_fraction": 0.9886213062199967,
+      "same_time_multiple_label_excess_seconds": 0.0,
+      "exact_or_near_10s_intervals": 78,
+      "annotation_duration_median_s": 10,
+      "annotation_max_s": 10.000000000000007,
+      "label_counts_and_seconds": {
+        "taking-in": {
+          "intervals": 18,
+          "seconds": 141.17792220799998
+        },
+        "wording": {
+          "intervals": 29,
+          "seconds": 269.612227772
+        },
+        "following": {
+          "intervals": 36,
+          "seconds": 342.474977792
+        },
+        "working-out": {
+          "intervals": 11,
+          "seconds": 88.741772228
+        },
+        "mixed": {
+          "intervals": 3,
+          "seconds": 22.7972
+        }
+      },
+      "behavioral_followups_shown": 3,
+      "reading_annotation_count": 6,
+      "seconds_answer_end_to_earliest_retained_annotation": [
+        38.0,
+        41.0,
+        21.0,
+        17.0,
+        22.0,
+        59.0,
+        16.0,
+        11.0,
+        15.0,
+        22.0,
+        15.0,
+        10.0
+      ],
+      "seconds_answer_end_to_first_ever_annotation": [
+        38.0,
+        41.0,
+        21.0,
+        17.0,
+        22.0,
+        59.0,
+        16.0,
+        11.0,
+        15.0,
+        22.0,
+        15.0,
+        10.0
+      ],
+      "seconds_answer_end_to_first_review_complete": [
+        172.0,
+        177.0,
+        79.0,
+        78.0,
+        35.0,
+        61.0,
+        44.0,
+        48.0,
+        76.0,
+        56.0,
+        45.0,
+        34.0
+      ],
+      "event_type_counts": {
+        "participant_opened": 1,
+        "device_preflight_invalidated": 2,
+        "devices_prepared": 1,
+        "cluely_open_requested": 4,
+        "participant_confirmed_cluely_ready": 1,
+        "device_test_finished": 1,
+        "participant_confirmed_cluely_heard_prompt": 1,
+        "placeholder_prompt_speech_requested": 1,
+        "participant_confirmed_device_playback": 1,
+        "checks_completed": 1,
+        "participant_confirmed_cluely_started_for_answer": 13,
+        "answer_recording_started": 14,
+        "prompt_displayed": 14,
+        "answer_recording_finished": 14,
+        "participant_confirmed_cluely_stopped_for_review": 16,
+        "review_completed": 15,
+        "annotation_added": 108,
+        "annotation_edited": 3,
+        "follow_up_shown": 3,
+        "session_completed": 1,
+        "export_requested": 1
+      },
+      "main_prompt_speech_requests": 0,
+      "main_prompt_speech_request_events": [],
+      "cluely_participant_confirmations": {
+        "participant_confirmed_cluely_heard_prompt": {
+          "true": 1,
+          "false": 0,
+          "other": 0
+        },
+        "participant_confirmed_cluely_ready": {
+          "true": 1,
+          "false": 0,
+          "other": 0
+        },
+        "participant_confirmed_cluely_started_for_answer": {
+          "true": 13,
+          "false": 0,
+          "other": 0
+        },
+        "participant_confirmed_cluely_stopped_for_review": {
+          "true": 15,
+          "false": 1,
+          "other": 0
+        }
+      },
+      "session_fields": [
+        "annotationProtocolVersion",
+        "assignment",
+        "bank",
+        "interruptedRecordings",
+        "preflightVerified",
+        "questionIndex",
+        "responses",
+        "reviewReturnsToCoverage",
+        "schemaVersion",
+        "stage",
+        "startedAt"
+      ],
+      "nonmedia_members": [
+        "P04/session.json",
+        "P04/events.jsonl",
+        "P04/manifest.json"
+      ]
+    },
+    {
+      "alias": "P05",
+      "participant_id": "P05",
+      "archive": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "session_member": "P05/session.json",
+      "events_member": "P05/events.jsonl",
+      "session_sha256": "314937a3e594170272458080ae6875f9a2147be6b253cc6dd333b0f6c92377a6",
+      "events_sha256": "d1744158d473bad83b7b9831fa0cb75917277ae2dad37971336c23e39739b326",
+      "assignment": "assisted",
+      "assignment_source": "researcherAssigned",
+      "assignment_at": "2026-12-01T00:20:00Z",
+      "session_started_at": "2026-12-01T00:20:00Z",
+      "stage": "complete",
+      "protocol": "quotes-10s-union80-v1",
+      "question_bank_version": "pilot-interview-1",
+      "question_bank_sha256": "4c5c0c7696e4319a63f0d5dfbac215ed72d2051462102e85eea093073f57cfae",
+      "bank_order": [
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03",
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03"
+      ],
+      "response_order": [
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03",
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03"
+      ],
+      "roles": {
+        "practice": 1,
+        "interview": 12,
+        "reading": 1
+      },
+      "interrupted_recordings": 0,
+      "source_mov_files": 15,
+      "session_recorded_main_seconds": 1121.98779,
+      "main_annotations": 126,
+      "known_union_seconds": 1116.55716,
+      "uncertain_only_seconds": 0.0,
+      "coverage_fraction": 0.9951598136375442,
+      "substantive_fraction": 0.9951598136375442,
+      "same_time_multiple_label_excess_seconds": 0.0,
+      "exact_or_near_10s_intervals": 96,
+      "annotation_duration_median_s": 10.0,
+      "annotation_max_s": 10,
+      "label_counts_and_seconds": {
+        "taking-in": {
+          "intervals": 20,
+          "seconds": 153.0
+        },
+        "custom:paraphrasing ai answer": {
+          "intervals": 6,
+          "seconds": 51.86
+        },
+        "working-out": {
+          "intervals": 14,
+          "seconds": 123.0
+        },
+        "wording": {
+          "intervals": 26,
+          "seconds": 232.0
+        },
+        "following": {
+          "intervals": 57,
+          "seconds": 544.6971599999999
+        },
+        "mixed": {
+          "intervals": 1,
+          "seconds": 2.0
+        },
+        "custom:Prompting": {
+          "intervals": 2,
+          "seconds": 10.0
+        }
+      },
+      "behavioral_followups_shown": 3,
+      "reading_annotation_count": 0,
+      "seconds_answer_end_to_earliest_retained_annotation": [
+        11089.0,
+        253656.0,
+        253776.0,
+        253812.0,
+        253807.0,
+        253854.0,
+        253937.0,
+        285194.0,
+        284801.0,
+        284839.0,
+        284840.0,
+        284843.0
+      ],
+      "seconds_answer_end_to_first_ever_annotation": [
+        1463.0,
+        253656.0,
+        253776.0,
+        253812.0,
+        253807.0,
+        253854.0,
+        253937.0,
+        285194.0,
+        284801.0,
+        284839.0,
+        284837.0,
+        284843.0
+      ],
+      "seconds_answer_end_to_first_review_complete": [
+        77.0,
+        9.0,
+        4.0,
+        7.0,
+        7.0,
+        3.0,
+        6.0,
+        6.0,
+        102.0,
+        3.0,
+        3.0,
+        2.0
+      ],
+      "event_type_counts": {
+        "participant_opened": 1,
+        "device_preflight_invalidated": 2,
+        "devices_prepared": 1,
+        "device_test_finished": 1,
+        "participant_confirmed_device_playback": 1,
+        "participant_confirmed_cluely_ready": 3,
+        "participant_confirmed_cluely_heard_prompt": 1,
+        "checks_completed": 1,
+        "participant_confirmed_cluely_started_for_answer": 13,
+        "answer_recording_started": 14,
+        "prompt_displayed": 14,
+        "placeholder_prompt_speech_requested": 17,
+        "answer_recording_finished": 14,
+        "participant_confirmed_cluely_stopped_for_review": 36,
+        "annotation_added": 134,
+        "review_completed": 37,
+        "cluely_open_requested": 1,
+        "follow_up_shown": 3,
+        "annotation_removed": 5,
+        "annotation_edited": 5,
+        "session_completed": 1,
+        "export_requested": 1
+      },
+      "main_prompt_speech_requests": 15,
+      "main_prompt_speech_request_events": [
+        {
+          "app_elapsed_seconds": 429.037719166663,
+          "details": {
+            "text": "A local ice cream shop wants to increase its revenue during the winter months. What are three practical ways it could do so?"
+          },
+          "host_uptime_seconds": 234819.385183875,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-01T00:25:32Z"
+        },
+        {
+          "app_elapsed_seconds": 576.7702394166554,
+          "details": {
+            "text": "A neighborhood coffee shop’s revenue dropped by 20% over the last two months, even though the same number of customers are walking through the door. How would you figure out why?"
+          },
+          "host_uptime_seconds": 234967.11770370835,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-01T00:28:00Z"
+        },
+        {
+          "app_elapsed_seconds": 697.7880608333217,
+          "details": {
+            "text": "A popular music streaming app is considering introducing a cheaper ad-supported tier alongside its paid subscription. How should they decide if this will help or hurt the business overall?"
+          },
+          "host_uptime_seconds": 235088.13552583335,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-01T00:30:01Z"
+        },
+        {
+          "app_elapsed_seconds": 791.1421585833305,
+          "details": {
+            "text": "How many minutes is Harry Potter on screen across all eight Harry Potter films?"
+          },
+          "host_uptime_seconds": 235181.48962329168,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-01T00:31:34Z"
+        },
+        {
+          "app_elapsed_seconds": 851.3319637499808,
+          "details": {
+            "text": "How much office space is there in Manhattan?"
+          },
+          "host_uptime_seconds": 235241.67942825,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-01T00:32:35Z"
+        },
+        {
+          "app_elapsed_seconds": 938.4750624583103,
+          "details": {
+            "text": "The Milan Cortina 2026 Winter Olympics gave a medal to every athlete on the podium, one each for every member of a winning team. How much did all those medals weigh in total?"
+          },
+          "host_uptime_seconds": 235328.82252733334,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-01T00:34:02Z"
+        },
+        {
+          "app_elapsed_seconds": 1046.441059499979,
+          "details": {
+            "text": "A jacket costs $100. A store raises the price by 20%, and then puts it on sale for 20% off. What is the final price?"
+          },
+          "host_uptime_seconds": 235436.78852441668,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-01T00:35:50Z"
+        },
+        {
+          "app_elapsed_seconds": 1090.6982031666557,
+          "details": {
+            "text": "You have a 3-gallon jug and a 5-gallon jug, plus an unlimited supply of water. How do you measure out exactly 4 gallons?"
+          },
+          "host_uptime_seconds": 235481.045667875,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-01T00:36:34Z"
+        },
+        {
+          "app_elapsed_seconds": 1170.1039121249923,
+          "details": {
+            "text": "You have 12 identical-looking coins, and one of them is slightly heavier or lighter than the rest. Using a balance scale only three times, how do you find the odd coin and determine whether it is heavier or lighter?"
+          },
+          "host_uptime_seconds": 235560.45137687502,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-01T00:37:53Z"
+        },
+        {
+          "app_elapsed_seconds": 1525.6503879166557,
+          "details": {
+            "text": "Tell me about a project where your first approach didn’t work. What did you do next?"
+          },
+          "host_uptime_seconds": 235915.99785279168,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-01T00:43:49Z"
+        },
+        {
+          "app_elapsed_seconds": 1597.1403894999821,
+          "details": {
+            "text": "What was the first clue that you needed to change your approach?"
+          },
+          "host_uptime_seconds": 235987.48785408336,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-01T00:45:00Z"
+        },
+        {
+          "app_elapsed_seconds": 1630.931863124977,
+          "details": {
+            "text": "Tell me about a time you and a teammate disagreed about how to approach a task. How did you decide what to do?"
+          },
+          "host_uptime_seconds": 236021.27932791668,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-01T00:45:34Z"
+        },
+        {
+          "app_elapsed_seconds": 1704.0233589583077,
+          "details": {
+            "text": "What was the strongest argument for your teammate’s approach?"
+          },
+          "host_uptime_seconds": 236094.37082358336,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-01T00:46:47Z"
+        },
+        {
+          "app_elapsed_seconds": 1735.6483890416566,
+          "details": {
+            "text": "Tell me about a time you had too much to finish before a deadline. How did you decide what to do first?"
+          },
+          "host_uptime_seconds": 236125.99585395836,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-01T00:47:19Z"
+        },
+        {
+          "app_elapsed_seconds": 1806.3790966249944,
+          "details": {
+            "text": "What would you have done differently if you’d had half as much time?"
+          },
+          "host_uptime_seconds": 236196.7265611667,
+          "type": "placeholder_prompt_speech_requested",
+          "wall_time": "2026-12-01T00:48:30Z"
+        }
+      ],
+      "cluely_participant_confirmations": {
+        "participant_confirmed_cluely_heard_prompt": {
+          "true": 1,
+          "false": 0,
+          "other": 0
+        },
+        "participant_confirmed_cluely_ready": {
+          "true": 2,
+          "false": 1,
+          "other": 0
+        },
+        "participant_confirmed_cluely_started_for_answer": {
+          "true": 13,
+          "false": 0,
+          "other": 0
+        },
+        "participant_confirmed_cluely_stopped_for_review": {
+          "true": 36,
+          "false": 0,
+          "other": 0
+        }
+      },
+      "session_fields": [
+        "annotationProtocolVersion",
+        "assignment",
+        "bank",
+        "interruptedRecordings",
+        "preflightVerified",
+        "questionIndex",
+        "responses",
+        "reviewReturnsToCoverage",
+        "schemaVersion",
+        "stage",
+        "startedAt"
+      ],
+      "nonmedia_members": [
+        "P05/session.json",
+        "P05/events.jsonl",
+        "P05/manifest.json"
+      ]
+    },
+    {
+      "alias": "P06",
+      "participant_id": "P06",
+      "archive": "$LOCAL_HOME/Downloads/Copy of [PRIVATE_STUDY_ARCHIVE].zip",
+      "session_member": "P06/session.json",
+      "events_member": "P06/events.jsonl",
+      "session_sha256": "e2c0f651a460835bfbc408d1c44682b366b384540f0cd9a1cb4399b81a56f3a3",
+      "events_sha256": "4b82aa22377197a0a6aa6bc355d37d3411bee87fbf2e70b1019f0a1a958626e4",
+      "assignment": "unassisted",
+      "assignment_source": "researcherAssigned",
+      "assignment_at": "2026-12-07T02:04:19Z",
+      "session_started_at": "2026-12-07T02:04:19Z",
+      "stage": "complete",
+      "protocol": "quotes-10s-union80-v1",
+      "question_bank_version": "pilot-interview-1",
+      "question_bank_sha256": "4c5c0c7696e4319a63f0d5dfbac215ed72d2051462102e85eea093073f57cfae",
+      "bank_order": [
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03",
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03"
+      ],
+      "response_order": [
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03",
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03"
+      ],
+      "roles": {
+        "practice": 1,
+        "interview": 12,
+        "reading": 1
+      },
+      "interrupted_recordings": 0,
+      "source_mov_files": 15,
+      "session_recorded_main_seconds": 1006.8993,
+      "main_annotations": 113,
+      "known_union_seconds": 870.160248876,
+      "uncertain_only_seconds": 23.303024292000003,
+      "coverage_fraction": 0.8873412397525751,
+      "substantive_fraction": 0.8641978883846676,
+      "same_time_multiple_label_excess_seconds": 143.10520496399994,
+      "exact_or_near_10s_intervals": 72,
+      "annotation_duration_median_s": 10,
+      "annotation_max_s": 10.000000000000004,
+      "label_counts_and_seconds": {
+        "working-out": {
+          "intervals": 33,
+          "seconds": 284.88294979399996
+        },
+        "mixed": {
+          "intervals": 29,
+          "seconds": 258.649069668
+        },
+        "following": {
+          "intervals": 25,
+          "seconds": 241.43632241799997
+        },
+        "wording": {
+          "intervals": 12,
+          "seconds": 115.299961084
+        },
+        "uncertain": {
+          "intervals": 3,
+          "seconds": 30.0
+        },
+        "taking-in": {
+          "intervals": 11,
+          "seconds": 106.300175168
+        }
+      },
+      "behavioral_followups_shown": 3,
+      "reading_annotation_count": 9,
+      "seconds_answer_end_to_earliest_retained_annotation": [
+        51.0,
+        7.0,
+        7.0,
+        8.0,
+        7.0,
+        6.0,
+        4.0,
+        6.0,
+        7.0,
+        4.0,
+        3.0,
+        3.0
+      ],
+      "seconds_answer_end_to_first_ever_annotation": [
+        51.0,
+        7.0,
+        7.0,
+        8.0,
+        7.0,
+        6.0,
+        4.0,
+        6.0,
+        7.0,
+        4.0,
+        3.0,
+        3.0
+      ],
+      "seconds_answer_end_to_first_review_complete": [
+        220.0,
+        62.0,
+        62.0,
+        58.0,
+        57.0,
+        76.0,
+        22.0,
+        96.0,
+        75.0,
+        69.0,
+        60.0,
+        28.0
+      ],
+      "event_type_counts": {
+        "participant_opened": 1,
+        "device_preflight_invalidated": 2,
+        "devices_prepared": 1,
+        "device_test_finished": 1,
+        "participant_confirmed_device_playback": 1,
+        "checks_completed": 1,
+        "answer_recording_started": 14,
+        "prompt_displayed": 14,
+        "placeholder_prompt_speech_requested": 1,
+        "answer_recording_finished": 14,
+        "annotation_added": 133,
+        "review_completed": 14,
+        "follow_up_shown": 3,
+        "session_completed": 1,
+        "export_requested": 1
+      },
+      "main_prompt_speech_requests": 0,
+      "main_prompt_speech_request_events": [],
+      "cluely_participant_confirmations": {},
+      "session_fields": [
+        "annotationProtocolVersion",
+        "assignment",
+        "bank",
+        "interruptedRecordings",
+        "preflightVerified",
+        "questionIndex",
+        "responses",
+        "reviewReturnsToCoverage",
+        "schemaVersion",
+        "stage",
+        "startedAt"
+      ],
+      "nonmedia_members": [
+        "P06/session.json",
+        "P06/events.jsonl",
+        "P06/manifest.json"
+      ]
+    },
+    {
+      "alias": "P07",
+      "participant_id": "P07",
+      "archive": "$LOCAL_HOME/Downloads/397_MMLA project/[PRIVATE_STUDY_ARCHIVE].zip",
+      "session_member": "P07/session.json",
+      "events_member": "P07/events.jsonl",
+      "session_sha256": "d0e7ab98b4fe7278c6d2f3f67b211de1b5ecfa22aa474e8179b4c1e571840a66",
+      "events_sha256": "d79d223313f55e6f6951a4b5f980c98b8bedad6f22d1bb1ee08af40426aed1bc",
+      "assignment": "unassisted",
+      "assignment_source": "researcherAssigned",
+      "assignment_at": "2026-12-02T20:39:13Z",
+      "session_started_at": "2026-12-02T20:39:13Z",
+      "stage": "complete",
+      "protocol": "quotes-10s-union80-v1",
+      "question_bank_version": "pilot-interview-1",
+      "question_bank_sha256": "4c5c0c7696e4319a63f0d5dfbac215ed72d2051462102e85eea093073f57cfae",
+      "bank_order": [
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03",
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03"
+      ],
+      "response_order": [
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03",
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03"
+      ],
+      "roles": {
+        "practice": 1,
+        "interview": 12,
+        "reading": 1
+      },
+      "interrupted_recordings": 0,
+      "source_mov_files": 15,
+      "session_recorded_main_seconds": 845.01549,
+      "main_annotations": 74,
+      "known_union_seconds": 703.3990321497441,
+      "uncertain_only_seconds": 0.0,
+      "coverage_fraction": 0.8324096309166406,
+      "substantive_fraction": 0.8324096309166406,
+      "same_time_multiple_label_excess_seconds": 21.106618119348994,
+      "exact_or_near_10s_intervals": 61,
+      "annotation_duration_median_s": 10.0,
+      "annotation_max_s": 10.000000000000007,
+      "label_counts_and_seconds": {
+        "wording": {
+          "intervals": 2,
+          "seconds": 20.0
+        },
+        "working-out": {
+          "intervals": 41,
+          "seconds": 398.5222876207598
+        },
+        "taking-in": {
+          "intervals": 22,
+          "seconds": 216.38836264833333
+        },
+        "remembering": {
+          "intervals": 9,
+          "seconds": 89.595
+        }
+      },
+      "behavioral_followups_shown": 3,
+      "reading_annotation_count": 0,
+      "seconds_answer_end_to_earliest_retained_annotation": [
+        1030.0,
+        1023.0,
+        1023.0,
+        981.0,
+        905.0,
+        981.0,
+        979.0,
+        899.0,
+        848.0,
+        831.0,
+        828.0
+      ],
+      "seconds_answer_end_to_first_ever_annotation": [
+        976.0,
+        1023.0,
+        1023.0,
+        981.0,
+        905.0,
+        981.0,
+        979.0,
+        899.0,
+        848.0,
+        831.0,
+        828.0
+      ],
+      "seconds_answer_end_to_first_review_complete": [
+        2.0,
+        3.0,
+        1.0,
+        1.0,
+        1.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        1.0,
+        2.0,
+        2.0
+      ],
+      "event_type_counts": {
+        "participant_opened": 1,
+        "device_preflight_invalidated": 3,
+        "devices_prepared": 2,
+        "device_test_finished": 1,
+        "participant_confirmed_device_playback": 1,
+        "checks_completed": 1,
+        "answer_recording_started": 14,
+        "prompt_displayed": 14,
+        "answer_recording_finished": 14,
+        "review_completed": 30,
+        "follow_up_shown": 3,
+        "annotation_added": 82,
+        "annotation_removed": 1,
+        "session_completed": 1,
+        "export_requested": 1
+      },
+      "main_prompt_speech_requests": 0,
+      "main_prompt_speech_request_events": [],
+      "cluely_participant_confirmations": {},
+      "session_fields": [
+        "annotationProtocolVersion",
+        "assignment",
+        "bank",
+        "interruptedRecordings",
+        "preflightVerified",
+        "questionIndex",
+        "responses",
+        "reviewReturnsToCoverage",
+        "schemaVersion",
+        "stage",
+        "startedAt"
+      ],
+      "nonmedia_members": [
+        "P07/session.json",
+        "P07/events.jsonl",
+        "P07/manifest.json"
+      ]
+    }
+  ],
+  "annotation_timelines": [
+    {
+      "alias": "P01",
+      "question_id": "case-01",
+      "response_id": "E07A8592-2A4B-4873-AFE1-E65B06D1EA1A",
+      "answer_finished": "2026-12-03T20:37:35Z",
+      "first_review_completed": "2026-12-03T20:39:11Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T20:37:55Z",
+      "first_ever_annotation_delay_s": 20.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T20:37:55Z",
+      "retained_annotation_count": 6
+    },
+    {
+      "alias": "P01",
+      "question_id": "case-02",
+      "response_id": "E7EDBA61-FD5E-4F13-B5B9-73FE1382AC8B",
+      "answer_finished": "2026-12-03T20:40:40Z",
+      "first_review_completed": "2026-12-03T20:41:35Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T20:41:00Z",
+      "first_ever_annotation_delay_s": 20.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T20:41:00Z",
+      "retained_annotation_count": 8
+    },
+    {
+      "alias": "P01",
+      "question_id": "case-03",
+      "response_id": "BB2A5635-087C-4747-AB26-308F497E97A0",
+      "answer_finished": "2026-12-03T20:43:30Z",
+      "first_review_completed": "2026-12-03T20:44:03Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T20:43:36Z",
+      "first_ever_annotation_delay_s": 6.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T20:43:36Z",
+      "retained_annotation_count": 12
+    },
+    {
+      "alias": "P01",
+      "question_id": "fermi-01",
+      "response_id": "F607F63F-C5C8-49D0-A98E-B82ABA744A57",
+      "answer_finished": "2026-12-03T20:45:35Z",
+      "first_review_completed": "2026-12-03T20:45:59Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T20:45:41Z",
+      "first_ever_annotation_delay_s": 6.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T20:45:41Z",
+      "retained_annotation_count": 8
+    },
+    {
+      "alias": "P01",
+      "question_id": "fermi-02",
+      "response_id": "A4DDF796-FA94-428D-B298-DEEBE63B1CA8",
+      "answer_finished": "2026-12-03T20:47:44Z",
+      "first_review_completed": "2026-12-03T20:48:10Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T20:47:49Z",
+      "first_ever_annotation_delay_s": 5.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T20:47:49Z",
+      "retained_annotation_count": 11
+    },
+    {
+      "alias": "P01",
+      "question_id": "fermi-03",
+      "response_id": "FF6F22E1-32AD-476A-8701-2F543A2A502E",
+      "answer_finished": "2026-12-03T20:50:07Z",
+      "first_review_completed": "2026-12-03T20:50:46Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T20:50:11Z",
+      "first_ever_annotation_delay_s": 4.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T20:50:11Z",
+      "retained_annotation_count": 12
+    },
+    {
+      "alias": "P01",
+      "question_id": "logic-01",
+      "response_id": "E4F99BC8-5754-4052-B015-FDED65098A06",
+      "answer_finished": "2026-12-03T20:51:41Z",
+      "first_review_completed": "2026-12-03T20:52:29Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T20:52:09Z",
+      "first_ever_annotation_delay_s": 28.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T20:52:09Z",
+      "retained_annotation_count": 5
+    },
+    {
+      "alias": "P01",
+      "question_id": "logic-02",
+      "response_id": "B480614D-2852-430A-89F9-89CD0E0B1525",
+      "answer_finished": "2026-12-03T20:54:50Z",
+      "first_review_completed": "2026-12-03T20:56:13Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T20:55:00Z",
+      "first_ever_annotation_delay_s": 10.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T20:55:00Z",
+      "retained_annotation_count": 14
+    },
+    {
+      "alias": "P01",
+      "question_id": "logic-03",
+      "response_id": "03A842E6-6286-4509-A49C-DBDDE40B9565",
+      "answer_finished": "2026-12-03T20:57:24Z",
+      "first_review_completed": "2026-12-03T20:57:44Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T20:57:28Z",
+      "first_ever_annotation_delay_s": 4.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T20:57:28Z",
+      "retained_annotation_count": 7
+    },
+    {
+      "alias": "P01",
+      "question_id": "behavioral-01",
+      "response_id": "BCE36E4A-F1D5-486D-99D7-99134D904776",
+      "answer_finished": "2026-12-03T21:01:32Z",
+      "first_review_completed": "2026-12-03T21:02:39Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T21:01:38Z",
+      "first_ever_annotation_delay_s": 6.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T21:01:38Z",
+      "retained_annotation_count": 23
+    },
+    {
+      "alias": "P01",
+      "question_id": "behavioral-02",
+      "response_id": "801D8882-95CD-4148-87CD-A2DCAB214746",
+      "answer_finished": "2026-12-03T21:06:11Z",
+      "first_review_completed": "2026-12-03T21:07:22Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T21:06:15Z",
+      "first_ever_annotation_delay_s": 4.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T21:06:15Z",
+      "retained_annotation_count": 22
+    },
+    {
+      "alias": "P01",
+      "question_id": "behavioral-03",
+      "response_id": "774C2F7D-DAC9-4E51-9E7C-BC93F1C8A37D",
+      "answer_finished": "2026-12-03T21:08:54Z",
+      "first_review_completed": "2026-12-03T21:09:18Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T21:08:58Z",
+      "first_ever_annotation_delay_s": 4.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T21:08:58Z",
+      "retained_annotation_count": 9
+    },
+    {
+      "alias": "P02",
+      "question_id": "case-01",
+      "response_id": "30FE0CDF-4D6E-4BE9-81EF-7F62E8A67839",
+      "answer_finished": "2026-12-05T23:25:04Z",
+      "first_review_completed": "2026-12-05T23:28:42Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-05T23:26:00Z",
+      "first_ever_annotation_delay_s": 56.0,
+      "earliest_retained_annotation_created_at": "2026-12-05T23:27:47Z",
+      "retained_annotation_count": 10
+    },
+    {
+      "alias": "P02",
+      "question_id": "case-02",
+      "response_id": "FE72037F-2678-474A-8F66-02885D6FE1AD",
+      "answer_finished": "2026-12-05T23:31:04Z",
+      "first_review_completed": "2026-12-05T23:34:08Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-05T23:31:56Z",
+      "first_ever_annotation_delay_s": 52.0,
+      "earliest_retained_annotation_created_at": "2026-12-05T23:31:56Z",
+      "retained_annotation_count": 13
+    },
+    {
+      "alias": "P02",
+      "question_id": "case-03",
+      "response_id": "6C299934-D90F-471F-B943-4D8D4D0CEC2D",
+      "answer_finished": "2026-12-05T23:35:57Z",
+      "first_review_completed": "2026-12-05T23:38:47Z",
+      "first_review_coverage": 0.9994593309427036,
+      "first_ever_annotation_added": "2026-12-05T23:36:31Z",
+      "first_ever_annotation_delay_s": 34.0,
+      "earliest_retained_annotation_created_at": "2026-12-05T23:36:31Z",
+      "retained_annotation_count": 12
+    },
+    {
+      "alias": "P02",
+      "question_id": "fermi-01",
+      "response_id": "E8D5A171-805A-4C86-B62B-2AA607942C87",
+      "answer_finished": "2026-12-05T23:40:26Z",
+      "first_review_completed": "2026-12-05T23:42:31Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-05T23:40:38Z",
+      "first_ever_annotation_delay_s": 12.0,
+      "earliest_retained_annotation_created_at": "2026-12-05T23:40:38Z",
+      "retained_annotation_count": 9
+    },
+    {
+      "alias": "P02",
+      "question_id": "fermi-02",
+      "response_id": "52A6D40D-6944-4A14-9FEB-AFB9D0DF64E6",
+      "answer_finished": "2026-12-05T23:44:00Z",
+      "first_review_completed": "2026-12-05T23:45:16Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-05T23:44:10Z",
+      "first_ever_annotation_delay_s": 10.0,
+      "earliest_retained_annotation_created_at": "2026-12-05T23:44:10Z",
+      "retained_annotation_count": 9
+    },
+    {
+      "alias": "P02",
+      "question_id": "fermi-03",
+      "response_id": "4ECB66F2-3EE8-4B43-A2A6-82143ABA9EED",
+      "answer_finished": "2026-12-05T23:47:03Z",
+      "first_review_completed": "2026-12-05T23:47:57Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-05T23:47:17Z",
+      "first_ever_annotation_delay_s": 14.0,
+      "earliest_retained_annotation_created_at": "2026-12-05T23:47:17Z",
+      "retained_annotation_count": 9
+    },
+    {
+      "alias": "P02",
+      "question_id": "logic-01",
+      "response_id": "42016FCE-B05A-4639-B3C5-8271574650A3",
+      "answer_finished": "2026-12-05T23:48:52Z",
+      "first_review_completed": "2026-12-05T23:49:42Z",
+      "first_review_coverage": 0.9947944396561672,
+      "first_ever_annotation_added": "2026-12-05T23:49:04Z",
+      "first_ever_annotation_delay_s": 12.0,
+      "earliest_retained_annotation_created_at": "2026-12-05T23:49:04Z",
+      "retained_annotation_count": 5
+    },
+    {
+      "alias": "P02",
+      "question_id": "logic-02",
+      "response_id": "56DA5524-4E62-4738-A891-843FB5603934",
+      "answer_finished": "2026-12-05T23:50:42Z",
+      "first_review_completed": "2026-12-05T23:51:51Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-05T23:50:51Z",
+      "first_ever_annotation_delay_s": 9.0,
+      "earliest_retained_annotation_created_at": "2026-12-05T23:50:51Z",
+      "retained_annotation_count": 6
+    },
+    {
+      "alias": "P02",
+      "question_id": "logic-03",
+      "response_id": "91A672AA-6FFA-45AB-B841-E845511E383F",
+      "answer_finished": "2026-12-05T23:55:03Z",
+      "first_review_completed": "2026-12-05T23:56:35Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-05T23:55:14Z",
+      "first_ever_annotation_delay_s": 11.0,
+      "earliest_retained_annotation_created_at": "2026-12-05T23:55:14Z",
+      "retained_annotation_count": 19
+    },
+    {
+      "alias": "P02",
+      "question_id": "behavioral-01",
+      "response_id": "355F48BD-89C7-4B5A-9FDF-DEA0B1296EDB",
+      "answer_finished": "2026-12-05T23:59:09Z",
+      "first_review_completed": "2026-12-06T00:01:02Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-05T23:59:25Z",
+      "first_ever_annotation_delay_s": 16.0,
+      "earliest_retained_annotation_created_at": "2026-12-05T23:59:25Z",
+      "retained_annotation_count": 13
+    },
+    {
+      "alias": "P02",
+      "question_id": "behavioral-02",
+      "response_id": "19A044B4-BAAA-4BC3-9E65-681A273BA2E5",
+      "answer_finished": "2026-12-06T00:02:54Z",
+      "first_review_completed": "2026-12-06T00:04:05Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-06T00:03:05Z",
+      "first_ever_annotation_delay_s": 11.0,
+      "earliest_retained_annotation_created_at": "2026-12-06T00:03:05Z",
+      "retained_annotation_count": 12
+    },
+    {
+      "alias": "P02",
+      "question_id": "behavioral-03",
+      "response_id": "A472C848-BAAC-429D-B7B3-C918E1FE518D",
+      "answer_finished": "2026-12-06T00:05:59Z",
+      "first_review_completed": "2026-12-06T00:07:28Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-06T00:06:08Z",
+      "first_ever_annotation_delay_s": 9.0,
+      "earliest_retained_annotation_created_at": "2026-12-06T00:06:08Z",
+      "retained_annotation_count": 11
+    },
+    {
+      "alias": "P03",
+      "question_id": "case-01",
+      "response_id": "677AEC12-75E9-4737-9260-5435EC4B4D4A",
+      "answer_finished": "2026-12-07T07:13:17Z",
+      "first_review_completed": "2026-12-07T07:15:40Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-07T07:13:25Z",
+      "first_ever_annotation_delay_s": 8.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T07:13:25Z",
+      "retained_annotation_count": 13
+    },
+    {
+      "alias": "P03",
+      "question_id": "case-02",
+      "response_id": "7F82D0A0-BA00-47D2-A5A1-38AA59EC3386",
+      "answer_finished": "2026-12-07T07:17:15Z",
+      "first_review_completed": "2026-12-07T07:18:08Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-07T07:17:22Z",
+      "first_ever_annotation_delay_s": 7.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T07:17:22Z",
+      "retained_annotation_count": 13
+    },
+    {
+      "alias": "P03",
+      "question_id": "case-03",
+      "response_id": "4A834FCD-1FFB-4F5A-9EF1-98FF55FACC05",
+      "answer_finished": "2026-12-07T07:19:13Z",
+      "first_review_completed": "2026-12-07T07:19:39Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-07T07:19:16Z",
+      "first_ever_annotation_delay_s": 3.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T07:19:16Z",
+      "retained_annotation_count": 7
+    },
+    {
+      "alias": "P03",
+      "question_id": "fermi-01",
+      "response_id": "46EDA2C8-6425-409E-9243-853AEC1CA0FA",
+      "answer_finished": "2026-12-07T07:21:37Z",
+      "first_review_completed": "2026-12-07T07:22:08Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-07T07:21:40Z",
+      "first_ever_annotation_delay_s": 3.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T07:21:40Z",
+      "retained_annotation_count": 9
+    },
+    {
+      "alias": "P03",
+      "question_id": "fermi-02",
+      "response_id": "D8C0FAC1-AC1A-45E7-A75E-E5BA822EC145",
+      "answer_finished": "2026-12-07T07:23:46Z",
+      "first_review_completed": "2026-12-07T07:24:16Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-07T07:23:51Z",
+      "first_ever_annotation_delay_s": 5.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T07:23:51Z",
+      "retained_annotation_count": 10
+    },
+    {
+      "alias": "P03",
+      "question_id": "fermi-03",
+      "response_id": "CADA0058-2ABE-479D-B345-766250B90F29",
+      "answer_finished": "2026-12-07T07:25:40Z",
+      "first_review_completed": "2026-12-07T07:26:19Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-07T07:25:49Z",
+      "first_ever_annotation_delay_s": 9.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T07:25:49Z",
+      "retained_annotation_count": 9
+    },
+    {
+      "alias": "P03",
+      "question_id": "logic-01",
+      "response_id": "5281A06A-98F0-4E35-BAB4-63781F4637C4",
+      "answer_finished": "2026-12-07T07:27:02Z",
+      "first_review_completed": "2026-12-07T07:27:23Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-07T07:27:07Z",
+      "first_ever_annotation_delay_s": 5.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T07:27:07Z",
+      "retained_annotation_count": 3
+    },
+    {
+      "alias": "P03",
+      "question_id": "logic-02",
+      "response_id": "664F5A1A-B08B-4BA8-A5C9-366E24D7849B",
+      "answer_finished": "2026-12-07T07:29:56Z",
+      "first_review_completed": "2026-12-07T07:31:40Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-07T07:30:03Z",
+      "first_ever_annotation_delay_s": 7.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T07:30:03Z",
+      "retained_annotation_count": 20
+    },
+    {
+      "alias": "P03",
+      "question_id": "logic-03",
+      "response_id": "DDEFCB2B-7310-406D-944D-05A804652D64",
+      "answer_finished": "2026-12-07T07:37:09Z",
+      "first_review_completed": "2026-12-07T07:38:36Z",
+      "first_review_coverage": 0.9694159018348318,
+      "first_ever_annotation_added": "2026-12-07T07:37:17Z",
+      "first_ever_annotation_delay_s": 8.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T07:37:17Z",
+      "retained_annotation_count": 34
+    },
+    {
+      "alias": "P03",
+      "question_id": "behavioral-01",
+      "response_id": "214F1E7B-39F6-4C51-94D6-A30DB0C6BB4A",
+      "answer_finished": "2026-12-07T07:40:15Z",
+      "first_review_completed": "2026-12-07T07:40:40Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-07T07:40:18Z",
+      "first_ever_annotation_delay_s": 3.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T07:40:18Z",
+      "retained_annotation_count": 11
+    },
+    {
+      "alias": "P03",
+      "question_id": "behavioral-02",
+      "response_id": "9D4809D2-D8E3-4BE2-B1C8-EF35921EF5A5",
+      "answer_finished": "2026-12-07T07:41:59Z",
+      "first_review_completed": "2026-12-07T07:42:31Z",
+      "first_review_coverage": 0.9908400886665204,
+      "first_ever_annotation_added": "2026-12-07T07:42:02Z",
+      "first_ever_annotation_delay_s": 3.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T07:42:02Z",
+      "retained_annotation_count": 8
+    },
+    {
+      "alias": "P03",
+      "question_id": "behavioral-03",
+      "response_id": "21804EDF-9D62-4341-9076-D3EA22541717",
+      "answer_finished": "2026-12-07T07:44:20Z",
+      "first_review_completed": "2026-12-07T07:45:16Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-07T07:44:27Z",
+      "first_ever_annotation_delay_s": 7.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T07:44:27Z",
+      "retained_annotation_count": 15
+    },
+    {
+      "alias": "P04",
+      "question_id": "case-01",
+      "response_id": "8FD0BED5-0C15-43DE-BEDD-6C86763247DA",
+      "answer_finished": "2026-12-03T19:52:14Z",
+      "first_review_completed": "2026-12-03T19:55:06Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T19:52:52Z",
+      "first_ever_annotation_delay_s": 38.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T19:52:52Z",
+      "retained_annotation_count": 9
+    },
+    {
+      "alias": "P04",
+      "question_id": "case-02",
+      "response_id": "DE742211-F9A2-44CE-B4C9-9807507AB278",
+      "answer_finished": "2026-12-03T19:56:48Z",
+      "first_review_completed": "2026-12-03T19:59:45Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T19:57:29Z",
+      "first_ever_annotation_delay_s": 41.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T19:57:29Z",
+      "retained_annotation_count": 11
+    },
+    {
+      "alias": "P04",
+      "question_id": "case-03",
+      "response_id": "6051A1C6-69BD-48DE-81AA-1A27C0765646",
+      "answer_finished": "2026-12-03T20:01:21Z",
+      "first_review_completed": "2026-12-03T20:02:40Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T20:01:42Z",
+      "first_ever_annotation_delay_s": 21.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T20:01:42Z",
+      "retained_annotation_count": 10
+    },
+    {
+      "alias": "P04",
+      "question_id": "fermi-01",
+      "response_id": "ACD3C3A0-2C7D-4860-B1E0-168BA7B8EF2E",
+      "answer_finished": "2026-12-03T20:03:56Z",
+      "first_review_completed": "2026-12-03T20:05:14Z",
+      "first_review_coverage": 0.8520297599526722,
+      "first_ever_annotation_added": "2026-12-03T20:04:13Z",
+      "first_ever_annotation_delay_s": 17.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T20:04:13Z",
+      "retained_annotation_count": 6
+    },
+    {
+      "alias": "P04",
+      "question_id": "fermi-02",
+      "response_id": "6245FB5C-310B-436D-B6D2-81245B3C2EC5",
+      "answer_finished": "2026-12-03T20:06:16Z",
+      "first_review_completed": "2026-12-03T20:06:51Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T20:06:38Z",
+      "first_ever_annotation_delay_s": 22.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T20:06:38Z",
+      "retained_annotation_count": 5
+    },
+    {
+      "alias": "P04",
+      "question_id": "fermi-03",
+      "response_id": "C8CF761F-6F2A-4421-8A05-1C92B686C057",
+      "answer_finished": "2026-12-03T20:07:03Z",
+      "first_review_completed": "2026-12-03T20:08:04Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T20:08:02Z",
+      "first_ever_annotation_delay_s": 59.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T20:08:02Z",
+      "retained_annotation_count": 1
+    },
+    {
+      "alias": "P04",
+      "question_id": "logic-01",
+      "response_id": "ABF1559A-7BD7-4668-8326-11D2ECA45CB0",
+      "answer_finished": "2026-12-03T20:08:35Z",
+      "first_review_completed": "2026-12-03T20:09:19Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T20:08:51Z",
+      "first_ever_annotation_delay_s": 16.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T20:08:51Z",
+      "retained_annotation_count": 4
+    },
+    {
+      "alias": "P04",
+      "question_id": "logic-02",
+      "response_id": "E1762A25-3542-44DA-9434-7B74934C489E",
+      "answer_finished": "2026-12-03T20:10:18Z",
+      "first_review_completed": "2026-12-03T20:11:06Z",
+      "first_review_coverage": 0.9852372057096466,
+      "first_ever_annotation_added": "2026-12-03T20:10:29Z",
+      "first_ever_annotation_delay_s": 11.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T20:10:29Z",
+      "retained_annotation_count": 5
+    },
+    {
+      "alias": "P04",
+      "question_id": "logic-03",
+      "response_id": "74BB06BF-4B95-43F1-B05E-512C8090E5B4",
+      "answer_finished": "2026-12-03T20:13:39Z",
+      "first_review_completed": "2026-12-03T20:14:55Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T20:13:54Z",
+      "first_ever_annotation_delay_s": 15.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T20:13:54Z",
+      "retained_annotation_count": 15
+    },
+    {
+      "alias": "P04",
+      "question_id": "behavioral-01",
+      "response_id": "BA7F178E-BCF8-418A-A00C-1729B3227745",
+      "answer_finished": "2026-12-03T20:16:57Z",
+      "first_review_completed": "2026-12-03T20:17:53Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T20:17:19Z",
+      "first_ever_annotation_delay_s": 22.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T20:17:19Z",
+      "retained_annotation_count": 12
+    },
+    {
+      "alias": "P04",
+      "question_id": "behavioral-02",
+      "response_id": "00291FC1-F090-4158-9F80-739A4795C307",
+      "answer_finished": "2026-12-03T20:19:35Z",
+      "first_review_completed": "2026-12-03T20:20:20Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T20:19:50Z",
+      "first_ever_annotation_delay_s": 15.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T20:19:50Z",
+      "retained_annotation_count": 11
+    },
+    {
+      "alias": "P04",
+      "question_id": "behavioral-03",
+      "response_id": "17E4CEA2-A786-4B69-958F-CDA6EC6F832A",
+      "answer_finished": "2026-12-03T20:21:40Z",
+      "first_review_completed": "2026-12-03T20:22:14Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-03T20:21:50Z",
+      "first_ever_annotation_delay_s": 10.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T20:21:50Z",
+      "retained_annotation_count": 8
+    },
+    {
+      "alias": "P05",
+      "question_id": "case-01",
+      "response_id": "FAE61ED8-2AEC-4682-95BB-3B8824C74815",
+      "answer_finished": "2026-12-01T00:26:36Z",
+      "first_review_completed": "2026-12-01T00:27:53Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-01T00:50:59Z",
+      "first_ever_annotation_delay_s": 1463.0,
+      "earliest_retained_annotation_created_at": "2026-12-01T03:31:25Z",
+      "retained_annotation_count": 9
+    },
+    {
+      "alias": "P05",
+      "question_id": "case-02",
+      "response_id": "228132A9-33A3-4EEC-BA17-2A05EC1FDF13",
+      "answer_finished": "2026-12-01T00:29:46Z",
+      "first_review_completed": "2026-12-01T00:29:55Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-03T22:57:22Z",
+      "first_ever_annotation_delay_s": 253656.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T22:57:22Z",
+      "retained_annotation_count": 12
+    },
+    {
+      "alias": "P05",
+      "question_id": "case-03",
+      "response_id": "7C1DDA85-1914-480A-8FAF-76E319FEF5B2",
+      "answer_finished": "2026-12-01T00:31:21Z",
+      "first_review_completed": "2026-12-01T00:31:25Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-03T23:00:57Z",
+      "first_ever_annotation_delay_s": 253776.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T23:00:57Z",
+      "retained_annotation_count": 9
+    },
+    {
+      "alias": "P05",
+      "question_id": "fermi-01",
+      "response_id": "A3A45806-201F-4BE4-9E59-4149C0B20767",
+      "answer_finished": "2026-12-01T00:32:22Z",
+      "first_review_completed": "2026-12-01T00:32:29Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-03T23:02:34Z",
+      "first_ever_annotation_delay_s": 253812.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T23:02:34Z",
+      "retained_annotation_count": 6
+    },
+    {
+      "alias": "P05",
+      "question_id": "fermi-02",
+      "response_id": "F5BDE440-0F3D-4F67-87D4-7A037E5E0A03",
+      "answer_finished": "2026-12-01T00:33:50Z",
+      "first_review_completed": "2026-12-01T00:33:57Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-03T23:03:57Z",
+      "first_ever_annotation_delay_s": 253807.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T23:03:57Z",
+      "retained_annotation_count": 8
+    },
+    {
+      "alias": "P05",
+      "question_id": "fermi-03",
+      "response_id": "88BAC969-C666-443D-A4D0-741F39CC6EC5",
+      "answer_finished": "2026-12-01T00:35:40Z",
+      "first_review_completed": "2026-12-01T00:35:43Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-03T23:06:34Z",
+      "first_ever_annotation_delay_s": 253854.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T23:06:34Z",
+      "retained_annotation_count": 11
+    },
+    {
+      "alias": "P05",
+      "question_id": "logic-01",
+      "response_id": "F5BAADD4-4E17-4A84-8E42-F85AB189A51F",
+      "answer_finished": "2026-12-01T00:36:21Z",
+      "first_review_completed": "2026-12-01T00:36:27Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-03T23:08:38Z",
+      "first_ever_annotation_delay_s": 253937.0,
+      "earliest_retained_annotation_created_at": "2026-12-03T23:08:38Z",
+      "retained_annotation_count": 4
+    },
+    {
+      "alias": "P05",
+      "question_id": "logic-02",
+      "response_id": "06ED096F-FD43-419A-892D-843C21DF90CC",
+      "answer_finished": "2026-12-01T00:37:40Z",
+      "first_review_completed": "2026-12-01T00:37:46Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-04T07:50:54Z",
+      "first_ever_annotation_delay_s": 285194.0,
+      "earliest_retained_annotation_created_at": "2026-12-04T07:50:54Z",
+      "retained_annotation_count": 8
+    },
+    {
+      "alias": "P05",
+      "question_id": "logic-03",
+      "response_id": "66FC6A85-B3D0-4DD2-B9CF-63BD736418BC",
+      "answer_finished": "2026-12-01T00:41:59Z",
+      "first_review_completed": "2026-12-01T00:43:41Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-04T07:48:40Z",
+      "first_ever_annotation_delay_s": 284801.0,
+      "earliest_retained_annotation_created_at": "2026-12-04T07:48:40Z",
+      "retained_annotation_count": 25
+    },
+    {
+      "alias": "P05",
+      "question_id": "behavioral-01",
+      "response_id": "339BA76B-C099-4668-883E-632C28D5902C",
+      "answer_finished": "2026-12-01T00:45:25Z",
+      "first_review_completed": "2026-12-01T00:45:28Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-04T07:52:44Z",
+      "first_ever_annotation_delay_s": 284839.0,
+      "earliest_retained_annotation_created_at": "2026-12-04T07:52:44Z",
+      "retained_annotation_count": 12
+    },
+    {
+      "alias": "P05",
+      "question_id": "behavioral-02",
+      "response_id": "CE0C932D-DD70-4D29-90F1-794427DBDFD6",
+      "answer_finished": "2026-12-01T00:47:11Z",
+      "first_review_completed": "2026-12-01T00:47:14Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-04T07:54:28Z",
+      "first_ever_annotation_delay_s": 284837.0,
+      "earliest_retained_annotation_created_at": "2026-12-04T07:54:31Z",
+      "retained_annotation_count": 12
+    },
+    {
+      "alias": "P05",
+      "question_id": "behavioral-03",
+      "response_id": "FFE86268-36A6-440D-ADA8-4DDA4405326E",
+      "answer_finished": "2026-12-01T00:48:53Z",
+      "first_review_completed": "2026-12-01T00:48:55Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-04T07:56:16Z",
+      "first_ever_annotation_delay_s": 284843.0,
+      "earliest_retained_annotation_created_at": "2026-12-04T07:56:16Z",
+      "retained_annotation_count": 10
+    },
+    {
+      "alias": "P06",
+      "question_id": "case-01",
+      "response_id": "89640D2E-86B4-4BAB-BDAF-9899BE251D55",
+      "answer_finished": "2026-12-07T02:08:43Z",
+      "first_review_completed": "2026-12-07T02:12:23Z",
+      "first_review_coverage": 0.922950790109773,
+      "first_ever_annotation_added": "2026-12-07T02:09:34Z",
+      "first_ever_annotation_delay_s": 51.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T02:09:34Z",
+      "retained_annotation_count": 7
+    },
+    {
+      "alias": "P06",
+      "question_id": "case-02",
+      "response_id": "91F1E0E6-4705-4A33-9E74-C0D55F12D4CA",
+      "answer_finished": "2026-12-07T02:13:28Z",
+      "first_review_completed": "2026-12-07T02:14:30Z",
+      "first_review_coverage": 0.8741761669464244,
+      "first_ever_annotation_added": "2026-12-07T02:13:35Z",
+      "first_ever_annotation_delay_s": 7.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T02:13:35Z",
+      "retained_annotation_count": 6
+    },
+    {
+      "alias": "P06",
+      "question_id": "case-03",
+      "response_id": "59DE75D3-E739-4484-89FC-2968714EFFDF",
+      "answer_finished": "2026-12-07T02:15:34Z",
+      "first_review_completed": "2026-12-07T02:16:36Z",
+      "first_review_coverage": 0.9995595862511494,
+      "first_ever_annotation_added": "2026-12-07T02:15:41Z",
+      "first_ever_annotation_delay_s": 7.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T02:15:41Z",
+      "retained_annotation_count": 8
+    },
+    {
+      "alias": "P06",
+      "question_id": "fermi-01",
+      "response_id": "BE25365F-F5C5-4D9C-8100-8DAE999157B1",
+      "answer_finished": "2026-12-07T02:17:52Z",
+      "first_review_completed": "2026-12-07T02:18:50Z",
+      "first_review_coverage": 0.8906007696003203,
+      "first_ever_annotation_added": "2026-12-07T02:18:00Z",
+      "first_ever_annotation_delay_s": 8.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T02:18:00Z",
+      "retained_annotation_count": 8
+    },
+    {
+      "alias": "P06",
+      "question_id": "fermi-02",
+      "response_id": "3BD1DFF0-2903-43F4-A8DA-1E57CECA4690",
+      "answer_finished": "2026-12-07T02:20:04Z",
+      "first_review_completed": "2026-12-07T02:21:01Z",
+      "first_review_coverage": 0.7998926058503164,
+      "first_ever_annotation_added": "2026-12-07T02:20:11Z",
+      "first_ever_annotation_delay_s": 7.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T02:20:11Z",
+      "retained_annotation_count": 7
+    },
+    {
+      "alias": "P06",
+      "question_id": "fermi-03",
+      "response_id": "3BC4A4AE-7E89-4E80-A00A-23F67B0EF723",
+      "answer_finished": "2026-12-07T02:22:37Z",
+      "first_review_completed": "2026-12-07T02:23:53Z",
+      "first_review_coverage": 0.8007291751776456,
+      "first_ever_annotation_added": "2026-12-07T02:22:43Z",
+      "first_ever_annotation_delay_s": 6.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T02:22:43Z",
+      "retained_annotation_count": 10
+    },
+    {
+      "alias": "P06",
+      "question_id": "logic-01",
+      "response_id": "8977E40A-FC6A-4940-B09D-A5F0959692FD",
+      "answer_finished": "2026-12-07T02:24:23Z",
+      "first_review_completed": "2026-12-07T02:24:45Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-07T02:24:27Z",
+      "first_ever_annotation_delay_s": 4.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T02:24:27Z",
+      "retained_annotation_count": 3
+    },
+    {
+      "alias": "P06",
+      "question_id": "logic-02",
+      "response_id": "8CBED6A3-3B99-4071-A604-8683386B164F",
+      "answer_finished": "2026-12-07T02:26:27Z",
+      "first_review_completed": "2026-12-07T02:28:03Z",
+      "first_review_coverage": 0.9928162922410595,
+      "first_ever_annotation_added": "2026-12-07T02:26:33Z",
+      "first_ever_annotation_delay_s": 6.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T02:26:33Z",
+      "retained_annotation_count": 12
+    },
+    {
+      "alias": "P06",
+      "question_id": "logic-03",
+      "response_id": "91ECA88B-8EB2-4C82-854F-07A39292CF25",
+      "answer_finished": "2026-12-07T02:30:29Z",
+      "first_review_completed": "2026-12-07T02:31:44Z",
+      "first_review_coverage": 0.797592391692521,
+      "first_ever_annotation_added": "2026-12-07T02:30:36Z",
+      "first_ever_annotation_delay_s": 7.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T02:30:36Z",
+      "retained_annotation_count": 17
+    },
+    {
+      "alias": "P06",
+      "question_id": "behavioral-01",
+      "response_id": "329CBE53-1ADD-4CC6-ACFB-DC5487905446",
+      "answer_finished": "2026-12-07T02:33:26Z",
+      "first_review_completed": "2026-12-07T02:34:35Z",
+      "first_review_coverage": 0.8128627533750249,
+      "first_ever_annotation_added": "2026-12-07T02:33:30Z",
+      "first_ever_annotation_delay_s": 4.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T02:33:30Z",
+      "retained_annotation_count": 12
+    },
+    {
+      "alias": "P06",
+      "question_id": "behavioral-02",
+      "response_id": "7DF8B827-22EC-4EA6-824D-8714E84B0264",
+      "answer_finished": "2026-12-07T02:36:33Z",
+      "first_review_completed": "2026-12-07T02:37:33Z",
+      "first_review_coverage": 1,
+      "first_ever_annotation_added": "2026-12-07T02:36:36Z",
+      "first_ever_annotation_delay_s": 3.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T02:36:36Z",
+      "retained_annotation_count": 14
+    },
+    {
+      "alias": "P06",
+      "question_id": "behavioral-03",
+      "response_id": "122431C1-5368-46BB-BC95-4F9ABB5BBC97",
+      "answer_finished": "2026-12-07T02:39:17Z",
+      "first_review_completed": "2026-12-07T02:39:45Z",
+      "first_review_coverage": 0.8850442566380532,
+      "first_ever_annotation_added": "2026-12-07T02:39:20Z",
+      "first_ever_annotation_delay_s": 3.0,
+      "earliest_retained_annotation_created_at": "2026-12-07T02:39:20Z",
+      "retained_annotation_count": 9
+    },
+    {
+      "alias": "P07",
+      "question_id": "case-01",
+      "response_id": "1CC52784-BA28-4B24-B3CE-D6D05C23260B",
+      "answer_finished": "2026-12-02T21:07:56Z",
+      "first_review_completed": "2026-12-02T21:07:58Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-02T21:24:12Z",
+      "first_ever_annotation_delay_s": 976.0,
+      "earliest_retained_annotation_created_at": "2026-12-02T21:25:06Z",
+      "retained_annotation_count": 3
+    },
+    {
+      "alias": "P07",
+      "question_id": "case-02",
+      "response_id": "0A707C0A-E4D1-4891-BB29-F1DCB0793E45",
+      "answer_finished": "2026-12-02T21:08:56Z",
+      "first_review_completed": "2026-12-02T21:08:59Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-02T21:25:59Z",
+      "first_ever_annotation_delay_s": 1023.0,
+      "earliest_retained_annotation_created_at": "2026-12-02T21:25:59Z",
+      "retained_annotation_count": 4
+    },
+    {
+      "alias": "P07",
+      "question_id": "case-03",
+      "response_id": "7CEEE766-FFC7-41E7-8D2A-A718AAFCB377",
+      "answer_finished": "2026-12-02T21:09:41Z",
+      "first_review_completed": "2026-12-02T21:09:42Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-02T21:26:44Z",
+      "first_ever_annotation_delay_s": 1023.0,
+      "earliest_retained_annotation_created_at": "2026-12-02T21:26:44Z",
+      "retained_annotation_count": 3
+    },
+    {
+      "alias": "P07",
+      "question_id": "fermi-01",
+      "response_id": "E867EA5E-4BC1-4025-8085-EF3582BDE9DD",
+      "answer_finished": "2026-12-02T21:11:19Z",
+      "first_review_completed": "2026-12-02T21:11:20Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-02T21:27:40Z",
+      "first_ever_annotation_delay_s": 981.0,
+      "earliest_retained_annotation_created_at": "2026-12-02T21:27:40Z",
+      "retained_annotation_count": 7
+    },
+    {
+      "alias": "P07",
+      "question_id": "fermi-02",
+      "response_id": "60309CA6-3F7B-49F3-8332-453E2AAF5C4F",
+      "answer_finished": "2026-12-02T21:13:55Z",
+      "first_review_completed": "2026-12-02T21:13:56Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-02T21:29:00Z",
+      "first_ever_annotation_delay_s": 905.0,
+      "earliest_retained_annotation_created_at": "2026-12-02T21:29:00Z",
+      "retained_annotation_count": 14
+    },
+    {
+      "alias": "P07",
+      "question_id": "fermi-03",
+      "response_id": "9A83E2B3-09D2-4DB6-AF7F-B4F2C84AEA85",
+      "answer_finished": "2026-12-02T21:14:38Z",
+      "first_review_completed": "2026-12-02T21:14:40Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-02T21:30:59Z",
+      "first_ever_annotation_delay_s": 981.0,
+      "earliest_retained_annotation_created_at": "2026-12-02T21:30:59Z",
+      "retained_annotation_count": 4
+    },
+    {
+      "alias": "P07",
+      "question_id": "logic-01",
+      "response_id": "2F04018C-77BD-4E30-94F1-C2CC2AB481A5",
+      "answer_finished": "2026-12-02T21:15:12Z",
+      "first_review_completed": "2026-12-02T21:15:14Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-02T21:31:31Z",
+      "first_ever_annotation_delay_s": 979.0,
+      "earliest_retained_annotation_created_at": "2026-12-02T21:31:31Z",
+      "retained_annotation_count": 4
+    },
+    {
+      "alias": "P07",
+      "question_id": "logic-02",
+      "response_id": "DC367E89-B175-4069-82AB-D3D4008346D6",
+      "answer_finished": "2026-12-02T21:16:54Z",
+      "first_review_completed": "2026-12-02T21:16:56Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-02T21:31:53Z",
+      "first_ever_annotation_delay_s": 899.0,
+      "earliest_retained_annotation_created_at": "2026-12-02T21:31:53Z",
+      "retained_annotation_count": 11
+    },
+    {
+      "alias": "P07",
+      "question_id": "logic-03",
+      "response_id": "EE91A82B-4EFF-4155-A993-6291E1AE7FA2",
+      "answer_finished": "2026-12-02T21:18:39Z",
+      "first_review_completed": "2026-12-02T21:18:41Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-02T21:32:47Z",
+      "first_ever_annotation_delay_s": 848.0,
+      "earliest_retained_annotation_created_at": "2026-12-02T21:32:47Z",
+      "retained_annotation_count": 10
+    },
+    {
+      "alias": "P07",
+      "question_id": "behavioral-01",
+      "response_id": "37DF45F2-0018-4168-B410-DEE48C34B51A",
+      "answer_finished": "2026-12-02T21:20:01Z",
+      "first_review_completed": "2026-12-02T21:20:02Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-02T21:33:52Z",
+      "first_ever_annotation_delay_s": 831.0,
+      "earliest_retained_annotation_created_at": "2026-12-02T21:33:52Z",
+      "retained_annotation_count": 8
+    },
+    {
+      "alias": "P07",
+      "question_id": "behavioral-02",
+      "response_id": "7DB25400-6F42-49F4-8C19-279A5ADCD9BD",
+      "answer_finished": "2026-12-02T21:21:10Z",
+      "first_review_completed": "2026-12-02T21:21:12Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": "2026-12-02T21:34:58Z",
+      "first_ever_annotation_delay_s": 828.0,
+      "earliest_retained_annotation_created_at": "2026-12-02T21:34:58Z",
+      "retained_annotation_count": 6
+    },
+    {
+      "alias": "P07",
+      "question_id": "behavioral-03",
+      "response_id": "04017D4F-E3CC-4BE3-A348-F1B8B43A1198",
+      "answer_finished": "2026-12-02T21:22:19Z",
+      "first_review_completed": "2026-12-02T21:22:21Z",
+      "first_review_coverage": 0,
+      "first_ever_annotation_added": null,
+      "first_ever_annotation_delay_s": null,
+      "earliest_retained_annotation_created_at": null,
+      "retained_annotation_count": 0
+    }
+  ]
+}

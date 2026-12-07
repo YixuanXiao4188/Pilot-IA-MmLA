@@ -1,0 +1,44 @@
+{
+  "queries": [
+    "gaze aversion speech planning cognitive load primary paper Doherty Sneddon Phelps2005",
+    "appearance based gaze estimation in the wild Zhang Sugano Fritz Bulling calibration head pose",
+    "OpenFace3.0 gaze estimation paper",
+    "multimodal learning analytics construct validity contextual interpretation2024",
+    "Gaze direction and fluency in conversational speech Chiu Hong Krauss",
+    "Talking-associated cognitive loads degrade quality gaze behavior",
+    "webcam gaze calibration validation2024 primary study"
+  ],
+  "included_primary_sources": 14,
+  "access_decisions": [
+    {
+      "source": "Heller/Nielsen/Servais/Bosch/Glenberg/Doherty",
+      "decision": "Reused existing primary fulltexts and re-read relevant methods/claim anchors; online identity/available fulltext verified."
+    },
+    {
+      "source": "CVF2015 appearance-based gaze PDF",
+      "decision": "Modern openaccess hostname failed in web; legacy cv-foundation PDF succeeded. Extended peer-reviewed2019 journal source used for geometry claims instead."
+    },
+    {
+      "source": "Nielsen publisher PDF",
+      "decision": "Direct web extraction sometimes failed; primary publisher metadata searchable and already-local full PDF/text read."
+    },
+    {
+      "source": "PMC Suzuki2025",
+      "decision": "Initial PMC browser check blocked; publisher PLOS fulltext read successfully; no bypass of access controls."
+    },
+    {
+      "source": "Chiu/Hong/Krauss GazeDir.pdf",
+      "decision": "Primary author manuscript fulltext inspected online; dated2001/unpublished, no verified journal publication found. Excluded from peer-reviewed foundation matrix rather than invent a journal/DOI."
+    },
+    {
+      "source": "Incorrect tentative DOI BF03195348",
+      "decision": "Resolved to unrelated FTAP article; rejected immediately. Correct Doherty/Phelps DOI verified as BF03195338."
+    },
+    {
+      "source": "Ochoa&Worsley2016",
+      "decision": "Public author PDF downloaded; all body sections read; explicitly identified as editorial, not new empirical validation."
+    }
+  ],
+  "participant_data_transmitted": false,
+  "production_or_source_data_modified": false
+}

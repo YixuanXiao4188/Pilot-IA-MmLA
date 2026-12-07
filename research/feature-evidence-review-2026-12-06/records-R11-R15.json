@@ -1,0 +1,514 @@
+{
+  "scope": "reading and visual attention",
+  "records": [
+    {
+      "id": "R11",
+      "citation": "Rayner, K. (2009). Eye movements in reading: Models and data. Journal of Eye Movement Research, 2(5), Article 2, 1–10.",
+      "doi": "10.16910/jemr.2.5.2",
+      "year": 2009,
+      "title": "Eye movements in reading: Models and data",
+      "source_url": "https://bop.unibe.ch/JEMR/article/download/2281/3477/8505",
+      "landing_url": "https://bop.unibe.ch/JEMR/article/view/2281",
+      "source_file": "R11-Rayner-2009.pdf",
+      "text_file": "R11-Rayner-2009.txt",
+      "source_type": "original publisher PDF",
+      "rights": "CC BY 4.0 in publisher record and PDF footer",
+      "design": "narrative theoretical/model review; no new experiment",
+      "independent_empirical_sample": false,
+      "n_participants": null,
+      "n_not_applicable": true,
+      "task": "Reading in cited studies",
+      "unit": "word, fixation, saccade; cited computational models",
+      "reference_standard": "empirical benchmark patterns in cited reading experiments; no new target labels",
+      "operational_features": [
+        "first fixation duration: initial fixation on word",
+        "single fixation duration: only fixation on word",
+        "gaze duration: sum on word before moving to another word",
+        "saccade length in letter spaces",
+        "word skipping",
+        "regressions",
+        "text length/frequency/predictability/landing position as context"
+      ],
+      "verified_results": [
+        {
+          "finding": "review-level mean fixation range",
+          "value": [
+            200,
+            250
+          ],
+          "unit": "ms",
+          "anchor": "pp.3–4",
+          "not_diagnostic_threshold": true
+        },
+        {
+          "finding": "review-level mean saccade range",
+          "value": [
+            7,
+            9
+          ],
+          "unit": "letter spaces",
+          "anchor": "p.3"
+        },
+        {
+          "finding": "review-level skipping proportion",
+          "value": [
+            0.25,
+            0.3
+          ],
+          "anchor": "p.4"
+        },
+        {
+          "finding": "review-level regression proportion",
+          "value": [
+            0.1,
+            0.15
+          ],
+          "anchor": "p.4"
+        }
+      ],
+      "validation": {
+        "held_out_people": "not applicable; no new detector",
+        "held_out_tasks": "not applicable; describes tests in cited models",
+        "external_accuracy": "NR; no classifier"
+      },
+      "equipment": "No single protocol; calibrated spatial gaze and text geometry needed for corresponding measures",
+      "limitations": [
+        "review is not independent replication",
+        "author is an E-Z Reader developer; narrative selection",
+        "competing mechanisms fit similar observations",
+        "motor error and mislocated fixations",
+        "writing-system/age/task dependence"
+      ],
+      "decision": "Retain text-aligned reading-sequence measures conditionally; reject review averages as universal cutoffs and generic gaze variability as thinking labels",
+      "evidence_role_and_applicability": "Narrative/model synthesis, no new independent sample; direct target validation absent",
+      "read_anchors": [
+        "body pp.1–7",
+        "Table 1 p.3",
+        "benchmark definitions pp.3–4",
+        "mislocated fixations p.5",
+        "model changes and evaluation pp.6–7",
+        "references pp.7–10"
+      ],
+      "notes": [
+        "R11 replaces excluded Rayner1998",
+        "publisher publication/citation year2009 versus issue-header year2008 discrepancy retained"
+      ],
+      "review_date_local": "2026-12-06",
+      "target_scope": "observable thinking/planning/reading interactional displays; current software/data intentionally ignored",
+      "full_text_reviewed": true,
+      "production_code_changed": false,
+      "source_sha256": "25190312d5fbe6ae5d133354bd3e5d8b6cb98cf9bc49e290ab36db8a1ab82c33",
+      "source_bytes": 168165,
+      "appraisal_file": "appraisals/R11.md"
+    },
+    {
+      "id": "R12",
+      "citation": "Just, M. A., & Carpenter, P. A. (1980). A theory of reading: From eye fixations to comprehension. Psychological Review, 87(4), 329–354.",
+      "doi": "10.1037/0033-295X.87.4.329",
+      "year": 1980,
+      "title": "A theory of reading: From eye fixations to comprehension",
+      "source_url": "https://s3-eu-west-1.amazonaws.com/pstorage-cmu-348901238291901/12105926/file.pdf",
+      "landing_url": null,
+      "source_file": "R12-Just-Carpenter-1980.pdf",
+      "text_file": "R12-Just-Carpenter-1980.txt",
+      "source_type": "original article on CMU institutional storage; direct link",
+      "rights": "APA copyright retained; no open-license claim; repository landing not resolved",
+      "design": "explanatory regressions of word/sector gaze duration during structured reading, with recall outcome",
+      "independent_empirical_sample": true,
+      "n_participants": 14,
+      "n_additional_pretest": 16,
+      "task": "15 scientific passages with immediate recall; rereading discouraged",
+      "unit": "1936 word means; 274 sector means; individual-reader fits also examined",
+      "reference_standard": "word-aligned gaze duration; scored recall; no independent momentary thinking label",
+      "operational_features": [
+        "same-word consecutive fixations aggregated to gaze",
+        "word length, log frequency, novelty, case role, sentence/paragraph ending, line beginning",
+        "sector duration sums word gazes",
+        "same-location blink elapsed time added to gaze",
+        "rereading/regressions excluded from main durations"
+      ],
+      "verified_results": [
+        {
+          "finding": "group word regression R2",
+          "value": 0.72,
+          "anchor": "pp.336,347"
+        },
+        {
+          "finding": "group sector regression R2",
+          "value": 0.94,
+          "anchor": "pp.345,347"
+        },
+        {
+          "finding": "length-only sector regression R2",
+          "value": 0.87,
+          "anchor": "p.347"
+        },
+        {
+          "finding": "individual-reader mean word R2",
+          "value": 0.36,
+          "anchor": "p.348"
+        },
+        {
+          "finding": "individual-reader mean sector R2",
+          "value": 0.75,
+          "anchor": "p.348"
+        },
+        {
+          "finding": "sentence-final coefficient",
+          "value": 71,
+          "unit": "ms",
+          "anchor": "Table2 p.337"
+        },
+        {
+          "finding": "readers without extra sentence-final duration",
+          "value": 4,
+          "denominator": 14,
+          "anchor": "p.348"
+        },
+        {
+          "finding": "recall judges exact agreement",
+          "value": 0.8,
+          "approximate": true,
+          "anchor": "p.349"
+        }
+      ],
+      "validation": {
+        "held_out_people": "two-subgroup cross-use of case-role coefficients checks a specific sector-analysis reuse issue, not full external validation",
+        "held_out_tasks": "none",
+        "external_accuracy": "NR; R2 is not classifier accuracy"
+      },
+      "equipment": "ASL pupil/corneal-reflection point of regard at60Hz, camera75cm, accuracy checked within1degree before/after each passage; 15 inaccurate passage trials excluded",
+      "limitations": [
+        "small undergraduate sample",
+        "aggregation conceals individual noise",
+        "text properties not fully independently manipulated",
+        "eye–mind and immediacy are theoretical assumptions",
+        "word-assignment/blink rules alter elapsed gaze measure",
+        "paragraph-end button response alternative",
+        "no task-general inverse classifier"
+      ],
+      "decision": "Conditional text-aligned dwell/sequence family and lexical/boundary context; sentence-end excess dwell exploratory; no private planning/recall label",
+      "evidence_role_and_applicability": "Within-task explanatory regression with measured recall; indirect for observable displays; no target detector validation",
+      "read_anchors": [
+        "pp.329–333 assumptions/framework",
+        "pp.334–336 materials/method",
+        "pp.336–346 model components",
+        "Tables1–3 pp.335,337,348",
+        "pp.347–350 fit/recall",
+        "pp.350–353 discussion/future directions"
+      ],
+      "review_date_local": "2026-12-06",
+      "target_scope": "observable thinking/planning/reading interactional displays; current software/data intentionally ignored",
+      "full_text_reviewed": true,
+      "production_code_changed": false,
+      "source_sha256": "ae7dab50ea2b60076bce176d83a7ee10a80e4f3d8a2222f44885653eea89ff09",
+      "source_bytes": 2386167,
+      "appraisal_file": "appraisals/R12.md"
+    },
+    {
+      "id": "R13",
+      "citation": "Kaakinen, J. K., & Hyönä, J. (2010). Task effects on eye movements during reading. Journal of Experimental Psychology: Learning, Memory, and Cognition, 36(6), 1561–1566.",
+      "doi": "10.1037/a0020693",
+      "year": 2010,
+      "title": "Task effects on eye movements during reading",
+      "source_url": "https://www.researchgate.net/publication/46379527_Task_Effects_on_Eye_Movements_During_Reading",
+      "landing_url": "https://users.utu.fi/johkaa/publications/",
+      "source_file": "R13-Kaakinen-Hyona-2010-web-fulltext.txt",
+      "text_file": "R13-Kaakinen-Hyona-2010.txt",
+      "source_type": "complete browser-extracted author-uploaded text, uploader Jukka Hyönä explicitly credited",
+      "rights": "APA copyright; author upload identified; no open-license claim",
+      "design": "within-person reading-task comparison with length/frequency manipulation; comprehension always before proofreading",
+      "independent_empirical_sample": true,
+      "n_participants": 37,
+      "task": "Finnish sentences with80 compound target words; target sentences error-free; errors only in proofreading fillers",
+      "unit": "sentence-level means and target-word measures; participant/item ANOVAs",
+      "reference_standard": "instructed task plus comprehension/error-detection performance; not momentary display annotation",
+      "operational_features": [
+        "initial landing position in characters",
+        "first fixation duration",
+        "intraword saccade between first/second fixation",
+        "refixation probability: more than one first-pass fixation",
+        "gaze duration",
+        "rereading time after exiting word"
+      ],
+      "verified_results": [
+        {
+          "finding": "mean sentence fixation count proofreading/comprehension",
+          "value": [
+            20.62,
+            16.31
+          ],
+          "p": "<.001",
+          "anchor": "p.1563"
+        },
+        {
+          "finding": "mean saccade length proofreading/comprehension",
+          "value": [
+            6.78,
+            8.64
+          ],
+          "unit": "character spaces",
+          "p": "<.001",
+          "anchor": "p.1563"
+        },
+        {
+          "finding": "mean fixation duration proofreading/comprehension",
+          "value": [
+            229,
+            211
+          ],
+          "unit": "ms",
+          "p": "<.001",
+          "anchor": "p.1563"
+        },
+        {
+          "finding": "later rereading task main effect participant/item p",
+          "value": [
+            0.274,
+            0.073
+          ],
+          "anchor": "p.1564"
+        }
+      ],
+      "validation": {
+        "held_out_people": "none; experimental inferential analyses",
+        "held_out_tasks": "none",
+        "external_accuracy": "NR; no detector"
+      },
+      "equipment": "EyeLink1000,1000Hz,right eye;9-point calibration; fixed text geometry; shorter-than50ms fixations removed",
+      "limitations": [
+        "fixed comprehension-then-proofreading order",
+        "within-task half comparisons cannot remove all task/order confounding",
+        "long Finnish compounds may magnify effects",
+        "attentional zoom interpretation explicitly preliminary",
+        "original PDF download403, layout not visually checked; full body and Table1 read in accessible text"
+      ],
+      "decision": "Retain duration/saccade/first-pass measures conditionally with reading goal/language/lexical context; no direct thinking or recall labels; later rereading not established task discriminator",
+      "evidence_role_and_applicability": "Controlled task association with fixed-order confound; indirect for observable displays; no target detector validation",
+      "read_anchors": [
+        "pp.1561–1562 rationale",
+        "p.1563 methods/results",
+        "pp.1563–1564 target analyses/Table1",
+        "pp.1565–1566 discussion/order footnote",
+        "archived continuous body web lines52–1255"
+      ],
+      "review_date_local": "2026-12-06",
+      "target_scope": "observable thinking/planning/reading interactional displays; current software/data intentionally ignored",
+      "full_text_reviewed": true,
+      "production_code_changed": false,
+      "source_sha256": "d9a88e30e11fdbeb19285e1dc5d14b8898480ebd69acfb750832f16ad73fd88f",
+      "source_bytes": 77509,
+      "appraisal_file": "appraisals/R13.md"
+    },
+    {
+      "id": "R14",
+      "citation": "Strukelj, A., & Niehorster, D. C. (2018). One page of text: Eye movements during regular and thorough reading, skimming, and spell checking. Journal of Eye Movement Research, 11(1), Article1,1–22.",
+      "doi": "10.16910/jemr.11.1.1",
+      "year": 2018,
+      "title": "One page of text: Eye movements during regular and thorough reading, skimming, and spell checking",
+      "source_url": "https://bop.unibe.ch/JEMR/article/download/Strukelj/Strukelj_final_pdf/15159",
+      "landing_url": "https://bop.unibe.ch/JEMR/article/view/Strukelj",
+      "source_file": "R14-Strukelj-Niehorster-2018.pdf",
+      "text_file": "R14-Strukelj-Niehorster-2018.txt",
+      "source_type": "original publisher PDF",
+      "rights": "CC BY4.0",
+      "design": "four within-person instructed reading tasks,Latin-square text assignment,randomized text order",
+      "independent_empirical_sample": true,
+      "n_participants": 60,
+      "n_recruited": 64,
+      "n_excluded_recording": 4,
+      "task": "8 Swedish IReST146-word texts,two per task;5MC questions/text;spell-check texts have no spelling errors",
+      "unit": "participant/text; word/line/trial measures in mixed models",
+      "reference_standard": "task instruction and comprehension score; no independent momentary action annotation",
+      "operational_features": [
+        "first fixation duration",
+        "first-pass word reading time",
+        "total reading time per character",
+        "total word visits across trial",
+        "saccade direction/amplitude after excluding initial return sweeps",
+        "word length/frequency and page position"
+      ],
+      "verified_results": [
+        {
+          "finding": "comprehension coefficients thorough/skimming/spellcheck versus regular",
+          "value": [
+            0.349,
+            -0.687,
+            -0.719
+          ],
+          "unit": "points out of5",
+          "p": [
+            "<.02",
+            "<.001",
+            "<.001"
+          ],
+          "anchor": "p.8"
+        },
+        {
+          "finding": "vertical saccades regular/thorough/skimming/spellcheck",
+          "value": [
+            14.92,
+            15.53,
+            12.79,
+            16.94
+          ],
+          "unit": "percent",
+          "anchor": "Table2a p.10"
+        },
+        {
+          "finding": "leftward saccades regular/thorough/skimming/spellcheck",
+          "value": [
+            23.37,
+            24.17,
+            21.25,
+            24.45
+          ],
+          "unit": "percent",
+          "anchor": "Table2b p.10"
+        },
+        {
+          "finding": "initial return sweeps removed",
+          "value": 5580,
+          "denominator": 93865,
+          "anchor": "p.8"
+        }
+      ],
+      "validation": {
+        "held_out_people": "none; mixed-effects task contrast",
+        "held_out_tasks": "none",
+        "external_accuracy": "NR; no classifier"
+      },
+      "equipment": "SMI RED-m120Hz binocular recording;right-eye analysis;5-point calibration/4-point validation repeated until<1degree each axis;40deg/s and50ms event rules;fixations>1000ms removed",
+      "limitations": [
+        "instruction is not independent time-resolved strategy label",
+        "more trial time gives more rereading opportunity",
+        "fixed text/silent lab setting without conversation",
+        "calibration error and long-fixation censoring",
+        "some prose/table significance shorthand differs; no invented exactp",
+        "supplementary model file not retrieved"
+      ],
+      "decision": "Prioritize text-registered first-pass/total dwell,visit and return sequences conditionally; reject longer-time-equals-better-comprehension and vertical-movement-equals-recall rules",
+      "evidence_role_and_applicability": "Controlled counterbalanced task contrasts with outcomes; indirect for observable displays; no target detector validation",
+      "read_anchors": [
+        "pp.1–6 rationale/hypotheses",
+        "pp.6–8 methods",
+        "pp.8–14 results,Tables2–5,Figures2–12",
+        "pp.14–18 discussion/conclusion,Table6",
+        "p.22 Appendix"
+      ],
+      "review_date_local": "2026-12-06",
+      "target_scope": "observable thinking/planning/reading interactional displays; current software/data intentionally ignored",
+      "full_text_reviewed": true,
+      "production_code_changed": false,
+      "source_sha256": "eb5563e6f720d1530f78dfcba0ade8ead77604d5eb1f2abe34121c656152e1a5",
+      "source_bytes": 535922,
+      "appraisal_file": "appraisals/R14.md"
+    },
+    {
+      "id": "R15",
+      "citation": "Bixler, R., & D’Mello, S. (2016). Automatic gaze-based user-independent detection of mind wandering during computerized reading. User Modeling and User-Adapted Interaction,26,33–68.",
+      "doi": "10.1007/s11257-015-9167-1",
+      "year": 2016,
+      "title": "Automatic gaze-based user-independent detection of mind wandering during computerized reading",
+      "source_url": "https://www.dropbox.com/scl/fi/bs5cmfz19r8gnir022dvf/bixler-umuai16.pdf?rlkey=7hccz2oh13o2b47gyogh0dqa3&dl=1",
+      "landing_url": "https://www.sidneydmello.com/papers",
+      "publisher_url": "https://link.springer.com/article/10.1007/s11257-015-9167-1",
+      "source_file": "R15-Bixler-DMello-2016.pdf",
+      "text_file": "R15-Bixler-DMello-2016.txt",
+      "source_type": "author-distributed preprint,29 manuscript pages",
+      "rights": "author copyright notice; most works may not be reposted; do not assume open license",
+      "design": "supervised detection of probe-reported mind wandering with repeated person-disjoint splits",
+      "independent_empirical_sample": true,
+      "n_participants": 178,
+      "n_final_eligible_people": "NR; varies with eligibility/configuration",
+      "task": "four research-method texts with difficulty/value conditions;binary auditory thought probes",
+      "unit": "4–10s pre-probe windows,4977 eligible reports in Table1",
+      "reference_standard": "participant yes/no mind-wandering probe response; hidden-state report,not observed display",
+      "operational_features": [
+        "global fixation/saccade geometry/timing and pupil descriptives",
+        "blink count and elapsed/proportional duration definition ambiguous",
+        "word-aligned fixation classes and skipping",
+        "reading-time ratio: actual versus200ms×words-covered",
+        "context timing/difficulty/value;80 initial features"
+      ],
+      "verified_results": [
+        {
+          "finding": "best end-page accuracy/kappa/sensitivity/FPR/negative-prior",
+          "value": [
+            0.72,
+            0.31,
+            0.57,
+            0.23,
+            0.77
+          ],
+          "anchor": "manuscript Tables5–6 p.14"
+        },
+        {
+          "finding": "best within-page accuracy/kappa/sensitivity/FPR/negative-prior",
+          "value": [
+            0.67,
+            0.18,
+            0.37,
+            0.2,
+            0.69
+          ],
+          "anchor": "manuscript Tables5–6 p.14"
+        },
+        {
+          "finding": "eligible report total",
+          "value": 4977,
+          "anchor": "Table1 p.7"
+        },
+        {
+          "finding": "repeated people-disjoint train/test proportions",
+          "value": [
+            0.66,
+            0.34
+          ],
+          "repeats": 20,
+          "anchor": "pp.12–13"
+        }
+      ],
+      "validation": {
+        "held_out_people": "yes,per candidate;20 repeated random66/34participant splits",
+        "feature_selection": "training-only;rankings averaged across5training-person resamples",
+        "sampling": "training-only;5resamples",
+        "hyperparameter_selection": "best configuration chosen from test-score comparison across many configurations;no final untouched test established",
+        "outlier_cutoffs": "pseudocode preprocesses before split;training-only estimation not established",
+        "held_out_tasks": "not reported",
+        "held_out_sites": "not reported;two universities pooled",
+        "external_accuracy": "NR"
+      },
+      "equipment": "TobiiTX300/T60 remote binocular gaze;60-second calibration;large36-point CourierNew text;registered word coordinates;participant pupilzscore baseline",
+      "limitations": [
+        "self-report hidden-state target differs from observable display",
+        "probe window onset/duration uncertain",
+        "best-model selection optimism",
+        "outlier fitting scope uncertain",
+        "majority-class accuracy≈.77/.69 versus reported.72/.67;Cohen chance.60/.59 is different",
+        "small positive sensitivity .57/.37",
+        "no external task/site test",
+        "reading difficulty/skill/lighting/tracking alternatives",
+        "conference precursor not independent replication",
+        "authorpreprint not finalpaginatedversion"
+      ],
+      "decision": "Candidate observation families only;do not transfer mind-wandering label/accuracy to planning,recall or visible reading displays; require independent annotations,quality context and external people/tasks",
+      "evidence_role_and_applicability": "Person-disjoint probe-response detection in reading; hidden-state label; indirect for observable displays; no direct target validation",
+      "read_anchors": [
+        "manuscriptpp.1–6 background",
+        "pp.6–8 data",
+        "pp.8–13 feature definitions and validation,Tables1–3,Figure3",
+        "pp.14–19 results,Tables4–9",
+        "pp.19–22 discussion/limitations",
+        "p.23 Appendix;pp.24–29 references"
+      ],
+      "review_date_local": "2026-12-06",
+      "target_scope": "observable thinking/planning/reading interactional displays; current software/data intentionally ignored",
+      "full_text_reviewed": true,
+      "production_code_changed": false,
+      "source_sha256": "f55f31c11bfb9be5832e48c50371185012e4fff23ab92b51f863fbcf3b5bf4fd",
+      "source_bytes": 705037,
+      "appraisal_file": "appraisals/R15.md"
+    }
+  ]
+}

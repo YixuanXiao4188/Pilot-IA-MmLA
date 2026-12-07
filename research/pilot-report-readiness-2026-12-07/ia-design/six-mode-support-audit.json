@@ -1,0 +1,2778 @@
+{
+  "modes": [
+    "taking-in",
+    "remembering",
+    "working-out",
+    "wording",
+    "following",
+    "mixed"
+  ],
+  "flags": [],
+  "participants": [
+    {
+      "alias": "P01",
+      "assignment": "unassisted",
+      "eligible_clips": 12,
+      "annotation_style": {
+        "protocol": 137
+      }
+    },
+    {
+      "alias": "P02",
+      "assignment": "assisted",
+      "eligible_clips": 12,
+      "annotation_style": {
+        "protocol": 105,
+        "custom": 23
+      }
+    },
+    {
+      "alias": "P03",
+      "assignment": "unassisted",
+      "eligible_clips": 12,
+      "annotation_style": {
+        "protocol": 152
+      }
+    },
+    {
+      "alias": "P04",
+      "assignment": "assisted",
+      "eligible_clips": 12,
+      "annotation_style": {
+        "protocol": 97
+      }
+    },
+    {
+      "alias": "P05",
+      "assignment": "assisted",
+      "eligible_clips": 12,
+      "annotation_style": {
+        "protocol": 118,
+        "custom": 8
+      }
+    },
+    {
+      "alias": "P06",
+      "assignment": "unassisted",
+      "eligible_clips": 12,
+      "annotation_style": {
+        "protocol": 110,
+        "uncertain": 3
+      }
+    },
+    {
+      "alias": "P07",
+      "assignment": "unassisted",
+      "eligible_clips": 11,
+      "annotation_style": {
+        "protocol": 74
+      }
+    }
+  ],
+  "recordings": [
+    {
+      "alias": "P01",
+      "question_id": "case-01",
+      "response_id": "E07A8592-2A4B-4873-AFE1-E65B06D1EA1A",
+      "duration": 50.69493,
+      "six_mode_union_s": 50.69493,
+      "all_substantive_union_s": 50.69493,
+      "all_annotation_union_s": 50.69493,
+      "mode_seconds": {
+        "taking-in": 0,
+        "remembering": 0,
+        "working-out": 6,
+        "wording": 10,
+        "following": 34.69493,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.11835503076934913,
+        "wording": 0.19725838461558187,
+        "following": 0.684386584615069,
+        "mixed": 0.0
+      },
+      "annotation_count": 6,
+      "protocol_annotation_count": 6,
+      "raw_label_ids": [
+        "following",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P01",
+      "question_id": "case-02",
+      "response_id": "E7EDBA61-FD5E-4F13-B5B9-73FE1382AC8B",
+      "duration": 74.35923,
+      "six_mode_union_s": 74.35923,
+      "all_substantive_union_s": 74.35923,
+      "all_annotation_union_s": 74.35923,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 10,
+        "wording": 10,
+        "following": 44.35923,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.1344822962798297,
+        "remembering": 0.0,
+        "working-out": 0.1344822962798297,
+        "wording": 0.1344822962798297,
+        "following": 0.5965531111605109,
+        "mixed": 0.0
+      },
+      "annotation_count": 8,
+      "protocol_annotation_count": 8,
+      "raw_label_ids": [
+        "following",
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P01",
+      "question_id": "case-03",
+      "response_id": "BB2A5635-087C-4747-AB26-308F497E97A0",
+      "duration": 113.18868,
+      "six_mode_union_s": 113.18868,
+      "all_substantive_union_s": 113.18868,
+      "all_annotation_union_s": 113.18868,
+      "mode_seconds": {
+        "taking-in": 20,
+        "remembering": 0,
+        "working-out": 10,
+        "wording": 10,
+        "following": 73.18868,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.1766961148411661,
+        "remembering": 0.0,
+        "working-out": 0.08834805742058305,
+        "wording": 0.08834805742058305,
+        "following": 0.6466077703176678,
+        "mixed": 0.0
+      },
+      "annotation_count": 12,
+      "protocol_annotation_count": 12,
+      "raw_label_ids": [
+        "following",
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P01",
+      "question_id": "fermi-01",
+      "response_id": "F607F63F-C5C8-49D0-A98E-B82ABA744A57",
+      "duration": 78.29217,
+      "six_mode_union_s": 78.29217,
+      "all_substantive_union_s": 78.29217,
+      "all_annotation_union_s": 78.29217,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 10,
+        "wording": 58.29217,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.12772669348671778,
+        "remembering": 0.0,
+        "working-out": 0.12772669348671778,
+        "wording": 0.7445466130265644,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 8,
+      "protocol_annotation_count": 8,
+      "raw_label_ids": [
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P01",
+      "question_id": "fermi-02",
+      "response_id": "A4DDF796-FA94-428D-B298-DEEBE63B1CA8",
+      "duration": 103.42299,
+      "six_mode_union_s": 103.42299,
+      "all_substantive_union_s": 103.42299,
+      "all_annotation_union_s": 103.42299,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 10,
+        "following": 83.42299,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.09669030067686112,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.09669030067686112,
+        "following": 0.8066193986462777,
+        "mixed": 0.0
+      },
+      "annotation_count": 11,
+      "protocol_annotation_count": 11,
+      "raw_label_ids": [
+        "following",
+        "taking-in",
+        "wording"
+      ]
+    },
+    {
+      "alias": "P01",
+      "question_id": "fermi-03",
+      "response_id": "FF6F22E1-32AD-476A-8701-2F543A2A502E",
+      "duration": 109.38906,
+      "six_mode_union_s": 109.38906,
+      "all_substantive_union_s": 109.38906,
+      "all_annotation_union_s": 109.38906,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 10,
+        "wording": 10,
+        "following": 89.38906,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.09141681992696528,
+        "remembering": 0.0,
+        "working-out": 0.09141681992696528,
+        "wording": 0.09141681992696528,
+        "following": 0.8171663601460695,
+        "mixed": 0.0
+      },
+      "annotation_count": 12,
+      "protocol_annotation_count": 12,
+      "raw_label_ids": [
+        "following",
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P01",
+      "question_id": "logic-01",
+      "response_id": "E4F99BC8-5754-4052-B015-FDED65098A06",
+      "duration": 48.89511,
+      "six_mode_union_s": 48.89511,
+      "all_substantive_union_s": 48.89511,
+      "all_annotation_union_s": 48.89511,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 10,
+        "wording": 10,
+        "following": 18.895110000000003,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.20451942944805726,
+        "remembering": 0.0,
+        "working-out": 0.20451942944805726,
+        "wording": 0.20451942944805726,
+        "following": 0.3864417116558282,
+        "mixed": 0.0
+      },
+      "annotation_count": 5,
+      "protocol_annotation_count": 5,
+      "raw_label_ids": [
+        "following",
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P01",
+      "question_id": "logic-02",
+      "response_id": "B480614D-2852-430A-89F9-89CD0E0B1525",
+      "duration": 133.02416,
+      "six_mode_union_s": 133.02416,
+      "all_substantive_union_s": 133.02416,
+      "all_annotation_union_s": 133.02416,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 10,
+        "working-out": 60,
+        "wording": 30,
+        "following": 23.024159999999995,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.07517431419976642,
+        "remembering": 0.07517431419976642,
+        "working-out": 0.4510458851985985,
+        "wording": 0.22552294259929925,
+        "following": 0.17308254380256938,
+        "mixed": 0.0
+      },
+      "annotation_count": 14,
+      "protocol_annotation_count": 14,
+      "raw_label_ids": [
+        "following",
+        "remembering",
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P01",
+      "question_id": "logic-03",
+      "response_id": "03A842E6-6286-4509-A49C-DBDDE40B9565",
+      "duration": 65.9934,
+      "six_mode_union_s": 65.9934,
+      "all_substantive_union_s": 65.9934,
+      "all_annotation_union_s": 65.9934,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 10,
+        "wording": 10,
+        "following": 35.993399999999994,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.1515303045456061,
+        "remembering": 0.0,
+        "working-out": 0.1515303045456061,
+        "wording": 0.1515303045456061,
+        "following": 0.5454090863631817,
+        "mixed": 0.0
+      },
+      "annotation_count": 7,
+      "protocol_annotation_count": 7,
+      "raw_label_ids": [
+        "following",
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P01",
+      "question_id": "behavioral-01",
+      "response_id": "BCE36E4A-F1D5-486D-99D7-99134D904776",
+      "duration": 219.41139,
+      "six_mode_union_s": 219.41139,
+      "all_substantive_union_s": 219.41139,
+      "all_annotation_union_s": 219.41139,
+      "mode_seconds": {
+        "taking-in": 40,
+        "remembering": 0,
+        "working-out": 10,
+        "wording": 30,
+        "following": 149.41139,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.182305941364302,
+        "remembering": 0.0,
+        "working-out": 0.0455764853410755,
+        "wording": 0.1367294560232265,
+        "following": 0.6809646026124715,
+        "mixed": 0.0
+      },
+      "annotation_count": 23,
+      "protocol_annotation_count": 23,
+      "raw_label_ids": [
+        "following",
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P01",
+      "question_id": "behavioral-02",
+      "response_id": "801D8882-95CD-4148-87CD-A2DCAB214746",
+      "duration": 209.77902,
+      "six_mode_union_s": 209.77902,
+      "all_substantive_union_s": 209.77902,
+      "all_annotation_union_s": 209.77902,
+      "mode_seconds": {
+        "taking-in": 30,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 40,
+        "following": 149.77902,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.14300762774084844,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.19067683698779792,
+        "following": 0.7139847445183031,
+        "mixed": 0.0
+      },
+      "annotation_count": 22,
+      "protocol_annotation_count": 22,
+      "raw_label_ids": [
+        "following",
+        "taking-in",
+        "wording"
+      ]
+    },
+    {
+      "alias": "P01",
+      "question_id": "behavioral-03",
+      "response_id": "774C2F7D-DAC9-4E51-9E7C-BC93F1C8A37D",
+      "duration": 89.55771,
+      "six_mode_union_s": 89.55771,
+      "all_substantive_union_s": 89.55771,
+      "all_annotation_union_s": 89.55771,
+      "mode_seconds": {
+        "taking-in": 30,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 20,
+        "following": 39.55771,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.3349795344253443,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.2233196896168962,
+        "following": 0.44170077595775953,
+        "mixed": 0.0
+      },
+      "annotation_count": 9,
+      "protocol_annotation_count": 9,
+      "raw_label_ids": [
+        "following",
+        "taking-in",
+        "wording"
+      ]
+    },
+    {
+      "alias": "P02",
+      "question_id": "case-01",
+      "response_id": "30FE0CDF-4D6E-4BE9-81EF-7F62E8A67839",
+      "duration": 90.6576,
+      "six_mode_union_s": 90.6576,
+      "all_substantive_union_s": 90.6576,
+      "all_annotation_union_s": 90.6576,
+      "mode_seconds": {
+        "taking-in": 13,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 77.6576,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.1433966926104375,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.8566033073895625,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 10,
+      "protocol_annotation_count": 10,
+      "raw_label_ids": [
+        "taking-in",
+        "wording"
+      ]
+    },
+    {
+      "alias": "P02",
+      "question_id": "case-02",
+      "response_id": "FE72037F-2678-474A-8F66-02885D6FE1AD",
+      "duration": 122.42109,
+      "six_mode_union_s": 112.42109,
+      "all_substantive_union_s": 122.42109,
+      "all_annotation_union_s": 122.42109,
+      "mode_seconds": {
+        "taking-in": 20,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 50,
+        "following": 42.42109000000001,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.17790256258856768,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.4447564064714192,
+        "following": 0.37734103094001314,
+        "mixed": 0.0
+      },
+      "annotation_count": 13,
+      "protocol_annotation_count": 12,
+      "raw_label_ids": [
+        "custom:irrelevant",
+        "following",
+        "taking-in",
+        "wording"
+      ]
+    },
+    {
+      "alias": "P02",
+      "question_id": "case-03",
+      "response_id": "6C299934-D90F-471F-B943-4D8D4D0CEC2D",
+      "duration": 104.05626,
+      "six_mode_union_s": 104,
+      "all_substantive_union_s": 104,
+      "all_annotation_union_s": 104,
+      "mode_seconds": {
+        "taking-in": 14,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 20,
+        "following": 50,
+        "mixed": 30
+      },
+      "mode_shares": {
+        "taking-in": 0.1346153846153846,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.19230769230769232,
+        "following": 0.4807692307692308,
+        "mixed": 0.28846153846153844
+      },
+      "annotation_count": 12,
+      "protocol_annotation_count": 12,
+      "raw_label_ids": [
+        "following",
+        "mixed",
+        "taking-in",
+        "wording"
+      ]
+    },
+    {
+      "alias": "P02",
+      "question_id": "fermi-01",
+      "response_id": "E8D5A171-805A-4C86-B62B-2AA607942C87",
+      "duration": 82.02513,
+      "six_mode_union_s": 80,
+      "all_substantive_union_s": 82.02513,
+      "all_annotation_union_s": 82.02513,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 30,
+        "wording": 30,
+        "following": 0,
+        "mixed": 10
+      },
+      "mode_shares": {
+        "taking-in": 0.125,
+        "remembering": 0.0,
+        "working-out": 0.375,
+        "wording": 0.375,
+        "following": 0.0,
+        "mixed": 0.125
+      },
+      "annotation_count": 9,
+      "protocol_annotation_count": 8,
+      "raw_label_ids": [
+        "custom:done",
+        "mixed",
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P02",
+      "question_id": "fermi-02",
+      "response_id": "52A6D40D-6944-4A14-9FEB-AFB9D0DF64E6",
+      "duration": 82.85838,
+      "six_mode_union_s": 82.85838,
+      "all_substantive_union_s": 82.85838,
+      "all_annotation_union_s": 82.85838,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 40,
+        "following": 22.858379999999997,
+        "mixed": 10
+      },
+      "mode_shares": {
+        "taking-in": 0.12068785317791635,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.4827514127116654,
+        "following": 0.2758728809325019,
+        "mixed": 0.12068785317791635
+      },
+      "annotation_count": 9,
+      "protocol_annotation_count": 9,
+      "raw_label_ids": [
+        "following",
+        "mixed",
+        "taking-in",
+        "wording"
+      ]
+    },
+    {
+      "alias": "P02",
+      "question_id": "fermi-03",
+      "response_id": "4ECB66F2-3EE8-4B43-A2A6-82143ABA9EED",
+      "duration": 84.39156,
+      "six_mode_union_s": 84.39156,
+      "all_substantive_union_s": 84.39156,
+      "all_annotation_union_s": 84.39156,
+      "mode_seconds": {
+        "taking-in": 20,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 64.39156,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.23699052369691945,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.7630094763030806,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 9,
+      "protocol_annotation_count": 9,
+      "raw_label_ids": [
+        "taking-in",
+        "wording"
+      ]
+    },
+    {
+      "alias": "P02",
+      "question_id": "logic-01",
+      "response_id": "42016FCE-B05A-4639-B3C5-8271574650A3",
+      "duration": 50.26164,
+      "six_mode_union_s": 50,
+      "all_substantive_union_s": 50,
+      "all_annotation_union_s": 50,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 20,
+        "wording": 10,
+        "following": 0,
+        "mixed": 10
+      },
+      "mode_shares": {
+        "taking-in": 0.2,
+        "remembering": 0.0,
+        "working-out": 0.4,
+        "wording": 0.2,
+        "following": 0.0,
+        "mixed": 0.2
+      },
+      "annotation_count": 5,
+      "protocol_annotation_count": 5,
+      "raw_label_ids": [
+        "mixed",
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P02",
+      "question_id": "logic-02",
+      "response_id": "56DA5524-4E62-4738-A891-843FB5603934",
+      "duration": 56.22771,
+      "six_mode_union_s": 56.22771,
+      "all_substantive_union_s": 56.22771,
+      "all_annotation_union_s": 56.22771,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 46.22771,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.17784825311221103,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.8221517468877889,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 6,
+      "protocol_annotation_count": 6,
+      "raw_label_ids": [
+        "taking-in",
+        "wording"
+      ]
+    },
+    {
+      "alias": "P02",
+      "question_id": "logic-03",
+      "response_id": "91A672AA-6FFA-45AB-B841-E845511E383F",
+      "duration": 188.71446,
+      "six_mode_union_s": 188.71446,
+      "all_substantive_union_s": 188.71446,
+      "all_annotation_union_s": 188.71446,
+      "mode_seconds": {
+        "taking-in": 20,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 40,
+        "following": 118.71446,
+        "mixed": 10
+      },
+      "mode_shares": {
+        "taking-in": 0.10598022006368775,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.2119604401273755,
+        "following": 0.6290692297770929,
+        "mixed": 0.052990110031843875
+      },
+      "annotation_count": 19,
+      "protocol_annotation_count": 19,
+      "raw_label_ids": [
+        "following",
+        "mixed",
+        "taking-in",
+        "wording"
+      ]
+    },
+    {
+      "alias": "P02",
+      "question_id": "behavioral-01",
+      "response_id": "355F48BD-89C7-4B5A-9FDF-DEA0B1296EDB",
+      "duration": 124.22091,
+      "six_mode_union_s": 20,
+      "all_substantive_union_s": 124.22091,
+      "all_annotation_union_s": 124.22091,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 10,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.5,
+        "remembering": 0.0,
+        "working-out": 0.5,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 13,
+      "protocol_annotation_count": 2,
+      "raw_label_ids": [
+        "custom:used cluelys structure answer but had to figure out eveyrthing by myself",
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P02",
+      "question_id": "behavioral-02",
+      "response_id": "19A044B4-BAAA-4BC3-9E65-681A273BA2E5",
+      "duration": 106.55601,
+      "six_mode_union_s": 46.55601,
+      "all_substantive_union_s": 106.55601,
+      "all_annotation_union_s": 106.55601,
+      "mode_seconds": {
+        "taking-in": 20,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 26.55601,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.4295900787030504,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.5704099212969497,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 12,
+      "protocol_annotation_count": 5,
+      "raw_label_ids": [
+        "custom:used cluely strucutre to make an answer",
+        "taking-in",
+        "wording"
+      ]
+    },
+    {
+      "alias": "P02",
+      "question_id": "behavioral-03",
+      "response_id": "A472C848-BAAC-429D-B7B3-C918E1FE518D",
+      "duration": 109.989,
+      "six_mode_union_s": 79.989,
+      "all_substantive_union_s": 109.989,
+      "all_annotation_union_s": 109.989,
+      "mode_seconds": {
+        "taking-in": 20,
+        "remembering": 0,
+        "working-out": 40,
+        "wording": 10,
+        "following": 0,
+        "mixed": 9.989000000000004
+      },
+      "mode_shares": {
+        "taking-in": 0.2500343797272125,
+        "remembering": 0.0,
+        "working-out": 0.500068759454425,
+        "wording": 0.12501718986360624,
+        "following": 0.0,
+        "mixed": 0.12487967095475633
+      },
+      "annotation_count": 11,
+      "protocol_annotation_count": 8,
+      "raw_label_ids": [
+        "custom:used cluely strucure but my own answer",
+        "mixed",
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P03",
+      "question_id": "case-01",
+      "response_id": "677AEC12-75E9-4737-9260-5435EC4B4D4A",
+      "duration": 112.72206,
+      "six_mode_union_s": 112.72206,
+      "all_substantive_union_s": 112.72206,
+      "all_annotation_union_s": 112.72206,
+      "mode_seconds": {
+        "taking-in": 30,
+        "remembering": 0,
+        "working-out": 30.0,
+        "wording": 0,
+        "following": 0,
+        "mixed": 55.821991751
+      },
+      "mode_shares": {
+        "taking-in": 0.26614133914869903,
+        "remembering": 0.0,
+        "working-out": 0.26614133914869903,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.495217987951959
+      },
+      "annotation_count": 13,
+      "protocol_annotation_count": 13,
+      "raw_label_ids": [
+        "mixed",
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P03",
+      "question_id": "case-02",
+      "response_id": "7F82D0A0-BA00-47D2-A5A1-38AA59EC3386",
+      "duration": 92.62407,
+      "six_mode_union_s": 92.62407,
+      "all_substantive_union_s": 92.62407,
+      "all_annotation_union_s": 92.62407,
+      "mode_seconds": {
+        "taking-in": 16.399983289999998,
+        "remembering": 0,
+        "working-out": 20,
+        "wording": 0,
+        "following": 0,
+        "mixed": 72.62407
+      },
+      "mode_shares": {
+        "taking-in": 0.17705962704942677,
+        "remembering": 0.0,
+        "working-out": 0.2159265944586542,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.7840734055413457
+      },
+      "annotation_count": 13,
+      "protocol_annotation_count": 13,
+      "raw_label_ids": [
+        "mixed",
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P03",
+      "question_id": "case-03",
+      "response_id": "4A834FCD-1FFB-4F5A-9EF1-98FF55FACC05",
+      "duration": 62.72706,
+      "six_mode_union_s": 62.72706,
+      "all_substantive_union_s": 62.72706,
+      "all_annotation_union_s": 62.72706,
+      "mode_seconds": {
+        "taking-in": 20,
+        "remembering": 0,
+        "working-out": 12.727060000000002,
+        "wording": 0,
+        "following": 0,
+        "mixed": 30
+      },
+      "mode_shares": {
+        "taking-in": 0.31884166099925615,
+        "remembering": 0.0,
+        "working-out": 0.20289584750185966,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.4782624914988842
+      },
+      "annotation_count": 7,
+      "protocol_annotation_count": 7,
+      "raw_label_ids": [
+        "mixed",
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P03",
+      "question_id": "fermi-01",
+      "response_id": "46EDA2C8-6425-409E-9243-853AEC1CA0FA",
+      "duration": 78.35883,
+      "six_mode_union_s": 78.35883,
+      "all_substantive_union_s": 78.35883,
+      "all_annotation_union_s": 78.35883,
+      "mode_seconds": {
+        "taking-in": 30,
+        "remembering": 0,
+        "working-out": 58.35883,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.38285410846486606,
+        "remembering": 0.0,
+        "working-out": 0.7447639276900893,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 9,
+      "protocol_annotation_count": 9,
+      "raw_label_ids": [
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P03",
+      "question_id": "fermi-02",
+      "response_id": "D8C0FAC1-AC1A-45E7-A75E-E5BA822EC145",
+      "duration": 83.69163,
+      "six_mode_union_s": 83.69163,
+      "all_substantive_union_s": 83.69163,
+      "all_annotation_union_s": 83.69163,
+      "mode_seconds": {
+        "taking-in": 20,
+        "remembering": 0,
+        "working-out": 73.69163,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.23897252329773,
+        "remembering": 0.0,
+        "working-out": 0.880513738351135,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 10,
+      "protocol_annotation_count": 10,
+      "raw_label_ids": [
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P03",
+      "question_id": "fermi-03",
+      "response_id": "CADA0058-2ABE-479D-B345-766250B90F29",
+      "duration": 80.89191,
+      "six_mode_union_s": 80.89191,
+      "all_substantive_union_s": 80.89191,
+      "all_annotation_union_s": 80.89191,
+      "mode_seconds": {
+        "taking-in": 20,
+        "remembering": 20,
+        "working-out": 45.29187559299999,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.24724351297923366,
+        "remembering": 0.24724351297923366,
+        "working-out": 0.5599061215515865,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 9,
+      "protocol_annotation_count": 9,
+      "raw_label_ids": [
+        "remembering",
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P03",
+      "question_id": "logic-01",
+      "response_id": "5281A06A-98F0-4E35-BAB4-63781F4637C4",
+      "duration": 23.331,
+      "six_mode_union_s": 23.331,
+      "all_substantive_union_s": 23.331,
+      "all_annotation_union_s": 23.331,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 13.331,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.4286142900004286,
+        "remembering": 0.0,
+        "working-out": 0.5713857099995714,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 3,
+      "protocol_annotation_count": 3,
+      "raw_label_ids": [
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P03",
+      "question_id": "logic-02",
+      "response_id": "664F5A1A-B08B-4BA8-A5C9-366E24D7849B",
+      "duration": 151.38486,
+      "six_mode_union_s": 151.38486,
+      "all_substantive_union_s": 151.38486,
+      "all_annotation_union_s": 151.38486,
+      "mode_seconds": {
+        "taking-in": 30,
+        "remembering": 24.998552000000004,
+        "working-out": 87.284809627,
+        "wording": 0,
+        "following": 0,
+        "mixed": 30.0
+      },
+      "mode_shares": {
+        "taking-in": 0.19817041149293266,
+        "remembering": 0.16513244455224918,
+        "working-out": 0.5765755546954959,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.19817041149293266
+      },
+      "annotation_count": 20,
+      "protocol_annotation_count": 20,
+      "raw_label_ids": [
+        "mixed",
+        "remembering",
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P03",
+      "question_id": "logic-03",
+      "response_id": "DDEFCB2B-7310-406D-944D-05A804652D64",
+      "duration": 326.9673,
+      "six_mode_union_s": 316.9673,
+      "all_substantive_union_s": 316.9673,
+      "all_annotation_union_s": 316.9673,
+      "mode_seconds": {
+        "taking-in": 30,
+        "remembering": 40,
+        "working-out": 80,
+        "wording": 0,
+        "following": 0,
+        "mixed": 186.96730000000002
+      },
+      "mode_shares": {
+        "taking-in": 0.09464698724442552,
+        "remembering": 0.12619598299256737,
+        "working-out": 0.25239196598513475,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.5898630552741561
+      },
+      "annotation_count": 34,
+      "protocol_annotation_count": 34,
+      "raw_label_ids": [
+        "mixed",
+        "remembering",
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P03",
+      "question_id": "behavioral-01",
+      "response_id": "214F1E7B-39F6-4C51-94D6-A30DB0C6BB4A",
+      "duration": 94.75719,
+      "six_mode_union_s": 94.75719,
+      "all_substantive_union_s": 94.75719,
+      "all_annotation_union_s": 94.75719,
+      "mode_seconds": {
+        "taking-in": 30,
+        "remembering": 70.857138456,
+        "working-out": 0,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.31659866654973623,
+        "remembering": 0.747775851689988,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 11,
+      "protocol_annotation_count": 11,
+      "raw_label_ids": [
+        "remembering",
+        "taking-in"
+      ]
+    },
+    {
+      "alias": "P03",
+      "question_id": "behavioral-02",
+      "response_id": "9D4809D2-D8E3-4BE2-B1C8-EF35921EF5A5",
+      "duration": 76.42569,
+      "six_mode_union_s": 75.725637456,
+      "all_substantive_union_s": 75.725637456,
+      "all_annotation_union_s": 75.725637456,
+      "mode_seconds": {
+        "taking-in": 20.0,
+        "remembering": 55.725637456,
+        "working-out": 0,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.26411134553500326,
+        "remembering": 0.7358886544649967,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 8,
+      "protocol_annotation_count": 8,
+      "raw_label_ids": [
+        "remembering",
+        "taking-in"
+      ]
+    },
+    {
+      "alias": "P03",
+      "question_id": "behavioral-03",
+      "response_id": "21804EDF-9D62-4341-9076-D3EA22541717",
+      "duration": 106.9893,
+      "six_mode_union_s": 106.9893,
+      "all_substantive_union_s": 106.9893,
+      "all_annotation_union_s": 106.9893,
+      "mode_seconds": {
+        "taking-in": 20,
+        "remembering": 65.589253621,
+        "working-out": 0,
+        "wording": 51.79997141400001,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.18693458130859814,
+        "remembering": 0.6130449831992545,
+        "working-out": 0.0,
+        "wording": 0.48416029840367225,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 15,
+      "protocol_annotation_count": 15,
+      "raw_label_ids": [
+        "remembering",
+        "taking-in",
+        "wording"
+      ]
+    },
+    {
+      "alias": "P04",
+      "question_id": "case-01",
+      "response_id": "8FD0BED5-0C15-43DE-BEDD-6C86763247DA",
+      "duration": 75.6576,
+      "six_mode_union_s": 75.6576,
+      "all_substantive_union_s": 75.6576,
+      "all_annotation_union_s": 75.6576,
+      "mode_seconds": {
+        "taking-in": 14,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 26,
+        "following": 35.6576,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.18504419912870618,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.34365351266759714,
+        "following": 0.4713022882036967,
+        "mixed": 0.0
+      },
+      "annotation_count": 9,
+      "protocol_annotation_count": 9,
+      "raw_label_ids": [
+        "following",
+        "taking-in",
+        "wording"
+      ]
+    },
+    {
+      "alias": "P04",
+      "question_id": "case-02",
+      "response_id": "DE742211-F9A2-44CE-B4C9-9807507AB278",
+      "duration": 93.0402,
+      "six_mode_union_s": 93.0402,
+      "all_substantive_union_s": 93.0402,
+      "all_annotation_union_s": 93.0402,
+      "mode_seconds": {
+        "taking-in": 14,
+        "remembering": 0,
+        "working-out": 23,
+        "wording": 0,
+        "following": 56.0402,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.15047259141747332,
+        "remembering": 0.0,
+        "working-out": 0.24720497161442043,
+        "wording": 0.0,
+        "following": 0.6023224369681063,
+        "mixed": 0.0
+      },
+      "annotation_count": 11,
+      "protocol_annotation_count": 11,
+      "raw_label_ids": [
+        "following",
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P04",
+      "question_id": "case-03",
+      "response_id": "6051A1C6-69BD-48DE-81AA-1A27C0765646",
+      "duration": 84.9816,
+      "six_mode_union_s": 84.9816,
+      "all_substantive_union_s": 84.9816,
+      "all_annotation_union_s": 84.9816,
+      "mode_seconds": {
+        "taking-in": 17.177922208,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 0,
+        "following": 67.803677792,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.20213695915351085,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.7978630408464892,
+        "mixed": 0.0
+      },
+      "annotation_count": 10,
+      "protocol_annotation_count": 10,
+      "raw_label_ids": [
+        "following",
+        "taking-in"
+      ]
+    },
+    {
+      "alias": "P04",
+      "question_id": "fermi-01",
+      "response_id": "ACD3C3A0-2C7D-4860-B1E0-168BA7B8EF2E",
+      "duration": 62.2044,
+      "six_mode_union_s": 53,
+      "all_substantive_union_s": 53,
+      "all_annotation_union_s": 53,
+      "mode_seconds": {
+        "taking-in": 13,
+        "remembering": 0,
+        "working-out": 40,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.24528301886792453,
+        "remembering": 0.0,
+        "working-out": 0.7547169811320755,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 6,
+      "protocol_annotation_count": 6,
+      "raw_label_ids": [
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P04",
+      "question_id": "fermi-02",
+      "response_id": "6245FB5C-310B-436D-B6D2-81245B3C2EC5",
+      "duration": 47.0196,
+      "six_mode_union_s": 47.0196,
+      "all_substantive_union_s": 47.0196,
+      "all_annotation_union_s": 47.0196,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 0,
+        "following": 37.0196,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.21267726650162913,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.7873227334983709,
+        "mixed": 0.0
+      },
+      "annotation_count": 5,
+      "protocol_annotation_count": 5,
+      "raw_label_ids": [
+        "following",
+        "taking-in"
+      ]
+    },
+    {
+      "alias": "P04",
+      "question_id": "fermi-03",
+      "response_id": "C8CF761F-6F2A-4421-8A05-1C92B686C057",
+      "duration": 2.7972,
+      "six_mode_union_s": 2.7972,
+      "all_substantive_union_s": 2.7972,
+      "all_annotation_union_s": 2.7972,
+      "mode_seconds": {
+        "taking-in": 0,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 0,
+        "following": 0,
+        "mixed": 2.7972
+      },
+      "mode_shares": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      },
+      "annotation_count": 1,
+      "protocol_annotation_count": 1,
+      "raw_label_ids": [
+        "mixed"
+      ]
+    },
+    {
+      "alias": "P04",
+      "question_id": "logic-01",
+      "response_id": "ABF1559A-7BD7-4668-8326-11D2ECA45CB0",
+      "duration": 24.9417,
+      "six_mode_union_s": 24.9417,
+      "all_substantive_union_s": 24.9417,
+      "all_annotation_union_s": 24.9417,
+      "mode_seconds": {
+        "taking-in": 13,
+        "remembering": 0,
+        "working-out": 11.9417,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.5212154744865025,
+        "remembering": 0.0,
+        "working-out": 0.4787845255134975,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 4,
+      "protocol_annotation_count": 4,
+      "raw_label_ids": [
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P04",
+      "question_id": "logic-02",
+      "response_id": "E1762A25-3542-44DA-9434-7B74934C489E",
+      "duration": 50.7492,
+      "six_mode_union_s": 50,
+      "all_substantive_union_s": 50,
+      "all_annotation_union_s": 50,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 0,
+        "following": 30,
+        "mixed": 10
+      },
+      "mode_shares": {
+        "taking-in": 0.2,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.6,
+        "mixed": 0.2
+      },
+      "annotation_count": 5,
+      "protocol_annotation_count": 5,
+      "raw_label_ids": [
+        "following",
+        "mixed",
+        "taking-in"
+      ]
+    },
+    {
+      "alias": "P04",
+      "question_id": "logic-03",
+      "response_id": "74BB06BF-4B95-43F1-B05E-512C8090E5B4",
+      "duration": 145.9539,
+      "six_mode_union_s": 145.9539,
+      "all_substantive_union_s": 145.9539,
+      "all_annotation_union_s": 145.9539,
+      "mode_seconds": {
+        "taking-in": 20,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 0,
+        "following": 115.9539,
+        "mixed": 10
+      },
+      "mode_shares": {
+        "taking-in": 0.1370295689255306,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.7944556466117041,
+        "mixed": 0.0685147844627653
+      },
+      "annotation_count": 15,
+      "protocol_annotation_count": 15,
+      "raw_label_ids": [
+        "following",
+        "mixed",
+        "taking-in"
+      ]
+    },
+    {
+      "alias": "P04",
+      "question_id": "behavioral-01",
+      "response_id": "BA7F178E-BCF8-418A-A00C-1729B3227745",
+      "duration": 115.3179,
+      "six_mode_union_s": 115.3179,
+      "all_substantive_union_s": 115.3179,
+      "all_annotation_union_s": 115.3179,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 10,
+        "wording": 95.3179,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.08671680632408325,
+        "remembering": 0.0,
+        "working-out": 0.08671680632408325,
+        "wording": 0.8265663873518335,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 12,
+      "protocol_annotation_count": 12,
+      "raw_label_ids": [
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P04",
+      "question_id": "behavioral-02",
+      "response_id": "00291FC1-F090-4158-9F80-739A4795C307",
+      "duration": 94.8384,
+      "six_mode_union_s": 94.8384,
+      "all_substantive_union_s": 94.8384,
+      "all_annotation_union_s": 94.8384,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 3.8000722279999994,
+        "wording": 81.03832777199999,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.10544252117285825,
+        "remembering": 0.0,
+        "working-out": 0.04006891963592806,
+        "wording": 0.8544885591912136,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 11,
+      "protocol_annotation_count": 11,
+      "raw_label_ids": [
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P04",
+      "question_id": "behavioral-03",
+      "response_id": "17E4CEA2-A786-4B69-958F-CDA6EC6F832A",
+      "duration": 77.256,
+      "six_mode_union_s": 77.256,
+      "all_substantive_union_s": 77.256,
+      "all_annotation_union_s": 77.256,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 67.256,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.1294397846121984,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.8705602153878016,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 8,
+      "protocol_annotation_count": 8,
+      "raw_label_ids": [
+        "taking-in",
+        "wording"
+      ]
+    },
+    {
+      "alias": "P05",
+      "question_id": "case-01",
+      "response_id": "FAE61ED8-2AEC-4682-95BB-3B8824C74815",
+      "duration": 64.86018,
+      "six_mode_union_s": 13,
+      "all_substantive_union_s": 64.86,
+      "all_annotation_union_s": 64.86,
+      "mode_seconds": {
+        "taking-in": 13,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 1.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 9,
+      "protocol_annotation_count": 3,
+      "raw_label_ids": [
+        "custom:paraphrasing ai answer",
+        "taking-in"
+      ]
+    },
+    {
+      "alias": "P05",
+      "question_id": "case-02",
+      "response_id": "228132A9-33A3-4EEC-BA17-2A05EC1FDF13",
+      "duration": 106.9893,
+      "six_mode_union_s": 106,
+      "all_substantive_union_s": 106,
+      "all_annotation_union_s": 106,
+      "mode_seconds": {
+        "taking-in": 15,
+        "remembering": 0,
+        "working-out": 17,
+        "wording": 16,
+        "following": 58,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.14150943396226415,
+        "remembering": 0.0,
+        "working-out": 0.16037735849056603,
+        "wording": 0.1509433962264151,
+        "following": 0.5471698113207547,
+        "mixed": 0.0
+      },
+      "annotation_count": 12,
+      "protocol_annotation_count": 12,
+      "raw_label_ids": [
+        "following",
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P05",
+      "question_id": "case-03",
+      "response_id": "7C1DDA85-1914-480A-8FAF-76E319FEF5B2",
+      "duration": 80.9919,
+      "six_mode_union_s": 80,
+      "all_substantive_union_s": 80,
+      "all_annotation_union_s": 80,
+      "mode_seconds": {
+        "taking-in": 15,
+        "remembering": 0,
+        "working-out": 10,
+        "wording": 0,
+        "following": 55,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.1875,
+        "remembering": 0.0,
+        "working-out": 0.125,
+        "wording": 0.0,
+        "following": 0.6875,
+        "mixed": 0.0
+      },
+      "annotation_count": 9,
+      "protocol_annotation_count": 9,
+      "raw_label_ids": [
+        "following",
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P05",
+      "question_id": "fermi-01",
+      "response_id": "A3A45806-201F-4BE4-9E59-4149C0B20767",
+      "duration": 48.82845,
+      "six_mode_union_s": 48,
+      "all_substantive_union_s": 48,
+      "all_annotation_union_s": 48,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 5,
+        "wording": 33,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.20833333333333334,
+        "remembering": 0.0,
+        "working-out": 0.10416666666666667,
+        "wording": 0.6875,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 6,
+      "protocol_annotation_count": 6,
+      "raw_label_ids": [
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P05",
+      "question_id": "fermi-02",
+      "response_id": "F5BDE440-0F3D-4F67-87D4-7A037E5E0A03",
+      "duration": 76.59234,
+      "six_mode_union_s": 75,
+      "all_substantive_union_s": 75,
+      "all_annotation_union_s": 75,
+      "mode_seconds": {
+        "taking-in": 7,
+        "remembering": 0,
+        "working-out": 18,
+        "wording": 50,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.09333333333333334,
+        "remembering": 0.0,
+        "working-out": 0.24,
+        "wording": 0.6666666666666666,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 8,
+      "protocol_annotation_count": 8,
+      "raw_label_ids": [
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P05",
+      "question_id": "fermi-03",
+      "response_id": "88BAC969-C666-443D-A4D0-741F39CC6EC5",
+      "duration": 100.38996,
+      "six_mode_union_s": 100,
+      "all_substantive_union_s": 100,
+      "all_annotation_union_s": 100,
+      "mode_seconds": {
+        "taking-in": 15,
+        "remembering": 0,
+        "working-out": 10,
+        "wording": 75,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.15,
+        "remembering": 0.0,
+        "working-out": 0.1,
+        "wording": 0.75,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 11,
+      "protocol_annotation_count": 11,
+      "raw_label_ids": [
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P05",
+      "question_id": "logic-01",
+      "response_id": "F5BAADD4-4E17-4A84-8E42-F85AB189A51F",
+      "duration": 33.23001,
+      "six_mode_union_s": 33,
+      "all_substantive_union_s": 33,
+      "all_annotation_union_s": 33,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 5,
+        "wording": 18,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.30303030303030304,
+        "remembering": 0.0,
+        "working-out": 0.15151515151515152,
+        "wording": 0.5454545454545454,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 4,
+      "protocol_annotation_count": 4,
+      "raw_label_ids": [
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P05",
+      "question_id": "logic-02",
+      "response_id": "06ED096F-FD43-419A-892D-843C21DF90CC",
+      "duration": 67.89321,
+      "six_mode_union_s": 67.89321,
+      "all_substantive_union_s": 67.89321,
+      "all_annotation_union_s": 67.89321,
+      "mode_seconds": {
+        "taking-in": 15,
+        "remembering": 0,
+        "working-out": 10,
+        "wording": 7,
+        "following": 35.893209999999996,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.22093520103114878,
+        "remembering": 0.0,
+        "working-out": 0.14729013402076585,
+        "wording": 0.1031030938145361,
+        "following": 0.5286715711335492,
+        "mixed": 0.0
+      },
+      "annotation_count": 8,
+      "protocol_annotation_count": 8,
+      "raw_label_ids": [
+        "following",
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P05",
+      "question_id": "logic-03",
+      "response_id": "66FC6A85-B3D0-4DD2-B9CF-63BD736418BC",
+      "duration": 248.40849,
+      "six_mode_union_s": 248,
+      "all_substantive_union_s": 248,
+      "all_annotation_union_s": 248,
+      "mode_seconds": {
+        "taking-in": 20,
+        "remembering": 0,
+        "working-out": 38,
+        "wording": 20,
+        "following": 170,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.08064516129032258,
+        "remembering": 0.0,
+        "working-out": 0.1532258064516129,
+        "wording": 0.08064516129032258,
+        "following": 0.6854838709677419,
+        "mixed": 0.0
+      },
+      "annotation_count": 25,
+      "protocol_annotation_count": 25,
+      "raw_label_ids": [
+        "following",
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P05",
+      "question_id": "behavioral-01",
+      "response_id": "339BA76B-C099-4668-883E-632C28D5902C",
+      "duration": 99.09009,
+      "six_mode_union_s": 96.09009,
+      "all_substantive_union_s": 99.09009,
+      "all_annotation_union_s": 99.09009,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 7,
+        "following": 77.09009,
+        "mixed": 2
+      },
+      "mode_shares": {
+        "taking-in": 0.10406900441034034,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.07284830308723823,
+        "following": 0.8022688916203534,
+        "mixed": 0.020813800882068068
+      },
+      "annotation_count": 12,
+      "protocol_annotation_count": 11,
+      "raw_label_ids": [
+        "custom:Prompting",
+        "following",
+        "mixed",
+        "taking-in",
+        "wording"
+      ]
+    },
+    {
+      "alias": "P05",
+      "question_id": "behavioral-02",
+      "response_id": "CE0C932D-DD70-4D29-90F1-794427DBDFD6",
+      "duration": 99.49005,
+      "six_mode_union_s": 92.49005,
+      "all_substantive_union_s": 99.49005,
+      "all_annotation_union_s": 99.49005,
+      "mode_seconds": {
+        "taking-in": 13,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 6,
+        "following": 73.49005,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.14055565977096995,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.06487184297121691,
+        "following": 0.7945724972578131,
+        "mixed": 0.0
+      },
+      "annotation_count": 12,
+      "protocol_annotation_count": 11,
+      "raw_label_ids": [
+        "custom:Prompting",
+        "following",
+        "taking-in",
+        "wording"
+      ]
+    },
+    {
+      "alias": "P05",
+      "question_id": "behavioral-03",
+      "response_id": "FFE86268-36A6-440D-ADA8-4DDA4405326E",
+      "duration": 95.22381,
+      "six_mode_union_s": 95.22381,
+      "all_substantive_union_s": 95.22381,
+      "all_annotation_union_s": 95.22381,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 10,
+        "wording": 0,
+        "following": 75.22381,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.10501575183769689,
+        "remembering": 0.0,
+        "working-out": 0.10501575183769689,
+        "wording": 0.0,
+        "following": 0.7899684963246062,
+        "mixed": 0.0
+      },
+      "annotation_count": 10,
+      "protocol_annotation_count": 10,
+      "raw_label_ids": [
+        "following",
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P06",
+      "question_id": "case-01",
+      "response_id": "89640D2E-86B4-4BAB-BDAF-9899BE251D55",
+      "duration": 70.42629,
+      "six_mode_union_s": 65,
+      "all_substantive_union_s": 65,
+      "all_annotation_union_s": 65,
+      "mode_seconds": {
+        "taking-in": 0,
+        "remembering": 0,
+        "working-out": 15,
+        "wording": 0,
+        "following": 40,
+        "mixed": 10
+      },
+      "mode_shares": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.23076923076923078,
+        "wording": 0.0,
+        "following": 0.6153846153846154,
+        "mixed": 0.15384615384615385
+      },
+      "annotation_count": 7,
+      "protocol_annotation_count": 7,
+      "raw_label_ids": [
+        "following",
+        "mixed",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P06",
+      "question_id": "case-02",
+      "response_id": "91F1E0E6-4705-4A33-9E74-C0D55F12D4CA",
+      "duration": 61.6605,
+      "six_mode_union_s": 43.9999435,
+      "all_substantive_union_s": 43.9999435,
+      "all_annotation_union_s": 53.902139542,
+      "mode_seconds": {
+        "taking-in": 0,
+        "remembering": 0,
+        "working-out": 20.0,
+        "wording": 10.000000000000004,
+        "following": 0,
+        "mixed": 20.0
+      },
+      "mode_shares": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.45454603822389,
+        "wording": 0.22727301911194508,
+        "following": 0.0,
+        "mixed": 0.45454603822389
+      },
+      "annotation_count": 6,
+      "protocol_annotation_count": 5,
+      "raw_label_ids": [
+        "mixed",
+        "uncertain",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P06",
+      "question_id": "case-03",
+      "response_id": "59DE75D3-E739-4484-89FC-2968714EFFDF",
+      "duration": 61.52718,
+      "six_mode_union_s": 61.500082584,
+      "all_substantive_union_s": 61.500082584,
+      "all_annotation_union_s": 61.500082584,
+      "mode_seconds": {
+        "taking-in": 19.900050543,
+        "remembering": 0,
+        "working-out": 20.0,
+        "wording": 10.000000000000004,
+        "following": 19.100035749999996,
+        "mixed": 10.0
+      },
+      "mode_shares": {
+        "taking-in": 0.32357762310025323,
+        "remembering": 0.0,
+        "working-out": 0.32520281534066175,
+        "wording": 0.16260140767033093,
+        "following": 0.3105692699503643,
+        "mixed": 0.16260140767033088
+      },
+      "annotation_count": 8,
+      "protocol_annotation_count": 8,
+      "raw_label_ids": [
+        "following",
+        "mixed",
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P06",
+      "question_id": "fermi-01",
+      "response_id": "BE25365F-F5C5-4D9C-8100-8DAE999157B1",
+      "duration": 70.62627,
+      "six_mode_union_s": 62.89981041600001,
+      "all_substantive_union_s": 62.89981041600001,
+      "all_annotation_union_s": 62.89981041600001,
+      "mode_seconds": {
+        "taking-in": 28.200054792,
+        "remembering": 0,
+        "working-out": 20.0,
+        "wording": 0,
+        "following": 0,
+        "mixed": 27.400033500000013
+      },
+      "mode_shares": {
+        "taking-in": 0.4483329060213935,
+        "remembering": 0.0,
+        "working-out": 0.3179659822140345,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.43561392822624767
+      },
+      "annotation_count": 8,
+      "protocol_annotation_count": 8,
+      "raw_label_ids": [
+        "mixed",
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P06",
+      "question_id": "fermi-02",
+      "response_id": "3BD1DFF0-2903-43F4-A8DA-1E57CECA4690",
+      "duration": 70.75959,
+      "six_mode_union_s": 56.600072834,
+      "all_substantive_union_s": 56.600072834,
+      "all_annotation_union_s": 56.600072834,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 18.499036709000002,
+        "wording": 10.0,
+        "following": 10.0,
+        "mixed": 19.999999999999996
+      },
+      "mode_shares": {
+        "taking-in": 0.1766782178766551,
+        "remembering": 0.0,
+        "working-out": 0.3268376838180943,
+        "wording": 0.1766782178766551,
+        "following": 0.1766782178766551,
+        "mixed": 0.35335643575331016
+      },
+      "annotation_count": 7,
+      "protocol_annotation_count": 7,
+      "raw_label_ids": [
+        "following",
+        "mixed",
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P06",
+      "question_id": "fermi-03",
+      "response_id": "3BC4A4AE-7E89-4E80-A00A-23F67B0EF723",
+      "duration": 93.79062,
+      "six_mode_union_s": 68.400071708,
+      "all_substantive_union_s": 68.400071708,
+      "all_annotation_union_s": 75.100885792,
+      "mode_seconds": {
+        "taking-in": 18.200069833,
+        "remembering": 0,
+        "working-out": 27.800020374999995,
+        "wording": 10.000000000000004,
+        "following": 10.0,
+        "mixed": 19.700043166999997
+      },
+      "mode_shares": {
+        "taking-in": 0.26608261334426847,
+        "remembering": 0.0,
+        "working-out": 0.40643262032938093,
+        "wording": 0.14619867714013543,
+        "following": 0.14619867714013537,
+        "mixed": 0.28801202506189627
+      },
+      "annotation_count": 10,
+      "protocol_annotation_count": 9,
+      "raw_label_ids": [
+        "following",
+        "mixed",
+        "taking-in",
+        "uncertain",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P06",
+      "question_id": "logic-01",
+      "response_id": "8977E40A-FC6A-4940-B09D-A5F0959692FD",
+      "duration": 20.76459,
+      "six_mode_union_s": 20.76459,
+      "all_substantive_union_s": 20.76459,
+      "all_annotation_union_s": 20.76459,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 9.999999999999998,
+        "wording": 0,
+        "following": 0,
+        "mixed": 8.364518416999998
+      },
+      "mode_shares": {
+        "taking-in": 0.4815890898881221,
+        "remembering": 0.0,
+        "working-out": 0.481589089888122,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.40282608117954644
+      },
+      "annotation_count": 3,
+      "protocol_annotation_count": 3,
+      "raw_label_ids": [
+        "mixed",
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P06",
+      "question_id": "logic-02",
+      "response_id": "8CBED6A3-3B99-4071-A604-8683386B164F",
+      "duration": 99.69003,
+      "six_mode_union_s": 98.97388595799998,
+      "all_substantive_union_s": 98.97388595799998,
+      "all_annotation_union_s": 98.97388595799998,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 68.383816793,
+        "wording": 10.0,
+        "following": 10.0,
+        "mixed": 8.38457666699999
+      },
+      "mode_shares": {
+        "taking-in": 0.10103675230296147,
+        "remembering": 0.0,
+        "working-out": 0.6909278758845437,
+        "wording": 0.10103675230296147,
+        "following": 0.10103675230296147,
+        "mixed": 0.08471503958688682
+      },
+      "annotation_count": 12,
+      "protocol_annotation_count": 12,
+      "raw_label_ids": [
+        "following",
+        "mixed",
+        "taking-in",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P06",
+      "question_id": "logic-03",
+      "response_id": "91ECA88B-8EB2-4C82-854F-07A39292CF25",
+      "duration": 144.68553,
+      "six_mode_union_s": 108.70006375,
+      "all_substantive_union_s": 108.70006375,
+      "all_annotation_union_s": 115.400077916,
+      "mode_seconds": {
+        "taking-in": 0,
+        "remembering": 0,
+        "working-out": 65.20007591699999,
+        "wording": 15.39996258299999,
+        "following": 10.0,
+        "mixed": 35.000000458
+      },
+      "mode_shares": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.5998163539899487,
+        "wording": 0.14167390571562558,
+        "following": 0.09199626619354213,
+        "mixed": 0.3219869358908265
+      },
+      "annotation_count": 17,
+      "protocol_annotation_count": 16,
+      "raw_label_ids": [
+        "following",
+        "mixed",
+        "uncertain",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P06",
+      "question_id": "behavioral-01",
+      "response_id": "329CBE53-1ADD-4CC6-ACFB-DC5487905446",
+      "duration": 95.95707,
+      "six_mode_union_s": 77.999928126,
+      "all_substantive_union_s": 77.999928126,
+      "all_annotation_union_s": 77.999928126,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 20.0,
+        "following": 27.214513292,
+        "mixed": 47.39994779199999
+      },
+      "mode_shares": {
+        "taking-in": 0.12820524634133174,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.25641049268266347,
+        "following": 0.34890433806603066,
+        "mixed": 0.6076921983239623
+      },
+      "annotation_count": 12,
+      "protocol_annotation_count": 12,
+      "raw_label_ids": [
+        "following",
+        "mixed",
+        "taking-in",
+        "wording"
+      ]
+    },
+    {
+      "alias": "P06",
+      "question_id": "behavioral-02",
+      "response_id": "7DF8B827-22EC-4EA6-824D-8714E84B0264",
+      "duration": 115.3218,
+      "six_mode_union_s": 115.3218,
+      "all_substantive_union_s": 115.3218,
+      "all_annotation_union_s": 115.3218,
+      "mode_seconds": {
+        "taking-in": 0,
+        "remembering": 0,
+        "working-out": 10,
+        "wording": 19.899998501,
+        "following": 65.121773376,
+        "mixed": 32.399949667
+      },
+      "mode_shares": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.08671387369950868,
+        "wording": 0.1725605956636126,
+        "following": 0.564696123161449,
+        "mixed": 0.28095251432946766
+      },
+      "annotation_count": 14,
+      "protocol_annotation_count": 14,
+      "raw_label_ids": [
+        "following",
+        "mixed",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P06",
+      "question_id": "behavioral-03",
+      "response_id": "122431C1-5368-46BB-BC95-4F9ABB5BBC97",
+      "duration": 101.68983,
+      "six_mode_union_s": 90,
+      "all_substantive_union_s": 90,
+      "all_annotation_union_s": 90,
+      "mode_seconds": {
+        "taking-in": 0,
+        "remembering": 0,
+        "working-out": 10,
+        "wording": 10,
+        "following": 50,
+        "mixed": 20
+      },
+      "mode_shares": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.1111111111111111,
+        "wording": 0.1111111111111111,
+        "following": 0.5555555555555556,
+        "mixed": 0.2222222222222222
+      },
+      "annotation_count": 9,
+      "protocol_annotation_count": 9,
+      "raw_label_ids": [
+        "following",
+        "mixed",
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P07",
+      "question_id": "case-01",
+      "response_id": "1CC52784-BA28-4B24-B3CE-D6D05C23260B",
+      "duration": 36.52968,
+      "six_mode_union_s": 30,
+      "all_substantive_union_s": 30,
+      "all_annotation_union_s": 30,
+      "mode_seconds": {
+        "taking-in": 0,
+        "remembering": 0,
+        "working-out": 10,
+        "wording": 20,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.3333333333333333,
+        "wording": 0.6666666666666666,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 3,
+      "protocol_annotation_count": 3,
+      "raw_label_ids": [
+        "wording",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P07",
+      "question_id": "case-02",
+      "response_id": "0A707C0A-E4D1-4891-BB29-F1DCB0793E45",
+      "duration": 55.09449,
+      "six_mode_union_s": 40,
+      "all_substantive_union_s": 40,
+      "all_annotation_union_s": 40,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 10,
+        "working-out": 20,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.25,
+        "remembering": 0.25,
+        "working-out": 0.5,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 4,
+      "protocol_annotation_count": 4,
+      "raw_label_ids": [
+        "remembering",
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P07",
+      "question_id": "case-03",
+      "response_id": "7CEEE766-FFC7-41E7-8D2A-A718AAFCB377",
+      "duration": 37.56291,
+      "six_mode_union_s": 30,
+      "all_substantive_union_s": 30,
+      "all_annotation_union_s": 30,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 0,
+        "working-out": 20,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.3333333333333333,
+        "remembering": 0.0,
+        "working-out": 0.6666666666666666,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 3,
+      "protocol_annotation_count": 3,
+      "raw_label_ids": [
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P07",
+      "question_id": "fermi-01",
+      "response_id": "E867EA5E-4BC1-4025-8085-EF3582BDE9DD",
+      "duration": 87.95787,
+      "six_mode_union_s": 69.699973556,
+      "all_substantive_union_s": 69.699973556,
+      "all_annotation_union_s": 69.699973556,
+      "mode_seconds": {
+        "taking-in": 19.699973556,
+        "remembering": 0,
+        "working-out": 50.0,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.2826396130577034,
+        "remembering": 0.0,
+        "working-out": 0.7173603869422965,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 7,
+      "protocol_annotation_count": 7,
+      "raw_label_ids": [
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P07",
+      "question_id": "fermi-02",
+      "response_id": "60309CA6-3F7B-49F3-8332-453E2AAF5C4F",
+      "duration": 151.28487,
+      "six_mode_union_s": 137.70008454999999,
+      "all_substantive_union_s": 137.70008454999999,
+      "all_annotation_union_s": 137.70008454999999,
+      "mode_seconds": {
+        "taking-in": 48.400055759,
+        "remembering": 0,
+        "working-out": 90.0,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.3514889327567955,
+        "remembering": 0.0,
+        "working-out": 0.6535943699244446,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 14,
+      "protocol_annotation_count": 14,
+      "raw_label_ids": [
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P07",
+      "question_id": "fermi-03",
+      "response_id": "9A83E2B3-09D2-4DB6-AF7F-B4F2C84AEA85",
+      "duration": 39.79602,
+      "six_mode_union_s": 39.42435333333333,
+      "all_substantive_union_s": 39.42435333333333,
+      "all_annotation_union_s": 39.42435333333333,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 10.0,
+        "working-out": 19.424353333333332,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.2536503240890191,
+        "remembering": 0.2536503240890191,
+        "working-out": 0.49269935182196184,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 4,
+      "protocol_annotation_count": 4,
+      "raw_label_ids": [
+        "remembering",
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P07",
+      "question_id": "logic-01",
+      "response_id": "2F04018C-77BD-4E30-94F1-C2CC2AB481A5",
+      "duration": 29.96367,
+      "six_mode_union_s": 29.873670000000004,
+      "all_substantive_union_s": 29.873670000000004,
+      "all_annotation_union_s": 29.873670000000004,
+      "mode_seconds": {
+        "taking-in": 10,
+        "remembering": 10.000000000000002,
+        "working-out": 19.938670000000002,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.3347429358361393,
+        "remembering": 0.33474293583613934,
+        "working-out": 0.6674328932467956,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 4,
+      "protocol_annotation_count": 4,
+      "raw_label_ids": [
+        "remembering",
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P07",
+      "question_id": "logic-02",
+      "response_id": "DC367E89-B175-4069-82AB-D3D4008346D6",
+      "duration": 98.12352,
+      "six_mode_union_s": 94.69853975631769,
+      "all_substantive_union_s": 94.69853975631769,
+      "all_annotation_union_s": 94.69853975631769,
+      "mode_seconds": {
+        "taking-in": 29.54,
+        "remembering": 29.656666666666666,
+        "working-out": 45.84352,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.3119372281348116,
+        "remembering": 0.3131692077088038,
+        "working-out": 0.4840995449134326,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 11,
+      "protocol_annotation_count": 11,
+      "raw_label_ids": [
+        "remembering",
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P07",
+      "question_id": "logic-03",
+      "response_id": "EE91A82B-4EFF-4155-A993-6291E1AE7FA2",
+      "duration": 99.6567,
+      "six_mode_union_s": 96.90859799364002,
+      "all_substantive_union_s": 96.90859799364002,
+      "all_annotation_union_s": 96.90859799364002,
+      "mode_seconds": {
+        "taking-in": 29.166666666666668,
+        "remembering": 29.938333333333333,
+        "working-out": 37.80359799364002,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.3009708866965637,
+        "remembering": 0.3089337164417356,
+        "working-out": 0.39009539686170075,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 10,
+      "protocol_annotation_count": 10,
+      "raw_label_ids": [
+        "remembering",
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P07",
+      "question_id": "behavioral-01",
+      "response_id": "37DF45F2-0018-4168-B410-DEE48C34B51A",
+      "duration": 77.42559,
+      "six_mode_union_s": 75.16225666666666,
+      "all_substantive_union_s": 75.16225666666666,
+      "all_annotation_union_s": 75.16225666666666,
+      "mode_seconds": {
+        "taking-in": 29.581666666666667,
+        "remembering": 0,
+        "working-out": 45.58059,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.39357076248863737,
+        "remembering": 0.0,
+        "working-out": 0.6064292375113627,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 8,
+      "protocol_annotation_count": 8,
+      "raw_label_ids": [
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P07",
+      "question_id": "behavioral-02",
+      "response_id": "7DB25400-6F42-49F4-8C19-279A5ADCD9BD",
+      "duration": 66.42669,
+      "six_mode_union_s": 59.93155629378643,
+      "all_substantive_union_s": 59.93155629378643,
+      "all_annotation_union_s": 59.93155629378643,
+      "mode_seconds": {
+        "taking-in": 20.0,
+        "remembering": 0,
+        "working-out": 39.93155629378643,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": 0.3337140103947802,
+        "remembering": 0.0,
+        "working-out": 0.6662859896052198,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      },
+      "annotation_count": 6,
+      "protocol_annotation_count": 6,
+      "raw_label_ids": [
+        "taking-in",
+        "working-out"
+      ]
+    },
+    {
+      "alias": "P07",
+      "question_id": "behavioral-03",
+      "response_id": "04017D4F-E3CC-4BE3-A348-F1B8B43A1198",
+      "duration": 65.19348,
+      "six_mode_union_s": 0,
+      "all_substantive_union_s": 0,
+      "all_annotation_union_s": 0,
+      "mode_seconds": {
+        "taking-in": 0,
+        "remembering": 0,
+        "working-out": 0,
+        "wording": 0,
+        "following": 0,
+        "mixed": 0
+      },
+      "mode_shares": {
+        "taking-in": null,
+        "remembering": null,
+        "working-out": null,
+        "wording": null,
+        "following": null,
+        "mixed": null
+      },
+      "annotation_count": 0,
+      "protocol_annotation_count": 0,
+      "raw_label_ids": []
+    }
+  ],
+  "denominator": "Union of only six exact protocol label IDs with isUncertain=false; custom/uncertain-only exposure excluded; zero denominator is null not all-zero target",
+  "interpretation": "Descriptive reported activity conditional on protocol-known time, not hidden thought or independently observed activity"
+}

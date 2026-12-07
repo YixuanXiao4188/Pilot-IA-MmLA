@@ -1,0 +1,180 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          24
+        ]
+      ],
+      "date-time": "2026-11-24T01:07:05Z",
+      "timestamp": 1795482425096,
+      "version": "4.11.0"
+    },
+    "reference-count": 0,
+    "publisher": "American Psychological Association (APA)",
+    "issue": "6",
+    "funder": [
+      {
+        "DOI": "10.13039/501100002341",
+        "name": "Academy of Finland",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100002341",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Journal of Experimental Psychology: Learning, Memory, and Cognition"
+    ],
+    "DOI": "10.1037/a0020693",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2010,
+          9,
+          20
+        ]
+      ],
+      "date-time": "2010-09-20T18:56:18Z",
+      "timestamp": 1285008978000
+    },
+    "page": "1561-1566",
+    "source": "Crossref",
+    "is-referenced-by-count": 81,
+    "title": [
+      "Task effects on eye movements during reading."
+    ],
+    "prefix": "10.1037",
+    "volume": "36",
+    "author": [
+      {
+        "given": "Johanna K.",
+        "family": "Kaakinen",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jukka",
+        "family": "Hyönä",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "15",
+    "published-online": {
+      "date-parts": [
+        [
+          2010,
+          11
+        ]
+      ]
+    },
+    "container-title": [
+      "Journal of Experimental Psychology: Learning, Memory, and Cognition"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "http://psycnet.apa.org/journals/xlm/36/6/1561.pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2024,
+          2,
+          6
+        ]
+      ],
+      "date-time": "2024-02-06T00:53:15Z",
+      "timestamp": 1707180795000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://doi.apa.org/doi/10.1037/a0020693"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2010,
+          11
+        ]
+      ]
+    },
+    "references-count": 0,
+    "journal-issue": {
+      "issue": "6",
+      "published-online": {
+        "date-parts": [
+          [
+            2010,
+            11
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "2010-19102-001",
+      "20854008"
+    ],
+    "URL": "https://doi.org/10.1037/a0020693",
+    "relation": {},
+    "ISSN": [
+      "1939-1285",
+      "0278-7393"
+    ],
+    "issn-type": [
+      {
+        "value": "1939-1285",
+        "type": "electronic"
+      },
+      {
+        "value": "0278-7393",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2010,
+          11
+        ]
+      ]
+    }
+  }
+}

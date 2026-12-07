@@ -1,0 +1,64 @@
+{
+  "created_utc": "2026-12-07T11:50:46.774441+00:00",
+  "purpose": "Fix inspectable cohort/method choices before reading seven-person model metrics",
+  "model_metrics_read_for_this_document": false,
+  "external_preregistration": false,
+  "inventory_sha256": "3fa137b89147ca47c0dd6d4db52cbffeb94fa15079ae4c0a9b72bbc92ae5739a",
+  "participant_count": 7,
+  "assigned_condition_counts": {
+    "unassisted": 4,
+    "assisted": 3
+  },
+  "source_count": 105,
+  "interview_recordings": 84,
+  "interview_seconds": 7637.91878,
+  "stage1_features": [
+    "research_speech.conditional_phrase_candidate_count",
+    "research_speech.immediate_repetition_count",
+    "research_speech.phrase_repetition_count",
+    "research_speech.silent_pause_count",
+    "research_speech.silent_pause_fraction",
+    "research_speech.silent_pause_rate_per_valid_minute",
+    "research_speech.tentative_phrase_candidate_count",
+    "research_visual.head_pitch_mean_deg",
+    "research_visual.head_relative_hold_fraction",
+    "research_visual.head_speed_mean_deg_s",
+    "research_visual.head_yaw_mean_deg",
+    "research_visual.model_gaze_pitch_mean_deg",
+    "research_visual.model_gaze_speed_mean_deg_s",
+    "research_visual.model_gaze_yaw_mean_deg",
+    "research_visual.relative_gaze_excursion_count",
+    "research_visual.relative_gaze_excursion_during_nonvad_fraction",
+    "research_visual.relative_gaze_excursion_occupancy",
+    "research_visual.relative_gaze_return_count"
+  ],
+  "stage2_modes": [
+    "taking-in",
+    "remembering",
+    "working-out",
+    "wording",
+    "following",
+    "mixed"
+  ],
+  "stage2_descriptor_suffixes": [
+    "probability_mean",
+    "probability_std",
+    "consecutive_absolute_change_mean"
+  ],
+  "stage2_feature_count": 18,
+  "unit_of_independence": "participant",
+  "hyperparameter_search": false,
+  "source_module_sha256": {
+    "two_stage.py": "5ee73f463a8607a72d3e33041c43817a88554025ee40fe20d75183c4dd1908ca",
+    "temporal_modes.py": "8a257b3be739d595ac5d6df4c8d5d81f3710cf88ffb8bc54780d69cc9a018415",
+    "temporal_labels.py": "660e1ca8daa7fafbb81bda844f22e1ea871dfa5fd94008c62e51a74b4bbe68a0",
+    "assistance_sequence.py": "0b44fa92fad7fd97ddcdc092af12281bfc2d4972c1fcb0404b11dc0e62caf3be",
+    "research_pipeline.py": "c104e70f23f5f90c802f5ccc2d71f4f1d774ca6f9f6a5d202947e55410b87b8a",
+    "research_speech.py": "911d7d4002fc154e6ab2ed3d9b243384ba9254585223981110b21e4d408c76b9"
+  },
+  "document_sha256": {
+    "cohort-dataset-card.md": "03483df1ac011be6129ec637d5d8a75b88ba34072a3dc7186643413a36f09f69",
+    "academic-methods.md": "b5564b118f155569322fe6ba4a789e292c0910d59e34042944fc449eb2f114af"
+  },
+  "generator_sha256": "0dc1710f6e4399c01caf289425d7974f347439b4953b8166d386f722b9cffd38"
+}

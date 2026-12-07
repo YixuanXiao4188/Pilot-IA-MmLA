@@ -1,0 +1,1885 @@
+[
+  {
+    "participant_id": "P01",
+    "development_person": false,
+    "label": "taking-in",
+    "eligible_windows": 251,
+    "predicted_eligible_windows": 251,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.40670802989245425,
+      "expected_brier": 0.12276518192051661,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.43408672947138444,
+      "expected_brier": 0.13087760109368765,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P02",
+    "development_person": false,
+    "label": "taking-in",
+    "eligible_windows": 235,
+    "predicted_eligible_windows": 235,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.45712841023800477,
+      "expected_brier": 0.13554135245413984,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.44513561192556705,
+      "expected_brier": 0.13577268704656362,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P03",
+    "development_person": false,
+    "label": "taking-in",
+    "eligible_windows": 250,
+    "predicted_eligible_windows": 250,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.5822987197001831,
+      "expected_brier": 0.19673239222031752,
+      "f1_at_half": 0.27456073399481307,
+      "balanced_accuracy_at_half": 0.5587228279157412,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.6073534929974895,
+      "expected_brier": 0.20570608145105482,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P04",
+    "development_person": false,
+    "label": "taking-in",
+    "eligible_windows": 168,
+    "predicted_eligible_windows": 168,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.5073230361609017,
+      "expected_brier": 0.16170894932166743,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.5187278826904981,
+      "expected_brier": 0.167937935034531,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P05",
+    "development_person": false,
+    "label": "taking-in",
+    "eligible_windows": 218,
+    "predicted_eligible_windows": 218,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.4062167507348303,
+      "expected_brier": 0.1227148166239166,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.4976110680364668,
+      "eligible_windows": 218,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.4567758870384399,
+      "expected_brier": 0.14091070077825554,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 218,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P06",
+    "development_person": false,
+    "label": "taking-in",
+    "eligible_windows": 167,
+    "predicted_eligible_windows": 167,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.42760765010117235,
+      "expected_brier": 0.13097402267991445,
+      "f1_at_half": 0.07316247513999183,
+      "balanced_accuracy_at_half": 0.5109551090063201,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.45261725544066805,
+      "expected_brier": 0.13907731486386532,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P07",
+    "development_person": true,
+    "label": "taking-in",
+    "eligible_windows": 134,
+    "predicted_eligible_windows": 134,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.834049326723704,
+      "expected_brier": 0.2397754875940949,
+      "f1_at_half": 0.18682206476392293,
+      "balanced_accuracy_at_half": 0.4984201865905204,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.6487064328098194,
+      "expected_brier": 0.22312456575274037,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P01",
+    "development_person": false,
+    "label": "remembering",
+    "eligible_windows": 251,
+    "predicted_eligible_windows": 251,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.04424644501825936,
+      "expected_brier": 0.006874034100923364,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.07865551018813884,
+      "expected_brier": 0.009144932763324213,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P02",
+    "development_person": false,
+    "label": "remembering",
+    "eligible_windows": 235,
+    "predicted_eligible_windows": 235,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.046141966797549935,
+      "expected_brier": 0.004244623147568302,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.062082566491880466,
+      "expected_brier": 0.0036234034536544502,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P03",
+    "development_person": false,
+    "label": "remembering",
+    "eligible_windows": 250,
+    "predicted_eligible_windows": 250,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.8481435391814003,
+      "expected_brier": 0.20694454456981254,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.8385022459985239,
+      "expected_brier": 0.20787209865247344,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P04",
+    "development_person": false,
+    "label": "remembering",
+    "eligible_windows": 168,
+    "predicted_eligible_windows": 168,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.13077260883441513,
+      "expected_brier": 0.0202660536731105,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.061180857716936404,
+      "expected_brier": 0.0035220545373748917,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P05",
+    "development_person": false,
+    "label": "remembering",
+    "eligible_windows": 218,
+    "predicted_eligible_windows": 218,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.05997963527010041,
+      "expected_brier": 0.00518613595594101,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 218,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.06208256649188001,
+      "expected_brier": 0.003623403453654453,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 218,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P06",
+    "development_person": false,
+    "label": "remembering",
+    "eligible_windows": 167,
+    "predicted_eligible_windows": 167,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.059563337590129224,
+      "expected_brier": 0.004873641074469472,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.062082566491880035,
+      "expected_brier": 0.003623403453654441,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P07",
+    "development_person": true,
+    "label": "remembering",
+    "eligible_windows": 134,
+    "predicted_eligible_windows": 134,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.4776897306330866,
+      "expected_brier": 0.12800874890390007,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.4884009208947299,
+      "expected_brier": 0.12991013886787375,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P01",
+    "development_person": false,
+    "label": "working-out",
+    "eligible_windows": 251,
+    "predicted_eligible_windows": 251,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.37329613819460333,
+      "expected_brier": 0.10357396214686733,
+      "f1_at_half": 0.18775878739037719,
+      "balanced_accuracy_at_half": 0.5513581637307351,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.4289257990532207,
+      "expected_brier": 0.12625765117505938,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P02",
+    "development_person": false,
+    "label": "working-out",
+    "eligible_windows": 235,
+    "predicted_eligible_windows": 235,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.38528182330361377,
+      "expected_brier": 0.11292098868412222,
+      "f1_at_half": 0.12525620587565475,
+      "balanced_accuracy_at_half": 0.5269831652232024,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.41050552958909825,
+      "expected_brier": 0.11759515322709446,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P03",
+    "development_person": false,
+    "label": "working-out",
+    "eligible_windows": 250,
+    "predicted_eligible_windows": 250,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.710384538029102,
+      "expected_brier": 0.24880328102128824,
+      "f1_at_half": 0.19486659010176013,
+      "balanced_accuracy_at_half": 0.5172904089292824,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.6851459667325138,
+      "expected_brier": 0.24173037215185889,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P04",
+    "development_person": false,
+    "label": "working-out",
+    "eligible_windows": 168,
+    "predicted_eligible_windows": 168,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.46373608200580585,
+      "expected_brier": 0.14104815397679343,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.4883591115075354,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.4388857402959687,
+      "expected_brier": 0.1310141393146243,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P05",
+    "development_person": false,
+    "label": "working-out",
+    "eligible_windows": 218,
+    "predicted_eligible_windows": 218,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.429592593438894,
+      "expected_brier": 0.12783546253346614,
+      "f1_at_half": 0.6726446275623753,
+      "balanced_accuracy_at_half": 0.8626296689555273,
+      "eligible_windows": 218,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.4177152225320361,
+      "expected_brier": 0.12099234165900426,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 218,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P06",
+    "development_person": false,
+    "label": "working-out",
+    "eligible_windows": 167,
+    "predicted_eligible_windows": 167,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.6712657464994017,
+      "expected_brier": 0.2302536854481475,
+      "f1_at_half": 0.10366897108733035,
+      "balanced_accuracy_at_half": 0.5226724768404493,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.6766439076794387,
+      "expected_brier": 0.2380327602672884,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P07",
+    "development_person": true,
+    "label": "working-out",
+    "eligible_windows": 134,
+    "predicted_eligible_windows": 134,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 1.0302553663685663,
+      "expected_brier": 0.3456854714994041,
+      "f1_at_half": 0.26559264222195167,
+      "balanced_accuracy_at_half": 0.5357444849109432,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.9887278757023122,
+      "expected_brier": 0.36959113739565413,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P01",
+    "development_person": false,
+    "label": "wording",
+    "eligible_windows": 251,
+    "predicted_eligible_windows": 251,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.5469033182381069,
+      "expected_brier": 0.181244929628853,
+      "f1_at_half": 0.03217956036656791,
+      "balanced_accuracy_at_half": 0.49624184012954875,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.5175062343693153,
+      "expected_brier": 0.16727955542109663,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P02",
+    "development_person": false,
+    "label": "wording",
+    "eligible_windows": 235,
+    "predicted_eligible_windows": 235,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.9211524495466877,
+      "expected_brier": 0.3094535928241352,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.8185656542060116,
+      "expected_brier": 0.28975062482199276,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P03",
+    "development_person": false,
+    "label": "wording",
+    "eligible_windows": 250,
+    "predicted_eligible_windows": 250,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.32462673977188705,
+      "expected_brier": 0.08325424013088498,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.4953160217881292,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.2998967562489973,
+      "expected_brier": 0.07121733086554813,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P04",
+    "development_person": false,
+    "label": "wording",
+    "eligible_windows": 168,
+    "predicted_eligible_windows": 168,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.714193552660131,
+      "expected_brier": 0.2250880582030206,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.5948582990294793,
+      "expected_brier": 0.19989055716616444,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P05",
+    "development_person": false,
+    "label": "wording",
+    "eligible_windows": 218,
+    "predicted_eligible_windows": 218,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.6338207031441253,
+      "expected_brier": 0.20571942464225224,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 218,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.5839989735989403,
+      "expected_brier": 0.19529701682568953,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 218,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P06",
+    "development_person": false,
+    "label": "wording",
+    "eligible_windows": 167,
+    "predicted_eligible_windows": 167,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.417844623072671,
+      "expected_brier": 0.12469135705034723,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.40368312867554684,
+      "expected_brier": 0.117918694747585,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P07",
+    "development_person": true,
+    "label": "wording",
+    "eligible_windows": 134,
+    "predicted_eligible_windows": 134,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.36351026712251105,
+      "expected_brier": 0.1021627195204867,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.48670062252405205,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.3195497086596717,
+      "expected_brier": 0.08043034441308962,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P01",
+    "development_person": false,
+    "label": "following",
+    "eligible_windows": 251,
+    "predicted_eligible_windows": 251,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.9296741338324248,
+      "expected_brier": 0.34154463410192665,
+      "f1_at_half": 0.17907236992998155,
+      "balanced_accuracy_at_half": 0.4305791682499803,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.9729756907092368,
+      "expected_brier": 0.36214551530135713,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P02",
+    "development_person": false,
+    "label": "following",
+    "eligible_windows": 235,
+    "predicted_eligible_windows": 235,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.4642668384734895,
+      "expected_brier": 0.1484047386754294,
+      "f1_at_half": 0.39155391633129755,
+      "balanced_accuracy_at_half": 0.6567403610101394,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.44429520575449705,
+      "expected_brier": 0.13345683582744425,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P03",
+    "development_person": false,
+    "label": "following",
+    "eligible_windows": 250,
+    "predicted_eligible_windows": 250,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.17641511060071255,
+      "expected_brier": 0.03344424600890691,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.32946071882730404,
+      "expected_brier": 0.07878601156315403,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P04",
+    "development_person": false,
+    "label": "following",
+    "eligible_windows": 168,
+    "predicted_eligible_windows": 168,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.7020014337579488,
+      "expected_brier": 0.24676141471373525,
+      "f1_at_half": 0.14016865251277208,
+      "balanced_accuracy_at_half": 0.5192893926079271,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.7114586041569969,
+      "expected_brier": 0.2532598642607332,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P05",
+    "development_person": false,
+    "label": "following",
+    "eligible_windows": 218,
+    "predicted_eligible_windows": 218,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.8733622731131112,
+      "expected_brier": 0.2879253946393206,
+      "f1_at_half": 0.017078510225534742,
+      "balanced_accuracy_at_half": 0.5043064010132537,
+      "eligible_windows": 218,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.751312234850047,
+      "expected_brier": 0.27019669520159084,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 218,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P06",
+    "development_person": false,
+    "label": "following",
+    "eligible_windows": 167,
+    "predicted_eligible_windows": 167,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.6360064785823242,
+      "expected_brier": 0.19718327246101752,
+      "f1_at_half": 0.028979229410612255,
+      "balanced_accuracy_at_half": 0.5073513252227034,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.5567425945401463,
+      "expected_brier": 0.1849511496972622,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P07",
+    "development_person": true,
+    "label": "following",
+    "eligible_windows": 134,
+    "predicted_eligible_windows": 134,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.34614980201734336,
+      "expected_brier": 0.10736465321092938,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.32397973579963363,
+      "expected_brier": 0.07658231633792018,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P01",
+    "development_person": false,
+    "label": "mixed",
+    "eligible_windows": 251,
+    "predicted_eligible_windows": 251,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.07513864049885993,
+      "expected_brier": 0.007997747269644837,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.11154180636734287,
+      "expected_brier": 0.011139958802207984,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P02",
+    "development_person": false,
+    "label": "mixed",
+    "eligible_windows": 235,
+    "predicted_eligible_windows": 235,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.30091317026228215,
+      "expected_brier": 0.07696002127093726,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.2674206279945985,
+      "expected_brier": 0.06934857910969741,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P03",
+    "development_person": false,
+    "label": "mixed",
+    "eligible_windows": 250,
+    "predicted_eligible_windows": 250,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.7451247316404016,
+      "expected_brier": 0.19599118946607064,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.4940581793711,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.6236462966174149,
+      "expected_brier": 0.18773577718724474,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P04",
+    "development_person": false,
+    "label": "mixed",
+    "eligible_windows": 168,
+    "predicted_eligible_windows": 168,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.12277451811314351,
+      "expected_brier": 0.02497208616967143,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.1593135374497817,
+      "expected_brier": 0.02960217858508311,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P05",
+    "development_person": false,
+    "label": "mixed",
+    "eligible_windows": 218,
+    "predicted_eligible_windows": 218,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.11904044668251916,
+      "expected_brier": 0.01760145300696961,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 218,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.11496045775610687,
+      "expected_brier": 0.012461667317310552,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 218,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P06",
+    "development_person": false,
+    "label": "mixed",
+    "eligible_windows": 167,
+    "predicted_eligible_windows": 167,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.9300490927925563,
+      "expected_brier": 0.27292286754457085,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.9310499203304932,
+      "expected_brier": 0.27497503739332024,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P07",
+    "development_person": true,
+    "label": "mixed",
+    "eligible_windows": 134,
+    "predicted_eligible_windows": 134,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.2605400745180838,
+      "expected_brier": 0.07576604409893752,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.10988120729779279,
+      "expected_brier": 0.010828367016627469,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P01",
+    "development_person": false,
+    "label": "custom:Prompting",
+    "eligible_windows": 251,
+    "predicted_eligible_windows": 251,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.0017313900089693036,
+      "expected_brier": 3.2583722353653547e-06,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.00150489117942029,
+      "expected_brier": 2.2612923285657684e-06,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P02",
+    "development_person": false,
+    "label": "custom:Prompting",
+    "eligible_windows": 235,
+    "predicted_eligible_windows": 235,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.0014283871044400945,
+      "expected_brier": 2.191231705070698e-06,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.0015048911794203002,
+      "expected_brier": 2.261292328565784e-06,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P03",
+    "development_person": false,
+    "label": "custom:Prompting",
+    "eligible_windows": 250,
+    "predicted_eligible_windows": 250,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.0013404133288583628,
+      "expected_brier": 2.1795054818417453e-06,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.0015048911794202785,
+      "expected_brier": 2.261292328565775e-06,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P04",
+    "development_person": false,
+    "label": "custom:Prompting",
+    "eligible_windows": 168,
+    "predicted_eligible_windows": 168,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.0012002165570588808,
+      "expected_brier": 1.487344448246921e-06,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.0014836797973919026,
+      "expected_brier": 2.1980425332220408e-06,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P05",
+    "development_person": false,
+    "label": "custom:Prompting",
+    "eligible_windows": 218,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.30297172276237533,
+      "expected_brier": 0.00877192982456142,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 218,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P06",
+    "development_person": false,
+    "label": "custom:Prompting",
+    "eligible_windows": 167,
+    "predicted_eligible_windows": 167,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.0012938813235509686,
+      "expected_brier": 1.816278449772594e-06,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.0015048911794202885,
+      "expected_brier": 2.2612923285657748e-06,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P07",
+    "development_person": true,
+    "label": "custom:Prompting",
+    "eligible_windows": 134,
+    "predicted_eligible_windows": 134,
+    "complete_model_predictions": true,
+    "model": {
+      "soft_cross_entropy": 0.0020418616376097027,
+      "expected_brier": 5.258650810373676e-06,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    },
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.0014836797973918961,
+      "expected_brier": 2.198042533222036e-06,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P01",
+    "development_person": false,
+    "label": "custom:done",
+    "eligible_windows": 251,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 1.0000000000000046e-15,
+      "expected_brier": 0.0,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P02",
+    "development_person": false,
+    "label": "custom:done",
+    "eligible_windows": 235,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 1.000000000000007e-15,
+      "expected_brier": 0.0,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P03",
+    "development_person": false,
+    "label": "custom:done",
+    "eligible_windows": 250,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 9.999999999999971e-16,
+      "expected_brier": 0.0,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P04",
+    "development_person": false,
+    "label": "custom:done",
+    "eligible_windows": 168,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 1.0000000000000034e-15,
+      "expected_brier": 0.0,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P05",
+    "development_person": false,
+    "label": "custom:done",
+    "eligible_windows": 218,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 1.0000000000000064e-15,
+      "expected_brier": 0.0,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 218,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P06",
+    "development_person": false,
+    "label": "custom:done",
+    "eligible_windows": 167,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 1.0000000000000032e-15,
+      "expected_brier": 0.0,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P07",
+    "development_person": true,
+    "label": "custom:done",
+    "eligible_windows": 134,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 1.0000000000000013e-15,
+      "expected_brier": 0.0,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P01",
+    "development_person": false,
+    "label": "custom:irrelevant",
+    "eligible_windows": 251,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.0011911853701531245,
+      "expected_brier": 1.4172335600907002e-06,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P02",
+    "development_person": false,
+    "label": "custom:irrelevant",
+    "eligible_windows": 235,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.23985261385354845,
+      "expected_brier": 0.006944444444444477,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P03",
+    "development_person": false,
+    "label": "custom:irrelevant",
+    "eligible_windows": 250,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.0011911853701531212,
+      "expected_brier": 1.4172335600907047e-06,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P04",
+    "development_person": false,
+    "label": "custom:irrelevant",
+    "eligible_windows": 168,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.0011743982559415983,
+      "expected_brier": 1.377592629328403e-06,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P05",
+    "development_person": false,
+    "label": "custom:irrelevant",
+    "eligible_windows": 218,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.0011911853701531267,
+      "expected_brier": 1.417233560090705e-06,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 218,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P06",
+    "development_person": false,
+    "label": "custom:irrelevant",
+    "eligible_windows": 167,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.0011911853701531243,
+      "expected_brier": 1.4172335600907062e-06,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P07",
+    "development_person": true,
+    "label": "custom:irrelevant",
+    "eligible_windows": 134,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.0011743982559415988,
+      "expected_brier": 1.3775926293283957e-06,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P01",
+    "development_person": false,
+    "label": "custom:paraphrasing ai answer",
+    "eligible_windows": 251,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.011253560640706152,
+      "expected_brier": 0.0001252267573696148,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P02",
+    "development_person": false,
+    "label": "custom:paraphrasing ai answer",
+    "eligible_windows": 235,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.011253560640706164,
+      "expected_brier": 0.00012522675736961473,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P03",
+    "development_person": false,
+    "label": "custom:paraphrasing ai answer",
+    "eligible_windows": 250,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.011253560640706038,
+      "expected_brier": 0.00012522675736961484,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P04",
+    "development_person": false,
+    "label": "custom:paraphrasing ai answer",
+    "eligible_windows": 168,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.01109417728439964,
+      "expected_brier": 0.00012172408472745731,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P05",
+    "development_person": false,
+    "label": "custom:paraphrasing ai answer",
+    "eligible_windows": 218,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 2.2546145702233407,
+      "expected_brier": 0.0652777777777779,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 218,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P06",
+    "development_person": false,
+    "label": "custom:paraphrasing ai answer",
+    "eligible_windows": 167,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.011253560640706142,
+      "expected_brier": 0.00012522675736961438,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P07",
+    "development_person": true,
+    "label": "custom:paraphrasing ai answer",
+    "eligible_windows": 134,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.011094177284399577,
+      "expected_brier": 0.00012172408472745735,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P01",
+    "development_person": false,
+    "label": "custom:used cluely strucure but my own answer",
+    "eligible_windows": 251,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.0039037134804733517,
+      "expected_brier": 1.5179625569235983e-05,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P02",
+    "development_person": false,
+    "label": "custom:used cluely strucure but my own answer",
+    "eligible_windows": 235,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.784972190793429,
+      "expected_brier": 0.02272727272727284,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P03",
+    "development_person": false,
+    "label": "custom:used cluely strucure but my own answer",
+    "eligible_windows": 250,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.0039037134804733517,
+      "expected_brier": 1.5179625569235986e-05,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P04",
+    "development_person": false,
+    "label": "custom:used cluely strucure but my own answer",
+    "eligible_windows": 168,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.0038486256612943817,
+      "expected_brier": 1.4755041715781898e-05,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P05",
+    "development_person": false,
+    "label": "custom:used cluely strucure but my own answer",
+    "eligible_windows": 218,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.003903713480473353,
+      "expected_brier": 1.5179625569235991e-05,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 218,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P06",
+    "development_person": false,
+    "label": "custom:used cluely strucure but my own answer",
+    "eligible_windows": 167,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.0039037134804733482,
+      "expected_brier": 1.5179625569235956e-05,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P07",
+    "development_person": true,
+    "label": "custom:used cluely strucure but my own answer",
+    "eligible_windows": 134,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.003848625661294368,
+      "expected_brier": 1.4755041715781813e-05,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P01",
+    "development_person": false,
+    "label": "custom:used cluely strucutre to make an answer",
+    "eligible_windows": 251,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.009569451016150702,
+      "expected_brier": 9.070294784580481e-05,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P02",
+    "development_person": false,
+    "label": "custom:used cluely strucutre to make an answer",
+    "eligible_windows": 235,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 1.9188209108283802,
+      "expected_brier": 0.05555555555555582,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P03",
+    "development_person": false,
+    "label": "custom:used cluely strucutre to make an answer",
+    "eligible_windows": 250,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.009569451016150742,
+      "expected_brier": 9.07029478458051e-05,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P04",
+    "development_person": false,
+    "label": "custom:used cluely strucutre to make an answer",
+    "eligible_windows": 168,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.009434032233358623,
+      "expected_brier": 8.816592827701779e-05,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P05",
+    "development_person": false,
+    "label": "custom:used cluely strucutre to make an answer",
+    "eligible_windows": 218,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.009569451016150723,
+      "expected_brier": 9.070294784580513e-05,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 218,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P06",
+    "development_person": false,
+    "label": "custom:used cluely strucutre to make an answer",
+    "eligible_windows": 167,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.009569451016150702,
+      "expected_brier": 9.07029478458052e-05,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P07",
+    "development_person": true,
+    "label": "custom:used cluely strucutre to make an answer",
+    "eligible_windows": 134,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.009434032233358597,
+      "expected_brier": 8.816592827701733e-05,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P01",
+    "development_person": false,
+    "label": "custom:used cluelys structure answer but had to figure out eveyrthing by myself",
+    "eligible_windows": 251,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.011976191046715698,
+      "expected_brier": 0.00014172335600907073,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 251,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P02",
+    "development_person": false,
+    "label": "custom:used cluelys structure answer but had to figure out eveyrthing by myself",
+    "eligible_windows": 235,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 2.398526138535476,
+      "expected_brier": 0.06944444444444475,
+      "f1_at_half": 0.0,
+      "balanced_accuracy_at_half": 0.5,
+      "eligible_windows": 235,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P03",
+    "development_person": false,
+    "label": "custom:used cluelys structure answer but had to figure out eveyrthing by myself",
+    "eligible_windows": 250,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.01197619104671562,
+      "expected_brier": 0.00014172335600907057,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 250,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P04",
+    "development_person": false,
+    "label": "custom:used cluelys structure answer but had to figure out eveyrthing by myself",
+    "eligible_windows": 168,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.011806512586989039,
+      "expected_brier": 0.00013775926293284018,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 168,
+      "eligible_recordings": 11
+    }
+  },
+  {
+    "participant_id": "P05",
+    "development_person": false,
+    "label": "custom:used cluelys structure answer but had to figure out eveyrthing by myself",
+    "eligible_windows": 218,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.011976191046715724,
+      "expected_brier": 0.0001417233560090709,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 218,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P06",
+    "development_person": false,
+    "label": "custom:used cluelys structure answer but had to figure out eveyrthing by myself",
+    "eligible_windows": 167,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.011976191046715705,
+      "expected_brier": 0.00014172335600907054,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 167,
+      "eligible_recordings": 12
+    }
+  },
+  {
+    "participant_id": "P07",
+    "development_person": true,
+    "label": "custom:used cluelys structure answer but had to figure out eveyrthing by myself",
+    "eligible_windows": 134,
+    "predicted_eligible_windows": 0,
+    "complete_model_predictions": false,
+    "model": null,
+    "fold_training_prior": {
+      "soft_cross_entropy": 0.011806512586989034,
+      "expected_brier": 0.0001377592629328397,
+      "f1_at_half": null,
+      "balanced_accuracy_at_half": null,
+      "eligible_windows": 134,
+      "eligible_recordings": 11
+    }
+  }
+]

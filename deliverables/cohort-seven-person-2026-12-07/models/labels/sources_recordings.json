@@ -1,0 +1,1997 @@
+[
+  {
+    "participant_id": "P07",
+    "response_id": "04017D4F-E3CC-4BE3-A348-F1B8B43A1198",
+    "question_id": "behavioral-03",
+    "role": "interview",
+    "source_sha256": "4f7c7663573dbd402d308c47ef3d8c90d536151423b05683ce46748e5bca0681",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 0,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/397_MMLA/sources/InterviewPilot-P07-57106054-7259-4293-45d2197936/clips/04017D4F-E3CC-4BE3-A348-F1B8B43A1198/attempts/visual_rules_v12_e8d7952d30e04a599f765062344a3619/extraction.json",
+      "parent_receipt_sha256": "4ad10ed2c934e87777fa4a5126c10a7e877bf9206e5b649361874ec8908d8b8a",
+      "source_qa_sha256": "fda8c3f092391ba06115a20a5a8c456eaad78b156f8078e467c462f63f842aee",
+      "sealed_context_sha256": "cf85a4e75e87ecaf9baf08d9df1d273f182fd492913eccd5ea048abd71991de5",
+      "participant_reports_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  {
+    "participant_id": "P07",
+    "response_id": "0A707C0A-E4D1-4891-BB29-F1DCB0793E45",
+    "question_id": "case-02",
+    "role": "interview",
+    "source_sha256": "780187fc75a5c78a82a06a1b9f7098bd4aee18ce571be956a868e6b719f071a2",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 4,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/397_MMLA/sources/InterviewPilot-P07-57106054-7259-4293-45d2197936/clips/0A707C0A-E4D1-4891-BB29-F1DCB0793E45/attempts/visual_rules_v12_da026c1327bf45868f4e30861ad312ec/extraction.json",
+      "parent_receipt_sha256": "954399b2be476da318f8a55d6f7e8d58e327638c508c27b23b3347324374ed44",
+      "source_qa_sha256": "b98daee0c12c3af5d29faf858c01c66dc2472a61129d404347473937aa012e12",
+      "sealed_context_sha256": "000b131aa72e5b8e11ae2d1c062e9292a0093e26991cb5d5ad014b5b85a25849",
+      "participant_reports_sha256": "5ff2be6dea65e55afd339d8f215ac2c45d0215a292f89e526514a1156d8e8b2e"
+    }
+  },
+  {
+    "participant_id": "P07",
+    "response_id": "1CC52784-BA28-4B24-B3CE-D6D05C23260B",
+    "question_id": "case-01",
+    "role": "interview",
+    "source_sha256": "ad6675d82c29ad746848c14ec837c98b6450942b9d83286bf23873676cea74d5",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 3,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/397_MMLA/sources/InterviewPilot-P07-57106054-7259-4293-45d2197936/clips/1CC52784-BA28-4B24-B3CE-D6D05C23260B/attempts/92fb950c7f1b451fab2cb490b6453a18/attempts/visual_rules_v12_a506b000ab5c4ce1a6788e791d1326fb/extraction.json",
+      "parent_receipt_sha256": "ff34a31046a2b0b0c195ff32d21b4b5a1833d754d2cf7e134ed01fc3c4351213",
+      "source_qa_sha256": "bcde58989dd58e3cc38bcea627dbc178d16614cebc728fb94bf1a806f0f6f60d",
+      "sealed_context_sha256": "6f8f9a738e5c6bbad599ae2adb1e02fc5bbcec9cf0506fe4959b0b5f76f19da6",
+      "participant_reports_sha256": "5718a3bb216c05e75b13fa121c1bcadb0198bb5583bcbbf61a8af06bd5ff1e45"
+    }
+  },
+  {
+    "participant_id": "P07",
+    "response_id": "2F04018C-77BD-4E30-94F1-C2CC2AB481A5",
+    "question_id": "logic-01",
+    "role": "interview",
+    "source_sha256": "c4d833240a923c0e3926199ffdcf33b9c3df3b5feabead22fa3c2ff08ff0bd2a",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 4,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/397_MMLA/sources/InterviewPilot-P07-57106054-7259-4293-45d2197936/clips/2F04018C-77BD-4E30-94F1-C2CC2AB481A5/attempts/visual_rules_v12_ad2229bdd3c743a79924454fd2470ef3/extraction.json",
+      "parent_receipt_sha256": "ee9da1ed2de4f953621d0b1c0c93ff54f7814ec1b4b2985246da73df33af5979",
+      "source_qa_sha256": "6fb691a00eff4461ccd50b48dca87a05ff64fbe22422aebe6922a99408d89b2d",
+      "sealed_context_sha256": "7e426f5754fc9449aa0e0a5267f08d9854a9c313eccdd86bf3f8b0a77bbf7fa0",
+      "participant_reports_sha256": "f19886e93eed3f146a0bf4fbaf20f6e96c426812c9bdfc229a2e182a58147ef8"
+    }
+  },
+  {
+    "participant_id": "P07",
+    "response_id": "37DF45F2-0018-4168-B410-DEE48C34B51A",
+    "question_id": "behavioral-01",
+    "role": "interview",
+    "source_sha256": "4ec5a5969478e859b4de79d36aa58ca73b8a8b464a6e2c8641ccf9117698aadc",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 8,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/397_MMLA/sources/InterviewPilot-P07-57106054-7259-4293-45d2197936/clips/37DF45F2-0018-4168-B410-DEE48C34B51A/attempts/visual_rules_v12_4fc54c6d83bd4b80a827f8dfe3f2e90b/extraction.json",
+      "parent_receipt_sha256": "6561b701f118a4c511ffba2e01f8851a683fd2a07ee3be930b546fa207820a43",
+      "source_qa_sha256": "9eca82dda861d2d98b3f378d705617b23f1fb594c987ee358ba67f2d026d1d47",
+      "sealed_context_sha256": "75b7d08cc79eec256f3a507b01b69947d905498d51a1c0dd66a8629badde5581",
+      "participant_reports_sha256": "bb12fa95afba874de9ccbfc4835dc87414afded533bd0e85b5912e4e6386c083"
+    }
+  },
+  {
+    "participant_id": "P07",
+    "response_id": "44294849-C04B-4068-BE89-CB0897405D49",
+    "question_id": "practice",
+    "role": "practice",
+    "source_sha256": "1f9f86fb04bcb0a2acd31b58b71af43f06724bfa39bef8d9d213ed5b2423ba8e",
+    "eligible_interview_training": false,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 0,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/397_MMLA/sources/InterviewPilot-P07-57106054-7259-4293-45d2197936/clips/44294849-C04B-4068-BE89-CB0897405D49/attempts/7be85fb8d5cd42adb00634bc64b4208a/attempts/visual_rules_v12_ce8a1d35d5c248d7a8996dfc708682f9/extraction.json",
+      "parent_receipt_sha256": "8107c5a6e08061286e278fae0da02820f603efa08479d358012951ed8f398fcb",
+      "source_qa_sha256": "978450782a3f0730cb63f8bdc5b81ff841e4b0396d9ba14e4211dcd72a43900d",
+      "sealed_context_sha256": "644f2cc9899a8da9fa228c901f312b17d3a4497bd3c79e48d0a4fbc6ec3bd5fe",
+      "participant_reports_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  {
+    "participant_id": "P07",
+    "response_id": "60309CA6-3F7B-49F3-8332-453E2AAF5C4F",
+    "question_id": "fermi-02",
+    "role": "interview",
+    "source_sha256": "af126229f13c2b2e55c9fd04ebdec4032b089d603c6e28fd917d9ec9be254f0a",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 14,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/397_MMLA/sources/InterviewPilot-P07-57106054-7259-4293-45d2197936/clips/60309CA6-3F7B-49F3-8332-453E2AAF5C4F/attempts/visual_rules_v12_113525bc0ee44b1b814686c4c17c8c63/extraction.json",
+      "parent_receipt_sha256": "0b3684e31ecb64e4eb3d5137ea756840826a5e2a651ee857f8b7ac01a75dad26",
+      "source_qa_sha256": "185dc2b43eb6721215fecb1769157348ba8342bb3370440766a0f9272faa8716",
+      "sealed_context_sha256": "5aeb8c31f07405301a0d8a9c41145c83c108eae3c22448ef88846b738473e43f",
+      "participant_reports_sha256": "a45d224635e8788f044990652a4291f4b07e85bf0b6b80f8d8a82b8bc1eaeade"
+    }
+  },
+  {
+    "participant_id": "P07",
+    "response_id": "7CEEE766-FFC7-41E7-8D2A-A718AAFCB377",
+    "question_id": "case-03",
+    "role": "interview",
+    "source_sha256": "d6b1edee13c9f2417c4589433eb57c3d36f4d32045037c37be9396cbc82606d3",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 3,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/397_MMLA/sources/InterviewPilot-P07-57106054-7259-4293-45d2197936/clips/7CEEE766-FFC7-41E7-8D2A-A718AAFCB377/attempts/visual_rules_v12_fe514009f75a4cd7a6ec11095a441ca8/extraction.json",
+      "parent_receipt_sha256": "b47fd58e0f176c583a9138b97cac77549e994464e7d5f6f13a3b2c44ccb3c4f3",
+      "source_qa_sha256": "a3bd97a23f2559a290ff8bfa19983f5fb85f1fa1776e47478fe466326c3c0c65",
+      "sealed_context_sha256": "910e79915ec20abcb761e380d4e920c9a0295e78eb05ed4c3aa9f9561dad54e2",
+      "participant_reports_sha256": "6112d5c35ccb756cf27b5d56d320dcd74842f01600707b0a8e15cf5c6bb49dd3"
+    }
+  },
+  {
+    "participant_id": "P07",
+    "response_id": "7DB25400-6F42-49F4-8C19-279A5ADCD9BD",
+    "question_id": "behavioral-02",
+    "role": "interview",
+    "source_sha256": "a05d022a36621e455ed5a172f60b182034d456c71ee24b303786bb3d82a54391",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 6,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/397_MMLA/sources/InterviewPilot-P07-57106054-7259-4293-45d2197936/clips/7DB25400-6F42-49F4-8C19-279A5ADCD9BD/attempts/visual_rules_v12_ae6a0e7479d94c3199add7253c2e13e7/extraction.json",
+      "parent_receipt_sha256": "cd55e8dbc55d9f4990ae5a1634e5b73031c8bf06dfee8914b60dbdad7bf37134",
+      "source_qa_sha256": "59b9ea51d996e8457b3e2728e0b53bfcac8696e002ce7df305c2a39e5b061368",
+      "sealed_context_sha256": "49e295dc3b27ca128a464cd7ee1ae3ea369046eb237a9522c3ca4942fa50c6bf",
+      "participant_reports_sha256": "43738d185158ed39425254884c060a57bb3fe1f155143e521a128d36d73abd37"
+    }
+  },
+  {
+    "participant_id": "P07",
+    "response_id": "9A83E2B3-09D2-4DB6-AF7F-B4F2C84AEA85",
+    "question_id": "fermi-03",
+    "role": "interview",
+    "source_sha256": "14607fdb31c322b628a9530250f5a48a39ccfdfe9515c0bf3f6f9e3e3d027042",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 4,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/397_MMLA/sources/InterviewPilot-P07-57106054-7259-4293-45d2197936/clips/9A83E2B3-09D2-4DB6-AF7F-B4F2C84AEA85/attempts/visual_rules_v12_d61c93b71894474eb0de5d966df7699b/extraction.json",
+      "parent_receipt_sha256": "20e49b375844991bf82e7e7601e32b9fbb957c1d991fa81c212eae3a9640d321",
+      "source_qa_sha256": "c5e5eb06a75da42cc82e5445b8c3570336b1db347e742425230e3698501523eb",
+      "sealed_context_sha256": "454eb8d91e1ba4e353e3ea66dd01e03a571c75a2bfec1be2c6bdc390883c7b0c",
+      "participant_reports_sha256": "996639ffa452da1749f3170678bfbda3eb9f70f79b00f76d1552d4ebbb3d9f69"
+    }
+  },
+  {
+    "participant_id": "P07",
+    "response_id": "B4FCDB10-BFAD-4DFC-A0C3-9D7987FA1120",
+    "question_id": "reading",
+    "role": "reading",
+    "source_sha256": "f99b8d98a8c8da96768f84dd1b1f9962dc41cc4e14e0e3096c6bb32873c4ee1b",
+    "eligible_interview_training": false,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 0,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/397_MMLA/sources/InterviewPilot-P07-57106054-7259-4293-45d2197936/clips/B4FCDB10-BFAD-4DFC-A0C3-9D7987FA1120/attempts/visual_rules_v12_f1f564382be949d1ba364fcf3e33f81a/extraction.json",
+      "parent_receipt_sha256": "79533c21b3cf47eb4602fd69f2bdf0dac097cef90a1cdd7b9fa18ebe267efc55",
+      "source_qa_sha256": "c2347f3a726f4632e5df9e7306baead41a0baf62419168f0a7ef1f3e0c6219f9",
+      "sealed_context_sha256": "98ca4bdcecc4210d0bfd0a841f63636307d4a489d277987ebc7b182c11f3768c",
+      "participant_reports_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  {
+    "participant_id": "P07",
+    "response_id": "DC367E89-B175-4069-82AB-D3D4008346D6",
+    "question_id": "logic-02",
+    "role": "interview",
+    "source_sha256": "9576ab8945db837eae599703307bc1952abd019fc262f4c05b9f1c84d85ad88b",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 11,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/397_MMLA/sources/InterviewPilot-P07-57106054-7259-4293-45d2197936/clips/DC367E89-B175-4069-82AB-D3D4008346D6/attempts/visual_rules_v12_1e6e6a799d5b42c1bf05404decb59c5d/extraction.json",
+      "parent_receipt_sha256": "35c5306c962f60d118f8486ab2dc33bf18657e76c81d6eba77c749a855dde4ed",
+      "source_qa_sha256": "b6d2a2f732069b6f4a140790d9e3e238db68c0aead319abe774b98ee6c8d98e6",
+      "sealed_context_sha256": "e5c51002ba5332a50edc48b0d90335f4888a8294d4414317a8bf91b7761ce478",
+      "participant_reports_sha256": "1d748ee97d7c310fa9d6d80b3fd386bd0e77735131d328e105ddb826626ce7e6"
+    }
+  },
+  {
+    "participant_id": "P07",
+    "response_id": "E867EA5E-4BC1-4025-8085-EF3582BDE9DD",
+    "question_id": "fermi-01",
+    "role": "interview",
+    "source_sha256": "85e97930fd6c1e223ac2d91bbd8300ce8e528912991e3cb6ca223bda13b6743e",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 7,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/397_MMLA/sources/InterviewPilot-P07-57106054-7259-4293-45d2197936/clips/E867EA5E-4BC1-4025-8085-EF3582BDE9DD/attempts/visual_rules_v12_acff796c73a743558e759faa8045618b/extraction.json",
+      "parent_receipt_sha256": "85c97488171044c4bd8d5d86ee7f826264e7a34eb50f5675bc198d3f747e8a7b",
+      "source_qa_sha256": "6c8477b5f8c03fae7e11a4eed6feb773007997deca81a22909cb816ae76124fa",
+      "sealed_context_sha256": "7fe99601e6b3ff5c8308f9caf992f61b206a76ca0e17771bc40c7045145f893a",
+      "participant_reports_sha256": "b793510aea923442588574f5a3e96ec8d591951a31b0987bf09edcc5ff5318cb"
+    }
+  },
+  {
+    "participant_id": "P07",
+    "response_id": "EE91A82B-4EFF-4155-A993-6291E1AE7FA2",
+    "question_id": "logic-03",
+    "role": "interview",
+    "source_sha256": "76923d9b6a0f6fbc3ca5108e81041dfce97d8727f94d386499fcec77b1ae64c7",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 10,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/397_MMLA/sources/InterviewPilot-P07-57106054-7259-4293-45d2197936/clips/EE91A82B-4EFF-4155-A993-6291E1AE7FA2/attempts/visual_rules_v12_d0fe6cc8bf4f4ff2a11b1b07baef590a/extraction.json",
+      "parent_receipt_sha256": "aebfdbd238721deea9126c91c288c02a5ad6c68ce092fccbb77c85e3013b39b4",
+      "source_qa_sha256": "e15e79d52399ee7e21589d028dbafe1bbf149253e4080631a3887e17e2b1e7fb",
+      "sealed_context_sha256": "3a5763f245150c709c91fbcc4efbeda036ca0d7d969c96eedfc976d5513d947c",
+      "participant_reports_sha256": "9a29d701fa1d626a5ab75ec9ad003864966caa92f0c366aee37940d6116f15c7"
+    }
+  },
+  {
+    "participant_id": "P07",
+    "response_id": "unreferenced-3166f20dd89026d4",
+    "question_id": null,
+    "role": "unreferenced",
+    "source_sha256": "7ca55f3cea940a31a75c742088feb80938889acee2248b5239ba734dc94b86f3",
+    "eligible_interview_training": false,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 0,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/397_MMLA/sources/InterviewPilot-P07-57106054-7259-4293-45d2197936/clips/unreferenced-3166f20dd89026d4/attempts/visual_rules_v12_8261413212954980a315671b932e7eda/extraction.json",
+      "parent_receipt_sha256": "2f70ee2953ac7377135899fb6592e0a8cfe6baeead944ea9bd9f4368b6c4ee83",
+      "source_qa_sha256": "e08d2b666b5ac7d0e38c27c20cb2b84b69849d8be94eb37192e9ffd5beca2c06",
+      "sealed_context_sha256": "2d1176d8e08ac70bb64ff34f5451c1ede9790d9ebe17a3af5a30a68097facc82",
+      "participant_reports_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  {
+    "participant_id": "P01",
+    "response_id": "03A842E6-6286-4509-A49C-DBDDE40B9565",
+    "question_id": "logic-03",
+    "role": "interview",
+    "source_sha256": "98af156a6f43f0e332a73bcdf6ddd7558f5652a8587e55b6fcabc18206a9a796",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 7,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/03A842E6-6286-4509-A49C-DBDDE40B9565/extraction.json",
+      "parent_receipt_sha256": "2bf75715170b178dd725abbf51b7ed3a427e70c2d2cb072a6b96198f584a27c7",
+      "source_qa_sha256": "32725a34c007dda8a38a0475d3904687b3234c679156762b2a67d83174de0089",
+      "sealed_context_sha256": "cd3e9401533b1be605c7596fa29e8f239f8308329d7d86b182f9a7d532f4e151",
+      "participant_reports_sha256": "bd070ce88c2e97833448fa94b6f016110ed37960de42fb9d970531b73f6b34b3"
+    }
+  },
+  {
+    "participant_id": "P01",
+    "response_id": "6770810B-9B8A-440A-B009-E6D6E262CD7C",
+    "question_id": "practice",
+    "role": "practice",
+    "source_sha256": "f6d2a5827483eddaa3e77a09c1759ba193c313feae0dbe0dfb7e44985c21316b",
+    "eligible_interview_training": false,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 3,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/6770810B-9B8A-440A-B009-E6D6E262CD7C/extraction.json",
+      "parent_receipt_sha256": "439ab75e5d0e4becbbadbda0f0d5e74e54eaff8d6cdf3b0fb411e413b453ac0f",
+      "source_qa_sha256": "d9d817abf844132c494b45951c4f9892c5868988bd0f5878184c6df41e5b03dc",
+      "sealed_context_sha256": "6980fe358d5327a2a51815c27cc769684b82b91caf73ce6178408bc50c1e415c",
+      "participant_reports_sha256": "0a5e205041f8aad493db0d203e142d33f076456d76de15ce620ba4127ae1e957"
+    }
+  },
+  {
+    "participant_id": "P01",
+    "response_id": "774C2F7D-DAC9-4E51-9E7C-BC93F1C8A37D",
+    "question_id": "behavioral-03",
+    "role": "interview",
+    "source_sha256": "d60ebe58e9d3804f38dccc7ceeea53f2173e00f50008f6371b26b616b2d9ef45",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 9,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/774C2F7D-DAC9-4E51-9E7C-BC93F1C8A37D/extraction.json",
+      "parent_receipt_sha256": "a506d6356696d68a322040d602cdd3d9901d76664f4f8afd30ab24a8c0df7635",
+      "source_qa_sha256": "fb0cf02170ea3cbb771cd205e85a60d3d2f51b5b915fd7592069af8789fd312a",
+      "sealed_context_sha256": "6fb11efa36e2ddb56130b3a1716e4b11eceedc82822dbf73f6e6df05a6e819ed",
+      "participant_reports_sha256": "b7fd293ffcf7c883050d467c4ceda6b21635404a78ed7707906d33030cf71565"
+    }
+  },
+  {
+    "participant_id": "P01",
+    "response_id": "801D8882-95CD-4148-87CD-A2DCAB214746",
+    "question_id": "behavioral-02",
+    "role": "interview",
+    "source_sha256": "5d44728e69ac2c5f50956cf822f774d85eb7ad4b11753ebbc123b7293d980978",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 22,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/801D8882-95CD-4148-87CD-A2DCAB214746/extraction.json",
+      "parent_receipt_sha256": "3666f3faebee0b047ff10865f78b10f08fae87ae378989e3c9117705828d157e",
+      "source_qa_sha256": "c5eb65384e91ec780e4431e4a17dfec8030e822d44482b550914f65c504031a5",
+      "sealed_context_sha256": "27e65401b711c56fc3079f14e4990e8a71833bae3e646a67b6cb00a0cd180a19",
+      "participant_reports_sha256": "1e163a68f8d23a432c7bf233f4869ebe117ba44edb6cb30e288ecd705bbd9f6b"
+    }
+  },
+  {
+    "participant_id": "P01",
+    "response_id": "A4DDF796-FA94-428D-B298-DEEBE63B1CA8",
+    "question_id": "fermi-02",
+    "role": "interview",
+    "source_sha256": "8cd13b2adb5b36ea011fa807ca2715bdc39d2028004a280371cbf7ec91e42b08",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 11,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/A4DDF796-FA94-428D-B298-DEEBE63B1CA8/extraction.json",
+      "parent_receipt_sha256": "fd9d35d2a56726145ef9bdbb2aadd3f9319fb5166525749dd3fb067ef5ea2c87",
+      "source_qa_sha256": "e91fbcef8fbb3500a0fdf7a7d375bcc5f62a38d01991145c348ffd6c93a5b781",
+      "sealed_context_sha256": "572dfcc9e07374ead90e7bb61c0ff95572bef123f179b563e967de28e7775c3f",
+      "participant_reports_sha256": "d7b25b39e2e1b06deb083fe9458de6e385fef6b8a8b70749422a7edc0e967a47"
+    }
+  },
+  {
+    "participant_id": "P01",
+    "response_id": "B480614D-2852-430A-89F9-89CD0E0B1525",
+    "question_id": "logic-02",
+    "role": "interview",
+    "source_sha256": "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 14,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/B480614D-2852-430A-89F9-89CD0E0B1525/attempts/audio-recovery/extraction.json",
+      "parent_receipt_sha256": "cc6119412954d89a5900fcf499b46bc9fc6add46aa09934befa4d5be2eea7d86",
+      "source_qa_sha256": "ddd5739c8e3207bea23164730dc434efa1dc413a3e22e81b1f3518f8db82fae4",
+      "sealed_context_sha256": "54275f561b64ae5718692e75c1866d64e82425ea2e8084c24474e0dac3a7c7c1",
+      "participant_reports_sha256": "e2c32ad65851bdc5791bb0fc770addc2b63142a87fc4c4722f8e33ad60b81516"
+    }
+  },
+  {
+    "participant_id": "P01",
+    "response_id": "BB2A5635-087C-4747-AB26-308F497E97A0",
+    "question_id": "case-03",
+    "role": "interview",
+    "source_sha256": "3303467a1a27eaeceba9f4bc5fe4128552a1b82aa0c0f466c98c53cf40fd6adf",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 12,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/BB2A5635-087C-4747-AB26-308F497E97A0/extraction.json",
+      "parent_receipt_sha256": "81f488f2934e9ae34632f7cf3899dbdebf03aeeab9e4048a6ead76e6b1954a72",
+      "source_qa_sha256": "1c77fbda2fa306f38f359f18d10a7d0da4723d8a021a532dbda2b76a2171c65b",
+      "sealed_context_sha256": "b74a13e4b4e2a4572f807d6c76b8da9d28852bbb05bef3dbe6ea594c72f811a8",
+      "participant_reports_sha256": "8d4d1d382e474d8548c8f7ebe29eb989d28960044a8a821769516995dcb9afeb"
+    }
+  },
+  {
+    "participant_id": "P01",
+    "response_id": "BCE36E4A-F1D5-486D-99D7-99134D904776",
+    "question_id": "behavioral-01",
+    "role": "interview",
+    "source_sha256": "416f27c0857e5f2196c62a7022c006822c1b9ebe235f96234d512a4e2d07bdb9",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 23,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/BCE36E4A-F1D5-486D-99D7-99134D904776/extraction.json",
+      "parent_receipt_sha256": "2e7eebadcd07a2906d8402692da2fa3afa2e36920624c33a033455c7a7b6a212",
+      "source_qa_sha256": "1c22223cafa3194b3ca9ebad6febb1664e12493073a4364aba648cbb4692b0b9",
+      "sealed_context_sha256": "e6caef512674b338967298d6a2343239a1fa0838e79f645099d96c5e89f359e5",
+      "participant_reports_sha256": "96da0c2f696df978a918977fd301863dec5c235ce9cc3109c34d041005345550"
+    }
+  },
+  {
+    "participant_id": "P01",
+    "response_id": "E07A8592-2A4B-4873-AFE1-E65B06D1EA1A",
+    "question_id": "case-01",
+    "role": "interview",
+    "source_sha256": "4d2d70ccbc44bff30e70134c341fcfe61a20cfa7d32868ab15dde16d9240db9a",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 6,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/E07A8592-2A4B-4873-AFE1-E65B06D1EA1A/extraction.json",
+      "parent_receipt_sha256": "5e5fb89cf227dd9f329d271adb5adad7fbbe8628075e4567fc863c25965d7eb2",
+      "source_qa_sha256": "f77694c8fcc270c0cd059eeda45708ec7ce5328026acc9ab419d008196beef7e",
+      "sealed_context_sha256": "58f7500c7034920cc64a585d2271d11a40c3efb1907f5c19a9f8fa8fc1135374",
+      "participant_reports_sha256": "5339d410aa3cb585ce8390755bdb261d7219518b3418aef43b2b7204532dbc60"
+    }
+  },
+  {
+    "participant_id": "P01",
+    "response_id": "E4F99BC8-5754-4052-B015-FDED65098A06",
+    "question_id": "logic-01",
+    "role": "interview",
+    "source_sha256": "5470f0473a7f6dba0e50baaa2f2d81d683a167be0bbac7a458b3985c48a9bd5e",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 5,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/E4F99BC8-5754-4052-B015-FDED65098A06/extraction.json",
+      "parent_receipt_sha256": "ccf4e513730bfad1d330fb756df3b636d57bf2542d9fb49eab6b9343f58d91cc",
+      "source_qa_sha256": "3aa24486e16c51a18a9b2e07e8bd887ef20f5f5c1a5cc1ab01b07ed2e0e8a59e",
+      "sealed_context_sha256": "ebe1b28c84cabfb0cb75912754d2a40de9e781b873b2089091b8038d7dc383e6",
+      "participant_reports_sha256": "dd074b0045f82133b70db69bc11b07a3a66310a25bf94dcdc0dd453a319e0a44"
+    }
+  },
+  {
+    "participant_id": "P01",
+    "response_id": "E7EDBA61-FD5E-4F13-B5B9-73FE1382AC8B",
+    "question_id": "case-02",
+    "role": "interview",
+    "source_sha256": "ec17b2b180bbd8b5b84b67f6585eded0ed3f3ea3001afff058694b4000d9e587",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 8,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/E7EDBA61-FD5E-4F13-B5B9-73FE1382AC8B/extraction.json",
+      "parent_receipt_sha256": "f5f91dca167bc05edb5a34f9457882c1f6c73dff18cce3faef747f774ce78ce3",
+      "source_qa_sha256": "2e3e72c8d811b2e25c0c1e1f3a4ab0cd3e0d73abc952b5edaeb717779137b489",
+      "sealed_context_sha256": "42aba1ad211be87de1f062da9be908fe89d704dec0d5f5ebbee54832dc2452f8",
+      "participant_reports_sha256": "df0966c9f18514bfbab560e57197a4c6385888634ef3932f239c9a5cee9adca4"
+    }
+  },
+  {
+    "participant_id": "P01",
+    "response_id": "E8B32738-94FE-4487-A6E6-EE0F60414554",
+    "question_id": "reading",
+    "role": "reading",
+    "source_sha256": "8dadd8812c6a58fd3fd7a75f13b3c0460bb5ac63985223a7ff18448e4e5696d4",
+    "eligible_interview_training": false,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 6,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/E8B32738-94FE-4487-A6E6-EE0F60414554/extraction.json",
+      "parent_receipt_sha256": "00c2294b998fd240be704cfb6250fba7b684386cd4c69c63a229ae8969cbac4f",
+      "source_qa_sha256": "1389158fef4250c9fda08ed0bd26cc1adb8466c494eff1dbeb7942a228dd2fde",
+      "sealed_context_sha256": "d5f49b5a0aa3967d419e81fb02fe17c44a54b78afa74ff58fad2ff84b5bcb9e7",
+      "participant_reports_sha256": "a657089759c64bfc9b1b8d3350c048f249282d72a57917346762169bda5690ae"
+    }
+  },
+  {
+    "participant_id": "P01",
+    "response_id": "F607F63F-C5C8-49D0-A98E-B82ABA744A57",
+    "question_id": "fermi-01",
+    "role": "interview",
+    "source_sha256": "b4d19c7c79992808735c72727909eeabf17b0148b8e3a1627b9c5ef178238445",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 8,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/F607F63F-C5C8-49D0-A98E-B82ABA744A57/extraction.json",
+      "parent_receipt_sha256": "d482f3608c840eef03c9e57db63de416418ba0a91feceaa2c1804a8fe661027b",
+      "source_qa_sha256": "23189de323e03763303cd2ef99db2b3290cd8c71a5b3d1581ee3a58cc62b3425",
+      "sealed_context_sha256": "243a205e2dcc7cb119eb70def53b882331617d3b186a094e017e661ba72fc99b",
+      "participant_reports_sha256": "d0327847c5247e0fc6fabd685278b3a4edec9952b5ab4b9374fdc415490a1b7d"
+    }
+  },
+  {
+    "participant_id": "P01",
+    "response_id": "FF6F22E1-32AD-476A-8701-2F543A2A502E",
+    "question_id": "fermi-03",
+    "role": "interview",
+    "source_sha256": "1afc77f46a637cb65b44b7c3b81a1a7947b5f91706358fa62860cb47c76704f6",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 12,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/FF6F22E1-32AD-476A-8701-2F543A2A502E/extraction.json",
+      "parent_receipt_sha256": "d6993c0b68ea53039d8cf3e2c3f7ff386cbda106e7319800f6a44c53bf07839f",
+      "source_qa_sha256": "093c69af64a4df4163750c0d3dcf368d77fd7cb095f496f2267bce099213e700",
+      "sealed_context_sha256": "cc918d2eb4cb42c9b43144e7ef16f7a949c79942bb02f7ed62245f23467185ac",
+      "participant_reports_sha256": "ef953a2f6929b9bcb194ab588b9c3f48568d286bd892167b237984f3e0a69378"
+    }
+  },
+  {
+    "participant_id": "P01",
+    "response_id": "unreferenced-2f2e475f3e8b49bb",
+    "question_id": null,
+    "role": "unreferenced",
+    "source_sha256": "a3c6030f547ecf8b52f10b4cf9de4e5a38d799b13fce1961091cf851b777c6eb",
+    "eligible_interview_training": false,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 0,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/unreferenced-2f2e475f3e8b49bb/extraction.json",
+      "parent_receipt_sha256": "9f62a3f61db6b0c4f9eeb2294731d9e977326a6d61e5db123dfac0e4c6bcc9ef",
+      "source_qa_sha256": "126cdd073bd275fadef06e8e218fe214657abdd1c3de3ddfe72f77c3767ec9da",
+      "sealed_context_sha256": "5f3f39613c9103219c7b21dfbb1f729d35bd1258d68e93d5c235953dbd66fd12",
+      "participant_reports_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  {
+    "participant_id": "P02",
+    "response_id": "19A044B4-BAAA-4BC3-9E65-681A273BA2E5",
+    "question_id": "behavioral-02",
+    "role": "interview",
+    "source_sha256": "36d8d0994b2689c47d9a4273b1598a626914fd005effe062b2f2a9513d8bcf3a",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 12,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P02/clips/19A044B4-BAAA-4BC3-9E65-681A273BA2E5/extraction.json",
+      "parent_receipt_sha256": "b3f9b7f361f5bb0112f1284d60dd5a9fea1693872ae0f8804c7c0f3f88a6fef1",
+      "source_qa_sha256": "5b32e53f4c42efbe8cdd3fa53648b513e657c9950a32688e7ca3e0c15cbb6e63",
+      "sealed_context_sha256": "32f28b3b7a8343f422083bb19ca280cf480bb47e4a2d23aa3849618bf65fd6fb",
+      "participant_reports_sha256": "dc90899da316895d63f9e30a2017b740033bc21608a524b1e521c05dcd485cc3"
+    }
+  },
+  {
+    "participant_id": "P02",
+    "response_id": "30FE0CDF-4D6E-4BE9-81EF-7F62E8A67839",
+    "question_id": "case-01",
+    "role": "interview",
+    "source_sha256": "0194dcd019eed2af4cebd6fe53ed9344fdf15c36aac19cb1b2cd859154d0e2b3",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 10,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P02/clips/30FE0CDF-4D6E-4BE9-81EF-7F62E8A67839/extraction.json",
+      "parent_receipt_sha256": "375f3f53bbb955cf2a97e0b2555152f25cbd084f52a172359f03b06be6c6a81b",
+      "source_qa_sha256": "95a5da1a2298da8260b5c308e1793b7a00316186752c8b975de192de677a0b0d",
+      "sealed_context_sha256": "f554d34a76c084c475c6277ec3e6addaea5ca69c2cfb3ba8c950e8c261650f2f",
+      "participant_reports_sha256": "c3f371aba732d05f97cf2275b5a9ae46b64c933528732d63a0f41abf06dc0027"
+    }
+  },
+  {
+    "participant_id": "P02",
+    "response_id": "355F48BD-89C7-4B5A-9FDF-DEA0B1296EDB",
+    "question_id": "behavioral-01",
+    "role": "interview",
+    "source_sha256": "e7722b0a779d888133e46e2a05ca052e5205caf08018fa4f6b32547c358eeddc",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 13,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P02/clips/355F48BD-89C7-4B5A-9FDF-DEA0B1296EDB/extraction.json",
+      "parent_receipt_sha256": "e16ff27bb928e55674f7b8a2ce2e85f32bef957e596ca002aa1fed5a2ad8f3eb",
+      "source_qa_sha256": "563914443f068bcba5dc2bbda069950bb02eebc54b0b128d9df69604b3928fe8",
+      "sealed_context_sha256": "da9368276f8eac254427ed62eb5941b572893f95b8f0d28ae3e36da03b359787",
+      "participant_reports_sha256": "056eb73ef9933b4be1b0d6bf2652f3764352cf4dbc25d2cb0e3bccd1e13a5a4d"
+    }
+  },
+  {
+    "participant_id": "P02",
+    "response_id": "36578734-857E-409E-B2FC-FF8816C735FF",
+    "question_id": "practice",
+    "role": "practice",
+    "source_sha256": "bd2691c7af11990812e04d3214931dbae992db705c2a0760cf69c93874ac62a6",
+    "eligible_interview_training": false,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 1,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P02/clips/36578734-857E-409E-B2FC-FF8816C735FF/extraction.json",
+      "parent_receipt_sha256": "ebea889c867b5d7e942f33f3bf6caaa012f836ef6a363a696dcf348455f8e91e",
+      "source_qa_sha256": "bf8a76666e10e9c77219ea4de12d3b372a7a1b4e02b59f61bb9580666df36f93",
+      "sealed_context_sha256": "0abe1051e9a6dc7faccdac45b353233e57101f4c16ac5875febdfa8fb667aff8",
+      "participant_reports_sha256": "4771066a242ba7bf2b34df4229511873bf90345c64f5a936d2dc9778f27fac3d"
+    }
+  },
+  {
+    "participant_id": "P02",
+    "response_id": "42016FCE-B05A-4639-B3C5-8271574650A3",
+    "question_id": "logic-01",
+    "role": "interview",
+    "source_sha256": "94ad03f6848bb760e9d2fa25b372a6d25eec16174cfc641fdec937d6b4ee10a7",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 5,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P02/clips/42016FCE-B05A-4639-B3C5-8271574650A3/extraction.json",
+      "parent_receipt_sha256": "7f99f2b1d2aaa10f83a9d2289aefbb2c072f0ce5f597983d1ea0e205f129a8f5",
+      "source_qa_sha256": "c7449001b4e971cb7c9bd7c137e5be7e78e86674e9fac15322a54616380c39b4",
+      "sealed_context_sha256": "72f1596015289eabe81498745e38ad77985358c0ac311412a485780df3b3f2d6",
+      "participant_reports_sha256": "4afba29fb8cb225067773aeae37a5d0057b989622368706755cb674a0dd46752"
+    }
+  },
+  {
+    "participant_id": "P02",
+    "response_id": "4ECB66F2-3EE8-4B43-A2A6-82143ABA9EED",
+    "question_id": "fermi-03",
+    "role": "interview",
+    "source_sha256": "fb532214d6bc9d3b3db145e19586621d6a8fcc94a7c47f6f6c73e15b014cf362",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 9,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P02/clips/4ECB66F2-3EE8-4B43-A2A6-82143ABA9EED/extraction.json",
+      "parent_receipt_sha256": "4a44691c97b0fc7f1b2ca9307ca34043313b8479e4872465c418e8672dd3280d",
+      "source_qa_sha256": "769f257f6dfdb9538b8306f3c2ea2b372527d63f6d5edd26d77a8fb141dd5b78",
+      "sealed_context_sha256": "8544ed2887cc99785ed7c8f9e385e613556b181cf4ecd67dc2656e6740295686",
+      "participant_reports_sha256": "a7d0d12f4913a9a279ab3410de1ff1632c62ed7d3f73027c05ba13e4e9117221"
+    }
+  },
+  {
+    "participant_id": "P02",
+    "response_id": "52A6D40D-6944-4A14-9FEB-AFB9D0DF64E6",
+    "question_id": "fermi-02",
+    "role": "interview",
+    "source_sha256": "1e692e366bc7613b1be1b6a11de34b333f0e350296a94dffed63d57e35102dfc",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 9,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P02/clips/52A6D40D-6944-4A14-9FEB-AFB9D0DF64E6/extraction.json",
+      "parent_receipt_sha256": "936cd810540b3e09e8ff0e3a2ea64c02a02b0b22f4d301d60fcb3faa749a3d8e",
+      "source_qa_sha256": "60c2658a368d8ced66f7e9fbf9a8d15412fc33937c6d54c53865855ed500df13",
+      "sealed_context_sha256": "84749844b00adbe1705641204ffe4e420fedd77c23f846db488d5fd72c6c650b",
+      "participant_reports_sha256": "9eeacef0f42d5771be7ca890ca72ad53d2ae8171b60e4eba74f3d777e7a5b662"
+    }
+  },
+  {
+    "participant_id": "P02",
+    "response_id": "56DA5524-4E62-4738-A891-843FB5603934",
+    "question_id": "logic-02",
+    "role": "interview",
+    "source_sha256": "2c35b136b44b5956a869cbd35f80e607311fc9aee5732dd65a35dd71fe385041",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 6,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P02/clips/56DA5524-4E62-4738-A891-843FB5603934/extraction.json",
+      "parent_receipt_sha256": "4b586b93154b34c9f4f9f6e97eff19860646992bc3a809f761ac5db20a3b4a8e",
+      "source_qa_sha256": "f86c264498df8eaa233497e1a6cd74578fbd1835cb314faea8c1926b2dd73358",
+      "sealed_context_sha256": "c93e9fdcc896f01c000f5f032342c5625ba8a0fb0e9f09e9411b3579e7815c41",
+      "participant_reports_sha256": "178c47bc8e1e7623dd73e8667f1e5ecd79926cb6538cbd874b561f7e959937e6"
+    }
+  },
+  {
+    "participant_id": "P02",
+    "response_id": "6C299934-D90F-471F-B943-4D8D4D0CEC2D",
+    "question_id": "case-03",
+    "role": "interview",
+    "source_sha256": "d3f1eb0246ab8f5dce9fe770de01e97fdefd425f1660f64cd157ef388043feae",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 12,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P02/clips/6C299934-D90F-471F-B943-4D8D4D0CEC2D/extraction.json",
+      "parent_receipt_sha256": "2797c2ce4d0f348815099b7f9aec5369fca8c810a0a85e6913d8897e6e3473b1",
+      "source_qa_sha256": "6614d32a6fbd74bbedb432a5f6f60b2a6e290819f9a4b287a46399a70b287390",
+      "sealed_context_sha256": "115875d68fee7f69770b84d63e300336e3db5b4fe1dc610c90ee3dfc9aedc9cf",
+      "participant_reports_sha256": "e913a95c72185ca64264e9d629121504b2512c4e1552a7807a2446d1b4f50de1"
+    }
+  },
+  {
+    "participant_id": "P02",
+    "response_id": "91A672AA-6FFA-45AB-B841-E845511E383F",
+    "question_id": "logic-03",
+    "role": "interview",
+    "source_sha256": "d6adc55f7fd3cabf94869c7c9d5071e4e075372321d767a79959bf767650ab6d",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 19,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P02/clips/91A672AA-6FFA-45AB-B841-E845511E383F/extraction.json",
+      "parent_receipt_sha256": "c6aaa7aeda552fe75a0d61f24509ed5ce5e8b155b825e5ebb71ba64436c92e59",
+      "source_qa_sha256": "667f51de3a85e76b31967b68b14228a97841e2b601ce59dc0b73450937a53b12",
+      "sealed_context_sha256": "2dc793053ceea509a79473d66326904ba26b056492b002dfe2d2f437cd59456d",
+      "participant_reports_sha256": "28a9c6f03e24f99df6456530a61159fd8a1aca4d4aaf45d4ed622d46ed247c97"
+    }
+  },
+  {
+    "participant_id": "P02",
+    "response_id": "A472C848-BAAC-429D-B7B3-C918E1FE518D",
+    "question_id": "behavioral-03",
+    "role": "interview",
+    "source_sha256": "2d998ef0a7eab40a43746cd9ecf125d7072555dd566558ae64d534ac40842031",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 11,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P02/clips/A472C848-BAAC-429D-B7B3-C918E1FE518D/extraction.json",
+      "parent_receipt_sha256": "4233a64e495debde390ad2e044aade3a28ee0b7301a3a535abad74fec1ebbf57",
+      "source_qa_sha256": "457d467a2bd58950e7adf616b0c0988c8119cf934d542eeb0363f07a1a3383c7",
+      "sealed_context_sha256": "e6f57fedfebe3d1a9aece96c61cec831d35588d2a73ba1bbc1214928d7bd0b97",
+      "participant_reports_sha256": "ef1c4a53a81041ee00191e78578b051bd00faad6eaf658dfc8668aa6a82103c9"
+    }
+  },
+  {
+    "participant_id": "P02",
+    "response_id": "BBF1E7F5-355E-443D-99F5-F89762FB1385",
+    "question_id": "reading",
+    "role": "reading",
+    "source_sha256": "7bfb7713bab8313499007628f9f150d6f08a3dc6590f13835d279f318f171f3f",
+    "eligible_interview_training": false,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 11,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P02/clips/BBF1E7F5-355E-443D-99F5-F89762FB1385/extraction.json",
+      "parent_receipt_sha256": "a9866ef8cc1b9a43ccafc49072a177a408d3543edbc7cbd0498c6d0124d1b748",
+      "source_qa_sha256": "93dac771a65f147397a6476fd8e67c827bbc5a94fddacca3eb686b15953df450",
+      "sealed_context_sha256": "a5a8ae25e287683d122e9966d4f455383d59c417dd43a3048c3ec2a0f76ed75e",
+      "participant_reports_sha256": "7d977aecead8fe79af6a6a290e28a3232229f69d2afb7ada6af83f653764e5e0"
+    }
+  },
+  {
+    "participant_id": "P02",
+    "response_id": "E8D5A171-805A-4C86-B62B-2AA607942C87",
+    "question_id": "fermi-01",
+    "role": "interview",
+    "source_sha256": "b4edd3bda8f5f8d79201e414e5d92d2e9ce26986e3915400ab602f82f946820c",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 9,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P02/clips/E8D5A171-805A-4C86-B62B-2AA607942C87/extraction.json",
+      "parent_receipt_sha256": "30689903d2f7593fdb2dab7297a2478152087d39ac3e18d3b8e62bd9328a3e88",
+      "source_qa_sha256": "a3b2dc4db67933f1765d91992f8f9a301b01f5d2b0bef91f27a4d05d3115486e",
+      "sealed_context_sha256": "1a84a0c6d9c82c92d6ecbb1bc2027b1e9f73d72f91137a0aa585e3f120c38c29",
+      "participant_reports_sha256": "62a2a4e9ccff86c03f5ba49f94c5e35602628c4a850ecb78479bec7f75c2bbd0"
+    }
+  },
+  {
+    "participant_id": "P02",
+    "response_id": "FE72037F-2678-474A-8F66-02885D6FE1AD",
+    "question_id": "case-02",
+    "role": "interview",
+    "source_sha256": "124e6be38a84fad26df10acb3d872f65b3d6baf34c242577d17945a8e41fbaca",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 13,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P02/clips/FE72037F-2678-474A-8F66-02885D6FE1AD/extraction.json",
+      "parent_receipt_sha256": "7a924b57173088671dd7aa8559ce96fe8c65776e0f6e4386cea2e45f4771ede0",
+      "source_qa_sha256": "b2afd84e6084964b9aae37c33538fc428c0cf5dbb1368240ff1675ff93716afe",
+      "sealed_context_sha256": "59f524026cf72fdcc70addcdffb0c8aefef90c633a39649914e7e11d15b4f19e",
+      "participant_reports_sha256": "a9227473de2fbd14fa9bf3a8e202e900e858a5daceaf91b80a59bfa6849b65d5"
+    }
+  },
+  {
+    "participant_id": "P02",
+    "response_id": "unreferenced-6a9945afcadc553c",
+    "question_id": null,
+    "role": "unreferenced",
+    "source_sha256": "981e76ae79f1529449ffbbf0cde7048a23a04a057e14171c05b19abfaae3f8c0",
+    "eligible_interview_training": false,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 0,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P02/clips/unreferenced-6a9945afcadc553c/extraction.json",
+      "parent_receipt_sha256": "a1dcce0d8bc40ee410f374111d11ada3641b35dd7e057db0af7d0fe3a318fc18",
+      "source_qa_sha256": "aa06c89c7a628996af7a4a8811a1519d5b58aea1132c8fc3f709971745811a2d",
+      "sealed_context_sha256": "ccbe54d6caefa2e177007273aca4e7d33fc1b7694245e199a116f68f7acb8ef7",
+      "participant_reports_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  {
+    "participant_id": "P04",
+    "response_id": "00291FC1-F090-4158-9F80-739A4795C307",
+    "question_id": "behavioral-02",
+    "role": "interview",
+    "source_sha256": "da97a6fc2aaaf07b72a50741bba1916bd5f1d81ed62a4767e0a337ad95c1b4cd",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 11,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/00291FC1-F090-4158-9F80-739A4795C307/extraction.json",
+      "parent_receipt_sha256": "8d3ad32827057f6c7efe86a0f788803eb9aa6fd3a62f7dd643124593f3a1618c",
+      "source_qa_sha256": "7356f05cf82b6ea642a10a2d484fb576a231b3b515611cbff7e3dc6bb52fbeca",
+      "sealed_context_sha256": "9be5ab45245760163632cd60c5b71c8aaad311943f7742b6c7306c9f29e0223a",
+      "participant_reports_sha256": "1848affc168c6d2c0b059109d6f91c9958fc3d0a312fceec7a6f4293de600014"
+    }
+  },
+  {
+    "participant_id": "P04",
+    "response_id": "17E4CEA2-A786-4B69-958F-CDA6EC6F832A",
+    "question_id": "behavioral-03",
+    "role": "interview",
+    "source_sha256": "f6c74d16e73b52631482b5c4773c0cd014435e34f661de2efc174ff7e88a3c92",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 8,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/17E4CEA2-A786-4B69-958F-CDA6EC6F832A/extraction.json",
+      "parent_receipt_sha256": "834612ea8a0ee124c6e8be505d297f13475508324ab926affbf446fa59c9cf5e",
+      "source_qa_sha256": "4dfdc11a9ac439f742880e7b560cddba466755cb9d37659a47ae2fba74e8feb5",
+      "sealed_context_sha256": "81efe958fba9233368c56b078465ab8f647f143f099ae05bd354e2bb9e5f5c4c",
+      "participant_reports_sha256": "aa67a642fb9586cc5170e5a18cea34a0ddb73cba56ad295f255ac670a135f3d6"
+    }
+  },
+  {
+    "participant_id": "P04",
+    "response_id": "6051A1C6-69BD-48DE-81AA-1A27C0765646",
+    "question_id": "case-03",
+    "role": "interview",
+    "source_sha256": "5618db3ea126fa3ad60f1f57bf9b53bb0c83e92d0ee17bf8d504ce3ccb15eda9",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 10,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/6051A1C6-69BD-48DE-81AA-1A27C0765646/extraction.json",
+      "parent_receipt_sha256": "449d2629c672769fc8495e69919c0f4904dc7b9f64afe8867bc618fa4f41b546",
+      "source_qa_sha256": "f1248fdc49d8f55a729c32ccf4351589ee7974e6903d9a99a179e2c46a574325",
+      "sealed_context_sha256": "f57ad51d2d892e138a07e4e6cf762528dce579005c565b620628f88857ed0788",
+      "participant_reports_sha256": "23c59fa4a0991d545e7cc87f89640b8a9e23e5e4e5d985830eb2a119df1dd559"
+    }
+  },
+  {
+    "participant_id": "P04",
+    "response_id": "6245FB5C-310B-436D-B6D2-81245B3C2EC5",
+    "question_id": "fermi-02",
+    "role": "interview",
+    "source_sha256": "a6cfdd5e990aa426ad11c35541a9e2f9d6cf07895cd45226af9c1e3631655c24",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 5,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/6245FB5C-310B-436D-B6D2-81245B3C2EC5/extraction.json",
+      "parent_receipt_sha256": "80b476ee1837a7146d8f741d3037df3824974617a5b7803e9cf3b907d6c9d3f4",
+      "source_qa_sha256": "03d978236cde01a8fb62c2946f1d5b67b36bc02aa3631025b6255f1f5977ebf7",
+      "sealed_context_sha256": "4d710b5d10acbefac47b28cef9deb6569cff8043844ad29f67aa782a14bb5576",
+      "participant_reports_sha256": "9b35e9a4bcbf2b46231bd7b51838ea6389a67793cb14b8736a1cc356c530eb2b"
+    }
+  },
+  {
+    "participant_id": "P04",
+    "response_id": "74BB06BF-4B95-43F1-B05E-512C8090E5B4",
+    "question_id": "logic-03",
+    "role": "interview",
+    "source_sha256": "ebbd2a6fc5b588aaa899fcc3e671a7f6e508445a69729cc46c658670ca5445e0",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 15,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/74BB06BF-4B95-43F1-B05E-512C8090E5B4/extraction.json",
+      "parent_receipt_sha256": "a1fc11c9e13d4fe7733091075173ce2bee8b400c468aca9d4c693e3840a684f8",
+      "source_qa_sha256": "d1d62c8dd59268a326c2d4d8c256a8f1de8d559fc78da5bfe107ac050a1c5485",
+      "sealed_context_sha256": "858119462c2912a7266249a66c2e8f72f2c014c8f4150e68d9e7f4ba9cd17494",
+      "participant_reports_sha256": "d7adcab01e6f3838d0cfe1f1f988fc1184efd9d9f2f0187976a1a4a2e32e2789"
+    }
+  },
+  {
+    "participant_id": "P04",
+    "response_id": "8FD0BED5-0C15-43DE-BEDD-6C86763247DA",
+    "question_id": "case-01",
+    "role": "interview",
+    "source_sha256": "8f0e57a945ac71e9aee5b902239ab13e8a031169d963668bc2828212161d882d",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 9,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/8FD0BED5-0C15-43DE-BEDD-6C86763247DA/extraction.json",
+      "parent_receipt_sha256": "3ef216263f5eec5c18449f1ab80f7eff5f0c6d10dc8168662048f50c8d00614f",
+      "source_qa_sha256": "04a980286bbdf1f600a3dfbdaaf50b6b9950c62398f3f112fd6ccf4a2d768436",
+      "sealed_context_sha256": "5ac710a8c364bca04dcc73a5c4159e4648e63d3166885f6b11f2680e5ac65bd9",
+      "participant_reports_sha256": "3a15cacb836801ba3bfa9e3086410a3fe0b942b2aeaf33f5b707bc7b6fa076a4"
+    }
+  },
+  {
+    "participant_id": "P04",
+    "response_id": "ABF1559A-7BD7-4668-8326-11D2ECA45CB0",
+    "question_id": "logic-01",
+    "role": "interview",
+    "source_sha256": "275d55f2707f7abf04da6c070e919a7c16539f3ae2bba8f78aa93c1f2cc0fa5d",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 4,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/ABF1559A-7BD7-4668-8326-11D2ECA45CB0/extraction.json",
+      "parent_receipt_sha256": "27d56015ed80a4eb6a92e489557bbb0937e969dee851583bdc22a184a0da3c75",
+      "source_qa_sha256": "6b373965fecebe0a57e831c3cf0b85c1cc80e1f597055dc61cb8371e7b5e47f4",
+      "sealed_context_sha256": "08191bc20e718780c3f494086181bbb872115c3c567c5f5cc3599abf60fcffda",
+      "participant_reports_sha256": "87e8fb0c7db20e1d38d052d7703b41aa89937f86aed430ad4d527d8cde0e4b56"
+    }
+  },
+  {
+    "participant_id": "P04",
+    "response_id": "ACD3C3A0-2C7D-4860-B1E0-168BA7B8EF2E",
+    "question_id": "fermi-01",
+    "role": "interview",
+    "source_sha256": "b61d527bd7543382d4d080eb09bd1a5b06d12423766b8c15d3c9c74e64d1030f",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 6,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/ACD3C3A0-2C7D-4860-B1E0-168BA7B8EF2E/extraction.json",
+      "parent_receipt_sha256": "a8af213fd1ecd60a0c92fdcea2fbf69716b23d0cb3256160ec179a34a8691a93",
+      "source_qa_sha256": "0b0346f2fec25761bcdd64dddf38895b8a5cbf9721ea8d68db5a00a36ce590cd",
+      "sealed_context_sha256": "02861037f341053ff2cde78553e967f2a2b660c8fce9af22ae09a6546320b6e5",
+      "participant_reports_sha256": "b9f8548fc8ab8115a67274d35fc3b7f25debb9bef09370dc8e12d290dc741e34"
+    }
+  },
+  {
+    "participant_id": "P04",
+    "response_id": "BA7F178E-BCF8-418A-A00C-1729B3227745",
+    "question_id": "behavioral-01",
+    "role": "interview",
+    "source_sha256": "a414ba8e7af69f087f923ecf9f6d532ce8800106aa14b5038edbdfd76bec2806",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 12,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/BA7F178E-BCF8-418A-A00C-1729B3227745/extraction.json",
+      "parent_receipt_sha256": "0fcc13e3afd1eaeecce243f556623fd3b03ffb98a03123d8c7016e8fbf09f9e3",
+      "source_qa_sha256": "ae80abeb8dfa99f9fa0b70349e24bdcdc287fdf499a2c433e51a3715a7e31e24",
+      "sealed_context_sha256": "fe971816b87331e291653854f645b4a0bd291139e9266d96c14ca5ce21171e0d",
+      "participant_reports_sha256": "e28a0ba11fd24b3254a129a414e3afe8ce5811181a089864088a862249d64f95"
+    }
+  },
+  {
+    "participant_id": "P04",
+    "response_id": "C8CF761F-6F2A-4421-8A05-1C92B686C057",
+    "question_id": "fermi-03",
+    "role": "interview",
+    "source_sha256": "5b415f0d27440846025274057e3fa02b86eb9c0ae8b9b58b021173ef63710891",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 1,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/C8CF761F-6F2A-4421-8A05-1C92B686C057/extraction.json",
+      "parent_receipt_sha256": "c36331c7890b7248c22d506459b46cbbe56883c37f78aa0caa09e27fbebaa4a4",
+      "source_qa_sha256": "730368a6e1a500aeb18a9c435ba2409b692721f0eeb35bf0e6b18ce413d0a5c7",
+      "sealed_context_sha256": "16a5a1dc1df1d77ca37710117767141264a604cf05ed75dd3643e3006a0f5182",
+      "participant_reports_sha256": "2acbf2026503ab1b65c6a7da9f137b8c272fd46dbe1a7b15dee41c85eeb860e1"
+    }
+  },
+  {
+    "participant_id": "P04",
+    "response_id": "DE742211-F9A2-44CE-B4C9-9807507AB278",
+    "question_id": "case-02",
+    "role": "interview",
+    "source_sha256": "2423e95cad3d61e00e338335f7f620d07063adbf3d784a596c0d4661c7dda018",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 11,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/DE742211-F9A2-44CE-B4C9-9807507AB278/extraction.json",
+      "parent_receipt_sha256": "2444338f90c86560dd0ac871bfe3201826806930bca0fa92daaad2d839496d14",
+      "source_qa_sha256": "cbb3fb258ff8babdd1ae3afb8c7d930e8637396b8bf3bc60afbea9973ded7877",
+      "sealed_context_sha256": "a31d4a5e141fa07812f343fefe765133dd899cca9fb0e7721f3c2250b04693c8",
+      "participant_reports_sha256": "67f39646517d1171fc1d33459bbf47b98f1c560807988b32ec024861125779c1"
+    }
+  },
+  {
+    "participant_id": "P04",
+    "response_id": "E1762A25-3542-44DA-9434-7B74934C489E",
+    "question_id": "logic-02",
+    "role": "interview",
+    "source_sha256": "9444dc2ebf6cb1dd04b134b7675c20511a8daaf491042573ebf044d57c1ce205",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 5,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/E1762A25-3542-44DA-9434-7B74934C489E/extraction.json",
+      "parent_receipt_sha256": "d34292bc3e5d687eecdf827aebb50a85c7bbe7711683d73bb74ffe6cdb5d210e",
+      "source_qa_sha256": "e7fbd1a4e539e52b8e2919f5785f729c5e24309c3ebdf2b3b94772b1cacff520",
+      "sealed_context_sha256": "23d8c70eef8168d5aac34355f03d7f55d94d526e52b8f874964b748374808b68",
+      "participant_reports_sha256": "5b21961f3fe73737434ddad5f3f4f72659d80c8ef672c6385088cef6c7d236d5"
+    }
+  },
+  {
+    "participant_id": "P04",
+    "response_id": "F3B1B49C-17BC-4DD9-BE7B-57ECD1F27BCA",
+    "question_id": "reading",
+    "role": "reading",
+    "source_sha256": "14818af989e43db67a61cd95c19490e477443ae295abb10156d49ba29de3f2d2",
+    "eligible_interview_training": false,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 6,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/F3B1B49C-17BC-4DD9-BE7B-57ECD1F27BCA/extraction.json",
+      "parent_receipt_sha256": "a34b9c225285b45f951a4c6bcdd4e6b9fa74afd1a39cdd33d28c93cbae29aeac",
+      "source_qa_sha256": "cd66845c962808eb673de782b13c6541a308f61c4aa4e996af7e8bf943d80c1a",
+      "sealed_context_sha256": "05b51406938a3c532eb8998da6b100e9e65d7a0b30a697329d189559def37045",
+      "participant_reports_sha256": "6d9544864d1c664e9b03073e946d20e02eeff7991b46191eb610a0aaecf90a53"
+    }
+  },
+  {
+    "participant_id": "P04",
+    "response_id": "F9041AB0-CC9C-4ACC-BBB5-0FFFE3B3C450",
+    "question_id": "practice",
+    "role": "practice",
+    "source_sha256": "1916ec3dfc42c70d18a91f20dd9b1829e263dc872705479841321bd8fdb5d63e",
+    "eligible_interview_training": false,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 0,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/F9041AB0-CC9C-4ACC-BBB5-0FFFE3B3C450/extraction.json",
+      "parent_receipt_sha256": "d81040551c9e1cb464b22b199722e3f6f4901c88bb4d97dd524912352342b296",
+      "source_qa_sha256": "14d0d81f81f0e62e251e3a4ce49a365773fcf14f0ae286563c7e582c31ae57f5",
+      "sealed_context_sha256": "d71d5210f7632efe432135308f9776067444b896f489a3a1fc720cb8c2aef9ae",
+      "participant_reports_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  {
+    "participant_id": "P04",
+    "response_id": "unreferenced-ee9b6c0eefbb70cc",
+    "question_id": null,
+    "role": "unreferenced",
+    "source_sha256": "6a67bb8d839629c436eeeac011ac21dfe2da4a026f0d00a596012a4bb711c4fd",
+    "eligible_interview_training": false,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 0,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/unreferenced-ee9b6c0eefbb70cc/extraction.json",
+      "parent_receipt_sha256": "0c4822deac9fc48cca152f764f6ac4fd3499496da7d1843cf7525ae0574306d8",
+      "source_qa_sha256": "e2f01025f2e9e35b378b5fa0bc9c158ec4491f40c3affbea49f214a8c5388e81",
+      "sealed_context_sha256": "7c8bc8789c4ec2fd92ae312121f355d1d2f72e4d901d468a3f19792d1b191dd1",
+      "participant_reports_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  {
+    "participant_id": "P05",
+    "response_id": "06ED096F-FD43-419A-892D-843C21DF90CC",
+    "question_id": "logic-02",
+    "role": "interview",
+    "source_sha256": "ece2f643a1957af53b4f492aa561fdebae8e4080e065d0eec2a704e0a272f9f6",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 8,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P05/clips/06ED096F-FD43-419A-892D-843C21DF90CC/extraction.json",
+      "parent_receipt_sha256": "1a2257e397d489647aa94d51160b996eb5fe578033354536c7ea5aef3647b9b4",
+      "source_qa_sha256": "1b4d014865d2b82ceaa3d873e6e7d5b671ac125179d7b6312a5eee541c792341",
+      "sealed_context_sha256": "aa932400abc3bf62bd59f7987a57e9c66fbb322dbb20b2378b0ffd0e8a755f97",
+      "participant_reports_sha256": "dab833d3037dd399ca67ea566e0f5bfc945b11db15deb749f257fffa7ade9d0f"
+    }
+  },
+  {
+    "participant_id": "P05",
+    "response_id": "228132A9-33A3-4EEC-BA17-2A05EC1FDF13",
+    "question_id": "case-02",
+    "role": "interview",
+    "source_sha256": "301922815f9374660ac3ed8b23a085f49caa1c97d8aae39f46a485de5dd97eb0",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 12,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P05/clips/228132A9-33A3-4EEC-BA17-2A05EC1FDF13/extraction.json",
+      "parent_receipt_sha256": "49620e1574c3dd8209c45087a6790108356eb8bf09bd0aa48f15788cffda5e96",
+      "source_qa_sha256": "04ac0a1af9f8b7a4a7383a95e2b4be556bd1c34cddb9cf05cafa945a63553695",
+      "sealed_context_sha256": "4690f84c93fe47064139a391fa87d311825591a0741126137ad77cc1cd4f56a2",
+      "participant_reports_sha256": "a9d61a8e7e034d1448949a8dc60c89fe2493ef8033f244c982afb02b1b05cebc"
+    }
+  },
+  {
+    "participant_id": "P05",
+    "response_id": "30CECBD6-AD9C-4E67-8954-C3FF9C4F18AF",
+    "question_id": "reading",
+    "role": "reading",
+    "source_sha256": "193239d7f99b35c5975efedd1389d3baacf6359008ebd21530c5f2c6cae4ace6",
+    "eligible_interview_training": false,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 0,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P05/clips/30CECBD6-AD9C-4E67-8954-C3FF9C4F18AF/extraction.json",
+      "parent_receipt_sha256": "fde43d570add0199c9d1488f1450ee3685b7f05cb7c2fac4b30542c310b49c45",
+      "source_qa_sha256": "1c3834d1e9bb167fefff5dc130dcd3190682a0a3b660cfe7d8d285f37eb70488",
+      "sealed_context_sha256": "06f621c1e09301c3782e0967a37ac16bb4fd42df216ec255f037bbf139e8a3af",
+      "participant_reports_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  {
+    "participant_id": "P05",
+    "response_id": "339BA76B-C099-4668-883E-632C28D5902C",
+    "question_id": "behavioral-01",
+    "role": "interview",
+    "source_sha256": "05feffd471b30179b56748e346e9573c8725c28048d3af434c32e709329e2a81",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 12,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P05/clips/339BA76B-C099-4668-883E-632C28D5902C/extraction.json",
+      "parent_receipt_sha256": "28f1083ecaaef16ec4a691369c9d591a2c078391f02f187666d64ca7b7911459",
+      "source_qa_sha256": "630983becaec7cd6afe999e015fe508ee8e5c5ef326be51131b88cf01e2626f0",
+      "sealed_context_sha256": "73f972afa983ffb60f36a31d7f32e965a6fb59523f0bc54dc4bf86c6b56ec640",
+      "participant_reports_sha256": "c2fc0fbfb7ced4311a518b054c25393271b9068a531a7717509a8ba4f2b9bcdc"
+    }
+  },
+  {
+    "participant_id": "P05",
+    "response_id": "66FC6A85-B3D0-4DD2-B9CF-63BD736418BC",
+    "question_id": "logic-03",
+    "role": "interview",
+    "source_sha256": "dfcf131f35c509a97b54687c9748714270b8a57c67a1be2898b3493f97de8790",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 25,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P05/clips/66FC6A85-B3D0-4DD2-B9CF-63BD736418BC/extraction.json",
+      "parent_receipt_sha256": "45178f17a33cae3a1e929a613f1e8a0fcdb2f252e5c08f33ee217024ea05ae94",
+      "source_qa_sha256": "5676403dabb3e1638a07534f8c609d23d79bea70a0ef2b4ea59eb6e54983283a",
+      "sealed_context_sha256": "6e8242fd5979a7db65ee3b247536430c62a13041b3d5e1316b5b71ebe0ef81fe",
+      "participant_reports_sha256": "d39655d128902500b377d4805c8b3df500ad3e47b9c686548e8ed9ee748d0a03"
+    }
+  },
+  {
+    "participant_id": "P05",
+    "response_id": "7C1DDA85-1914-480A-8FAF-76E319FEF5B2",
+    "question_id": "case-03",
+    "role": "interview",
+    "source_sha256": "31737cb85fb7301b55b48167496eee0305a91a178db40e94b36d477686a7fb10",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 9,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P05/clips/7C1DDA85-1914-480A-8FAF-76E319FEF5B2/extraction.json",
+      "parent_receipt_sha256": "9c8f4f2bde26ddb64d3bca99f01284cfe3e791d1245a3376817baff3cd3ae2cf",
+      "source_qa_sha256": "93da963ee1a04a81167e943cc81d6387cebc456a4e966cafe41b4b002ed22e77",
+      "sealed_context_sha256": "0f7e4b5cbbf8634d39cae8da9f24537083bb105d2aee69cbc7259cee2a0bf671",
+      "participant_reports_sha256": "a378be0ae985f37b18e7a4e8c52fb5e1e789358441a90e37c6a7542760152195"
+    }
+  },
+  {
+    "participant_id": "P05",
+    "response_id": "88BAC969-C666-443D-A4D0-741F39CC6EC5",
+    "question_id": "fermi-03",
+    "role": "interview",
+    "source_sha256": "327fc22260d7f59b64995c9fd9599ed42c47dd9a53c8b4c8e46c50832e4857e5",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 11,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P05/clips/88BAC969-C666-443D-A4D0-741F39CC6EC5/extraction.json",
+      "parent_receipt_sha256": "c09e3c94cfcf8d7fe67ff1576c25dbff25289ef81b07f9e6e0281d1e924ca870",
+      "source_qa_sha256": "8a07683b99750bcec3a448934fae6310f1e059bba5a16483fcc293ec42d9bfea",
+      "sealed_context_sha256": "160f72ed411748329c0baae48e6623178dd36f2f2fda78b967a9650ca83b8d5d",
+      "participant_reports_sha256": "9f924948a4c7c73acbb47a246a8220e7b28298fee787026c4d0a8863a62c9316"
+    }
+  },
+  {
+    "participant_id": "P05",
+    "response_id": "9F17C381-0C58-4285-9AC3-1AC33DEA2A7A",
+    "question_id": "practice",
+    "role": "practice",
+    "source_sha256": "ba23ba71f5951d04205ee87b81efbac46a0abfc66dc89ac0c3e9e3d35bdd77c4",
+    "eligible_interview_training": false,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 1,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P05/clips/9F17C381-0C58-4285-9AC3-1AC33DEA2A7A/extraction.json",
+      "parent_receipt_sha256": "83a9c0e6d19884401f3d3ef09af721cefd87e8c485591277c16bff8324def8af",
+      "source_qa_sha256": "0f5a78c5be0caf45d76d39abbf029c638fe472ed277a1ea455676a8728683ded",
+      "sealed_context_sha256": "62c813864553a86c424bcdb1b1123c2b1f074a76bd52ba7af99885f5219c7b77",
+      "participant_reports_sha256": "093870c64e16adcd56f8080c35374b8293548b7d738eebb11145f0bd57c9948b"
+    }
+  },
+  {
+    "participant_id": "P05",
+    "response_id": "A3A45806-201F-4BE4-9E59-4149C0B20767",
+    "question_id": "fermi-01",
+    "role": "interview",
+    "source_sha256": "fb81b6e40c27527af6832487d79d5f3f730937e2865dc35f60e33a0d6e01e2cd",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 6,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P05/clips/A3A45806-201F-4BE4-9E59-4149C0B20767/extraction.json",
+      "parent_receipt_sha256": "0eface858f0e9a5ab2693677f5175665f5dfa782f1f0870741b9199cd2d7720b",
+      "source_qa_sha256": "5b2754e1481914b882cddd791913440c265fa9a5133f341e1440009391883743",
+      "sealed_context_sha256": "fe2c8071bc001767ae42b2f2d38abb86057042b2230de3ca24bf39a813747acb",
+      "participant_reports_sha256": "ff7eadf69763bb3fac51ffb64ed9196cd1cda33cebdee1bf52f9b5217f52241b"
+    }
+  },
+  {
+    "participant_id": "P05",
+    "response_id": "CE0C932D-DD70-4D29-90F1-794427DBDFD6",
+    "question_id": "behavioral-02",
+    "role": "interview",
+    "source_sha256": "f9d42ba20f7aedb3ff98bf182274eea94b3b69b1436b272f74a2e1b342791225",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 12,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P05/clips/CE0C932D-DD70-4D29-90F1-794427DBDFD6/extraction.json",
+      "parent_receipt_sha256": "946255471f05513d9fe45925edfd689d3386275bb8ca1d5dd4cb1c5655ad1e94",
+      "source_qa_sha256": "d20f571218b46b62a7f58826a16d3bf4d45c7b8f06e0189c393234ee724c8681",
+      "sealed_context_sha256": "b00da2b6fb0fc57021477a0a71903f1f9fa2694c32f83433649c5e561e93dc0b",
+      "participant_reports_sha256": "5a1417e2ed5e996c697a6d2afc55f1a495504b285e46be6c74c06bdc5d6286b0"
+    }
+  },
+  {
+    "participant_id": "P05",
+    "response_id": "F5BAADD4-4E17-4A84-8E42-F85AB189A51F",
+    "question_id": "logic-01",
+    "role": "interview",
+    "source_sha256": "6e24d4872654034bc7da236318718783fefd64a58909cb3416bd5631455bda06",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 4,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P05/clips/F5BAADD4-4E17-4A84-8E42-F85AB189A51F/extraction.json",
+      "parent_receipt_sha256": "871a2209a9c331ae43578142405075242f52107bdec0c4cefd9db79bc4a49401",
+      "source_qa_sha256": "227eb8e7bbb8b146bc367be169a657e8447bf97d144d52a39697f120480e004e",
+      "sealed_context_sha256": "1b8286686930c7695e133cc07c8d86c5591d24cee7d47b11830c14d494b27ca2",
+      "participant_reports_sha256": "df1d38c94d9346e60ced8ef684c4a686b9a1fade965fadfac7eae9c483802f9d"
+    }
+  },
+  {
+    "participant_id": "P05",
+    "response_id": "F5BDE440-0F3D-4F67-87D4-7A037E5E0A03",
+    "question_id": "fermi-02",
+    "role": "interview",
+    "source_sha256": "a8acdc3792bf91da0fdca48aa7c749b2cb6b3b8ab6cfa7a3f855f529765c6a85",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 8,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P05/clips/F5BDE440-0F3D-4F67-87D4-7A037E5E0A03/extraction.json",
+      "parent_receipt_sha256": "0883351217044d309cef04192a78291daa7df0066c4873e7f2601d4c7fdeb081",
+      "source_qa_sha256": "9fdb2bcc2a22bbecf8f4021fc620418623158693ab42e6647a0b58863b8d7944",
+      "sealed_context_sha256": "9dfbbe06261c5d46f253bead67104f633466df963e39b6a69441f8acb632b362",
+      "participant_reports_sha256": "abe37bcbd01ec75d87bc61cb617ce0ae06eb982e6276a7aea78c16559428fe66"
+    }
+  },
+  {
+    "participant_id": "P05",
+    "response_id": "FAE61ED8-2AEC-4682-95BB-3B8824C74815",
+    "question_id": "case-01",
+    "role": "interview",
+    "source_sha256": "b794e74743f7f5312123e383a4570c81fa620c9d19c2eed75501a56565a644f3",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 9,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P05/clips/FAE61ED8-2AEC-4682-95BB-3B8824C74815/extraction.json",
+      "parent_receipt_sha256": "e7c3fcf61cf4a009ee5290695d50cd7b24b43276e9202df6647b636dcdfda9e9",
+      "source_qa_sha256": "673fe6975599699324872ad15a1297e0df03cd989da65d8ef17c951121509ced",
+      "sealed_context_sha256": "96e49abd9516ad412ebd421bc1427242bc5518a529dc7019915ead402ba06b56",
+      "participant_reports_sha256": "eede53f9865b93066f2f61d71605c968de25097577c835bdbd3cb16d22ab7d7b"
+    }
+  },
+  {
+    "participant_id": "P05",
+    "response_id": "FFE86268-36A6-440D-ADA8-4DDA4405326E",
+    "question_id": "behavioral-03",
+    "role": "interview",
+    "source_sha256": "75042f90501c1f9d618964904be04a83572c8a4f3a2b80bcbefc18fec4841eb0",
+    "eligible_interview_training": true,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 10,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P05/clips/FFE86268-36A6-440D-ADA8-4DDA4405326E/extraction.json",
+      "parent_receipt_sha256": "42a75b39afad3c4ad1f45e651e6218ea327f56b0c29f753dee5db58fc7b63e5b",
+      "source_qa_sha256": "f1136515738cf647cd780e40aed14e7f01eef5dd3f86f545785d01c2db739503",
+      "sealed_context_sha256": "24f816ffe6897c7bb3b0d08f67e0d1a885709830cf3b5926c1954c8328860678",
+      "participant_reports_sha256": "5908ef3a838a4c35e68a2dd27af86d0e1b834b8caf73b3b22d4e94ed9b42e9d0"
+    }
+  },
+  {
+    "participant_id": "P05",
+    "response_id": "unreferenced-3c6b96626e115b43",
+    "question_id": null,
+    "role": "unreferenced",
+    "source_sha256": "d785b0e66d8a4408b28ab6d463aec2618012942bd63908806b97ea9fbbb8a17e",
+    "eligible_interview_training": false,
+    "assigned_condition": "assisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 0,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P05/clips/unreferenced-3c6b96626e115b43/extraction.json",
+      "parent_receipt_sha256": "2c3afa8be1cc2a741402e4306e5e21e28b10368605cb5b0041c6471e33c4ed5f",
+      "source_qa_sha256": "d03e1685faf609b3402686b89d71723473a348cc56b9ad16b902e90e07044774",
+      "sealed_context_sha256": "417ac11739a20d5720534efedc9d9ec5b1110fc5dd12c9fad9c88b387bcf082b",
+      "participant_reports_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  {
+    "participant_id": "P06",
+    "response_id": "122431C1-5368-46BB-BC95-4F9ABB5BBC97",
+    "question_id": "behavioral-03",
+    "role": "interview",
+    "source_sha256": "65679f0a45cdde35d3e69df1900c9b58852a8fdba65f67118fa5837b50376063",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 9,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P06/clips/122431C1-5368-46BB-BC95-4F9ABB5BBC97/extraction.json",
+      "parent_receipt_sha256": "89b87397230a6f54e7ce140f18cc144f5c557e59c348d1e2ed1a02834b21f9a7",
+      "source_qa_sha256": "33352bf76ad989454d6aceb10880b460d2bde52555a201d4ce17b588d07e732b",
+      "sealed_context_sha256": "04251edcecbc638a950c7d1864afd05a50e38b9e0610002fb8f0618e3a6f70a1",
+      "participant_reports_sha256": "940fe90696293108b7b07062bcb16fb6666cf1b9b77a94c1fcf7d04140292cf6"
+    }
+  },
+  {
+    "participant_id": "P06",
+    "response_id": "2D03BB90-728D-446C-A03F-B0D6364D0258",
+    "question_id": "reading",
+    "role": "reading",
+    "source_sha256": "141c549680a18dd8ffe8fcbb3fa7d6c3b4ed01a31f26c6e7f92fc6ab7c18a912",
+    "eligible_interview_training": false,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 9,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P06/clips/2D03BB90-728D-446C-A03F-B0D6364D0258/extraction.json",
+      "parent_receipt_sha256": "36f3b4ee79616eccebb63322f12df02a7fdb288647c31e0a0080be47ec776063",
+      "source_qa_sha256": "3c3c63daf9b7c7131089ce44a409efb3c7ae5045f014f591c4557ff1d0bc9dae",
+      "sealed_context_sha256": "03c3bbd464e2fbda75ab0b63b18c049744596c817dfe0aced615e8b90f665411",
+      "participant_reports_sha256": "176fbc8b06a62a83da8dfef0377273f72b70e27dff91ae4160bb8ac8aabde349"
+    }
+  },
+  {
+    "participant_id": "P06",
+    "response_id": "329CBE53-1ADD-4CC6-ACFB-DC5487905446",
+    "question_id": "behavioral-01",
+    "role": "interview",
+    "source_sha256": "493509f0c186476d638fee4fc6f17a94611b8b01f888755a80249db9b33c74b6",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 12,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P06/clips/329CBE53-1ADD-4CC6-ACFB-DC5487905446/extraction.json",
+      "parent_receipt_sha256": "66b482ba932917641a2e3453b34fc3eb6d12f50bc798ac8e49af88b7cb0bd69c",
+      "source_qa_sha256": "1b8529826193c7d92ac5f2e51f5eae20b00562cbacdf2a8eb31bb2ad7d72276a",
+      "sealed_context_sha256": "48dd2b83cfcc768b4f28938b53af94170bc71cf460ac36f83fd32da7fbdbb438",
+      "participant_reports_sha256": "3f8a525421a04774668b7c598cd5b13a67fde8851b13e806ca6921249c644945"
+    }
+  },
+  {
+    "participant_id": "P06",
+    "response_id": "3BC4A4AE-7E89-4E80-A00A-23F67B0EF723",
+    "question_id": "fermi-03",
+    "role": "interview",
+    "source_sha256": "67fa96a349b52ae901a1132ac32f8968550961da2a7bffc96504862730f67596",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 9,
+    "uncertain_report_events": 1,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P06/clips/3BC4A4AE-7E89-4E80-A00A-23F67B0EF723/extraction.json",
+      "parent_receipt_sha256": "f90f72b1dd60c37466502b1d823015b1c974bf3d82ef993ddb165fa407693e03",
+      "source_qa_sha256": "eccccda5099eeafeeebcb20c67169f33ce8d53db932e7d1049e7676c44719dfc",
+      "sealed_context_sha256": "f35371c5350f6e061bedd68ac4823d038aacaea3c90c75ead9d2f0ed76ce0c5e",
+      "participant_reports_sha256": "5170f6bf9fd30c28eb97686f242f2c2a1b58162f9b2d374720e42e54da3161fa"
+    }
+  },
+  {
+    "participant_id": "P06",
+    "response_id": "3BD1DFF0-2903-43F4-A8DA-1E57CECA4690",
+    "question_id": "fermi-02",
+    "role": "interview",
+    "source_sha256": "1b6843c3dff24ae5d81a3623569250c23cc9fdf6faaf64016c2ca9c985b95cf4",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 7,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P06/clips/3BD1DFF0-2903-43F4-A8DA-1E57CECA4690/extraction.json",
+      "parent_receipt_sha256": "0b88b8cedfcc50b1551fc79d34c18efcc599ea560880d1527e60a262d1569c71",
+      "source_qa_sha256": "00c1402e32d7f185b67d1ab9985f036b2c1c27e014949f0f473dbcd4bdb8033d",
+      "sealed_context_sha256": "d0f240fe5275fc5fadb1dcbf995839c21b601a7dbb2ad77346d2c237b7d2896e",
+      "participant_reports_sha256": "53b577f4261f89d581eb473c2ff1706a498e34a7493c349b3c77f2437282662f"
+    }
+  },
+  {
+    "participant_id": "P06",
+    "response_id": "59DE75D3-E739-4484-89FC-2968714EFFDF",
+    "question_id": "case-03",
+    "role": "interview",
+    "source_sha256": "e103b6430fbed59eb3287e7045492fe0f8a2ef0312331820167cb2a7e8d9cbf0",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 8,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P06/clips/59DE75D3-E739-4484-89FC-2968714EFFDF/extraction.json",
+      "parent_receipt_sha256": "79f630f40627a1fd82cde4a70996fac81115d059e07bf1a5036c2e9e14408b77",
+      "source_qa_sha256": "fe80d8c4ed9879fd62bf0fd8f7bf243cff9d6f0c7460cdc737e0a5a92f33563e",
+      "sealed_context_sha256": "1dbbbba1a8ed2da9e9e7b71392fe597b845fe91edb43629e8081515993bd7170",
+      "participant_reports_sha256": "064e1ebe5981bf8309a414a10360a269145f76dd92b2945ae96198197c150a12"
+    }
+  },
+  {
+    "participant_id": "P06",
+    "response_id": "7DF8B827-22EC-4EA6-824D-8714E84B0264",
+    "question_id": "behavioral-02",
+    "role": "interview",
+    "source_sha256": "f950b48ee10e6484baa5580c3fd7d11fdffa00d68aec0d206a7fc09b0d98bbb4",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 14,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P06/clips/7DF8B827-22EC-4EA6-824D-8714E84B0264/extraction.json",
+      "parent_receipt_sha256": "31902620576875632b12404dc6468ed2ba0ec4741f981903ebe2d41ce69c1b42",
+      "source_qa_sha256": "4d71fa0b025594dc1211258b47cd6af490b008ba0a89bfb5b64fa56791f0c883",
+      "sealed_context_sha256": "99eedafa01dc8a8fdd4e4976dca39cc4c3191980a04710fff2eec36320ee77af",
+      "participant_reports_sha256": "83bd593ca60325286e15974fb42057c4276cefdebf16ba6ab450a60df89412ac"
+    }
+  },
+  {
+    "participant_id": "P06",
+    "response_id": "89640D2E-86B4-4BAB-BDAF-9899BE251D55",
+    "question_id": "case-01",
+    "role": "interview",
+    "source_sha256": "0bd7690337098a2433e7e79c2d184e34b88643523cb0bc67acaabc9a5bf30989",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 7,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P06/clips/89640D2E-86B4-4BAB-BDAF-9899BE251D55/extraction.json",
+      "parent_receipt_sha256": "8464254050bf17c2a6bc493527d0cf3dabd1b18ba8929e6e400c76efd540e4f1",
+      "source_qa_sha256": "e6cc99fadf6627412dc13a42e18774cb9dfad6b0a1d66580b42e6cd88ad544ae",
+      "sealed_context_sha256": "0fb4485f0cbfbe07cc95308f06aba72d45a5fdd795be0e070612d62c205a0832",
+      "participant_reports_sha256": "826c5791ee8c24a528ba3f8e8a1d52d966854830e03f3fad89cbc9ba0ab0c7dd"
+    }
+  },
+  {
+    "participant_id": "P06",
+    "response_id": "8977E40A-FC6A-4940-B09D-A5F0959692FD",
+    "question_id": "logic-01",
+    "role": "interview",
+    "source_sha256": "fbe18009082bc1de48724ae0c1748686396e79d6680c8c86be9b9220bdeae252",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 3,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P06/clips/8977E40A-FC6A-4940-B09D-A5F0959692FD/extraction.json",
+      "parent_receipt_sha256": "21d03198786fc74809c4e84d7e7da042de990aa441c1608ecb64e5e0995db591",
+      "source_qa_sha256": "258e14609deb18bc0bc89c9750458e039a08f1adf6fbbc4539453414d01b11b9",
+      "sealed_context_sha256": "129827fef7c438fb466fa184e60a7dc521a68692b99f5b167ba30403707f8c6d",
+      "participant_reports_sha256": "29933f7fae474357eabf961915bbc3cbe77e6c14cc848895376eab5e83334862"
+    }
+  },
+  {
+    "participant_id": "P06",
+    "response_id": "8CBED6A3-3B99-4071-A604-8683386B164F",
+    "question_id": "logic-02",
+    "role": "interview",
+    "source_sha256": "44130404b9c056a2be1756df08e745eeb9bde2498230a581f14b3dd08e9d84b2",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 12,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P06/clips/8CBED6A3-3B99-4071-A604-8683386B164F/extraction.json",
+      "parent_receipt_sha256": "13a16838d5a60b4e6734470ecc897b74bcf5c4368147ad88abc638c1cf0f59da",
+      "source_qa_sha256": "7ad0d06b20e98812d2d2a93693fbb2e0eba80388561666c04ed335d5024ed12e",
+      "sealed_context_sha256": "bc438372e94cc4ba4bf3d1942286acd3c8122be7d3b5eb87bf61053eb32bf7cd",
+      "participant_reports_sha256": "27f99963e65cb9cd7e1e9f1d9859553f09218865fc9b60a1fa0869545bf70b45"
+    }
+  },
+  {
+    "participant_id": "P06",
+    "response_id": "91ECA88B-8EB2-4C82-854F-07A39292CF25",
+    "question_id": "logic-03",
+    "role": "interview",
+    "source_sha256": "af144c7a326aa4691f70044f1900c520585d66e9c115fa83fa8439374817d82f",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 16,
+    "uncertain_report_events": 1,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P06/clips/91ECA88B-8EB2-4C82-854F-07A39292CF25/extraction.json",
+      "parent_receipt_sha256": "2e4b53502c9ba2954bb40cb0e473d8b6647e18f7b0e26e566e5c82c120493748",
+      "source_qa_sha256": "637792c98f9e8769a3988abe40a38a4566873f0946d00d45d04dfb083de37c61",
+      "sealed_context_sha256": "a5e5e75de84bff884d6fca90aa5998e206f3f55b1de55637f6e4db0f710dbe38",
+      "participant_reports_sha256": "35a946405439f013ef3f0ce03c1fd877065b12e4b8853bd317089c3e7019d361"
+    }
+  },
+  {
+    "participant_id": "P06",
+    "response_id": "91F1E0E6-4705-4A33-9E74-C0D55F12D4CA",
+    "question_id": "case-02",
+    "role": "interview",
+    "source_sha256": "72ff0b4ed7d42c5316d70aae00508775c03685c0c3c01e1a1c2501f0e484f8d3",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 5,
+    "uncertain_report_events": 1,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P06/clips/91F1E0E6-4705-4A33-9E74-C0D55F12D4CA/extraction.json",
+      "parent_receipt_sha256": "a745c32ec4841edeb00ddebb0af507e76ddb714e65755c2162c084a4a85cf26a",
+      "source_qa_sha256": "61de1a35441ff92065dfcc0ee4e296c1d4c098116633a0ff71cf3ecbf30f86fe",
+      "sealed_context_sha256": "2b40ae1c2841e1b771a5fc3f8606b673de884b995058c6d89ad762984bdf673f",
+      "participant_reports_sha256": "2dca1c567bb82c5c8412edddea94f2762275cf0439405ad657b87db91e9bbb7e"
+    }
+  },
+  {
+    "participant_id": "P06",
+    "response_id": "A0C35E88-15A4-47E2-A653-9EFF8F7AAE12",
+    "question_id": "practice",
+    "role": "practice",
+    "source_sha256": "dd4958463459c123f10e8bf701973636f4755982cdc8272fd74646b74ab55af2",
+    "eligible_interview_training": false,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 1,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P06/clips/A0C35E88-15A4-47E2-A653-9EFF8F7AAE12/extraction.json",
+      "parent_receipt_sha256": "c5f622722d90958a5016b96af485714b9731890b50f4ee4bf567fa7a63f2861b",
+      "source_qa_sha256": "43000bcfbd646d2351da7cfa25313fd2a0b6a1681c1771bd1fc5a457a50ae7ae",
+      "sealed_context_sha256": "ceab55313134c5058d0200098fec37a7a81f5a764dbffb9529cb3fefb2d63a92",
+      "participant_reports_sha256": "187146dc3578f7b071e4664c67860461b2a0a8c219496bc67b3ab85e7e6a6423"
+    }
+  },
+  {
+    "participant_id": "P06",
+    "response_id": "BE25365F-F5C5-4D9C-8100-8DAE999157B1",
+    "question_id": "fermi-01",
+    "role": "interview",
+    "source_sha256": "e4b1343898d9a3c2fdcb090c05aa0e514c00e4266bf6ff32c784b60519f12533",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 8,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P06/clips/BE25365F-F5C5-4D9C-8100-8DAE999157B1/extraction.json",
+      "parent_receipt_sha256": "4a310c6e8a1d1e8d9e31320f11b9b6074a610b508daa9881774f4c5cd6c83ed1",
+      "source_qa_sha256": "04ca8337cd85a5098124984ede0f42d448bbbf55bb00184d37a5c8751087eca0",
+      "sealed_context_sha256": "e330f8e346771e9125c2866f7891db006406e4659b0a6d77adbf468c50ca8b53",
+      "participant_reports_sha256": "39c632d9e04a92134321e51cc91c7e8308ef0e80ea3a890835879ee029b39105"
+    }
+  },
+  {
+    "participant_id": "P06",
+    "response_id": "unreferenced-f691e8c923b70aab",
+    "question_id": null,
+    "role": "unreferenced",
+    "source_sha256": "e4c968fe72ca6ecea22cb5c0435a0f37c9900c4b45899b25d2b20c0e0c9a9e5f",
+    "eligible_interview_training": false,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 0,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P06/clips/unreferenced-f691e8c923b70aab/extraction.json",
+      "parent_receipt_sha256": "39403b84cd6e8a7bab2767a0488a066d91a19eba1f855b06e2a54c29357100ff",
+      "source_qa_sha256": "9ae19f66fbd458e2a63a4671a8a20503398c3c315677fb1f541e9cf2b463c122",
+      "sealed_context_sha256": "00b8eab9473a79ac7bb398106743f90aca925f97c44d441e683f14bf562fb3b5",
+      "participant_reports_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  {
+    "participant_id": "P03",
+    "response_id": "214F1E7B-39F6-4C51-94D6-A30DB0C6BB4A",
+    "question_id": "behavioral-01",
+    "role": "interview",
+    "source_sha256": "6e7976eec4a291076477cd8b945dafa3ff2031b649ef0ae798404c9cc14ea2b3",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 11,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P03/clips/214F1E7B-39F6-4C51-94D6-A30DB0C6BB4A/extraction.json",
+      "parent_receipt_sha256": "3ac019617f9c5e8b2e24a564af0564ad033d66b68971f0b83efe017f9fa7c61f",
+      "source_qa_sha256": "09713c4ccc33223b88d2135c69007a993bc7a4e8e6d7cf7f719399deadf98084",
+      "sealed_context_sha256": "754ad4764b0230bcbed42f4db7bffb2a8d133497421511119ec3edae7e3a7aef",
+      "participant_reports_sha256": "2a806a59c002c1dc84254faba9adb3311c19a70e083465e9339feb1cad11ea62"
+    }
+  },
+  {
+    "participant_id": "P03",
+    "response_id": "21804EDF-9D62-4341-9076-D3EA22541717",
+    "question_id": "behavioral-03",
+    "role": "interview",
+    "source_sha256": "664663ca93b4ae83de3307a6a98f6c828e8edd0d7d481755f0209fcb1551b203",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 15,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P03/clips/21804EDF-9D62-4341-9076-D3EA22541717/extraction.json",
+      "parent_receipt_sha256": "9fdcefab2a4c4a180414f6ff0fbc6bf9193aaa52e2c830075d24044e391efba9",
+      "source_qa_sha256": "f1c6cff7e32723fc410059005423640eacd1e7f008c3be7ba27d250bb329164a",
+      "sealed_context_sha256": "18d0d2069c9becc1da54c864798dd72f7bb9c60f87ffd432a221e355dbfcd655",
+      "participant_reports_sha256": "a3701316e37ccd2948f75d00d9bc528638efe43cb09c3385a8bb62bf5577a042"
+    }
+  },
+  {
+    "participant_id": "P03",
+    "response_id": "26DFA41D-976A-4EFB-85B8-6AC955515717",
+    "question_id": "practice",
+    "role": "practice",
+    "source_sha256": "feaddc754e3ef20b335b4c6d5968692a8936ab96e5f3cd26ded8f23c1d3b62b9",
+    "eligible_interview_training": false,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 1,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P03/clips/26DFA41D-976A-4EFB-85B8-6AC955515717/extraction.json",
+      "parent_receipt_sha256": "415c5c1098c3e7b48da069753ec53ceaba7d7a222651d4fa8aa98f36ea1f4f99",
+      "source_qa_sha256": "e09878013aaef4f6615ef8c27c43721099ce343eedb42549112876e2509d34b2",
+      "sealed_context_sha256": "c256c714412a3008b387d54e99a716ddfb17d4a0f3644d659236f73c968a0491",
+      "participant_reports_sha256": "862de79ec6d1f10cf72167e0c6d22f666a31642b8934b1f38efa1526d18809ac"
+    }
+  },
+  {
+    "participant_id": "P03",
+    "response_id": "420AD4C3-D1D1-4064-999E-90C8C819F140",
+    "question_id": "reading",
+    "role": "reading",
+    "source_sha256": "958d2d0ccce9b756d3e5370d862260f42fbbca79fbb37958e14e05371af58cb3",
+    "eligible_interview_training": false,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 9,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P03/clips/420AD4C3-D1D1-4064-999E-90C8C819F140/extraction.json",
+      "parent_receipt_sha256": "c94d01885579308d528f03ab2ff41c8d5d8d911c533769180916bedc1792c016",
+      "source_qa_sha256": "efe96a87f7daaab2a34064b980afa1c174bd7b323deaa097fde3adf366d59e18",
+      "sealed_context_sha256": "40fdea5876477f93a0e1c40c238c0b5fea9a1c73ad41045da62b43f0adc34078",
+      "participant_reports_sha256": "f51eecd91970a47077ba171ffc80729877da3b83c25e8650a0150d505fe026ba"
+    }
+  },
+  {
+    "participant_id": "P03",
+    "response_id": "46EDA2C8-6425-409E-9243-853AEC1CA0FA",
+    "question_id": "fermi-01",
+    "role": "interview",
+    "source_sha256": "0ee739f6d7199ce179b5cf9053b1457532be911fce3969fc2989efd1d40f1c5c",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 9,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P03/clips/46EDA2C8-6425-409E-9243-853AEC1CA0FA/extraction.json",
+      "parent_receipt_sha256": "5dd7ff3c21912eac5683ccc5dbb8515340e9d05b38a6ed197fdc1b5e9511816c",
+      "source_qa_sha256": "1eda54bc3cfb01b3a90aa4f1cd6db7a9b0decbbe052e1ac416ce75ea1981a473",
+      "sealed_context_sha256": "e4105a653e6fb79c723a11a4674fb907bce0eea784fd049d6cc9f2c3728a5fad",
+      "participant_reports_sha256": "5e27f2f4dda5d69f45fa6ecb15d4c6521990312bf78df05497c4be85d1857bf7"
+    }
+  },
+  {
+    "participant_id": "P03",
+    "response_id": "4A834FCD-1FFB-4F5A-9EF1-98FF55FACC05",
+    "question_id": "case-03",
+    "role": "interview",
+    "source_sha256": "65a415dc998e647828a227b41b6f3c90bfb97415710e04179fa73086b6ab96e0",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 7,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P03/clips/4A834FCD-1FFB-4F5A-9EF1-98FF55FACC05/extraction.json",
+      "parent_receipt_sha256": "5e7f08f52e1cb3daa3dc531a553b593d8cf84e622b745ed94831713695e4a1b1",
+      "source_qa_sha256": "a9fadeb250051d1f4228fb65cc248af75d064a810251202026cda29c10903205",
+      "sealed_context_sha256": "186bded98af31e7466e88124687ac768e5df15838b6562ad91faed3c31cbdd99",
+      "participant_reports_sha256": "6da9db34749491c05fe9c32377e3db5b8ef13336187a88f906cb9166bfc6003a"
+    }
+  },
+  {
+    "participant_id": "P03",
+    "response_id": "5281A06A-98F0-4E35-BAB4-63781F4637C4",
+    "question_id": "logic-01",
+    "role": "interview",
+    "source_sha256": "d304fca767369a181e019d6aaacf91f34035ca6ed792e4672cd8df389f4a33f4",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 3,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P03/clips/5281A06A-98F0-4E35-BAB4-63781F4637C4/extraction.json",
+      "parent_receipt_sha256": "a81f310d2c74057d6e9cb27d66018df73d44660dfb04a92fff6bb7cf6aeefb03",
+      "source_qa_sha256": "8b691a854dda7393dd4e6582ca25bd83135494914a638dcedb775ca7f6719a4d",
+      "sealed_context_sha256": "57edfb073836d05076b326939b234a35fbb6f2e527b4f46e78bcf70641ef31e6",
+      "participant_reports_sha256": "3308c1565b38393bf3c4b5e1acae76801348a4911f6dd37c8779e37482086e46"
+    }
+  },
+  {
+    "participant_id": "P03",
+    "response_id": "664F5A1A-B08B-4BA8-A5C9-366E24D7849B",
+    "question_id": "logic-02",
+    "role": "interview",
+    "source_sha256": "c9171a1744d5555a98b851d21a9cbacd75d21fc76746e52da7cadf911798e9c3",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 20,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P03/clips/664F5A1A-B08B-4BA8-A5C9-366E24D7849B/extraction.json",
+      "parent_receipt_sha256": "39c107de1bfd3ad894fdaf11a4614b52fe28ed3d964e7cbc6f89e7824c0884f4",
+      "source_qa_sha256": "13ad759c92b8aec198cf00dd4bfdfd311326d660c4eacc9ccee7b5001f81e133",
+      "sealed_context_sha256": "eb9681f0fa9527e6c6405a2d93527f65d5534bce00afd30cfe5a29be90cd6f9b",
+      "participant_reports_sha256": "52ac9582c41c08700a61747f58ba2666436653096785dea4e33a70e5a33e0e08"
+    }
+  },
+  {
+    "participant_id": "P03",
+    "response_id": "677AEC12-75E9-4737-9260-5435EC4B4D4A",
+    "question_id": "case-01",
+    "role": "interview",
+    "source_sha256": "fc181c973d72b5ed1690fc5c69bcabf6c84b97fff7221f87d59d1865f89bd9fa",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 13,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P03/clips/677AEC12-75E9-4737-9260-5435EC4B4D4A/extraction.json",
+      "parent_receipt_sha256": "a20a87a24cc2b1f984932113015c0282e4ef618b3349c357357e76a082708f2b",
+      "source_qa_sha256": "19968109540fa05b002eabbb1629728b86416c1945499fa650723fec7e006d6c",
+      "sealed_context_sha256": "e2a53b62c8bebfa764092aaf735d28fb903748c37974470d75fd9cb0b96c7e54",
+      "participant_reports_sha256": "76b9e487c7838cf1924588616ec98e323daa25ff9c62b4fe9e6b976b9b389198"
+    }
+  },
+  {
+    "participant_id": "P03",
+    "response_id": "7F82D0A0-BA00-47D2-A5A1-38AA59EC3386",
+    "question_id": "case-02",
+    "role": "interview",
+    "source_sha256": "a2404c689194355f070deb043a97b71874e80885a24a37efa3aa5bca74dd3668",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 13,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P03/clips/7F82D0A0-BA00-47D2-A5A1-38AA59EC3386/extraction.json",
+      "parent_receipt_sha256": "ce550800fe15469fc67a07138a764f70b8a4a2632e4122d0cfc6c8eed6a39b16",
+      "source_qa_sha256": "236bf199f71816605cf26366f116677c74266c2fe72bfd1daf4148a0eb3c1a6c",
+      "sealed_context_sha256": "bcf5851c621f004e89d8220be26bd035db3afdb0632e5eae6aec3302373667bc",
+      "participant_reports_sha256": "592efa200d864d0897d3f71afae90bb93dabebb33c69ac077e84806b59ee4f7a"
+    }
+  },
+  {
+    "participant_id": "P03",
+    "response_id": "9D4809D2-D8E3-4BE2-B1C8-EF35921EF5A5",
+    "question_id": "behavioral-02",
+    "role": "interview",
+    "source_sha256": "1f2347f4ae8ee6f690a0daf877267b6126079e1f8b033b01c9c5267e83bacc2d",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 8,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P03/clips/9D4809D2-D8E3-4BE2-B1C8-EF35921EF5A5/extraction.json",
+      "parent_receipt_sha256": "91000cb1d5df44df14182c18e72dc828681095904db44c9aeced751f40b9a5af",
+      "source_qa_sha256": "13494e905b77f657cbfc4df3ac254a2c10907104fd1ce8f9fdf86087158fae30",
+      "sealed_context_sha256": "83e055878152f8ad777c693ea2194c06001dabed8e7636fe2023f16a9060ed4a",
+      "participant_reports_sha256": "52cfe9581c7bb354da8b965934bd1257549974dfd4e023f5578e2f4f4dd45f71"
+    }
+  },
+  {
+    "participant_id": "P03",
+    "response_id": "CADA0058-2ABE-479D-B345-766250B90F29",
+    "question_id": "fermi-03",
+    "role": "interview",
+    "source_sha256": "552933cb08c6d1cc6c3a8b96cca419e770acdfc11101464f4eccb00dd23b7cb7",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 9,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P03/clips/CADA0058-2ABE-479D-B345-766250B90F29/extraction.json",
+      "parent_receipt_sha256": "9453ea048c17cdb49a56ff4035c644a57dd51b81734f69b38c75fe011b20689e",
+      "source_qa_sha256": "cc5c5c055a563c27e9cdd59b4888621188ba50518c2dd008a33da7359ec3ab78",
+      "sealed_context_sha256": "cb077c5f4d637864c4c6245bcafbee33d6edb6f7d35c6f6d7fcaa36d511ba96f",
+      "participant_reports_sha256": "f1cdfe7356add622d462aaa1e1ba9e8aa62496b72bdbf5bc3853faf6fb162ed0"
+    }
+  },
+  {
+    "participant_id": "P03",
+    "response_id": "D8C0FAC1-AC1A-45E7-A75E-E5BA822EC145",
+    "question_id": "fermi-02",
+    "role": "interview",
+    "source_sha256": "c5baf8e5f314da2d2503c53903e18b6ee2590247daa97d1b3c1b6d8904dd0b28",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 10,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P03/clips/D8C0FAC1-AC1A-45E7-A75E-E5BA822EC145/extraction.json",
+      "parent_receipt_sha256": "ab06b8dde77d5c800b7b57371858f937be3969110095a6784783191a5704c8c5",
+      "source_qa_sha256": "e7cd5ad84967ddd59519e10c0dd6170747f55472b6a6c94484f08035f1828969",
+      "sealed_context_sha256": "319a2e5b90f3cbfb794ce35850b9ea18b3a1631123863d479754be9588ba9ac1",
+      "participant_reports_sha256": "792f1971f52a99e46ea8387092b3cdc02429533a7593a69a1578978d701b1696"
+    }
+  },
+  {
+    "participant_id": "P03",
+    "response_id": "DDEFCB2B-7310-406D-944D-05A804652D64",
+    "question_id": "logic-03",
+    "role": "interview",
+    "source_sha256": "7e39a1b615efa78c8ce8c5a2f7b18e3832eb7940f41a27df046fdf0a703dab78",
+    "eligible_interview_training": true,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 34,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P03/clips/DDEFCB2B-7310-406D-944D-05A804652D64/extraction.json",
+      "parent_receipt_sha256": "8f3655a744d69b01864be1bff39e025b9f9bc758f9751c0f4f17ecf2efccaa3a",
+      "source_qa_sha256": "da92b2bcb2533467ad0aa9230c88577df48d83d1f63e2ef59ead6cc5e7282dbd",
+      "sealed_context_sha256": "691af4e683a0cc7bda78dd5a07b77c12fd0cc567aee7ecfd777d340265d7eaa2",
+      "participant_reports_sha256": "00f723412ba60701f7fb0edb6f2ccb821df0c75d55a00480771ba8b0b081397e"
+    }
+  },
+  {
+    "participant_id": "P03",
+    "response_id": "unreferenced-68623754c26bc8f2",
+    "question_id": null,
+    "role": "unreferenced",
+    "source_sha256": "b094d68f952881f91373f0c6fb638c1341c2e4f7607ad1cf782643db4273be36",
+    "eligible_interview_training": false,
+    "assigned_condition": "unassisted",
+    "assignment_source": "researcherAssigned",
+    "substantive_report_events": 0,
+    "uncertain_report_events": 0,
+    "provenance": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P03/clips/unreferenced-68623754c26bc8f2/extraction.json",
+      "parent_receipt_sha256": "799fc56463ceebc3732a5f1127d0df89054650c25f1bcc46e81fbee450b3b4ef",
+      "source_qa_sha256": "4fd60e364df46a6eab2df98c55a82c0c6daf2202328a079978bb7eb238c55a56",
+      "sealed_context_sha256": "0b3a917b5e6de2089bac97364a56825827273be960fe8ece36b3e55af4974d20",
+      "participant_reports_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  }
+]

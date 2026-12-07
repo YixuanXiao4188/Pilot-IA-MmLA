@@ -1,0 +1,66 @@
+{
+  "status": "all_canonical_source_batches_finished_with_preserved_raw_partials",
+  "completed_utc": "2026-12-07T13:29:11.395921+00:00",
+  "new_source_exports": 6,
+  "canonical_new_recordings": 90,
+  "sources": [
+    {
+      "name": "P06",
+      "status": "partial",
+      "canonical_sources": 15,
+      "batch_file": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P06/batch.json",
+      "batch_sha256": "dbd1cec4b0dda0f7b00770a3948e68417052d99994f6912ed68e908fc496dd63",
+      "actual_failures": [],
+      "source_recovery_declared": false
+    },
+    {
+      "name": "P03",
+      "status": "partial",
+      "canonical_sources": 15,
+      "batch_file": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P03/batch.json",
+      "batch_sha256": "e6c84e8e06c9a3348558ed44cd502c35e208f8b8a7c983932ef14830f8f21769",
+      "actual_failures": [],
+      "source_recovery_declared": false
+    },
+    {
+      "name": "P04",
+      "status": "partial",
+      "canonical_sources": 15,
+      "batch_file": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/batch.json",
+      "batch_sha256": "86fe3742ba6f8d1f640dcfc390c5b1b7afa2673a895f31e5579968536a2f54c1",
+      "actual_failures": [],
+      "source_recovery_declared": false
+    },
+    {
+      "name": "P05",
+      "status": "partial",
+      "canonical_sources": 15,
+      "batch_file": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P05/batch.json",
+      "batch_sha256": "9e3a51f9dd7e91e1c9a893fa2e557a265c71a9b9711dd2a761731bfaef655542",
+      "actual_failures": [],
+      "source_recovery_declared": false
+    },
+    {
+      "name": "P02",
+      "status": "partial",
+      "canonical_sources": 15,
+      "batch_file": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P02/batch.json",
+      "batch_sha256": "44369e588594e9e43cb305290c9131605907112cdeb6cf3e40338d888ecdf37a",
+      "actual_failures": [],
+      "source_recovery_declared": false
+    },
+    {
+      "name": "P01",
+      "status": "partial",
+      "canonical_sources": 15,
+      "batch_file": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/batch.json",
+      "batch_sha256": "87204bc095b6346ef13ef572310f0a00074912af6be3a44dd48c41d7e399d8da",
+      "actual_failures": [],
+      "source_recovery_declared": true
+    }
+  ],
+  "original_queue_status": "finished_with_failures",
+  "original_queue_failure_history_preserved": true,
+  "reconciliation": "The original queue correctly recorded the0B export-level audit failure. Later scoped admission plus one separately sealed timing/audio recovery finished all15 original0B sources; no original failed audit/receipt was rewritten.",
+  "original_queue_progress_sha256": "91d0cef2a626af22128a9d297d83a9102addc3e72bb5ce15c14cd18b935b557a"
+}

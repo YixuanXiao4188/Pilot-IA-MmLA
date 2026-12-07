@@ -1,0 +1,84 @@
+{
+  "id": "R08",
+  "citation": "Schnadt, M. J., & Corley, M. (2006). The influence of lexical, conceptual and planning based factors on disfluency production. Proceedings of the Annual Meeting of the Cognitive Science Society, 28,750–755.",
+  "doi": null,
+  "doi_status": "No DOI established from the paper or institutional record; use the repository permalink, not an invented DOI.",
+  "publisher_url": "https://escholarship.org/uc/item/9337x2hk",
+  "full_text_url": "https://martincorley.org/offprints/schnadt.corley_06.pdf",
+  "source_file": "sources/R08-Schnadt-Corley-2006.pdf",
+  "text_file": "sources/R08-Schnadt-Corley-2006.txt",
+  "version_and_access": "Author-posted six-page proceedings paper with a UC eScholarship cover sheet, 7 PDF pages total, printed pp.750–755. Retrieved 2026-12-06. eScholarship marks the proceedings item peer reviewed.",
+  "read_coverage": "All content pages(PDF 2–7), cover metadata, both Methods/Results, Tables 1–4, General Discussion and references read. Table 2 was additionally rendered and visually checked (sources/R08-table 2.png).",
+  "question_and_evidence_type": "Two elicited-speech experiments manipulate naming accessibility and path-selection demands. Causal task-manipulation evidence for local surface disfluency; preliminary processing interpretation, not latent thinking-state classification.",
+  "design_sample_unit": [
+    "Two separate groups of 20 native British English Edinburgh students. Speakers described a moving red marker's route through pictured-object networks to a hidden confederate listener. A marker traversed each network in 30 s; speakers had to keep up, use complete sentences, and could not obtain listener requests for clarification.",
+    "Experiment 1 used high-frequency/high-name-agreement versus low-frequency/low-name-agreement targets: the two lexical attributes deliberately covaried.720 target observations minus 29 unnamed targets left 691 analyzed.",
+    "Experiment 2 counterbalanced clear versus Gaussian-blurred versions of the same lexical targets while holding naming properties relatively constant.960 target observations minus 23 unnamed targets left 937 analyzed. A secondary analysis examined one, two or three possible connecting paths in suitably counterbalanced experiment 2 items."
+  ],
+  "feature_operationalization": [
+    "Manually code filled pauses(uh/um), prolongations(e.g. lengthened articles/prepositions), and repairs(repeats/corrections), distinguishing immediately pre-object-name positions from path-description and utterance-onset positions.",
+    "Primary outcomes are target-position disfluency proportions/category occurrences, and secondary path outcomes are mean numbers of disfluencies per path utterance. These are different denominators and cannot be pooled without redefinition.",
+    "First author coded; 20% of data were independently checked, with 84% agreement in experiment 1 and 87% in experiment 2; disagreements adjudicated. Percent agreement is not a chance-corrected latent-state validation."
+  ],
+  "reference_or_label": "Ground truth is assigned lexical/name-agreement condition, visual blur condition, or count of candidate paths, plus auditory surface annotation. No independent label establishes that a particular disfluency equals thinking, nor which internal processing stage caused it.",
+  "verified_results": [
+    {
+      "finding": "Experiment 1 low-accessibility targets elicited more pre-name prolongations.",
+      "value": "F1(1, 19)=25.33, p<.001; F2(1, 34)=24.83, p<.001",
+      "anchor": "PDF p.4 / printed p.752, Table 2 and Results"
+    },
+    {
+      "finding": "Experiment 1 filler contrast did not reach conventional significance in the participant analysis, though it did by items.",
+      "value": "F1(1, 19)=3.23, p=.088; F2(1, 34)=6.43, p=.016; only 27 fillers(7 high/20 low) versus 160 prolongations",
+      "anchor": "PDF p.4 / printed p.752"
+    },
+    {
+      "finding": "Experiment 2 blurred targets elicited more pre-name prolongations, but not reliably more fillers or repairs.",
+      "value": "Prolongations F1(1, 19)=7.14, p=.015; F2(1, 47)=6.68, p=.013. Fillers/repairs all p>.1",
+      "anchor": "PDF p.5 / printed p.753, Table 3"
+    },
+    {
+      "finding": "More candidate paths increased disfluencies per path utterance.",
+      "value": "Means .048,.172,.243 for 1, 2, 3 paths; overall F1(2, 38)=10.6, p<.01; F2(2, 37)=7.74, p<.005",
+      "anchor": "PDF p.6 / printed p.754, Table 4"
+    },
+    {
+      "finding": "Filler path-complexity effect was marginal by participants; blur did not affect path descriptions.",
+      "value": "Fillers F1(2, 38)=3.159, p=.054; F2(2, 37)=5.065, p<.01. Path-description blur comparison F1, F2<.1, p>.5",
+      "anchor": "PDF p.6 / printed p.754"
+    }
+  ],
+  "negative_findings_and_alternatives": [
+    "Experiment 1 cannot isolate lexical frequency from name agreement. Calling it a pure word-frequency effect would overstate the manipulation.",
+    "Lexical/name agreement and visual-conceptual difficulty both produced similar prolongation patterns. Surface subtype does not uniquely identify a processing level.",
+    "The conceptual manipulation did not yield a significant filler increase; the experimental filler counts were low. Repairs did not differ for the naming manipulations.",
+    "Pace pressure, forced complete sentences and pre-object articles make prolongation a particularly available strategy. Blur also increases perceptual recognition difficulty, so do not equate the contrast with general cognitive load.",
+    "Omission exclusions were asymmetric by condition; results describe named targets. Table 2's reported total and subtype percentages are not used here to create a new summed effect size because their event/utterance reconciliation is not explained. Its entries were checked against the original rendering rather than silently corrected."
+  ],
+  "validation_and_generalization": "By-participant and by-item analyses test experimental contrasts, not out-of-person or out-of-task predictive performance. Two small cohorts, one elicitation paradigm and sparse fillers constrain transfer. No threshold, sensitivity/specificity, unseen-person classifier or interview validation was established.",
+  "appraisal_profile": {
+    "target_relevance": "High for local planning/naming displays under specified task demands.",
+    "measurement_validity": "Explicit surface categories and modest double-coding; no latent-state criterion.",
+    "confound_control": "Counterbalanced lexical-target blur manipulation is useful; experiment 1 combines frequency and name agreement.",
+    "independence": "Targets nested in 20 people per experiment; separate participant/item tests, not target-count sample inflation.",
+    "transportability": "Task pacing, syntax and limited population strongly constrain spontaneous-interview transfer."
+  },
+  "feature_decision": "Priority candidate: time-aligned pre-name prolongation and disfluency subtype linked to a known naming/path choice opportunity. Conditional: fillers and repairs with location/task covariates. Exclude a universal filler-count load rule and exclude assigning lexical versus conceptual difficulty solely from a surface disfluency.",
+  "capture_prerequisites": [
+    "Intelligible verbatim audio with human-checked prolongation, filler and repair boundaries.",
+    "Known target referents, word onset, path/choice structure and utterance position; continuous source timing.",
+    "Explicit eligible-target/path denominators, omitted/unnamed-target flags, pace and language context; task-specific validation."
+  ],
+  "paraphrase_anchors": [
+    "PDF pp.3–4 / printed pp.751–752: naming manipulations, counts, category coding and experiment 1 effects.",
+    "PDF p.5 / printed p.753: blur experiment produces a prolongation effect with null filler/repair tests.",
+    "PDF pp.6–7 / printed pp.754–755: path-selection analyses and caution about unique causes and lexical confounding."
+  ],
+  "not_established": "A universal mapping from filler/prolongation to private thinking, processing stage, reading or actual AI use.",
+  "direct_quote_words": 0,
+  "source_sha256": "2410f9d801f46c41ccafc8572747130fcc785e7ad6bc5b972bd7726d022d4b8a",
+  "source_bytes": 643525,
+  "access_date": "2026-12-06",
+  "scope": "Independent literature review of observable thinking/planning/reading displays; no existing extraction code, available features or participant outcomes used to choose the evidence.",
+  "reviewer": "AI-assisted independent speech/planning reading stream; not two independent human reviewers."
+}

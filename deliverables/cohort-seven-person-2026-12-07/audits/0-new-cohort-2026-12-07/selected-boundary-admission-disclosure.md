@@ -1,0 +1,9 @@
+# Selected-region boundary admission amendment
+
+This amendment was recorded before seven-person model fitting or held-out score inspection. It supplements, rather than replaces, the earlier methods and policy snapshot.
+
+Source `P04/ACD3C3A0-2C7D-4860-B1E0-168BA7B8EF2E` finished all raw inference, full-source language derivation, and all three full-source research components. Its original suite completion flag was nevertheless false because the older response-trimmed language summary excluded one draft word crossing its selected response boundary. The source contains 154 timed words and zero unresolved words. The draft word `uh` spans 9.0374375–9.9974375 seconds, crossing the selected-region start at 9.1874375 seconds while remaining within valid full-source audio.
+
+The additional admission policy, `successful-raw-inference-with-selected-region-word-boundary-v1`, requires only the selected language summary to be partial; raw engines, full-source language and full-source research must be complete. It independently recounts the boundary exclusions from the sealed original word intervals and selected-region/audio exposure. Original receipts, partial flags, selected-summary missing fields and raw artifacts remain unchanged. Full-source research measurements are derived on the same five-second source grid; no word timing, target, fitting rule or predictor list is changed.
+
+Independent controls are saved in `selected-boundary-control.json` and `selected-boundary-full-audit-control.json`. The amended implementation passed 445 tests and 154 subtests and was archived in `model-code-freeze-v3/snapshot.json`, fingerprint `28025a1069d2555c8c650f2871783b01df3ce24fa119a9f62fbadd1fb8057ab6`. Earlier snapshots and test receipts are retained. The finalizer now uses these archived v3 bytes.

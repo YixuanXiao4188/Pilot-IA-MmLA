@@ -1,0 +1,37 @@
+{
+  "status": "pass",
+  "created_utc": "2026-12-07T13:31:13.146198+00:00",
+  "source_sha256": "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2",
+  "audio_code_fingerprint": "5a02616242650f19178883f029d86e9f89c79e042edd6706f44aa5cd88ff8808",
+  "checks": {
+    "sample_count": true,
+    "guarded_samples_zero": true,
+    "guarded_samples_excluded_from_valid_exposure": true,
+    "valid_intervals_match_source_bound_proof": true,
+    "all_samples_after2s_bitwise_unchanged": true,
+    "all_unmasked_samples_bitwise_unchanged": true,
+    "guarded_sample_count": true
+  },
+  "invalid_sample_ranges": [
+    [
+      1796,
+      2710
+    ],
+    [
+      4400,
+      5184
+    ],
+    [
+      16728,
+      17686
+    ]
+  ],
+  "sample_count": 2111144,
+  "guarded_samples": 2656,
+  "samples_after2s_bitwise_compared": 2079144,
+  "whole_original_chunks_after2s_compared": 2079077,
+  "first5s_valid_fraction": 0.9667999999999999,
+  "recovered_waveform_sha256": "32a21a0fa50aeac261629dcc3fe133931df215e6e4ddf6d968211a412bdda1c0",
+  "script_sha256": "fadc1d273a9d8dc9f9a927025f9c173784f31be26936b0a4fc84764c523d0e2f",
+  "scope": "Original source decoded/resampled and frozen recovery waveform independently compared; no ASR/VAD/NN, source rewrite or time shift."
+}

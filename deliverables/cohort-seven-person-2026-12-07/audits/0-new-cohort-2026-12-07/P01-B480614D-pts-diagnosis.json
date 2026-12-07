@@ -1,0 +1,281 @@
+{
+  "status": "diagnosis_complete_source_audit_still_failed",
+  "started_utc": "2026-12-07T12:39:28.145196+00:00",
+  "completed_utc": "2026-12-07T12:39:57.732674+00:00",
+  "elapsed_seconds": 29.59072570799617,
+  "source_relative_file": "recordings/interview-B480614D-2852-430A-89F9-89CD0E0B1525.mov",
+  "participant_uuid_prefix": "P01",
+  "source_manifest_declaration": {
+    "sha256": "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2",
+    "size": 239490894
+  },
+  "prior_full_file_hash_proof": {
+    "path": "recordings/interview-B480614D-2852-430A-89F9-89CD0E0B1525.mov",
+    "size_bytes": 239490894,
+    "sha256": "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2",
+    "verified": true
+  },
+  "no_new_media_hash_requested": true,
+  "archive_size_mtime_unchanged": true,
+  "stream": {
+    "index": 0,
+    "codec": "h264",
+    "time_base": "1/100000",
+    "start_time": 0,
+    "duration": 13302416,
+    "frames_declared": 4049,
+    "average_rate": "101225000/3394659",
+    "container_duration_seconds": 133.02416,
+    "container_origin_seconds": 0.0
+  },
+  "decoded_video_frames": 3991,
+  "RGB_conversion_successes": 3991,
+  "RGB_shapes": {
+    "(1080, 1920, 3)": 3991
+  },
+  "first_t": 0.0,
+  "last_t": 133.02,
+  "nonpositive_adjacent_deltas": 1,
+  "anomalies": [
+    {
+      "kind": "exact_duplicate_timestamp",
+      "delta_fraction": "0",
+      "delta_seconds": 0.0,
+      "previous": {
+        "frame_index_zero_based": 31,
+        "pts": 109986,
+        "dts": 93321,
+        "duration": 3333,
+        "time_base": "1/100000",
+        "source_t_fraction": "54993/50000",
+        "source_t": 1.09986,
+        "width": 1920,
+        "height": 1080,
+        "key_frame": false,
+        "decoder_emission_packet": {
+          "demux_packet_index": 87,
+          "pts": 133317,
+          "dts": 93321,
+          "duration": 3333,
+          "time_base": "1/100000",
+          "size": 11603,
+          "position": 1298872,
+          "is_keyframe": false
+        },
+        "previous_delta_fraction": "3333/100000",
+        "previous_delta_seconds": 0.03333
+      },
+      "current": {
+        "frame_index_zero_based": 32,
+        "pts": 109986,
+        "dts": 119985,
+        "duration": 3333,
+        "time_base": "1/100000",
+        "source_t_fraction": "54993/50000",
+        "source_t": 1.09986,
+        "width": 1920,
+        "height": 1080,
+        "key_frame": false,
+        "decoder_emission_packet": {
+          "demux_packet_index": 95,
+          "pts": 159981,
+          "dts": 119985,
+          "duration": 3333,
+          "time_base": "1/100000",
+          "size": 16685,
+          "position": 1493209,
+          "is_keyframe": false
+        },
+        "previous_delta_fraction": "0",
+        "previous_delta_seconds": 0.0
+      },
+      "previous_rgb_sha256": "1f56bd4f609fab80a2b9cce7487d5c08de2768476849e1353881ca748d8d3b6a",
+      "current_rgb_sha256": "f2d13e17b7fa5bb544f7b09f38476ed5f6238025f632d6b44bda284fb5a8439c",
+      "rgb_pixels_identical": false,
+      "adjacent_rgb_mean_absolute_difference": 156.08343505859375,
+      "neighborhood": [
+        {
+          "frame_index_zero_based": 29,
+          "pts": 103320,
+          "dts": 86655,
+          "duration": 3333,
+          "time_base": "1/100000",
+          "source_t_fraction": "2583/2500",
+          "source_t": 1.0332,
+          "width": 1920,
+          "height": 1080,
+          "key_frame": false,
+          "decoder_emission_packet": {
+            "demux_packet_index": 85,
+            "pts": 126651,
+            "dts": 86655,
+            "duration": 3333,
+            "time_base": "1/100000",
+            "size": 10286,
+            "position": 1261568,
+            "is_keyframe": false
+          },
+          "previous_delta_fraction": "3333/100000",
+          "previous_delta_seconds": 0.03333
+        },
+        {
+          "frame_index_zero_based": 30,
+          "pts": 106653,
+          "dts": 89988,
+          "duration": 3333,
+          "time_base": "1/100000",
+          "source_t_fraction": "106653/100000",
+          "source_t": 1.06653,
+          "width": 1920,
+          "height": 1080,
+          "key_frame": false,
+          "decoder_emission_packet": {
+            "demux_packet_index": 86,
+            "pts": 136650,
+            "dts": 89988,
+            "duration": 3333,
+            "time_base": "1/100000",
+            "size": 27018,
+            "position": 1271854,
+            "is_keyframe": false
+          },
+          "previous_delta_fraction": "3333/100000",
+          "previous_delta_seconds": 0.03333
+        },
+        {
+          "frame_index_zero_based": 31,
+          "pts": 109986,
+          "dts": 93321,
+          "duration": 3333,
+          "time_base": "1/100000",
+          "source_t_fraction": "54993/50000",
+          "source_t": 1.09986,
+          "width": 1920,
+          "height": 1080,
+          "key_frame": false,
+          "decoder_emission_packet": {
+            "demux_packet_index": 87,
+            "pts": 133317,
+            "dts": 93321,
+            "duration": 3333,
+            "time_base": "1/100000",
+            "size": 11603,
+            "position": 1298872,
+            "is_keyframe": false
+          },
+          "previous_delta_fraction": "3333/100000",
+          "previous_delta_seconds": 0.03333
+        },
+        {
+          "frame_index_zero_based": 32,
+          "pts": 109986,
+          "dts": 119985,
+          "duration": 3333,
+          "time_base": "1/100000",
+          "source_t_fraction": "54993/50000",
+          "source_t": 1.09986,
+          "width": 1920,
+          "height": 1080,
+          "key_frame": false,
+          "decoder_emission_packet": {
+            "demux_packet_index": 95,
+            "pts": 159981,
+            "dts": 119985,
+            "duration": 3333,
+            "time_base": "1/100000",
+            "size": 16685,
+            "position": 1493209,
+            "is_keyframe": false
+          },
+          "previous_delta_fraction": "0",
+          "previous_delta_seconds": 0.0
+        },
+        {
+          "frame_index_zero_based": 33,
+          "pts": 113319,
+          "dts": 123318,
+          "duration": 3333,
+          "time_base": "1/100000",
+          "source_t_fraction": "113319/100000",
+          "source_t": 1.13319,
+          "width": 1920,
+          "height": 1080,
+          "key_frame": false,
+          "decoder_emission_packet": {
+            "demux_packet_index": 96,
+            "pts": 169980,
+            "dts": 123318,
+            "duration": 3333,
+            "time_base": "1/100000",
+            "size": 39317,
+            "position": 1509894,
+            "is_keyframe": false
+          },
+          "previous_delta_fraction": "3333/100000",
+          "previous_delta_seconds": 0.03333
+        },
+        {
+          "frame_index_zero_based": 34,
+          "pts": 116652,
+          "dts": 126651,
+          "duration": 3333,
+          "time_base": "1/100000",
+          "source_t_fraction": "29163/25000",
+          "source_t": 1.16652,
+          "width": 1920,
+          "height": 1080,
+          "key_frame": false,
+          "decoder_emission_packet": {
+            "demux_packet_index": 97,
+            "pts": 166647,
+            "dts": 126651,
+            "duration": 3333,
+            "time_base": "1/100000",
+            "size": 17423,
+            "position": 1549211,
+            "is_keyframe": false
+          },
+          "previous_delta_fraction": "3333/100000",
+          "previous_delta_seconds": 0.03333
+        },
+        {
+          "frame_index_zero_based": 35,
+          "pts": 119985,
+          "dts": 129984,
+          "duration": 3333,
+          "time_base": "1/100000",
+          "source_t_fraction": "23997/20000",
+          "source_t": 1.19985,
+          "width": 1920,
+          "height": 1080,
+          "key_frame": false,
+          "decoder_emission_packet": {
+            "demux_packet_index": 98,
+            "pts": 176646,
+            "dts": 129984,
+            "duration": 3333,
+            "time_base": "1/100000",
+            "size": 39043,
+            "position": 1566634,
+            "is_keyframe": false
+          },
+          "previous_delta_fraction": "3333/100000",
+          "previous_delta_seconds": 0.03333
+        }
+      ]
+    }
+  ],
+  "largest_positive_gap_seconds": 0.09999,
+  "raw_metadata_file": "$PROJECT_ROOT/.local-data/extraction-audit/new-cohort-2026-12-07/P01-B480614D-decoded-video-pts.jsonl.gz",
+  "raw_metadata_sha256": "1e36112cd6c616ca438aa0767ed2a281bef227154663437fd9a621a6677fa390",
+  "script_sha256": "2cd8c5d29ad479737daa2e84e4260bebb9ff4768f885c69240f8b7e549432f2a",
+  "versions": {
+    "av": "19.0.2"
+  },
+  "limitations": [
+    "Original archive/media and audit status were not edited or repaired.",
+    "Decoder-emission packet metadata identifies the packet being decoded when a frame was emitted; with reordering this is not necessarily that display frame's originating packet.",
+    "RGB conversion/pixel comparison tests physical decodability and duplicate frame content, not facial/event measurement accuracy.",
+    "No timestamp interpolation, NN inference, participant identity or cognitive interpretation was performed."
+  ]
+}

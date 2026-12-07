@@ -1,0 +1,180 @@
+{
+  "status": "partial",
+  "participant_id": "P04",
+  "source": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+  "profile": "research",
+  "roles": "all",
+  "workers": 2,
+  "clips": [
+    {
+      "response_id": "BA7F178E-BCF8-418A-A00C-1729B3227745",
+      "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/BA7F178E-BCF8-418A-A00C-1729B3227745/extraction.json",
+      "role": "interview",
+      "resumed": false,
+      "extractors_completed": true,
+      "suite_steps_finished": false,
+      "window_count": 23
+    },
+    {
+      "response_id": "74BB06BF-4B95-43F1-B05E-512C8090E5B4",
+      "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/74BB06BF-4B95-43F1-B05E-512C8090E5B4/extraction.json",
+      "role": "interview",
+      "resumed": false,
+      "extractors_completed": true,
+      "suite_steps_finished": false,
+      "window_count": 29
+    },
+    {
+      "response_id": "00291FC1-F090-4158-9F80-739A4795C307",
+      "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/00291FC1-F090-4158-9F80-739A4795C307/extraction.json",
+      "role": "interview",
+      "resumed": false,
+      "extractors_completed": true,
+      "suite_steps_finished": true,
+      "window_count": 16
+    },
+    {
+      "response_id": "DE742211-F9A2-44CE-B4C9-9807507AB278",
+      "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/DE742211-F9A2-44CE-B4C9-9807507AB278/extraction.json",
+      "role": "interview",
+      "resumed": false,
+      "extractors_completed": true,
+      "suite_steps_finished": false,
+      "window_count": 18
+    },
+    {
+      "response_id": "6051A1C6-69BD-48DE-81AA-1A27C0765646",
+      "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/6051A1C6-69BD-48DE-81AA-1A27C0765646/extraction.json",
+      "role": "interview",
+      "resumed": false,
+      "extractors_completed": true,
+      "suite_steps_finished": false,
+      "window_count": 17
+    },
+    {
+      "response_id": "17E4CEA2-A786-4B69-958F-CDA6EC6F832A",
+      "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/17E4CEA2-A786-4B69-958F-CDA6EC6F832A/extraction.json",
+      "role": "interview",
+      "resumed": false,
+      "extractors_completed": true,
+      "suite_steps_finished": false,
+      "window_count": 15
+    },
+    {
+      "response_id": "8FD0BED5-0C15-43DE-BEDD-6C86763247DA",
+      "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/8FD0BED5-0C15-43DE-BEDD-6C86763247DA/extraction.json",
+      "role": "interview",
+      "resumed": false,
+      "extractors_completed": true,
+      "suite_steps_finished": false,
+      "window_count": 15
+    },
+    {
+      "response_id": "ACD3C3A0-2C7D-4860-B1E0-168BA7B8EF2E",
+      "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/ACD3C3A0-2C7D-4860-B1E0-168BA7B8EF2E/extraction.json",
+      "role": "interview",
+      "resumed": false,
+      "extractors_completed": true,
+      "suite_steps_finished": false,
+      "window_count": 10
+    },
+    {
+      "response_id": "F3B1B49C-17BC-4DD9-BE7B-57ECD1F27BCA",
+      "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/F3B1B49C-17BC-4DD9-BE7B-57ECD1F27BCA/extraction.json",
+      "role": "reading",
+      "resumed": false,
+      "extractors_completed": true,
+      "suite_steps_finished": true,
+      "window_count": 10
+    },
+    {
+      "response_id": "E1762A25-3542-44DA-9434-7B74934C489E",
+      "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/E1762A25-3542-44DA-9434-7B74934C489E/extraction.json",
+      "role": "interview",
+      "resumed": false,
+      "extractors_completed": true,
+      "suite_steps_finished": true,
+      "window_count": 8
+    },
+    {
+      "response_id": "ABF1559A-7BD7-4668-8326-11D2ECA45CB0",
+      "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/ABF1559A-7BD7-4668-8326-11D2ECA45CB0/extraction.json",
+      "role": "interview",
+      "resumed": false,
+      "extractors_completed": true,
+      "suite_steps_finished": true,
+      "window_count": 1
+    },
+    {
+      "response_id": "6245FB5C-310B-436D-B6D2-81245B3C2EC5",
+      "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/6245FB5C-310B-436D-B6D2-81245B3C2EC5/extraction.json",
+      "role": "interview",
+      "resumed": false,
+      "extractors_completed": true,
+      "suite_steps_finished": true,
+      "window_count": 8
+    },
+    {
+      "response_id": "C8CF761F-6F2A-4421-8A05-1C92B686C057",
+      "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/C8CF761F-6F2A-4421-8A05-1C92B686C057/extraction.json",
+      "role": "interview",
+      "resumed": false,
+      "extractors_completed": true,
+      "suite_steps_finished": false,
+      "window_count": 0
+    },
+    {
+      "response_id": "F9041AB0-CC9C-4ACC-BBB5-0FFFE3B3C450",
+      "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/F9041AB0-CC9C-4ACC-BBB5-0FFFE3B3C450/extraction.json",
+      "role": "practice",
+      "resumed": false,
+      "extractors_completed": true,
+      "suite_steps_finished": true,
+      "window_count": 4
+    },
+    {
+      "response_id": "unreferenced-ee9b6c0eefbb70cc",
+      "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/unreferenced-ee9b6c0eefbb70cc/extraction.json",
+      "role": "unreferenced",
+      "resumed": false,
+      "extractors_completed": true,
+      "suite_steps_finished": true,
+      "window_count": 2
+    }
+  ],
+  "failures": [],
+  "measurement_accuracy_verified": false,
+  "dataset": {
+    "status": "complete",
+    "receipts": 15,
+    "canonical_source_receipts": 15,
+    "canonical_receipts": [
+      "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/00291FC1-F090-4158-9F80-739A4795C307/extraction.json",
+      "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/17E4CEA2-A786-4B69-958F-CDA6EC6F832A/extraction.json",
+      "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/6051A1C6-69BD-48DE-81AA-1A27C0765646/extraction.json",
+      "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/6245FB5C-310B-436D-B6D2-81245B3C2EC5/extraction.json",
+      "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/74BB06BF-4B95-43F1-B05E-512C8090E5B4/extraction.json",
+      "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/8FD0BED5-0C15-43DE-BEDD-6C86763247DA/extraction.json",
+      "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/ABF1559A-7BD7-4668-8326-11D2ECA45CB0/extraction.json",
+      "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/ACD3C3A0-2C7D-4860-B1E0-168BA7B8EF2E/extraction.json",
+      "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/BA7F178E-BCF8-418A-A00C-1729B3227745/extraction.json",
+      "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/C8CF761F-6F2A-4421-8A05-1C92B686C057/extraction.json",
+      "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/DE742211-F9A2-44CE-B4C9-9807507AB278/extraction.json",
+      "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/E1762A25-3542-44DA-9434-7B74934C489E/extraction.json",
+      "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/F3B1B49C-17BC-4DD9-BE7B-57ECD1F27BCA/extraction.json",
+      "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/F9041AB0-CC9C-4ACC-BBB5-0FFFE3B3C450/extraction.json",
+      "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/unreferenced-ee9b6c0eefbb70cc/extraction.json"
+    ],
+    "duplicate_receipts": [],
+    "rejected_receipts": [],
+    "canonical_selection": "Prefer current code, then full > research > core profile, completed engines and latest completion; use one entire receipt per source hash, never combine incompatible masks or event estimates.",
+    "window_rows": 176,
+    "expanded_numeric_columns": 325,
+    "events": 4232,
+    "duplicate_source_windows_excluded": [],
+    "dataset_file": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/dataset/dataset.jsonl.gz",
+    "csv_file": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/dataset/all_features.csv",
+    "label_policy": "Unknown targets stay unknown; reports, model scores and rule candidates are not silently promoted to independent labels.",
+    "main_training_policy": "Filter role=interview, preserve participant groups, and use features (the primary whitelist), not all expanded columns."
+  }
+}

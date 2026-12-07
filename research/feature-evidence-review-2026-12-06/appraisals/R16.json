@@ -1,0 +1,61 @@
+{
+  "id": "R16",
+  "title": "Eye-movement markers of mind wandering during reading: A meta-analysis",
+  "authors": [
+    "Diane C. Mézière",
+    "Niilo E. Hautala",
+    "Timo T. Heikkilä",
+    "Johanna K. Kaakinen"
+  ],
+  "year": 2026,
+  "online_year": 2025,
+  "doi": "10.3758/s13421-025-01797-8",
+  "citation": "Mézière, Diane C., Niilo E.Hautala, Timo T.Heikkilä, and Johanna K.Kaakinen. 2026 [online17October2025]. “Eye-Movement Markers of Mind Wandering during Reading: A Meta-Analysis.” Memory & Cognition54(3):1064–1089.",
+  "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13132886/",
+  "source_files": [
+    "sources/R16_Meziere.html",
+    "sources/R16_Meziere.txt"
+  ],
+  "read_scope": "Full methods/selection and operational definitions; Tables1–3; meta-analysis results/limitations; exploratory Study2 methods/results Tables4–9 and general discussion. Full HTML archived; requested PDF yielded a challenge page, not a PDF.",
+  "evidence_kind": "systematic meta-analysis plus explicitly exploratory dataset reanalysis",
+  "construct": "Unintentional task-unrelated thought during reading, primarily probe reported; not observable planning displays",
+  "sample": "16extractable datasets; outcome-specific k=3–8. Study2 uses56native Finnish readers. Article/flow counts have several stages; datasets and reused ML articles must not be equated with independent replications.",
+  "features": [
+    "word-skipping rates",
+    "fixations per word",
+    "fixation durations and reading times",
+    "saccade length",
+    "blink counts",
+    "regressions",
+    "exploratory lexical sensitivity/corrective regressions"
+  ],
+  "reference_label": "Primarily prompt-reported on/off-task experience. Variable definitions and analysis windows differ across studies.",
+  "verified_results": [
+    "Table3: skippingd=−.24,95%CI[−.40,−.07],k=7; word-level fixation countd=.90,CI[.30,1.50],k=4. Positive d means greater on-task values.",
+    "Word-fixation effect heterogeneityI²=89%; skippingI²=39%.",
+    "Blink-count pooledd=.01,CI[−.21,.23],k=7; other duration/regression summary intervals includezero. This is not evidence that every such feature is useless.",
+    "The abstract describes nine measures, while methods/Table3 analyze11operational measures; report the actual table definitions rather than silently merging word/trial measures."
+  ],
+  "critical_assessment": [
+    "The newest synthesis prevents cherry-picking one positive blink study. Significant mean differences are not diagnostic operating characteristics and need not generalize to observable planning or deliberate reflection.",
+    "Few datasets per outcome, inconsistent windows and overlapping articles limit certainty; funnel plots withsmallk cannot rule out reporting bias. Nguyen’s included datasets use expert eye-pattern ratings instead of an independent thought probe: the same class of evidence helps define the label and outcome, raising an incorporation/circularity concern, not proving the pooled result false.",
+    "Study2 lexical/corrective-regression findings are exploratory, use dichotomized reports and the same lab dataset already represented in the synthesis; not independent prospective validation. Some prose coefficients/CIs are internally inconsistent, so they are not used as firm numeric evidence here."
+  ],
+  "feature_decision": "Prioritize text-linked skipping/fixation/return patterns with lexical/task controls; treat reduced lexical coupling as exploratory. Keep blinking auxiliary rather than a standalone state marker.",
+  "locators": [
+    "HTMLL0103–0127 selection/measures; L0315–0324 harmonization/window decisions",
+    "HTMLL0625–0689 andTable3L0631–0670",
+    "HTMLL0697–0710 Study2 capture/labels;L0915–0924interpretation/limits"
+  ],
+  "limits": [
+    "Narrow self-report construct and small outcome-specifick",
+    "Heterogeneity and shared datasets",
+    "No individual planning/reading-display classifier is validated"
+  ],
+  "review_date": "2026-12-06",
+  "reviewer_inference_label": "Critical assessment and feature decisions are this review’s interpretation, not author-tested detector claims.",
+  "source_sha256": {
+    "sources/R16_Meziere.html": "b1f78dbad34855f8341a811229ac68398b6add6db908493656eb2cd9a0c74f9f",
+    "sources/R16_Meziere.txt": "db2982ad56b04c1b79091edcca926f243c0a7edbd54903788766356fe043383d"
+  }
+}

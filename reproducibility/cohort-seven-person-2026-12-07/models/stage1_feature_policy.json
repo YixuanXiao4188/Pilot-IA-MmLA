@@ -1,0 +1,26 @@
+{
+  "names": [
+    "research_speech.conditional_phrase_candidate_count",
+    "research_speech.immediate_repetition_count",
+    "research_speech.phrase_repetition_count",
+    "research_speech.silent_pause_count",
+    "research_speech.silent_pause_fraction",
+    "research_speech.silent_pause_rate_per_valid_minute",
+    "research_speech.tentative_phrase_candidate_count",
+    "research_visual.head_pitch_mean_deg",
+    "research_visual.head_relative_hold_fraction",
+    "research_visual.head_speed_mean_deg_s",
+    "research_visual.head_yaw_mean_deg",
+    "research_visual.model_gaze_pitch_mean_deg",
+    "research_visual.model_gaze_speed_mean_deg_s",
+    "research_visual.model_gaze_yaw_mean_deg",
+    "research_visual.relative_gaze_excursion_count",
+    "research_visual.relative_gaze_excursion_during_nonvad_fraction",
+    "research_visual.relative_gaze_excursion_occupancy",
+    "research_visual.relative_gaze_return_count"
+  ],
+  "sha256": "cde6c721540bc05192a9901ffa40fd0a182c71df472243ec95da9c3584b2b129",
+  "selection": "Fixed original 18-field development inventory; no new-cohort coverage, variance or target-based reselection",
+  "development_participant_id": "P07",
+  "limitation": "The development participant remains in the cohort; aggregate LOPO results are not a wholly independent feature-development test."
+}

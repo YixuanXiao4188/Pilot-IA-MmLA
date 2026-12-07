@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "slides_checked_full_size": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "reviewer": "root",
+  "issues": [],
+  "labels_scope_citations_verified": true,
+  "images_sha256": {
+    "1": "12165e34509a1f7410901318daf485956d1c6bcfe08dcc4895cbfae478f06132",
+    "2": "0ef18f1ec7be1c1745fe1f1bf717c2640fb95cd6b5df9b6be8c069cf1fc54f96",
+    "3": "629d35c32a063d39173e00bad2b8264aaea4d21a31dec5403fbff3a853e998fb",
+    "4": "01ce6cb73314bbd574bb0663f094e683bfe358d30453a64806040e27b22ebd60",
+    "5": "6c2e4b36d9f52f914382b21920d544fe7b1124be70baa32de15f671dac052ba7",
+    "6": "eab7bea5659bb73c2b0fb2ed6ca71a73191730ba12ff5c97bfa3c4a5a503df92",
+    "7": "fbe32644cdcd72840cde53880c6a95b7381f705eefef717d293bbf7654695041",
+    "8": "3e6533037ed41d51bb303e02653cf99166bf4b613f7f57b156b145cbdc3fae90",
+    "9": "a5419088ca2b3257f6a64282f182cdd8f38d8a43ab389ce827588e8f09440c65",
+    "10": "b9a4be5f1a497560e21c985f55dfbdfbb0a38bb73aeb53501a07fcee1f5dbf53",
+    "11": "c302cae52961817f4c301fd9ce8f828f586e093761527990dbd0a099bb872d12",
+    "12": "ada7c2762c70291d60a55ff6cc612ebf505bfc42bf8877edb2edf4e137534d1a"
+  }
+}

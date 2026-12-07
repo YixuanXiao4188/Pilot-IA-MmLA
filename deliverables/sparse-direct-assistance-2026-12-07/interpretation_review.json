@@ -1,0 +1,379 @@
+{
+  "objective": "Read-only interpretation review of sparse feature-selection follow-up; no fits or cutoff search",
+  "scope": "Full1487 windows/83nonemptyrecordings matched to original direct18; earlier primary association tables used1410selected response windows",
+  "source_hashes": {
+    "$PROJECT_ROOT/.local-data/analysis/direct-feature-assistance-2026-12-07/sparse_direct_followup/full_results.json": "811ec06d42671e44cd1e1df297a6631ed39453e88eae87a636f95568b2a3a49b",
+    "$PROJECT_ROOT/.local-data/analysis/direct-feature-assistance-2026-12-07/sparse_direct_followup/summary.json": "aa148a0e384958b7043248e1cb1cd1eb9b85ae5c45b89573feb33166a4c8b1d6",
+    "$PROJECT_ROOT/.local-data/analysis/direct-feature-assistance-2026-12-07/sparse_direct_followup/final_ranking.json": "eda2531f6f7e9092e84f7b4a568216979e98f524b4c7971645e445f01cc96914"
+  },
+  "procedures": {
+    "fixed_k1_C1": {
+      "targets": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "probabilities": [
+        0.524427310681006,
+        0.4940930823951684,
+        0.07322907232068374,
+        0.2517599470198439,
+        0.2433353103678981,
+        0.1735421222106064,
+        0.47506625314546747
+      ],
+      "hard_predictions": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "assisted_detected": 0,
+      "correct_unassisted": 3,
+      "metrics": {
+        "n": 7,
+        "accuracy": 0.42857142857142855,
+        "balanced_accuracy": 0.375,
+        "assisted_recall": 0.0,
+        "unassisted_recall": 0.75,
+        "auc": 0.5833333333333334,
+        "brier": 0.27493396471147263,
+        "cross_entropy": 0.7359999203304207,
+        "tp": 0,
+        "fp": 1,
+        "tn": 3,
+        "fn": 3
+      },
+      "feature_frequency": {
+        "research_visual.model_gaze_pitch_mean_deg": 5,
+        "research_visual.head_relative_hold_fraction": 1,
+        "research_speech.conditional_phrase_candidate_count": 1
+      },
+      "unique_selected_features": 3,
+      "selected_k": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "selected_C": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "probability_minus_fold_prior": [
+        0.02442731068100601,
+        0.1607597490618351,
+        -0.42677092767931624,
+        -0.08157338631348943,
+        -0.08999802296543521,
+        -0.3264578777893936,
+        -0.024933746854532535
+      ],
+      "fold_priors": [
+        0.5,
+        0.3333333333333333,
+        0.5,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.5,
+        0.5
+      ]
+    },
+    "fixed_k2_C1": {
+      "targets": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "probabilities": [
+        0.5646167024895435,
+        0.23565445269917734,
+        0.07920293881652664,
+        0.018826869767709833,
+        0.21350400957999052,
+        0.19382532965699953,
+        0.4893013858919282
+      ],
+      "hard_predictions": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "assisted_detected": 0,
+      "correct_unassisted": 3,
+      "metrics": {
+        "n": 7,
+        "accuracy": 0.42857142857142855,
+        "balanced_accuracy": 0.375,
+        "assisted_recall": 0.0,
+        "unassisted_recall": 0.75,
+        "auc": 0.3333333333333333,
+        "brier": 0.3953642858592747,
+        "cross_entropy": 1.251919027855141,
+        "tp": 0,
+        "fp": 1,
+        "tn": 3,
+        "fn": 3
+      },
+      "feature_frequency": {
+        "research_visual.model_gaze_pitch_mean_deg": 5,
+        "research_speech.conditional_phrase_candidate_count": 3,
+        "research_visual.model_gaze_yaw_mean_deg": 1,
+        "research_visual.head_relative_hold_fraction": 2,
+        "research_visual.head_speed_mean_deg_s": 1,
+        "research_speech.immediate_repetition_count": 2
+      },
+      "unique_selected_features": 6,
+      "selected_k": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "selected_C": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "probability_minus_fold_prior": [
+        0.06461670248954354,
+        -0.09767888063415597,
+        -0.4207970611834734,
+        -0.3145064635656235,
+        -0.11982932375334279,
+        -0.3061746703430005,
+        -0.010698614108071824
+      ],
+      "fold_priors": [
+        0.5,
+        0.3333333333333333,
+        0.5,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.5,
+        0.5
+      ]
+    },
+    "fixed_k3_C1": {
+      "targets": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "probabilities": [
+        0.6393196478273624,
+        0.320793071936126,
+        0.09826611498414227,
+        0.04402574967273952,
+        0.4713468382612865,
+        0.10362109996197569,
+        0.30346523678696574
+      ],
+      "hard_predictions": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "assisted_detected": 0,
+      "correct_unassisted": 3,
+      "metrics": {
+        "n": 7,
+        "accuracy": 0.42857142857142855,
+        "balanced_accuracy": 0.375,
+        "assisted_recall": 0.0,
+        "unassisted_recall": 0.75,
+        "auc": 0.5,
+        "brier": 0.3108424725118213,
+        "cross_entropy": 0.9437613300752529,
+        "tp": 0,
+        "fp": 1,
+        "tn": 3,
+        "fn": 3
+      },
+      "feature_frequency": {
+        "research_visual.model_gaze_pitch_mean_deg": 7,
+        "research_speech.conditional_phrase_candidate_count": 6,
+        "research_visual.head_relative_hold_fraction": 3,
+        "research_visual.model_gaze_yaw_mean_deg": 1,
+        "research_speech.immediate_repetition_count": 3,
+        "research_visual.head_speed_mean_deg_s": 1
+      },
+      "unique_selected_features": 6,
+      "selected_k": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "selected_C": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "probability_minus_fold_prior": [
+        0.1393196478273624,
+        -0.01254026139720732,
+        -0.4017338850158577,
+        -0.2893075836605938,
+        0.13801350492795317,
+        -0.39637890003802434,
+        -0.19653476321303426
+      ],
+      "fold_priors": [
+        0.5,
+        0.3333333333333333,
+        0.5,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.5,
+        0.5
+      ]
+    },
+    "nested_k_C": {
+      "targets": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "probabilities": [
+        0.500719583888484,
+        0.31799514091353515,
+        0.48628458034310473,
+        0.04402574967273952,
+        0.21350400957999052,
+        0.4917792409988496,
+        0.47506625314546747
+      ],
+      "hard_predictions": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "assisted_detected": 0,
+      "correct_unassisted": 3,
+      "metrics": {
+        "n": 7,
+        "accuracy": 0.42857142857142855,
+        "balanced_accuracy": 0.375,
+        "assisted_recall": 0.0,
+        "unassisted_recall": 0.75,
+        "auc": 0.0,
+        "brier": 0.42176012851101025,
+        "cross_entropy": 1.213542175831842,
+        "tp": 0,
+        "fp": 1,
+        "tn": 3,
+        "fn": 3
+      },
+      "feature_frequency": {
+        "research_visual.model_gaze_pitch_mean_deg": 6,
+        "research_visual.model_gaze_yaw_mean_deg": 1,
+        "research_visual.head_relative_hold_fraction": 1,
+        "research_visual.head_speed_mean_deg_s": 1,
+        "research_speech.conditional_phrase_candidate_count": 1,
+        "research_speech.immediate_repetition_count": 1
+      },
+      "unique_selected_features": 6,
+      "selected_k": [
+        1,
+        2,
+        1,
+        3,
+        2,
+        1,
+        1
+      ],
+      "selected_C": [
+        0.01,
+        0.1,
+        0.01,
+        1.0,
+        1.0,
+        0.01,
+        1.0
+      ],
+      "probability_minus_fold_prior": [
+        0.0007195838884840322,
+        -0.015338192419798169,
+        -0.013715419656895267,
+        -0.2893075836605938,
+        -0.11982932375334279,
+        -0.00822075900115038,
+        -0.024933746854532535
+      ],
+      "fold_priors": [
+        0.5,
+        0.3333333333333333,
+        0.5,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "findings": [
+    "All four sparse procedures give the same hard predictions and detect zero of three assisted people; accuracy3/7 is not assisted detection3/7.",
+    "All four primary full-window Brier scores exceed the fixed probability0.5 reference0.25; improved relative to direct18 does not imply useful predictive accuracy.",
+    "Single-feature procedure has AUC0.5833 rather than the original direct18AUC0.0833, while nested procedure has AUC0; there is no uniform justified label reversal.",
+    "Nested strong shrinkage gives several unassisted-held-out probabilities near their trainingprior0.5; assisted-held-out trainingprior is1/3. This can induce cross-fold anti-ranking without a label encoding bug; not established as the sole cause.",
+    "Training-only ranking selects different fields as one participant changes. Perfect in-sample whole-cohort gaze-pitch rank separation is not independent biomarker validation; raw gaze angle can reflect setup/head geometry.",
+    "The nested outer scores assess an adaptive feature/k/C selection procedure, not a single globally fixed feature list. The final all-person feature list is for future use, not independently validated by these same people.",
+    "Response-only1410 analysis changes scope and follows observation of prior outcomes; report as explicit posthoc sensitivity with same algorithm and retain both results, not as winner selection.",
+    "Nested person-level feature selection prevents direct within-run held-out label leakage but does not erase reuse of seven people across prior exploratory analyses.",
+    "No inferential superiority claim or optimal threshold selection is supported."
+  ]
+}

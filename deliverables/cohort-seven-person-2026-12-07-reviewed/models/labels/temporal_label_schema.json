@@ -1,0 +1,114 @@
+{
+  "labels": [
+    {
+      "id": "taking-in",
+      "text": "Taking in information",
+      "configured": true,
+      "observed_in_interview_reports": true
+    },
+    {
+      "id": "remembering",
+      "text": "Remembering information",
+      "configured": true,
+      "observed_in_interview_reports": true
+    },
+    {
+      "id": "working-out",
+      "text": "Working out an answer",
+      "configured": true,
+      "observed_in_interview_reports": true
+    },
+    {
+      "id": "wording",
+      "text": "Choosing wording",
+      "configured": true,
+      "observed_in_interview_reports": true
+    },
+    {
+      "id": "following",
+      "text": "Following existing wording",
+      "configured": true,
+      "observed_in_interview_reports": true
+    },
+    {
+      "id": "mixed",
+      "text": "Mixed / concurrent activity",
+      "configured": true,
+      "observed_in_interview_reports": true
+    },
+    {
+      "id": "custom:Prompting",
+      "text": "Prompting",
+      "configured": false,
+      "observed_in_interview_reports": true
+    },
+    {
+      "id": "custom:done",
+      "text": "done",
+      "configured": false,
+      "observed_in_interview_reports": true
+    },
+    {
+      "id": "custom:irrelevant",
+      "text": "irrelevant",
+      "configured": false,
+      "observed_in_interview_reports": true
+    },
+    {
+      "id": "custom:paraphrasing ai answer",
+      "text": "paraphrasing ai answer",
+      "configured": false,
+      "observed_in_interview_reports": true
+    },
+    {
+      "id": "custom:used cluely strucure but my own answer",
+      "text": "used cluely strucure but my own answer",
+      "configured": false,
+      "observed_in_interview_reports": true
+    },
+    {
+      "id": "custom:used cluely strucutre to make an answer",
+      "text": "used cluely strucutre to make an answer",
+      "configured": false,
+      "observed_in_interview_reports": true
+    },
+    {
+      "id": "custom:used cluelys structure answer but had to figure out eveyrthing by myself",
+      "text": "used cluelys structure answer but had to figure out eveyrthing by myself",
+      "configured": false,
+      "observed_in_interview_reports": true
+    }
+  ],
+  "exclusive": false,
+  "configured_label_ids": [
+    "taking-in",
+    "remembering",
+    "working-out",
+    "wording",
+    "following",
+    "mixed"
+  ],
+  "observed_label_ids": [
+    "taking-in",
+    "remembering",
+    "working-out",
+    "wording",
+    "following",
+    "mixed",
+    "custom:Prompting",
+    "custom:done",
+    "custom:irrelevant",
+    "custom:paraphrasing ai answer",
+    "custom:used cluely strucure but my own answer",
+    "custom:used cluely strucutre to make an answer",
+    "custom:used cluelys structure answer but had to figure out eveyrthing by myself"
+  ],
+  "unobserved_protocol_labels_not_modeled": [],
+  "target_definition": "per-label substantive report union seconds / union of all substantive reported seconds in each window",
+  "known_exposure_gate": 0.8,
+  "unknown_and_uncertain_only_are_zero": false,
+  "zero_interpretation": "label not substantively reported within known annotated time; not psychological absence",
+  "overlap_policy": "independent fractional targets; sums may exceed1; no softmax/collapse",
+  "measurement_accuracy_verified": false,
+  "independent_display_labels": false
+}

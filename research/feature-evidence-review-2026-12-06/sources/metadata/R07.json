@@ -1,0 +1,629 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          6
+        ]
+      ],
+      "date-time": "2026-12-06T08:25:26Z",
+      "timestamp": 1796545526048,
+      "version": "4.11.3"
+    },
+    "reference-count": 73,
+    "publisher": "SAGE Publications",
+    "issue": "2",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2001,
+              6,
+              1
+            ]
+          ],
+          "date-time": "2001-06-01T00:00:00Z",
+          "timestamp": 991353600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Lang Speech"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2001,
+          6
+        ]
+      ]
+    },
+    "abstract": "<jats:p>After reviewing situational and demographic factors that have been argued to affect speakers' disfluency rates, we examined disfluency rates in a corpus of task-oriented conversations ( Schober &amp; Carstensen, 2001) with variables that might affect fluency rates. These factors included: speakers' ages (young, middle-aged, and older), task roles (director vs. matcher in a referential communication task), difficulty of topic domain (abstract geometric figures vs. photographs of children), relationships between speakers (married vs. strangers), and gender(each pair consisted of a man and a woman). Older speakers produced only slightly $higher disfluency rates than young and middle-aged speakers. Overall, disfluency rates were higher both when speakers acted as directors and when they discussed abstract figures, confirming that disfluencies are associated with an increase in planning difficulty. However, fillers (such as u h) were distributed somewhat differently than repeats or restarts, supporting the idea that fillers may be a resource for or a consequence of interpersonal coordination.</jats:p>",
+    "DOI": "10.1177/00238309010440020101",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2009,
+          2,
+          7
+        ]
+      ],
+      "date-time": "2009-02-07T04:47:56Z",
+      "timestamp": 1233982076000
+    },
+    "page": "123-147",
+    "source": "Crossref",
+    "is-referenced-by-count": 420,
+    "title": [
+      "Disfluency Rates in Conversation: Effects of Age, Relationship, Topic, Role, and Gender"
+    ],
+    "prefix": "10.1177",
+    "volume": "44",
+    "author": [
+      {
+        "given": "Heather",
+        "family": "Bortfeld",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Brown University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Silvia D.",
+        "family": "Leon",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "New School for Social Research"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jonathan E.",
+        "family": "Bloom",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "New School for Social Research"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael F.",
+        "family": "Schober",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "New School for Social Research"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Susan E.",
+        "family": "Brennan",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "State University of New York at Stony Brook,"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "179",
+    "published-online": {
+      "date-parts": [
+        [
+          2001,
+          6,
+          1
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "atypb1",
+        "volume-title": "Language in normal and dementing elderly",
+        "author": "Albert, M.",
+        "year": "1980"
+      },
+      {
+        "key": "atypb2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/j.2044-8260.1975.tb00198.x"
+      },
+      {
+        "key": "atypb3",
+        "volume-title": "Proceedings of the American Statistical Association, Section on Survey Research Methods",
+        "author": "Bloom, J.E."
+      },
+      {
+        "key": "atypb4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1037/0278-7393.12.4.575"
+      },
+      {
+        "key": "atypb5",
+        "unstructured": "Bock, K. & Levelt, W.J.M. (1994). Language production: Grammatical encoding. In M. A. Gernsbacher(Ed.), Handbook of psycholinguistics (pp. 945-984). London: Academic Press."
+      },
+      {
+        "key": "atypb6",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/002383096500800302"
+      },
+      {
+        "key": "atypb7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/01638537709544986"
+      },
+      {
+        "key": "atypb8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1037/0278-7393.22.6.1482"
+      },
+      {
+        "key": "atypb9",
+        "volume-title": "Abstracts of the Psychonomic Society, 37th Annual Meeting",
+        "author": "Brennan, S.E."
+      },
+      {
+        "key": "atypb10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1006/jmla.2000.2753"
+      },
+      {
+        "key": "atypb11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1006/jmla.1995.1017"
+      },
+      {
+        "key": "atypb12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/002383097201500302"
+      },
+      {
+        "key": "atypb13",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0749-596X(91)90026-G"
+      },
+      {
+        "key": "atypb14",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3115/1075527.1075607"
+      },
+      {
+        "key": "atypb15",
+        "volume-title": "A collection of self-repairs from the map task corpus (Technical Report HCRC/TR-47)",
+        "author": "Carletta, J.",
+        "year": "1993"
+      },
+      {
+        "key": "atypb16",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/01690969508407100"
+      },
+      {
+        "key": "atypb17",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/BF01076916"
+      },
+      {
+        "key": "atypb18",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0167-6393(94)90075-2"
+      },
+      {
+        "key": "atypb19",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1037/10096-006"
+      },
+      {
+        "key": "atypb20",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1006/cogp.1998.0693"
+      },
+      {
+        "key": "atypb21",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0010-0277(86)90010-7"
+      },
+      {
+        "key": "atypb22",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/j.2044-8260.1970.tb00988.x"
+      },
+      {
+        "key": "atypb23",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1037/0033-295X.93.3.283"
+      },
+      {
+        "key": "atypb24",
+        "volume-title": "Sequence 5, Version 5.0. Copyright, Wil Dijkstra and Vrije Universiteit",
+        "author": "Dijkstra, W.",
+        "year": "1999"
+      },
+      {
+        "key": "atypb25",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1006/jmla.1995.1032"
+      },
+      {
+        "key": "atypb26",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0010-0277(96)00781-0"
+      },
+      {
+        "key": "atypb27",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2307/412187"
+      },
+      {
+        "key": "atypb28",
+        "volume-title": "Speech errors as linguistic evidence",
+        "author": "Fromkin, V. A.",
+        "year": "1973"
+      },
+      {
+        "key": "atypb29",
+        "volume-title": "Errors in linguistic performance: Slips of the tongue, ear, pen and hand",
+        "author": "Fromkin, V.A.",
+        "year": "1980"
+      },
+      {
+        "key": "atypb30",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0079-7421(08)60270-4"
+      },
+      {
+        "key": "atypb31",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/17470215808416261"
+      },
+      {
+        "key": "atypb32",
+        "unstructured": "Guyette, T. & Baumgartner, J. (1988). Stuttering in the adult . In N. Lass, L. McReynolds, J. Northern, & D. Yoder (Eds.), Handbook of speech-language pathology and audiology (pp.640- 654). Philadelphia, PA: B. C. Decker Inc."
+      },
+      {
+        "key": "atypb33",
+        "volume-title": "Proceedings of the 21 st Annual Meeting, Association for Computational Linguistics",
+        "author": "Hindle, D."
+      },
+      {
+        "key": "atypb34",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1515/semi.1973.9.1.47"
+      },
+      {
+        "key": "atypb35",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1037/h0021918"
+      },
+      {
+        "key": "atypb36",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3115/1075527.1075544"
+      },
+      {
+        "key": "atypb37",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/002383096901200102"
+      },
+      {
+        "key": "atypb38",
+        "volume-title": "Experiencing interruptions in family conversations. Unpublished MA thesis",
+        "author": "Leon, S.D.",
+        "year": "1996"
+      },
+      {
+        "key": "atypb39",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.7551/mitpress/6393.001.0001",
+        "volume-title": "Speaking: From intention to articulation",
+        "author": "Levelt, W.",
+        "year": "1989"
+      },
+      {
+        "key": "atypb40",
+        "volume-title": "Proceedings, International Conference on Spoken Language Processing (ICSLP '96)",
+        "author": "Lickley, R.J."
+      },
+      {
+        "key": "atypb41",
+        "volume-title": "Proceedings, International Conference on Spoken Language Processing (ICSLP '96)",
+        "author": "Lickley, R.J."
+      },
+      {
+        "key": "atypb42",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/002383099804100204"
+      },
+      {
+        "key": "atypb43",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0028-3932(70)90078-3"
+      },
+      {
+        "key": "atypb44",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0010-0285(72)90004-7"
+      },
+      {
+        "key": "atypb45",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2307/1422086"
+      },
+      {
+        "key": "atypb46",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/00437956.1959.11659682"
+      },
+      {
+        "key": "atypb47",
+        "volume-title": "Explorations in nonverbal and vocal behavior",
+        "author": "Mahl, G.F.",
+        "year": "1987"
+      },
+      {
+        "key": "atypb48",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1121/1.408547"
+      },
+      {
+        "key": "atypb49",
+        "unstructured": "Nooteboom, S.G. (1969). The tongue slips into patterns. In A. G. Sciarone, A. J. van Essen, & A. A. van Raad (Eds.), Nomen (Society): Leyden studies in linguistics and phonetics (pp.114-132). The Hague: Mouton Publishers."
+      },
+      {
+        "key": "atypb50",
+        "unstructured": "Obler, L. & Albert, M.L. (1984). Language in aging. In M. L. Albert(Ed.), Clinical neurology of aging (pp.245-253). New York, NY: Oxford University Press."
+      },
+      {
+        "key": "atypb51",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1006/csla.1995.0002"
+      },
+      {
+        "key": "atypb52",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1006/jmla.1996.0031"
+      },
+      {
+        "key": "atypb53",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/BF01067111"
+      },
+      {
+        "key": "atypb54",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1353/lan.1974.0010"
+      },
+      {
+        "key": "atypb55",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1017/CBO9780511571374.008"
+      },
+      {
+        "key": "atypb56",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/j.1467-9280.1994.tb00611.x"
+      },
+      {
+        "key": "atypb57",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1037/0022-3514.60.3.362"
+      },
+      {
+        "key": "atypb58",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1017/CBO9780511611841"
+      },
+      {
+        "key": "atypb59",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/01638539509544939"
+      },
+      {
+        "key": "atypb60",
+        "volume-title": "Do age and long-term relationship matter in conversations about unfamiliar things ?",
+        "author": "Schober, M.F.",
+        "year": "2001"
+      },
+      {
+        "key": "atypb61",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0010-0285(89)90008-X"
+      },
+      {
+        "key": "atypb62",
+        "volume-title": "Communication disorders of the aged: A guide for health professionals",
+        "author": "Schow, R.",
+        "year": "1978"
+      },
+      {
+        "key": "atypb63",
+        "unstructured": "Shattuck-Hufnagel, S. (1979). Speech errors as evidence for a serial order mechanism in sentence production. In W.E. Cooper & E. C. Walker (Eds.), Sentence processing: Psycholinguistic studies presented to Merrill Garrett (pp.295-342). Hillsdale, NJ: Lawrence Erlbaum."
+      },
+      {
+        "key": "atypb64",
+        "unstructured": "Shattuck-Hufnagel, S. (1982). Three kinds of speech error evidence for the role of grammatical elements in procesing. In L. K. Obler & L. Menn (Eds.), Exceptional language and linguistics (pp.133-142). New York: Academic Press."
+      },
+      {
+        "key": "atypb65",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0022-5371(79)90554-1"
+      },
+      {
+        "key": "atypb66",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0021-9924(88)90002-0"
+      },
+      {
+        "key": "atypb67",
+        "volume-title": "Proceedings, International Conference on Spoken Language Processing (ICSLP '96), Vol",
+        "author": "Shriberg, E."
+      },
+      {
+        "key": "atypb68",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3115/1075527.1075628"
+      },
+      {
+        "key": "atypb69",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1159/000261937"
+      },
+      {
+        "key": "atypb70",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3115/1075527.1075538"
+      },
+      {
+        "key": "atypb71",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1006/jmla.1993.1002"
+      },
+      {
+        "key": "atypb72",
+        "volume-title": "Collaborative processes of language use in conversation. Unpublished doctoral dissertation",
+        "author": "Wilkes-Gibbs, D.",
+        "year": "1986"
+      },
+      {
+        "key": "atypb73",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1044/jshr.3504.782"
+      }
+    ],
+    "container-title": [
+      "Language and Speech"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://journals.sagepub.com/doi/pdf/10.1177/00238309010440020101",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://journals.sagepub.com/doi/pdf/10.1177/00238309010440020101",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          1
+        ]
+      ],
+      "date-time": "2026-05-01T07:45:59Z",
+      "timestamp": 1777621559000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://journals.sagepub.com/doi/10.1177/00238309010440020101"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2001,
+          6
+        ]
+      ]
+    },
+    "references-count": 73,
+    "journal-issue": {
+      "issue": "2",
+      "published-print": {
+        "date-parts": [
+          [
+            2001,
+            6
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1177/00238309010440020101"
+    ],
+    "URL": "https://doi.org/10.1177/00238309010440020101",
+    "relation": {},
+    "ISSN": [
+      "0023-8309",
+      "1756-6053"
+    ],
+    "issn-type": [
+      {
+        "value": "0023-8309",
+        "type": "print"
+      },
+      {
+        "value": "1756-6053",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2001,
+          6
+        ]
+      ]
+    }
+  }
+}

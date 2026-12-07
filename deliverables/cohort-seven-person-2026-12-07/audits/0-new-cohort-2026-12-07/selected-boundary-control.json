@@ -1,0 +1,43 @@
+{
+  "source_sha256": "b61d527bd7543382d4d080eb09bd1a5b06d12423766b8c15d3c9c74e64d1030f",
+  "parent_receipt_sha256": "a8af213fd1ecd60a0c92fdcea2fbf69716b23d0cb3256160ec179a34a8691a93",
+  "independent_admission": {
+    "eligible_known_timing_partial": true,
+    "reasons": [],
+    "policy": "successful-raw-inference-with-selected-region-word-boundary-v1",
+    "selected_region_boundary_word_count": 1,
+    "selected_boundary_word_profile": {
+      "boundary_word_count": 1,
+      "retained_timed_words": 132,
+      "boundary_words": [
+        {
+          "word_index": 21,
+          "start": 9.037437500000001,
+          "end": 9.9974375
+        }
+      ]
+    },
+    "original_suite_steps_finished": false,
+    "original_component_statuses": {
+      "visual": "complete",
+      "openface": "ok",
+      "audio": "complete",
+      "visual_events": "complete",
+      "openface_summaries": "ok",
+      "acoustics": "complete",
+      "language": "partial",
+      "research": "complete",
+      "all_content.visual_events": "complete",
+      "all_content.openface_summaries": "ok",
+      "all_content.acoustics": "complete",
+      "all_content.language": "complete"
+    },
+    "original_ASR_status": "complete",
+    "sealed_input_rows": {
+      "words_file": 154,
+      "untimed_words_file": 0,
+      "transcript_segments_file": 13
+    }
+  },
+  "scope": "Read sealed saved JSON/word timings only; no re-inference, word editing, raw status relabel or masking of full-source words."
+}

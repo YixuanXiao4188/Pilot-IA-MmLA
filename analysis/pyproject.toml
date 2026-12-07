@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "interview-pilot-features"
+version = "0.2.0"
+description = "Offline, source-timed extraction and quality audit for InterviewPilot exports"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3", "av>=14"]
+
+[project.optional-dependencies]
+extract = ["mediapipe>=0.10.21", "onnxruntime>=1.20", "praat-parselmouth>=0.4.6", "faster-whisper>=1.1", "torch", "torchvision", "timm==1.0.15", "opencv-contrib-python", "pillow", "scipy", "scikit-image", "huggingface-hub"]
+test = ["pytest>=8"]
+learn = ["scipy>=1.13"]
+
+[project.scripts]
+pilot-features = "pilot_features.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pilot_features*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

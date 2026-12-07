@@ -1,0 +1,55 @@
+{
+  "id": "R17",
+  "title": "Can computers outperform humans in detecting user zone-outs? Implications for intelligent interfaces",
+  "authors": [
+    "Nigel Bosch",
+    "Sidney K. D’Mello"
+  ],
+  "year": 2022,
+  "doi": "10.1145/3481889",
+  "citation": "Bosch, Nigel, and Sidney K.D’Mello. 2022. “Can Computers Outperform Humans in Detecting User Zone-Outs? Implications for Intelligent Interfaces.” ACM Transactions on Computer-Human Interaction29(2),Article10:1–33.",
+  "full_text_url": "https://pnigel.com/papers/bosch-2022-7RQEL85M.pdf",
+  "source_files": [
+    "sources/R17_Bosch.pdf",
+    "sources/R17_Bosch.pdf.txt"
+  ],
+  "read_scope": "Author-distributed35-page version; sections3–4data/features/nested evaluation;section6Tables1–2/AUC;section9interpretation and limitations. Publisher DOI identifies final33-page article.",
+  "evidence_kind": "person-independent nested webcam classifier and human-judgment comparison",
+  "construct": "Self-caught reported zone-outs during solitary reading, including task-evaluative/feeling and other thoughts",
+  "sample": "152recruited,139usable participants;3,437clips,1,031self-caught positives and2,406sampled no-report negatives;ninejudgments/clip from a larger observer pool.",
+  "features": [
+    "gross upper-body motion",
+    "face-textureLBP",
+    "19AUfeatures",
+    "AUco-occurrenceJSD",
+    "AUtime-seriesGaborfeatures(1–12s)"
+  ],
+  "reference_label": "Self-caught positive reports; no-report negative periods are not independently verified on-task states. Ten-second clips omit page-turn overlaps and require at least one second of detected face within the clip, not continuous face visibility.",
+  "verified_results": [
+    "MachineAUC=.598; aggregated nine-observerAUC=.589; differencep=.572. FusionAUC=.644. These are ROC areas, not percent accuracy.",
+    "Earlier head-pose-as-gaze features were minimally effective in this target/task and were not retained among the five tested blocks.",
+    "Person-independent nested training/selection is a strength; task/site-independent performance is not established."
+  ],
+  "critical_assessment": [
+    "This is stronger detector evidence than a raw correlation, but the target is private experience reported by readers, not a displayed thinking/reading action.",
+    "Selected10s, non-page-turn clips with at least1s detected face are a narrower operating domain than continuous interaction. No-report negatives, self-catch latency and exclusions constrain sensitivity/specificity interpretation.",
+    "Fusion improvement is modest and does not prove a canonical face or a causal multimodal mechanism. Many clips from139people are clustered; independent-person uncertainty matters more than the clip count."
+  ],
+  "feature_decision": "Use as a benchmark/negative-control argument. AU/body dynamics can be exploratory contextual inputs; do not install a hidden-state label or substitute head pose for text-registered gaze.",
+  "locators": [
+    "AuthorPDFpp.7–10 §§3–4",
+    "AuthorPDFpp.15–17 §6.1/Tables1–2",
+    "AuthorPDFpp.27–28 §9.3"
+  ],
+  "limits": [
+    "Solitary controlled e-text task",
+    "Labels include inferred no-report negatives",
+    "No external observable-display validation"
+  ],
+  "review_date": "2026-12-06",
+  "reviewer_inference_label": "Critical assessment and feature decisions are this review’s interpretation, not author-tested detector claims.",
+  "source_sha256": {
+    "sources/R17_Bosch.pdf": "3073cffb2418a7f979df1f25ee3cc531b53e028e0058821c1051a95a6324aef4",
+    "sources/R17_Bosch.pdf.txt": "293502f1bbc2b9bf6d603fa8bc8f6f63a08d9d6a5b5eb796b28ca5cdec4a2112"
+  }
+}

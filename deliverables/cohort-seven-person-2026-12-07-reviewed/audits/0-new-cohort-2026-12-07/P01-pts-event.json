@@ -1,0 +1,141 @@
+{
+  "source": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+  "relative_file": "recordings/interview-B480614D-2852-430A-89F9-89CD0E0B1525.mov",
+  "status": "read_only_single_event_pts_review",
+  "events": [
+    {
+      "previous": {
+        "frame": 31,
+        "pts": 109986,
+        "time_base": "1/100000",
+        "t": 1.09986,
+        "duration": 3333
+      },
+      "current": {
+        "frame": 32,
+        "pts": 109986,
+        "time_base": "1/100000",
+        "t": 1.09986,
+        "duration": 3333
+      },
+      "delta_seconds": 0.0,
+      "preceding": [
+        {
+          "frame": 24,
+          "pts": 86655,
+          "time_base": "1/100000",
+          "t": 0.86655,
+          "duration": 3333
+        },
+        {
+          "frame": 25,
+          "pts": 89988,
+          "time_base": "1/100000",
+          "t": 0.89988,
+          "duration": 3333
+        },
+        {
+          "frame": 26,
+          "pts": 93321,
+          "time_base": "1/100000",
+          "t": 0.93321,
+          "duration": 3333
+        },
+        {
+          "frame": 27,
+          "pts": 96654,
+          "time_base": "1/100000",
+          "t": 0.96654,
+          "duration": 3333
+        },
+        {
+          "frame": 28,
+          "pts": 99987,
+          "time_base": "1/100000",
+          "t": 0.99987,
+          "duration": 3333
+        },
+        {
+          "frame": 29,
+          "pts": 103320,
+          "time_base": "1/100000",
+          "t": 1.0332,
+          "duration": 3333
+        },
+        {
+          "frame": 30,
+          "pts": 106653,
+          "time_base": "1/100000",
+          "t": 1.06653,
+          "duration": 3333
+        },
+        {
+          "frame": 31,
+          "pts": 109986,
+          "time_base": "1/100000",
+          "t": 1.09986,
+          "duration": 3333
+        }
+      ]
+    }
+  ],
+  "following": [
+    {
+      "frame": 33,
+      "pts": 113319,
+      "time_base": "1/100000",
+      "t": 1.13319,
+      "duration": 3333
+    },
+    {
+      "frame": 34,
+      "pts": 116652,
+      "time_base": "1/100000",
+      "t": 1.16652,
+      "duration": 3333
+    },
+    {
+      "frame": 35,
+      "pts": 119985,
+      "time_base": "1/100000",
+      "t": 1.19985,
+      "duration": 3333
+    },
+    {
+      "frame": 36,
+      "pts": 123318,
+      "time_base": "1/100000",
+      "t": 1.23318,
+      "duration": 3333
+    },
+    {
+      "frame": 37,
+      "pts": 126651,
+      "time_base": "1/100000",
+      "t": 1.26651,
+      "duration": 3333
+    },
+    {
+      "frame": 38,
+      "pts": 129984,
+      "time_base": "1/100000",
+      "t": 1.29984,
+      "duration": 3333
+    },
+    {
+      "frame": 39,
+      "pts": 133317,
+      "time_base": "1/100000",
+      "t": 1.33317,
+      "duration": 3333
+    },
+    {
+      "frame": 40,
+      "pts": 136650,
+      "time_base": "1/100000",
+      "t": 1.3665,
+      "duration": 3333
+    }
+  ],
+  "scope": "Decoded frame timestamps only; no RGB arrays, model inference, source modification or timing repair."
+}

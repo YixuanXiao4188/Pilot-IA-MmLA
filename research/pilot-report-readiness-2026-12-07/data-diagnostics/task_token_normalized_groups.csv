@@ -1,0 +1,9 @@
+feature,task,n_assisted,n_unassisted,assisted_per100tokens,unassisted_per100tokens,difference_per100tokens
+research_speech.conditional_phrase_candidate_count,case,3,4,0.576142455467907,0.860784738334819,-0.28464228286691207
+research_speech.conditional_phrase_candidate_count,fermi,3,4,1.0760678856331978,0.15290519877675843,0.9231626868564393
+research_speech.conditional_phrase_candidate_count,logic,3,4,1.765321473908357,1.0258117972860803,0.7395096766222766
+research_speech.conditional_phrase_candidate_count,behavioral,3,4,0.2754717669803483,0.41615756885070404,-0.14068580187035573
+research_speech.immediate_repetition_count,case,3,4,0.0,0.0,0.0
+research_speech.immediate_repetition_count,fermi,3,4,0.0,0.06766381766381767,-0.06766381766381767
+research_speech.immediate_repetition_count,logic,3,4,0.0,0.08169934640522876,-0.08169934640522876
+research_speech.immediate_repetition_count,behavioral,3,4,0.06385696040868453,0.07857590850703969,-0.014718948098355153

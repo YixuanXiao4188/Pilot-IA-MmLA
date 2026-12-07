@@ -1,0 +1,56 @@
+{
+  "path": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P03/.media-cache/clip-x47ige10/source.mov",
+  "size_bytes": 30450147,
+  "timestamp_basis": "decoded PTS minus container start (seconds)",
+  "full_decode_requested": true,
+  "issues": [],
+  "streams": [
+    {
+      "index": 0,
+      "type": "video",
+      "codec": "h264",
+      "start_seconds": 0.0,
+      "duration_seconds": 14.06526,
+      "width": 1920,
+      "height": 1080,
+      "nominal_fps": 30.003000300030003,
+      "display_rotation_counterclockwise_degrees": 0.0,
+      "model_input_orientation": {
+        "counterclockwise_quarter_turns": 0,
+        "horizontal_flip_after_rotation": false
+      },
+      "display_width": 1920,
+      "display_height": 1080
+    },
+    {
+      "index": 1,
+      "type": "audio",
+      "codec": "aac",
+      "start_seconds": 0.13691666666666666,
+      "duration_seconds": 14.016,
+      "sample_rate": 48000,
+      "channels": 1
+    }
+  ],
+  "origin_seconds": 0.0,
+  "container_duration_seconds": 14.152917,
+  "decoded": {
+    "1": {
+      "frames": 653,
+      "first_t": 0.13691666666666666,
+      "last_t": 14.04625,
+      "nonmonotonic": 0,
+      "largest_gap_seconds": 0.021333333333334537
+    },
+    "0": {
+      "frames": 422,
+      "first_t": 0.0,
+      "last_t": 14.03193,
+      "nonmonotonic": 0,
+      "largest_gap_seconds": 0.03333000000000119
+    }
+  },
+  "first_audio_minus_video_seconds": 0.13691666666666666,
+  "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+  "status": "pass"
+}

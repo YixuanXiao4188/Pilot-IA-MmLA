@@ -1,0 +1,2934 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "source": {
+    "path": "recordings/practice-44294849-C04B-4068-BE89-CB0897405D49.mov",
+    "sha256": "1f9f86fb04bcb0a2acd31b58b71af43f06724bfa39bef8d9d213ed5b2423ba8e",
+    "size_bytes": 57762293
+  },
+  "scope": "full_clip",
+  "profile": "full",
+  "requested_components": [
+    "visual",
+    "openface",
+    "audio",
+    "visual_events",
+    "gesture_tracks",
+    "gestures",
+    "openface_summaries",
+    "acoustics",
+    "language",
+    "ez"
+  ],
+  "component_statuses": {
+    "visual": "complete",
+    "openface": "ok",
+    "audio": "complete",
+    "visual_events": "complete",
+    "gesture_tracks": "complete",
+    "gestures": "complete",
+    "openface_summaries": "ok",
+    "acoustics": "complete",
+    "language": "complete",
+    "ez": "complete"
+  },
+  "all_requested_engines_executed": true,
+  "unavailable_features": [
+    "ez.rppg_chrom_peak_bpm",
+    "ez.rppg_pos_peak_bpm",
+    "ez.rppg_pulse_candidate_bpm",
+    "gestures.left_gesture_closed_fist_complete_episode_duration_mean_seconds",
+    "gestures.left_gesture_closed_fist_fraction_of_named_exposure",
+    "gestures.left_gesture_closed_fist_left_censored_segment_count",
+    "gestures.left_gesture_closed_fist_model_score_mean",
+    "gestures.left_gesture_closed_fist_observed_segment_count",
+    "gestures.left_gesture_closed_fist_onset_count",
+    "gestures.left_gesture_closed_fist_onset_rate_per_valid_minute",
+    "gestures.left_gesture_closed_fist_right_censored_segment_count",
+    "gestures.left_gesture_iloveyou_complete_episode_duration_mean_seconds",
+    "gestures.left_gesture_iloveyou_fraction_of_named_exposure",
+    "gestures.left_gesture_iloveyou_left_censored_segment_count",
+    "gestures.left_gesture_iloveyou_model_score_mean",
+    "gestures.left_gesture_iloveyou_observed_segment_count",
+    "gestures.left_gesture_iloveyou_onset_count",
+    "gestures.left_gesture_iloveyou_onset_rate_per_valid_minute",
+    "gestures.left_gesture_iloveyou_right_censored_segment_count",
+    "gestures.left_gesture_open_palm_complete_episode_duration_mean_seconds",
+    "gestures.left_gesture_open_palm_fraction_of_named_exposure",
+    "gestures.left_gesture_open_palm_left_censored_segment_count",
+    "gestures.left_gesture_open_palm_model_score_mean",
+    "gestures.left_gesture_open_palm_observed_segment_count",
+    "gestures.left_gesture_open_palm_onset_count",
+    "gestures.left_gesture_open_palm_onset_rate_per_valid_minute",
+    "gestures.left_gesture_open_palm_right_censored_segment_count",
+    "gestures.left_gesture_pointing_up_complete_episode_duration_mean_seconds",
+    "gestures.left_gesture_pointing_up_fraction_of_named_exposure",
+    "gestures.left_gesture_pointing_up_left_censored_segment_count",
+    "gestures.left_gesture_pointing_up_model_score_mean",
+    "gestures.left_gesture_pointing_up_observed_segment_count",
+    "gestures.left_gesture_pointing_up_onset_count",
+    "gestures.left_gesture_pointing_up_onset_rate_per_valid_minute",
+    "gestures.left_gesture_pointing_up_right_censored_segment_count",
+    "gestures.left_gesture_thumb_down_complete_episode_duration_mean_seconds",
+    "gestures.left_gesture_thumb_down_fraction_of_named_exposure",
+    "gestures.left_gesture_thumb_down_left_censored_segment_count",
+    "gestures.left_gesture_thumb_down_model_score_mean",
+    "gestures.left_gesture_thumb_down_observed_segment_count",
+    "gestures.left_gesture_thumb_down_onset_count",
+    "gestures.left_gesture_thumb_down_onset_rate_per_valid_minute",
+    "gestures.left_gesture_thumb_down_right_censored_segment_count",
+    "gestures.left_gesture_thumb_up_complete_episode_duration_mean_seconds",
+    "gestures.left_gesture_thumb_up_fraction_of_named_exposure",
+    "gestures.left_gesture_thumb_up_left_censored_segment_count",
+    "gestures.left_gesture_thumb_up_model_score_mean",
+    "gestures.left_gesture_thumb_up_observed_segment_count",
+    "gestures.left_gesture_thumb_up_onset_count",
+    "gestures.left_gesture_thumb_up_onset_rate_per_valid_minute",
+    "gestures.left_gesture_thumb_up_right_censored_segment_count",
+    "gestures.left_gesture_victory_complete_episode_duration_mean_seconds",
+    "gestures.left_gesture_victory_fraction_of_named_exposure",
+    "gestures.left_gesture_victory_left_censored_segment_count",
+    "gestures.left_gesture_victory_model_score_mean",
+    "gestures.left_gesture_victory_observed_segment_count",
+    "gestures.left_gesture_victory_onset_count",
+    "gestures.left_gesture_victory_onset_rate_per_valid_minute",
+    "gestures.left_gesture_victory_right_censored_segment_count",
+    "gestures.right_gesture_closed_fist_complete_episode_duration_mean_seconds",
+    "gestures.right_gesture_closed_fist_fraction_of_named_exposure",
+    "gestures.right_gesture_closed_fist_left_censored_segment_count",
+    "gestures.right_gesture_closed_fist_model_score_mean",
+    "gestures.right_gesture_closed_fist_observed_segment_count",
+    "gestures.right_gesture_closed_fist_onset_count",
+    "gestures.right_gesture_closed_fist_onset_rate_per_valid_minute",
+    "gestures.right_gesture_closed_fist_right_censored_segment_count",
+    "gestures.right_gesture_iloveyou_complete_episode_duration_mean_seconds",
+    "gestures.right_gesture_iloveyou_fraction_of_named_exposure",
+    "gestures.right_gesture_iloveyou_left_censored_segment_count",
+    "gestures.right_gesture_iloveyou_model_score_mean",
+    "gestures.right_gesture_iloveyou_observed_segment_count",
+    "gestures.right_gesture_iloveyou_onset_count",
+    "gestures.right_gesture_iloveyou_onset_rate_per_valid_minute",
+    "gestures.right_gesture_iloveyou_right_censored_segment_count",
+    "gestures.right_gesture_none_model_score_mean",
+    "gestures.right_gesture_open_palm_complete_episode_duration_mean_seconds",
+    "gestures.right_gesture_open_palm_fraction_of_named_exposure",
+    "gestures.right_gesture_open_palm_left_censored_segment_count",
+    "gestures.right_gesture_open_palm_model_score_mean",
+    "gestures.right_gesture_open_palm_observed_segment_count",
+    "gestures.right_gesture_open_palm_onset_count",
+    "gestures.right_gesture_open_palm_onset_rate_per_valid_minute",
+    "gestures.right_gesture_open_palm_right_censored_segment_count",
+    "gestures.right_gesture_pointing_up_complete_episode_duration_mean_seconds",
+    "gestures.right_gesture_pointing_up_fraction_of_named_exposure",
+    "gestures.right_gesture_pointing_up_left_censored_segment_count",
+    "gestures.right_gesture_pointing_up_model_score_mean",
+    "gestures.right_gesture_pointing_up_observed_segment_count",
+    "gestures.right_gesture_pointing_up_onset_count",
+    "gestures.right_gesture_pointing_up_onset_rate_per_valid_minute",
+    "gestures.right_gesture_pointing_up_right_censored_segment_count",
+    "gestures.right_gesture_thumb_down_complete_episode_duration_mean_seconds",
+    "gestures.right_gesture_thumb_down_fraction_of_named_exposure",
+    "gestures.right_gesture_thumb_down_left_censored_segment_count",
+    "gestures.right_gesture_thumb_down_model_score_mean",
+    "gestures.right_gesture_thumb_down_observed_segment_count",
+    "gestures.right_gesture_thumb_down_onset_count",
+    "gestures.right_gesture_thumb_down_onset_rate_per_valid_minute",
+    "gestures.right_gesture_thumb_down_right_censored_segment_count",
+    "gestures.right_gesture_thumb_up_complete_episode_duration_mean_seconds",
+    "gestures.right_gesture_thumb_up_fraction_of_named_exposure",
+    "gestures.right_gesture_thumb_up_left_censored_segment_count",
+    "gestures.right_gesture_thumb_up_model_score_mean",
+    "gestures.right_gesture_thumb_up_observed_segment_count",
+    "gestures.right_gesture_thumb_up_onset_count",
+    "gestures.right_gesture_thumb_up_onset_rate_per_valid_minute",
+    "gestures.right_gesture_thumb_up_right_censored_segment_count",
+    "gestures.right_gesture_victory_complete_episode_duration_mean_seconds",
+    "gestures.right_gesture_victory_fraction_of_named_exposure",
+    "gestures.right_gesture_victory_left_censored_segment_count",
+    "gestures.right_gesture_victory_model_score_mean",
+    "gestures.right_gesture_victory_observed_segment_count",
+    "gestures.right_gesture_victory_onset_count",
+    "gestures.right_gesture_victory_onset_rate_per_valid_minute",
+    "gestures.right_gesture_victory_right_censored_segment_count",
+    "language.moving_average_type_token_ratio20",
+    "primary.return_speech_resumption_lag_median_s",
+    "visual_events.coarse_gaze_stillness_candidate_duration_mean_seconds",
+    "visual_events.left_elbow_angle_deg_mean",
+    "visual_events.left_elbow_angle_deg_range",
+    "visual_events.left_elbow_angle_deg_std",
+    "visual_events.left_hand_acceleration_image_diagonals_s2_mean",
+    "visual_events.left_hand_acceleration_image_diagonals_s2_range",
+    "visual_events.left_hand_acceleration_image_diagonals_s2_std",
+    "visual_events.left_hand_speed_image_diagonals_s_mean",
+    "visual_events.left_hand_speed_image_diagonals_s_range",
+    "visual_events.left_hand_speed_image_diagonals_s_std",
+    "visual_events.left_upper_arm_angle_from_down_deg_mean",
+    "visual_events.left_upper_arm_angle_from_down_deg_range",
+    "visual_events.left_upper_arm_angle_from_down_deg_std",
+    "visual_events.left_wrist_acceleration_shoulder_widths_s2_mean",
+    "visual_events.left_wrist_acceleration_shoulder_widths_s2_range",
+    "visual_events.left_wrist_acceleration_shoulder_widths_s2_std",
+    "visual_events.left_wrist_relative_shoulder_x_mean",
+    "visual_events.left_wrist_relative_shoulder_x_range",
+    "visual_events.left_wrist_relative_shoulder_x_std",
+    "visual_events.left_wrist_relative_shoulder_y_mean",
+    "visual_events.left_wrist_relative_shoulder_y_range",
+    "visual_events.left_wrist_relative_shoulder_y_std",
+    "visual_events.left_wrist_speed_shoulder_widths_s_mean",
+    "visual_events.left_wrist_speed_shoulder_widths_s_range",
+    "visual_events.left_wrist_speed_shoulder_widths_s_std",
+    "visual_events.prolonged_eye_closure_candidate_duration_mean_seconds",
+    "visual_events.right_chin_support_fraction",
+    "visual_events.right_elbow_angle_deg_mean",
+    "visual_events.right_elbow_angle_deg_range",
+    "visual_events.right_elbow_angle_deg_std",
+    "visual_events.right_hand_acceleration_image_diagonals_s2_mean",
+    "visual_events.right_hand_acceleration_image_diagonals_s2_range",
+    "visual_events.right_hand_acceleration_image_diagonals_s2_std",
+    "visual_events.right_hand_acceleration_shoulder_widths_s2_mean",
+    "visual_events.right_hand_acceleration_shoulder_widths_s2_range",
+    "visual_events.right_hand_acceleration_shoulder_widths_s2_std",
+    "visual_events.right_hand_speed_image_diagonals_s_mean",
+    "visual_events.right_hand_speed_image_diagonals_s_range",
+    "visual_events.right_hand_speed_image_diagonals_s_std",
+    "visual_events.right_hand_speed_shoulder_widths_s_mean",
+    "visual_events.right_hand_speed_shoulder_widths_s_range",
+    "visual_events.right_hand_speed_shoulder_widths_s_std",
+    "visual_events.right_near_face_fraction",
+    "visual_events.right_near_mouth_fraction",
+    "visual_events.right_upper_arm_angle_from_down_deg_mean",
+    "visual_events.right_upper_arm_angle_from_down_deg_range",
+    "visual_events.right_upper_arm_angle_from_down_deg_std",
+    "visual_events.right_wink_candidate_duration_mean_seconds",
+    "visual_events.right_wrist_acceleration_shoulder_widths_s2_mean",
+    "visual_events.right_wrist_acceleration_shoulder_widths_s2_range",
+    "visual_events.right_wrist_acceleration_shoulder_widths_s2_std",
+    "visual_events.right_wrist_relative_shoulder_x_mean",
+    "visual_events.right_wrist_relative_shoulder_x_range",
+    "visual_events.right_wrist_relative_shoulder_x_std",
+    "visual_events.right_wrist_relative_shoulder_y_mean",
+    "visual_events.right_wrist_relative_shoulder_y_range",
+    "visual_events.right_wrist_relative_shoulder_y_std",
+    "visual_events.right_wrist_speed_shoulder_widths_s_mean",
+    "visual_events.right_wrist_speed_shoulder_widths_s_range",
+    "visual_events.right_wrist_speed_shoulder_widths_s_std"
+  ],
+  "partly_available_features": [
+    "acoustics.f0_range_semitones",
+    "acoustics.f0_slope_semitones_per_second",
+    "acoustics.f1_median_hz",
+    "acoustics.f2_median_hz",
+    "acoustics.f3_median_hz",
+    "acoustics.hnr_median_db",
+    "acoustics.internal_pause_duration_median_s",
+    "acoustics.jitter_local",
+    "acoustics.shimmer_local",
+    "acoustics.terminal_f0_slope_median_semitones_per_second",
+    "ez.rppg_lighting_cv",
+    "ez.rppg_motion_p95",
+    "ez.speech_expression_angry_logit",
+    "ez.speech_expression_angry_score",
+    "ez.speech_expression_disgust_logit",
+    "ez.speech_expression_disgust_score",
+    "ez.speech_expression_fear_logit",
+    "ez.speech_expression_fear_score",
+    "ez.speech_expression_happy_logit",
+    "ez.speech_expression_happy_score",
+    "ez.speech_expression_neutral_logit",
+    "ez.speech_expression_neutral_score",
+    "ez.speech_expression_sad_logit",
+    "ez.speech_expression_sad_score",
+    "gestures.left_gesture_none_model_score_mean",
+    "gestures.left_gesture_unknown_fraction_of_valid_hand",
+    "gestures.right_gesture_unknown_fraction_of_valid_hand",
+    "language.hapax_token_fraction",
+    "language.mean_aligned_word_duration_s",
+    "language.mean_token_characters",
+    "language.recognized_tokens_per_detected_speech_minute",
+    "language.type_token_ratio",
+    "primary.f0_iqr_semitones",
+    "primary.head_relative_shoulder_speed_median",
+    "primary.immediate_repeats_per_100_tokens",
+    "primary.uh_um_per_100_tokens",
+    "visual_events.gaze_excursion_candidate_duration_mean_seconds",
+    "visual_events.gaze_return_candidate_duration_mean_seconds",
+    "visual_events.head_excursion_candidate_duration_mean_seconds",
+    "visual_events.head_relative_shoulder_x_mean",
+    "visual_events.head_relative_shoulder_x_range",
+    "visual_events.head_relative_shoulder_x_std",
+    "visual_events.head_relative_shoulder_y_mean",
+    "visual_events.head_relative_shoulder_y_range",
+    "visual_events.head_relative_shoulder_y_std",
+    "visual_events.head_return_candidate_duration_mean_seconds",
+    "visual_events.left_chin_support_fraction",
+    "visual_events.left_hand_acceleration_shoulder_widths_s2_mean",
+    "visual_events.left_hand_acceleration_shoulder_widths_s2_range",
+    "visual_events.left_hand_acceleration_shoulder_widths_s2_std",
+    "visual_events.left_hand_speed_shoulder_widths_s_mean",
+    "visual_events.left_hand_speed_shoulder_widths_s_range",
+    "visual_events.left_hand_speed_shoulder_widths_s_std",
+    "visual_events.left_near_face_fraction",
+    "visual_events.left_near_mouth_fraction",
+    "visual_events.left_wink_candidate_duration_mean_seconds",
+    "visual_events.nod_candidate_duration_mean_seconds",
+    "visual_events.shake_candidate_duration_mean_seconds",
+    "visual_events.shoulder_tilt_deg_mean",
+    "visual_events.shoulder_tilt_deg_range",
+    "visual_events.shoulder_tilt_deg_std"
+  ],
+  "feature_availability": {
+    "acoustics.f0_range_semitones": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "acoustics.f0_slope_semitones_per_second": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "acoustics.f1_median_hz": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "acoustics.f2_median_hz": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "acoustics.f3_median_hz": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "acoustics.hnr_median_db": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "acoustics.internal_pause_duration_median_s": {
+      "observed_windows": 1,
+      "total_windows": 6
+    },
+    "acoustics.internal_pause_rate_per_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "acoustics.jitter_local": {
+      "observed_windows": 1,
+      "total_windows": 6
+    },
+    "acoustics.rms_coefficient_of_variation": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "acoustics.rms_dbfs_range": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "acoustics.rms_iqr": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "acoustics.rms_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "acoustics.rms_range": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "acoustics.rms_std": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "acoustics.shimmer_local": {
+      "observed_windows": 1,
+      "total_windows": 6
+    },
+    "acoustics.spectral_bandwidth_hz_median": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "acoustics.spectral_centroid_hz_median": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "acoustics.spectral_entropy_median": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "acoustics.spectral_flatness_median": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "acoustics.spectral_rolloff85_hz_median": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "acoustics.stable_voicing_candidate_rate_per_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "acoustics.terminal_f0_slope_median_semitones_per_second": {
+      "observed_windows": 1,
+      "total_windows": 6
+    },
+    "acoustics.utterance_rate_per_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "acoustics.zero_crossing_rate_median": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.color_blue_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.color_blue_mean_area_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.color_cyan_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.color_cyan_mean_area_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.color_green_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.color_green_mean_area_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.color_magenta_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.color_magenta_mean_area_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.color_mean_detection_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.color_red_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.color_red_mean_area_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.color_yellow_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.color_yellow_mean_area_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.fiducial_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.fiducial_mean_detection_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_airplane_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_airplane_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_airplane_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_apple_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_apple_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_apple_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_backpack_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_backpack_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_backpack_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_banana_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_banana_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_banana_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_baseball_bat_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_baseball_bat_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_baseball_bat_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_baseball_glove_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_baseball_glove_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_baseball_glove_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bear_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bear_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bear_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bed_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bed_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bed_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bench_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bench_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bench_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bicycle_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bicycle_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bicycle_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bird_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bird_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bird_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_boat_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_boat_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_boat_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_book_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_book_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_book_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bottle_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bottle_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bottle_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bowl_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bowl_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bowl_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_broccoli_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_broccoli_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_broccoli_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bus_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bus_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_bus_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_cake_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_cake_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_cake_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_car_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_car_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_car_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_carrot_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_carrot_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_carrot_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_cat_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_cat_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_cat_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_cell_phone_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_cell_phone_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_cell_phone_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_chair_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_chair_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_chair_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_clock_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_clock_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_clock_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_couch_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_couch_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_couch_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_cow_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_cow_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_cow_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_cup_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_cup_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_cup_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_dining_table_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_dining_table_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_dining_table_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_dog_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_dog_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_dog_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_donut_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_donut_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_donut_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_elephant_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_elephant_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_elephant_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_fire_hydrant_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_fire_hydrant_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_fire_hydrant_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_fork_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_fork_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_fork_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_frisbee_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_frisbee_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_frisbee_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_giraffe_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_giraffe_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_giraffe_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_hair_drier_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_hair_drier_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_hair_drier_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_handbag_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_handbag_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_handbag_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_horse_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_horse_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_horse_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_hot_dog_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_hot_dog_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_hot_dog_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_keyboard_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_keyboard_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_keyboard_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_kite_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_kite_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_kite_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_knife_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_knife_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_knife_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_laptop_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_laptop_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_laptop_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_mean_detection_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_microwave_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_microwave_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_microwave_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_motorcycle_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_motorcycle_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_motorcycle_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_mouse_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_mouse_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_mouse_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_orange_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_orange_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_orange_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_oven_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_oven_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_oven_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_parking_meter_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_parking_meter_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_parking_meter_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_person_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_person_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_person_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_pizza_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_pizza_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_pizza_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_potted_plant_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_potted_plant_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_potted_plant_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_refrigerator_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_refrigerator_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_refrigerator_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_remote_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_remote_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_remote_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_sandwich_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_sandwich_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_sandwich_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_scissors_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_scissors_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_scissors_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_sheep_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_sheep_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_sheep_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_sink_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_sink_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_sink_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_skateboard_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_skateboard_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_skateboard_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_skis_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_skis_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_skis_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_snowboard_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_snowboard_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_snowboard_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_spoon_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_spoon_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_spoon_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_sports_ball_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_sports_ball_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_sports_ball_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_stop_sign_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_stop_sign_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_stop_sign_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_suitcase_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_suitcase_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_suitcase_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_surfboard_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_surfboard_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_surfboard_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_teddy_bear_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_teddy_bear_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_teddy_bear_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_tennis_racket_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_tennis_racket_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_tennis_racket_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_tie_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_tie_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_tie_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_toaster_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_toaster_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_toaster_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_toilet_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_toilet_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_toilet_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_toothbrush_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_toothbrush_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_toothbrush_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_traffic_light_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_traffic_light_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_traffic_light_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_train_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_train_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_train_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_truck_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_truck_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_truck_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_tv_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_tv_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_tv_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_umbrella_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_umbrella_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_umbrella_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_vase_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_vase_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_vase_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_wine_glass_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_wine_glass_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_wine_glass_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_zebra_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_zebra_max_score": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.object_zebra_mean_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "ez.rppg_chrom_peak_bpm": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "ez.rppg_lighting_cv": {
+      "observed_windows": 5,
+      "total_windows": 6
+    },
+    "ez.rppg_motion_p95": {
+      "observed_windows": 5,
+      "total_windows": 6
+    },
+    "ez.rppg_pos_peak_bpm": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "ez.rppg_pulse_candidate_bpm": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "ez.speech_expression_angry_logit": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "ez.speech_expression_angry_score": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "ez.speech_expression_disgust_logit": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "ez.speech_expression_disgust_score": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "ez.speech_expression_fear_logit": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "ez.speech_expression_fear_score": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "ez.speech_expression_happy_logit": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "ez.speech_expression_happy_score": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "ez.speech_expression_neutral_logit": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "ez.speech_expression_neutral_score": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "ez.speech_expression_sad_logit": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "ez.speech_expression_sad_score": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_closed_fist_complete_episode_duration_mean_seconds": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_closed_fist_fraction_of_named_exposure": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_closed_fist_left_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_closed_fist_model_score_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_closed_fist_observed_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_closed_fist_onset_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_closed_fist_onset_rate_per_valid_minute": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_closed_fist_right_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_iloveyou_complete_episode_duration_mean_seconds": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_iloveyou_fraction_of_named_exposure": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_iloveyou_left_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_iloveyou_model_score_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_iloveyou_observed_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_iloveyou_onset_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_iloveyou_onset_rate_per_valid_minute": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_iloveyou_right_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_none_model_score_mean": {
+      "observed_windows": 2,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_open_palm_complete_episode_duration_mean_seconds": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_open_palm_fraction_of_named_exposure": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_open_palm_left_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_open_palm_model_score_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_open_palm_observed_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_open_palm_onset_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_open_palm_onset_rate_per_valid_minute": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_open_palm_right_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_pointing_up_complete_episode_duration_mean_seconds": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_pointing_up_fraction_of_named_exposure": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_pointing_up_left_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_pointing_up_model_score_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_pointing_up_observed_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_pointing_up_onset_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_pointing_up_onset_rate_per_valid_minute": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_pointing_up_right_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_thumb_down_complete_episode_duration_mean_seconds": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_thumb_down_fraction_of_named_exposure": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_thumb_down_left_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_thumb_down_model_score_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_thumb_down_observed_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_thumb_down_onset_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_thumb_down_onset_rate_per_valid_minute": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_thumb_down_right_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_thumb_up_complete_episode_duration_mean_seconds": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_thumb_up_fraction_of_named_exposure": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_thumb_up_left_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_thumb_up_model_score_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_thumb_up_observed_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_thumb_up_onset_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_thumb_up_onset_rate_per_valid_minute": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_thumb_up_right_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_unknown_fraction_of_valid_hand": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_victory_complete_episode_duration_mean_seconds": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_victory_fraction_of_named_exposure": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_victory_left_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_victory_model_score_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_victory_observed_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_victory_onset_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_victory_onset_rate_per_valid_minute": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_gesture_victory_right_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.left_named_gesture_exposure_seconds": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "gestures.left_valid_hand_exposure_seconds": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_closed_fist_complete_episode_duration_mean_seconds": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_closed_fist_fraction_of_named_exposure": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_closed_fist_left_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_closed_fist_model_score_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_closed_fist_observed_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_closed_fist_onset_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_closed_fist_onset_rate_per_valid_minute": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_closed_fist_right_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_iloveyou_complete_episode_duration_mean_seconds": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_iloveyou_fraction_of_named_exposure": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_iloveyou_left_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_iloveyou_model_score_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_iloveyou_observed_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_iloveyou_onset_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_iloveyou_onset_rate_per_valid_minute": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_iloveyou_right_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_none_model_score_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_open_palm_complete_episode_duration_mean_seconds": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_open_palm_fraction_of_named_exposure": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_open_palm_left_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_open_palm_model_score_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_open_palm_observed_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_open_palm_onset_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_open_palm_onset_rate_per_valid_minute": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_open_palm_right_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_pointing_up_complete_episode_duration_mean_seconds": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_pointing_up_fraction_of_named_exposure": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_pointing_up_left_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_pointing_up_model_score_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_pointing_up_observed_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_pointing_up_onset_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_pointing_up_onset_rate_per_valid_minute": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_pointing_up_right_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_thumb_down_complete_episode_duration_mean_seconds": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_thumb_down_fraction_of_named_exposure": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_thumb_down_left_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_thumb_down_model_score_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_thumb_down_observed_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_thumb_down_onset_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_thumb_down_onset_rate_per_valid_minute": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_thumb_down_right_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_thumb_up_complete_episode_duration_mean_seconds": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_thumb_up_fraction_of_named_exposure": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_thumb_up_left_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_thumb_up_model_score_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_thumb_up_observed_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_thumb_up_onset_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_thumb_up_onset_rate_per_valid_minute": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_thumb_up_right_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_unknown_fraction_of_valid_hand": {
+      "observed_windows": 1,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_victory_complete_episode_duration_mean_seconds": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_victory_fraction_of_named_exposure": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_victory_left_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_victory_model_score_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_victory_observed_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_victory_onset_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_victory_onset_rate_per_valid_minute": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_gesture_victory_right_censored_segment_count": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "gestures.right_named_gesture_exposure_seconds": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "gestures.right_valid_hand_exposure_seconds": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "language.filled_pause_aligned_duration_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "language.filled_pause_rate_per_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "language.hapax_token_fraction": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "language.hedge_cue_rate_per_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "language.immediate_repeat_rate_per_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "language.mean_aligned_word_duration_s": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "language.mean_token_characters": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "language.moving_average_type_token_ratio20": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "language.nonanswer_cue_rate_per_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "language.recall_cue_rate_per_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "language.recognized_tokens_per_detected_speech_minute": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "language.recognized_tokens_per_elapsed_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "language.repair_cue_rate_per_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "language.repeated_ngram_candidate_rate_per_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "language.source_admission_cue_rate_per_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "language.type_token_ratio": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "openface.au12_cosine_max": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.au12_cosine_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.au1_cosine_max": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.au1_cosine_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.au25_cosine_max": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.au25_cosine_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.au26_cosine_max": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.au26_cosine_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.au2_cosine_max": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.au2_cosine_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.au4_cosine_max": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.au4_cosine_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.au6_cosine_max": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.au6_cosine_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.au9_cosine_max": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.au9_cosine_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.clipped_face_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.expression_anger_logit_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.expression_anger_score_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.expression_contempt_logit_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.expression_contempt_score_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.expression_disgust_logit_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.expression_disgust_score_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.expression_fear_logit_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.expression_fear_score_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.expression_happy_logit_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.expression_happy_score_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.expression_neutral_logit_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.expression_neutral_score_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.expression_sad_logit_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.expression_sad_score_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.expression_surprise_logit_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.expression_surprise_score_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.gaze_pitch_mean_deg": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.gaze_yaw_mean_deg": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.multiple_face_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "openface.single_face_detection_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "primary.f0_iqr_semitones": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "primary.gaze_pitch_iqr_deg": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "primary.gaze_yaw_iqr_deg": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "primary.head_excursion_pause_overlap_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "primary.head_pitch_median_deg": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "primary.head_relative_shoulder_speed_median": {
+      "observed_windows": 1,
+      "total_windows": 6
+    },
+    "primary.head_yaw_iqr_deg": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "primary.immediate_repeats_per_100_tokens": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "primary.internal_pause_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "primary.metatalk_cues_per_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "primary.recognized_words_per_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "primary.return_speech_resumption_lag_median_s": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "primary.speech_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "primary.uh_um_per_100_tokens": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "visual_events.bilateral_eye_closed_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.bilateral_eye_closed_seconds": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.blink_candidate_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.blink_candidate_duration_mean_seconds": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.blink_candidate_rate_per_valid_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.coarse_gaze_shift_candidate_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.coarse_gaze_shift_candidate_duration_mean_seconds": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.coarse_gaze_shift_candidate_rate_per_valid_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.coarse_gaze_stillness_candidate_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.coarse_gaze_stillness_candidate_duration_mean_seconds": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.coarse_gaze_stillness_candidate_rate_per_valid_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.gaze_angular_speed_deg_s_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.gaze_angular_speed_deg_s_range": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.gaze_angular_speed_deg_s_std": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.gaze_excursion_candidate_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.gaze_excursion_candidate_duration_mean_seconds": {
+      "observed_windows": 2,
+      "total_windows": 6
+    },
+    "visual_events.gaze_excursion_candidate_rate_per_valid_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.gaze_pitch_deg_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.gaze_pitch_deg_range": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.gaze_pitch_deg_std": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.gaze_return_candidate_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.gaze_return_candidate_duration_mean_seconds": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "visual_events.gaze_return_candidate_rate_per_valid_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.gaze_shift_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.gaze_still_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.gaze_yaw_deg_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.gaze_yaw_deg_range": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.gaze_yaw_deg_std": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.head_angular_speed_deg_s_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.head_angular_speed_deg_s_range": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.head_angular_speed_deg_s_std": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.head_excursion_candidate_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.head_excursion_candidate_duration_mean_seconds": {
+      "observed_windows": 5,
+      "total_windows": 6
+    },
+    "visual_events.head_excursion_candidate_rate_per_valid_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.head_pitch_deg_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.head_pitch_deg_range": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.head_pitch_deg_std": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.head_relative_shoulder_x_mean": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "visual_events.head_relative_shoulder_x_range": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "visual_events.head_relative_shoulder_x_std": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "visual_events.head_relative_shoulder_y_mean": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "visual_events.head_relative_shoulder_y_range": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "visual_events.head_relative_shoulder_y_std": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "visual_events.head_return_candidate_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.head_return_candidate_duration_mean_seconds": {
+      "observed_windows": 4,
+      "total_windows": 6
+    },
+    "visual_events.head_return_candidate_rate_per_valid_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.head_roll_deg_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.head_roll_deg_range": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.head_roll_deg_std": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.head_still_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.head_yaw_deg_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.head_yaw_deg_range": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.head_yaw_deg_std": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.left_chin_support_fraction": {
+      "observed_windows": 1,
+      "total_windows": 6
+    },
+    "visual_events.left_elbow_angle_deg_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_elbow_angle_deg_range": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_elbow_angle_deg_std": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_eye_blink_score_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.left_eye_blink_score_range": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.left_eye_blink_score_std": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.left_eye_closed_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.left_eye_ear_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.left_eye_ear_range": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.left_eye_ear_std": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.left_hand_acceleration_image_diagonals_s2_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_hand_acceleration_image_diagonals_s2_range": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_hand_acceleration_image_diagonals_s2_std": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_hand_acceleration_shoulder_widths_s2_mean": {
+      "observed_windows": 1,
+      "total_windows": 6
+    },
+    "visual_events.left_hand_acceleration_shoulder_widths_s2_range": {
+      "observed_windows": 1,
+      "total_windows": 6
+    },
+    "visual_events.left_hand_acceleration_shoulder_widths_s2_std": {
+      "observed_windows": 1,
+      "total_windows": 6
+    },
+    "visual_events.left_hand_speed_image_diagonals_s_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_hand_speed_image_diagonals_s_range": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_hand_speed_image_diagonals_s_std": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_hand_speed_shoulder_widths_s_mean": {
+      "observed_windows": 1,
+      "total_windows": 6
+    },
+    "visual_events.left_hand_speed_shoulder_widths_s_range": {
+      "observed_windows": 1,
+      "total_windows": 6
+    },
+    "visual_events.left_hand_speed_shoulder_widths_s_std": {
+      "observed_windows": 1,
+      "total_windows": 6
+    },
+    "visual_events.left_near_face_fraction": {
+      "observed_windows": 2,
+      "total_windows": 6
+    },
+    "visual_events.left_near_mouth_fraction": {
+      "observed_windows": 2,
+      "total_windows": 6
+    },
+    "visual_events.left_upper_arm_angle_from_down_deg_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_upper_arm_angle_from_down_deg_range": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_upper_arm_angle_from_down_deg_std": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_wink_candidate_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.left_wink_candidate_duration_mean_seconds": {
+      "observed_windows": 1,
+      "total_windows": 6
+    },
+    "visual_events.left_wink_candidate_rate_per_valid_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.left_wink_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.left_wrist_acceleration_shoulder_widths_s2_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_wrist_acceleration_shoulder_widths_s2_range": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_wrist_acceleration_shoulder_widths_s2_std": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_wrist_relative_shoulder_x_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_wrist_relative_shoulder_x_range": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_wrist_relative_shoulder_x_std": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_wrist_relative_shoulder_y_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_wrist_relative_shoulder_y_range": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_wrist_relative_shoulder_y_std": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_wrist_speed_shoulder_widths_s_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_wrist_speed_shoulder_widths_s_range": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.left_wrist_speed_shoulder_widths_s_std": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.nod_candidate_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.nod_candidate_duration_mean_seconds": {
+      "observed_windows": 1,
+      "total_windows": 6
+    },
+    "visual_events.nod_candidate_rate_per_valid_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.prolonged_eye_closure_candidate_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.prolonged_eye_closure_candidate_duration_mean_seconds": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.prolonged_eye_closure_candidate_rate_per_valid_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.right_chin_support_fraction": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_elbow_angle_deg_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_elbow_angle_deg_range": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_elbow_angle_deg_std": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_eye_blink_score_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.right_eye_blink_score_range": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.right_eye_blink_score_std": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.right_eye_closed_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.right_eye_ear_mean": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.right_eye_ear_range": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.right_eye_ear_std": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.right_hand_acceleration_image_diagonals_s2_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_hand_acceleration_image_diagonals_s2_range": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_hand_acceleration_image_diagonals_s2_std": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_hand_acceleration_shoulder_widths_s2_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_hand_acceleration_shoulder_widths_s2_range": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_hand_acceleration_shoulder_widths_s2_std": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_hand_speed_image_diagonals_s_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_hand_speed_image_diagonals_s_range": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_hand_speed_image_diagonals_s_std": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_hand_speed_shoulder_widths_s_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_hand_speed_shoulder_widths_s_range": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_hand_speed_shoulder_widths_s_std": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_near_face_fraction": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_near_mouth_fraction": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_upper_arm_angle_from_down_deg_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_upper_arm_angle_from_down_deg_range": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_upper_arm_angle_from_down_deg_std": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_wink_candidate_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.right_wink_candidate_duration_mean_seconds": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_wink_candidate_rate_per_valid_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.right_wink_fraction": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.right_wrist_acceleration_shoulder_widths_s2_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_wrist_acceleration_shoulder_widths_s2_range": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_wrist_acceleration_shoulder_widths_s2_std": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_wrist_relative_shoulder_x_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_wrist_relative_shoulder_x_range": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_wrist_relative_shoulder_x_std": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_wrist_relative_shoulder_y_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_wrist_relative_shoulder_y_range": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_wrist_relative_shoulder_y_std": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_wrist_speed_shoulder_widths_s_mean": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_wrist_speed_shoulder_widths_s_range": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.right_wrist_speed_shoulder_widths_s_std": {
+      "observed_windows": 0,
+      "total_windows": 6
+    },
+    "visual_events.shake_candidate_count": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.shake_candidate_duration_mean_seconds": {
+      "observed_windows": 1,
+      "total_windows": 6
+    },
+    "visual_events.shake_candidate_rate_per_valid_minute": {
+      "observed_windows": 6,
+      "total_windows": 6
+    },
+    "visual_events.shoulder_tilt_deg_mean": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "visual_events.shoulder_tilt_deg_range": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "visual_events.shoulder_tilt_deg_std": {
+      "observed_windows": 3,
+      "total_windows": 6
+    },
+    "visual_events.valid_bilateral_eye_exposure_seconds": {
+      "observed_windows": 6,
+      "total_windows": 6
+    }
+  },
+  "component_warnings": {
+    "visual": [
+      "Blendshapes are not FACS action units.",
+      "No calibrated gaze, screen area, attention, emotion or assistance inference is produced.",
+      "Head angles are mathematical matrix rotations; anatomical sign, mirroring and accuracy need footage validation.",
+      "Hand proximity is projected 2D landmark distance, not physical contact."
+    ],
+    "openface": [
+      "Finite model output does not establish calibrated gaze accuracy or screen/application gaze.",
+      "Clipped faces, multiple faces, and invalid predictions are excluded from primary gaze/AU evidence.",
+      "Expression category scores describe this model's learned output, not a verified emotion or psychological state."
+    ],
+    "audio": [
+      "Audio contains all recorded sources. Human source-time response-region masks must exclude spoken prompts, background voices and technical gaps.",
+      "ASR is an English draft and can omit fillers, partial words and repetitions or hallucinate text. Word probabilities are not accuracy guarantees."
+    ],
+    "visual_events": [
+      "All event labels are versioned rule candidates, not validated behavioral ground truth.",
+      "Eye closures require blendshape/eyelid agreement; glasses, clipping, head rotation and missing exposure can suppress detections.",
+      "Gaze excursions are relative uncalibrated model angles; no application/screen targets are assigned.",
+      "Near-face/mouth and chin-support events describe projected proximity, never confirmed physical contact or writing.",
+      "Handedness and image mirroring are unverified; ambiguous assignments restart or invalidate tracks."
+    ],
+    "gesture_tracks": [
+      "Canned gestures cover only the explicitly listed finite vocabulary, not general behavior or writing.",
+      "Missing/low-confidence gestures are unknown, not evidence of absent gesture activity.",
+      "Model confidence is uncalibrated; handedness depends on unverified input mirroring."
+    ],
+    "gestures": [
+      "Observed gesture episodes are finite-vocabulary model candidates; boundaries may be censored.",
+      "Unknown classifications are separate from valid hand exposure and never become named-class absence."
+    ],
+    "openface_summaries": [
+      "Finite model output does not establish calibrated gaze accuracy or screen/application gaze.",
+      "Clipped faces, multiple faces, and invalid predictions are excluded from primary gaze/AU evidence.",
+      "Expression category scores describe this model's learned output, not a verified emotion or psychological state."
+    ],
+    "acoustics": [
+      "Levels, HNR, formants, jitter and shimmer are uncalibrated estimates, not clinical measures.",
+      "Automatic speech includes recorded prompts/background voices unless response masks exclude them.",
+      "Stable-voicing candidates require listener confirmation and are not confirmed phonetic prolongations."
+    ],
+    "language": [
+      "ASR can omit/hallucinate fillers, repeats and words; draft cues and alignments require independent transcription checks.",
+      "Source-admission/recall/hedge/repair/nonanswer cue hits are lexical candidates, not verified use, intention or cognition.",
+      "First-content-token timing is a frozen lexical heuristic, not a confirmed substantive-answer onset."
+    ],
+    "ez": [
+      "POS/CHROM pulse candidates are unvalidated research estimates, not measured heart rate, health status or stress.",
+      "Expression category scores are learned outputs, not verified psychological states; audio is not speaker-separated.",
+      "Objects are COCO classes; no detection does not establish absence. Color blobs and fiducials are image geometry, not calibrated distances.",
+      "These local methods map EZ-MMLA modalities; POS/CHROM are not TS-CAN and SSDLite is not YOLOv10."
+    ]
+  },
+  "automatic_regions": {
+    "status": "complete",
+    "rule_version": "prompt-admission-v1",
+    "regions": [
+      [
+        0.0,
+        31.210146
+      ]
+    ],
+    "selection": "full_recording",
+    "automated": true,
+    "independent_review": false,
+    "excluded_intervals": [],
+    "prompt_match": null,
+    "rules": {
+      "initial_search_seconds": 60,
+      "minimum_prompt_tokens": 6,
+      "minimum_matching_prompt_fraction": 0.8,
+      "minimum_match_density": 0.65,
+      "post_prompt_margin_seconds": 0.15
+    },
+    "limitations": [
+      "Speech-source identity and silent prompt reading are not established by ASR.",
+      "Automatic prompt alignment is an operational exclusion, not a human-certified response mask."
+    ],
+    "reason": "no_usable_known_prompt_alignment; all recording evidence retained"
+  },
+  "measurement_accuracy_verified": false,
+  "qa_interpretation": "Engine execution, observation availability, estimator uncertainty and scientific validation are separate quantities.",
+  "review_tasks": [
+    "Inspect source-time alignment and visible/audio quality on sampled frames and event clips.",
+    "Compare transcript and event candidates with the recording; retain disagreement and unknowns.",
+    "Use independent references to measure missed/false events before interpreting psychological or physiological estimates."
+  ],
+  "export_reference": {
+    "archive": "$LOCAL_HOME/Downloads/397_MMLA project/[PRIVATE_STUDY_ARCHIVE].zip",
+    "relative_file": "recordings/practice-44294849-C04B-4068-BE89-CB0897405D49.mov",
+    "participant_id": "P07",
+    "response_id": "44294849-C04B-4068-BE89-CB0897405D49",
+    "question_id": "practice",
+    "role": "practice",
+    "eligible_main_interview": false
+  }
+}

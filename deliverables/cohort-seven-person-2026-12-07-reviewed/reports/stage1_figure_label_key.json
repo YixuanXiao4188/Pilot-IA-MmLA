@@ -1,0 +1,41 @@
+{
+  "plot_selection": "Six predefined protocol modes, independent of model performance",
+  "protocol_modes": [
+    "taking-in",
+    "remembering",
+    "working-out",
+    "wording",
+    "following",
+    "mixed"
+  ],
+  "excluded_custom_labels": [
+    {
+      "label": "custom:Prompting",
+      "oof_status": "unsupported_or_incomplete_oof"
+    },
+    {
+      "label": "custom:done",
+      "oof_status": "unsupported_or_incomplete_oof"
+    },
+    {
+      "label": "custom:irrelevant",
+      "oof_status": "unsupported_or_incomplete_oof"
+    },
+    {
+      "label": "custom:paraphrasing ai answer",
+      "oof_status": "unsupported_or_incomplete_oof"
+    },
+    {
+      "label": "custom:used cluely strucure but my own answer",
+      "oof_status": "unsupported_or_incomplete_oof"
+    },
+    {
+      "label": "custom:used cluely strucutre to make an answer",
+      "oof_status": "unsupported_or_incomplete_oof"
+    },
+    {
+      "label": "custom:used cluelys structure answer but had to figure out eveyrthing by myself",
+      "oof_status": "unsupported_or_incomplete_oof"
+    }
+  ]
+}

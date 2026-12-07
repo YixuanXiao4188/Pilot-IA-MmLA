@@ -1,0 +1,11 @@
+Waiting for completed model run.json;5-second polling; no model work by auditor.
+{
+  "status": "pass",
+  "checks_total": 11846,
+  "checks_passed": 11846,
+  "failures": [],
+  "max_train_moment_difference": 5.551115123125783e-17,
+  "max_probability_replay_difference": 0.0,
+  "max_C1_gradient_residual": 1.0791764333793752e-06
+}
+Audit: /Users/yixuanxiao/Downloads/Pilot-IA-MmLA-main/.local-data/extraction-audit/new-cohort-2026-12-07/recording_ml_independent_audit.json

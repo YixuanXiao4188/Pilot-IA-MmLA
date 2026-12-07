@@ -1,0 +1,11 @@
+{
+  "english": {
+    "path": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/outputs/Feature-Evidence-Review.docx",
+    "native_footnotes": 26
+  },
+  "chinese": {
+    "path": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/outputs/Feature-Research-Summary-ZH.docx",
+    "native_footnotes": 6
+  },
+  "source_count": 20
+}

@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "checks_passed": 31457,
+  "checks_total": 31457,
+  "failed_checks": [],
+  "counts": {
+    "training_windows": 1487,
+    "inference_windows": 1614
+  },
+  "stage2_status": "fit_complete_no_validation_claim"
+}
+Audit: /Users/yixuanxiao/Downloads/Pilot-IA-MmLA-main/.local-data/extraction-audit/new-cohort-2026-12-07/ml_independent_audit.json

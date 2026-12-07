@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "started_utc": "2026-12-07T11:48:08.593911+00:00",
+  "completed_utc": "2026-12-07T11:48:17.683210+00:00",
+  "command": [
+    "$PROJECT_ROOT/.local-data/ml-env/bin/python",
+    "-m",
+    "pytest",
+    "analysis/tests",
+    "-q"
+  ],
+  "working_directory": "$PROJECT_ROOT",
+  "returncode": 0,
+  "tests_passed": 438,
+  "subtests_passed": 154,
+  "code_fingerprint": "393f6c280651056e33da46dbba5f7981a0a05c02173c080a8a8d17ac4c45ee84",
+  "code_unchanged_during_tests": true,
+  "log": "$PROJECT_ROOT/.local-data/extraction-audit/new-cohort-2026-12-07/stage2-fixed-six-tests.log",
+  "initial_runtime_retry": "An initial command resolved the virtualenv symlink to its base interpreter without pytest; rerun preserves the virtualenv path."
+}

@@ -1,0 +1,104 @@
+{
+  "id": "R12",
+  "citation": "Just, M. A., & Carpenter, P. A. (1980). A theory of reading: From eye fixations to comprehension. Psychological Review, 87(4), 329–354.",
+  "doi": "10.1037/0033-295X.87.4.329",
+  "year": 1980,
+  "title": "A theory of reading: From eye fixations to comprehension",
+  "source_url": "https://s3-eu-west-1.amazonaws.com/pstorage-cmu-348901238291901/12105926/file.pdf",
+  "landing_url": null,
+  "source_file": "R12-Just-Carpenter-1980.pdf",
+  "text_file": "R12-Just-Carpenter-1980.txt",
+  "source_type": "original article on CMU institutional storage; direct link",
+  "rights": "APA copyright retained; no open-license claim; repository landing not resolved",
+  "design": "explanatory regressions of word/sector gaze duration during structured reading, with recall outcome",
+  "independent_empirical_sample": true,
+  "n_participants": 14,
+  "n_additional_pretest": 16,
+  "task": "15 scientific passages with immediate recall; rereading discouraged",
+  "unit": "1936 word means; 274 sector means; individual-reader fits also examined",
+  "reference_standard": "word-aligned gaze duration; scored recall; no independent momentary thinking label",
+  "operational_features": [
+    "same-word consecutive fixations aggregated to gaze",
+    "word length, log frequency, novelty, case role, sentence/paragraph ending, line beginning",
+    "sector duration sums word gazes",
+    "same-location blink elapsed time added to gaze",
+    "rereading/regressions excluded from main durations"
+  ],
+  "verified_results": [
+    {
+      "finding": "group word regression R2",
+      "value": 0.72,
+      "anchor": "pp.336,347"
+    },
+    {
+      "finding": "group sector regression R2",
+      "value": 0.94,
+      "anchor": "pp.345,347"
+    },
+    {
+      "finding": "length-only sector regression R2",
+      "value": 0.87,
+      "anchor": "p.347"
+    },
+    {
+      "finding": "individual-reader mean word R2",
+      "value": 0.36,
+      "anchor": "p.348"
+    },
+    {
+      "finding": "individual-reader mean sector R2",
+      "value": 0.75,
+      "anchor": "p.348"
+    },
+    {
+      "finding": "sentence-final coefficient",
+      "value": 71,
+      "unit": "ms",
+      "anchor": "Table2 p.337"
+    },
+    {
+      "finding": "readers without extra sentence-final duration",
+      "value": 4,
+      "denominator": 14,
+      "anchor": "p.348"
+    },
+    {
+      "finding": "recall judges exact agreement",
+      "value": 0.8,
+      "approximate": true,
+      "anchor": "p.349"
+    }
+  ],
+  "validation": {
+    "held_out_people": "two-subgroup cross-use of case-role coefficients checks a specific sector-analysis reuse issue, not full external validation",
+    "held_out_tasks": "none",
+    "external_accuracy": "NR; R2 is not classifier accuracy"
+  },
+  "equipment": "ASL pupil/corneal-reflection point of regard at60Hz, camera75cm, accuracy checked within1degree before/after each passage; 15 inaccurate passage trials excluded",
+  "limitations": [
+    "small undergraduate sample",
+    "aggregation conceals individual noise",
+    "text properties not fully independently manipulated",
+    "eye–mind and immediacy are theoretical assumptions",
+    "word-assignment/blink rules alter elapsed gaze measure",
+    "paragraph-end button response alternative",
+    "no task-general inverse classifier"
+  ],
+  "decision": "Conditional text-aligned dwell/sequence family and lexical/boundary context; sentence-end excess dwell exploratory; no private planning/recall label",
+  "evidence_role_and_applicability": "Within-task explanatory regression with measured recall; indirect for observable displays; no target detector validation",
+  "read_anchors": [
+    "pp.329–333 assumptions/framework",
+    "pp.334–336 materials/method",
+    "pp.336–346 model components",
+    "Tables1–3 pp.335,337,348",
+    "pp.347–350 fit/recall",
+    "pp.350–353 discussion/future directions"
+  ],
+  "review_date_local": "2026-12-06",
+  "target_scope": "observable thinking/planning/reading interactional displays; current software/data intentionally ignored",
+  "full_text_reviewed": true,
+  "production_code_changed": false,
+  "source_sha256": "ae7dab50ea2b60076bce176d83a7ee10a80e4f3d8a2222f44885653eea89ff09",
+  "source_bytes": 2386167,
+  "appraisal_file": "appraisals/R12.md"
+}

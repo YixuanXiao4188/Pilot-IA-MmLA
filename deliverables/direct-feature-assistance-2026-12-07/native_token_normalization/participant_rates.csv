@@ -1,0 +1,15 @@
+feature,participant_id,alias,assigned_condition,recordings_total,recordings_with_positive_token_denominator,participant_equal_recording_mean_per_100_tokens
+research_speech.conditional_phrase_candidate_count,P01,P01,unassisted,12,12,0.7307014634042688
+research_speech.conditional_phrase_candidate_count,P02,P02,assisted,12,12,0.9488264180894402
+research_speech.conditional_phrase_candidate_count,P03,P03,unassisted,12,12,0.6782841272794226
+research_speech.conditional_phrase_candidate_count,P04,P04,assisted,12,11,0.8889623328356017
+research_speech.conditional_phrase_candidate_count,P05,P05,assisted,12,12,0.8898177637439162
+research_speech.conditional_phrase_candidate_count,P06,P06,unassisted,12,12,0.3347292945352804
+research_speech.conditional_phrase_candidate_count,P07,P07,unassisted,12,12,0.71194441802939
+research_speech.immediate_repetition_count,P01,P01,unassisted,12,12,0.08287063031588579
+research_speech.immediate_repetition_count,P02,P02,assisted,12,12,0.0
+research_speech.immediate_repetition_count,P03,P03,unassisted,12,12,0.028058361391694726
+research_speech.immediate_repetition_count,P04,P04,assisted,12,11,0.0
+research_speech.immediate_repetition_count,P05,P05,assisted,12,12,0.047892720306513405
+research_speech.immediate_repetition_count,P06,P06,unassisted,12,12,0.03531073446327684
+research_speech.immediate_repetition_count,P07,P07,unassisted,12,12,0.08169934640522876

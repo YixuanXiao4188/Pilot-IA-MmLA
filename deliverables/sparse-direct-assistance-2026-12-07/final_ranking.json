@@ -1,0 +1,193 @@
+{
+  "training_people": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07"
+  ],
+  "ranks": [
+    {
+      "feature": "research_visual.model_gaze_pitch_mean_deg",
+      "rank_biserial": 1.0,
+      "absolute_score": 1.0,
+      "enabled": true,
+      "observed_assisted": 3,
+      "observed_unassisted": 4,
+      "position": 1,
+      "tie_group_size": 1
+    },
+    {
+      "feature": "research_speech.conditional_phrase_candidate_count",
+      "rank_biserial": 0.6666666666666666,
+      "absolute_score": 0.6666666666666666,
+      "enabled": true,
+      "observed_assisted": 3,
+      "observed_unassisted": 4,
+      "position": 2,
+      "tie_group_size": 2
+    },
+    {
+      "feature": "research_visual.head_relative_hold_fraction",
+      "rank_biserial": -0.6666666666666666,
+      "absolute_score": 0.6666666666666666,
+      "enabled": true,
+      "observed_assisted": 3,
+      "observed_unassisted": 4,
+      "position": 3,
+      "tie_group_size": 2
+    },
+    {
+      "feature": "research_speech.immediate_repetition_count",
+      "rank_biserial": -0.5833333333333334,
+      "absolute_score": 0.5833333333333334,
+      "enabled": true,
+      "observed_assisted": 3,
+      "observed_unassisted": 4,
+      "position": 4,
+      "tie_group_size": 1
+    },
+    {
+      "feature": "research_visual.model_gaze_yaw_mean_deg",
+      "rank_biserial": -0.5,
+      "absolute_score": 0.5,
+      "enabled": true,
+      "observed_assisted": 3,
+      "observed_unassisted": 4,
+      "position": 5,
+      "tie_group_size": 1
+    },
+    {
+      "feature": "research_speech.silent_pause_fraction",
+      "rank_biserial": -0.3333333333333333,
+      "absolute_score": 0.3333333333333333,
+      "enabled": true,
+      "observed_assisted": 3,
+      "observed_unassisted": 4,
+      "position": 6,
+      "tie_group_size": 3
+    },
+    {
+      "feature": "research_visual.head_speed_mean_deg_s",
+      "rank_biserial": -0.3333333333333333,
+      "absolute_score": 0.3333333333333333,
+      "enabled": true,
+      "observed_assisted": 3,
+      "observed_unassisted": 4,
+      "position": 7,
+      "tie_group_size": 3
+    },
+    {
+      "feature": "research_visual.model_gaze_speed_mean_deg_s",
+      "rank_biserial": -0.3333333333333333,
+      "absolute_score": 0.3333333333333333,
+      "enabled": true,
+      "observed_assisted": 3,
+      "observed_unassisted": 4,
+      "position": 8,
+      "tie_group_size": 3
+    },
+    {
+      "feature": "research_speech.tentative_phrase_candidate_count",
+      "rank_biserial": 0.16666666666666666,
+      "absolute_score": 0.16666666666666666,
+      "enabled": true,
+      "observed_assisted": 3,
+      "observed_unassisted": 4,
+      "position": 9,
+      "tie_group_size": 3
+    },
+    {
+      "feature": "research_visual.head_pitch_mean_deg",
+      "rank_biserial": 0.16666666666666666,
+      "absolute_score": 0.16666666666666666,
+      "enabled": true,
+      "observed_assisted": 3,
+      "observed_unassisted": 4,
+      "position": 10,
+      "tie_group_size": 3
+    },
+    {
+      "feature": "research_visual.head_yaw_mean_deg",
+      "rank_biserial": 0.16666666666666666,
+      "absolute_score": 0.16666666666666666,
+      "enabled": true,
+      "observed_assisted": 3,
+      "observed_unassisted": 4,
+      "position": 11,
+      "tie_group_size": 3
+    },
+    {
+      "feature": "research_speech.phrase_repetition_count",
+      "rank_biserial": 0.0,
+      "absolute_score": 0.0,
+      "enabled": true,
+      "observed_assisted": 3,
+      "observed_unassisted": 4,
+      "position": 12,
+      "tie_group_size": 7
+    },
+    {
+      "feature": "research_speech.silent_pause_count",
+      "rank_biserial": 0.0,
+      "absolute_score": 0.0,
+      "enabled": true,
+      "observed_assisted": 3,
+      "observed_unassisted": 4,
+      "position": 13,
+      "tie_group_size": 7
+    },
+    {
+      "feature": "research_speech.silent_pause_rate_per_valid_minute",
+      "rank_biserial": 0.0,
+      "absolute_score": 0.0,
+      "enabled": true,
+      "observed_assisted": 3,
+      "observed_unassisted": 4,
+      "position": 14,
+      "tie_group_size": 7
+    },
+    {
+      "feature": "research_visual.relative_gaze_excursion_count",
+      "rank_biserial": 0.0,
+      "absolute_score": 0.0,
+      "enabled": true,
+      "observed_assisted": 3,
+      "observed_unassisted": 4,
+      "position": 15,
+      "tie_group_size": 7
+    },
+    {
+      "feature": "research_visual.relative_gaze_excursion_during_nonvad_fraction",
+      "rank_biserial": 0.0,
+      "absolute_score": 0.0,
+      "enabled": true,
+      "observed_assisted": 3,
+      "observed_unassisted": 4,
+      "position": 16,
+      "tie_group_size": 7
+    },
+    {
+      "feature": "research_visual.relative_gaze_excursion_occupancy",
+      "rank_biserial": 0.0,
+      "absolute_score": 0.0,
+      "enabled": true,
+      "observed_assisted": 3,
+      "observed_unassisted": 4,
+      "position": 17,
+      "tie_group_size": 7
+    },
+    {
+      "feature": "research_visual.relative_gaze_return_count",
+      "rank_biserial": 0.0,
+      "absolute_score": 0.0,
+      "enabled": true,
+      "observed_assisted": 3,
+      "observed_unassisted": 4,
+      "position": 18,
+      "tie_group_size": 7
+    }
+  ]
+}

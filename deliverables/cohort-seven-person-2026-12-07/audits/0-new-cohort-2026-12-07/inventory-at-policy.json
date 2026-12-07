@@ -1,0 +1,5033 @@
+{
+  "created_utc": "2026-12-07T11:42:36.277807+00:00",
+  "scope": "metadata-only bounded discovery of participant study exports in Downloads; no neural extraction/media decode/whole-ZIP CRC/media hash",
+  "discovery": [
+    {
+      "path": "$LOCAL_HOME/Downloads/397_MMLA project",
+      "kind": "directory"
+    },
+    {
+      "path": "$LOCAL_HOME/Downloads/397_MMLA project-20261206T224052Z-1-002.zip",
+      "kind": "file"
+    },
+    {
+      "path": "$LOCAL_HOME/Downloads/Copy of [PRIVATE_STUDY_ARCHIVE].zip",
+      "kind": "file"
+    },
+    {
+      "path": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "kind": "file"
+    },
+    {
+      "path": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "kind": "file"
+    },
+    {
+      "path": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "kind": "file"
+    },
+    {
+      "path": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "kind": "file"
+    },
+    {
+      "path": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "kind": "file"
+    },
+    {
+      "path": "$LOCAL_HOME/Downloads/InterviewPilot-ML-Plan-Pack",
+      "kind": "directory"
+    },
+    {
+      "path": "$LOCAL_HOME/Downloads/InterviewPilot-ML-Plan-Pack.zip",
+      "kind": "file"
+    }
+  ],
+  "explicit_exclusions": [
+    {
+      "path": "$LOCAL_HOME/Downloads/InterviewPilot-ML-Plan-Pack",
+      "reason": "plan/source-code package, not participant export"
+    },
+    {
+      "path": "$LOCAL_HOME/Downloads/InterviewPilot-ML-Plan-Pack.zip",
+      "reason": "plan/source-code package, not participant export"
+    }
+  ],
+  "exports_and_wrappers": [
+    {
+      "path": "$LOCAL_HOME/Downloads/397_MMLA project/[PRIVATE_STUDY_ARCHIVE].zip",
+      "kind": "study_export_zip",
+      "participant_id": "P07",
+      "exported_at": "2026-12-02T21:35:34Z",
+      "manifest_format": "interview-pilot-export-v1",
+      "manifest_sha256": "631666bd8bafcfe2a44fd981d3def4eafc9718e7f74b180dcfd5e22b09d04b1c",
+      "manifest_metadata": {
+        "annotation_protocol": "quotes-10s-union80-v1",
+        "placeholder_questions": "false",
+        "question_bank": "pilot-interview-1"
+      },
+      "session_schema_version": 1,
+      "annotation_protocol_version": "quotes-10s-union80-v1",
+      "question_bank_version": "pilot-interview-1",
+      "stage": "complete",
+      "session_started_at": "2026-12-02T20:39:13Z",
+      "preflight_verified": true,
+      "assigned_condition": "unassisted",
+      "assignment_source": "researcherAssigned",
+      "assigned_at": "2026-12-02T20:39:13Z",
+      "zip_bytes": 1617697184,
+      "source_stable_during_metadata_read": true,
+      "archive_entry_count": 18,
+      "response_count": 14,
+      "response_roles": {
+        "practice": 1,
+        "interview": 12,
+        "reading": 1
+      },
+      "response_duration_seconds_by_role": {
+        "practice": 31.16355,
+        "interview": 845.0154900000001,
+        "reading": 59.79402
+      },
+      "media_file_count": 15,
+      "unreferenced_media": [
+        "recordings/device-test-5C32E395-E1B9-4456-A3A2-DBE351BD8A92.mov"
+      ],
+      "interrupted_recording_count": 0,
+      "active_recording_present": false,
+      "main_question_count": 12,
+      "main_question_response_count": 12,
+      "missing_main_questions": [],
+      "annotation_count": 74,
+      "substantive_annotation_count": 74,
+      "uncertain_annotation_count": 0,
+      "label_counts": {
+        "remembering": {
+          "label_text": "Remembering information",
+          "all": 9,
+          "substantive": 9,
+          "uncertain": 0
+        },
+        "taking-in": {
+          "label_text": "Taking in information",
+          "all": 22,
+          "substantive": 22,
+          "uncertain": 0
+        },
+        "wording": {
+          "label_text": "Choosing wording",
+          "all": 2,
+          "substantive": 2,
+          "uncertain": 0
+        },
+        "working-out": {
+          "label_text": "Working out an answer",
+          "all": 41,
+          "substantive": 41,
+          "uncertain": 0
+        }
+      },
+      "label_counts_by_role": {
+        "interview": {
+          "wording": 2,
+          "working-out": 41,
+          "taking-in": 22,
+          "remembering": 9
+        }
+      },
+      "coverage_by_role": {
+        "practice": {
+          "recorded_seconds": 31.16355,
+          "reported_union_seconds": 0.0,
+          "substantive_union_seconds": 0.0,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 31.16355,
+          "cross_label_overlap_seconds": 0.0,
+          "max_simultaneous_labels": 0
+        },
+        "interview": {
+          "recorded_seconds": 845.0154900000001,
+          "reported_union_seconds": 703.3990321497441,
+          "substantive_union_seconds": 703.3990321497441,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 141.61645785025587,
+          "cross_label_overlap_seconds": 21.041618119348975,
+          "max_simultaneous_labels": 3
+        },
+        "reading": {
+          "recorded_seconds": 59.79402,
+          "reported_union_seconds": 0.0,
+          "substantive_union_seconds": 0.0,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 59.79402,
+          "cross_label_overlap_seconds": 0.0,
+          "max_simultaneous_labels": 0
+        }
+      },
+      "recordings": [
+        {
+          "response_id": "44294849-C04B-4068-BE89-CB0897405D49",
+          "question_id": "practice",
+          "role": "practice",
+          "duration_seconds": 31.16355,
+          "relative_file": "recordings/practice-44294849-C04B-4068-BE89-CB0897405D49.mov",
+          "file_present": true,
+          "declared_file_sha256": "1f9f86fb04bcb0a2acd31b58b71af43f06724bfa39bef8d9d213ed5b2423ba8e",
+          "declared_file_bytes": 57762293,
+          "video_duration_seconds": 31.16355,
+          "audio_duration_seconds": 30.9294,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 0,
+          "valid_annotation_count": 0,
+          "substantive_annotation_count": 0,
+          "uncertain_annotation_count": 0,
+          "label_counts": {},
+          "report_coverage": {
+            "covered_seconds": 0,
+            "substantive_seconds": 0,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 31.16355,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 0
+          }
+        },
+        {
+          "response_id": "1CC52784-BA28-4B24-B3CE-D6D05C23260B",
+          "question_id": "case-01",
+          "role": "interview",
+          "duration_seconds": 36.52968,
+          "relative_file": "recordings/interview-1CC52784-BA28-4B24-B3CE-D6D05C23260B.mov",
+          "file_present": true,
+          "declared_file_sha256": "ad6675d82c29ad746848c14ec837c98b6450942b9d83286bf23873676cea74d5",
+          "declared_file_bytes": 68334089,
+          "video_duration_seconds": 36.52968,
+          "audio_duration_seconds": 36.28713,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 3,
+          "valid_annotation_count": 3,
+          "substantive_annotation_count": 3,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "wording": 2,
+            "working-out": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 30,
+            "substantive_seconds": 30,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 6.529679999999999,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "0A707C0A-E4D1-4891-BB29-F1DCB0793E45",
+          "question_id": "case-02",
+          "role": "interview",
+          "duration_seconds": 55.09449,
+          "relative_file": "recordings/interview-0A707C0A-E4D1-4891-BB29-F1DCB0793E45.mov",
+          "file_present": true,
+          "declared_file_sha256": "780187fc75a5c78a82a06a1b9f7098bd4aee18ce571be956a868e6b719f071a2",
+          "declared_file_bytes": 104303926,
+          "video_duration_seconds": 55.09449,
+          "audio_duration_seconds": 54.86032,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 4,
+          "valid_annotation_count": 4,
+          "substantive_annotation_count": 4,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "remembering": 1,
+            "working-out": 2
+          },
+          "report_coverage": {
+            "covered_seconds": 40,
+            "substantive_seconds": 40,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 15.09449,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "7CEEE766-FFC7-41E7-8D2A-A718AAFCB377",
+          "question_id": "case-03",
+          "role": "interview",
+          "duration_seconds": 37.56291,
+          "relative_file": "recordings/interview-7CEEE766-FFC7-41E7-8D2A-A718AAFCB377.mov",
+          "file_present": true,
+          "declared_file_sha256": "d6b1edee13c9f2417c4589433eb57c3d36f4d32045037c37be9396cbc82606d3",
+          "declared_file_bytes": 70925317,
+          "video_duration_seconds": 37.56291,
+          "audio_duration_seconds": 37.31653,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 3,
+          "valid_annotation_count": 3,
+          "substantive_annotation_count": 3,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "working-out": 2
+          },
+          "report_coverage": {
+            "covered_seconds": 30,
+            "substantive_seconds": 30,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 7.562910000000002,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "E867EA5E-4BC1-4025-8085-EF3582BDE9DD",
+          "question_id": "fermi-01",
+          "role": "interview",
+          "duration_seconds": 87.95787,
+          "relative_file": "recordings/interview-E867EA5E-4BC1-4025-8085-EF3582BDE9DD.mov",
+          "file_present": true,
+          "declared_file_sha256": "85e97930fd6c1e223ac2d91bbd8300ce8e528912991e3cb6ca223bda13b6743e",
+          "declared_file_bytes": 169869905,
+          "video_duration_seconds": 87.95787,
+          "audio_duration_seconds": 87.71526,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 7,
+          "valid_annotation_count": 7,
+          "substantive_annotation_count": 7,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "working-out": 5
+          },
+          "report_coverage": {
+            "covered_seconds": 69.699973556,
+            "substantive_seconds": 69.699973556,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 18.257896443999996,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "60309CA6-3F7B-49F3-8332-453E2AAF5C4F",
+          "question_id": "fermi-02",
+          "role": "interview",
+          "duration_seconds": 151.28487,
+          "relative_file": "recordings/interview-60309CA6-3F7B-49F3-8332-453E2AAF5C4F.mov",
+          "file_present": true,
+          "declared_file_sha256": "af126229f13c2b2e55c9fd04ebdec4032b089d603c6e28fd917d9ec9be254f0a",
+          "declared_file_bytes": 295911239,
+          "video_duration_seconds": 151.28487,
+          "audio_duration_seconds": 151.0422,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 14,
+          "valid_annotation_count": 14,
+          "substantive_annotation_count": 14,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 5,
+            "working-out": 9
+          },
+          "report_coverage": {
+            "covered_seconds": 137.70008454999999,
+            "substantive_seconds": 137.70008454999999,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 13.584785450000027,
+            "cross_label_overlap_seconds": 0.6999712089999974,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "9A83E2B3-09D2-4DB6-AF7F-B4F2C84AEA85",
+          "question_id": "fermi-03",
+          "role": "interview",
+          "duration_seconds": 39.79602,
+          "relative_file": "recordings/interview-9A83E2B3-09D2-4DB6-AF7F-B4F2C84AEA85.mov",
+          "file_present": true,
+          "declared_file_sha256": "14607fdb31c322b628a9530250f5a48a39ccfdfe9515c0bf3f6f9e3e3d027042",
+          "declared_file_bytes": 75019180,
+          "video_duration_seconds": 39.79602,
+          "audio_duration_seconds": 39.55308,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 4,
+          "valid_annotation_count": 4,
+          "substantive_annotation_count": 4,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "remembering": 1,
+            "working-out": 2
+          },
+          "report_coverage": {
+            "covered_seconds": 39.42435333333333,
+            "substantive_seconds": 39.42435333333333,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0.3716666666666697,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "2F04018C-77BD-4E30-94F1-C2CC2AB481A5",
+          "question_id": "logic-01",
+          "role": "interview",
+          "duration_seconds": 29.96367,
+          "relative_file": "recordings/interview-2F04018C-77BD-4E30-94F1-C2CC2AB481A5.mov",
+          "file_present": true,
+          "declared_file_sha256": "c4d833240a923c0e3926199ffdcf33b9c3df3b5feabead22fa3c2ff08ff0bd2a",
+          "declared_file_bytes": 54816401,
+          "video_duration_seconds": 29.96367,
+          "audio_duration_seconds": 29.73175,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 4,
+          "valid_annotation_count": 4,
+          "substantive_annotation_count": 4,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "remembering": 1,
+            "working-out": 2
+          },
+          "report_coverage": {
+            "covered_seconds": 29.873670000000004,
+            "substantive_seconds": 29.873670000000004,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0.0899999999999963,
+            "cross_label_overlap_seconds": 10.000000000000002,
+            "max_simultaneous_labels": 3
+          }
+        },
+        {
+          "response_id": "DC367E89-B175-4069-82AB-D3D4008346D6",
+          "question_id": "logic-02",
+          "role": "interview",
+          "duration_seconds": 98.12352,
+          "relative_file": "recordings/interview-DC367E89-B175-4069-82AB-D3D4008346D6.mov",
+          "file_present": true,
+          "declared_file_sha256": "9576ab8945db837eae599703307bc1952abd019fc262f4c05b9f1c84d85ad88b",
+          "declared_file_bytes": 191184779,
+          "video_duration_seconds": 98.12352,
+          "audio_duration_seconds": 97.88297,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 11,
+          "valid_annotation_count": 11,
+          "substantive_annotation_count": 11,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 3,
+            "remembering": 3,
+            "working-out": 5
+          },
+          "report_coverage": {
+            "covered_seconds": 94.69853975631769,
+            "substantive_seconds": 94.69853975631769,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 3.424980243682313,
+            "cross_label_overlap_seconds": 10.341646910348977,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "EE91A82B-4EFF-4155-A993-6291E1AE7FA2",
+          "question_id": "logic-03",
+          "role": "interview",
+          "duration_seconds": 99.6567,
+          "relative_file": "recordings/interview-EE91A82B-4EFF-4155-A993-6291E1AE7FA2.mov",
+          "file_present": true,
+          "declared_file_sha256": "76923d9b6a0f6fbc3ca5108e81041dfce97d8727f94d386499fcec77b1ae64c7",
+          "declared_file_bytes": 195825615,
+          "video_duration_seconds": 99.6567,
+          "audio_duration_seconds": 99.40555,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 10,
+          "valid_annotation_count": 10,
+          "substantive_annotation_count": 10,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 3,
+            "remembering": 3,
+            "working-out": 4
+          },
+          "report_coverage": {
+            "covered_seconds": 96.90859799364002,
+            "substantive_seconds": 96.90859799364002,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 2.7481020063599857,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "37DF45F2-0018-4168-B410-DEE48C34B51A",
+          "question_id": "behavioral-01",
+          "role": "interview",
+          "duration_seconds": 77.42559,
+          "relative_file": "recordings/interview-37DF45F2-0018-4168-B410-DEE48C34B51A.mov",
+          "file_present": true,
+          "declared_file_sha256": "4ec5a5969478e859b4de79d36aa58ca73b8a8b464a6e2c8641ccf9117698aadc",
+          "declared_file_bytes": 150367799,
+          "video_duration_seconds": 77.42559,
+          "audio_duration_seconds": 77.18331,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 8,
+          "valid_annotation_count": 8,
+          "substantive_annotation_count": 8,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 3,
+            "working-out": 5
+          },
+          "report_coverage": {
+            "covered_seconds": 75.16225666666666,
+            "substantive_seconds": 75.16225666666666,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 2.2633333333333354,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "7DB25400-6F42-49F4-8C19-279A5ADCD9BD",
+          "question_id": "behavioral-02",
+          "role": "interview",
+          "duration_seconds": 66.42669,
+          "relative_file": "recordings/interview-7DB25400-6F42-49F4-8C19-279A5ADCD9BD.mov",
+          "file_present": true,
+          "declared_file_sha256": "a05d022a36621e455ed5a172f60b182034d456c71ee24b303786bb3d82a54391",
+          "declared_file_bytes": 126805063,
+          "video_duration_seconds": 66.42669,
+          "audio_duration_seconds": 66.19056,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 6,
+          "valid_annotation_count": 6,
+          "substantive_annotation_count": 6,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "working-out": 4
+          },
+          "report_coverage": {
+            "covered_seconds": 59.93155629378643,
+            "substantive_seconds": 59.93155629378643,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 6.495133706213565,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "04017D4F-E3CC-4BE3-A348-F1B8B43A1198",
+          "question_id": "behavioral-03",
+          "role": "interview",
+          "duration_seconds": 65.19348,
+          "relative_file": "recordings/interview-04017D4F-E3CC-4BE3-A348-F1B8B43A1198.mov",
+          "file_present": true,
+          "declared_file_sha256": "4f7c7663573dbd402d308c47ef3d8c90d536151423b05683ce46748e5bca0681",
+          "declared_file_bytes": 125082591,
+          "video_duration_seconds": 65.19348,
+          "audio_duration_seconds": 64.95698,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 0,
+          "valid_annotation_count": 0,
+          "substantive_annotation_count": 0,
+          "uncertain_annotation_count": 0,
+          "label_counts": {},
+          "report_coverage": {
+            "covered_seconds": 0,
+            "substantive_seconds": 0,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 65.19348,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 0
+          }
+        },
+        {
+          "response_id": "B4FCDB10-BFAD-4DFC-A0C3-9D7987FA1120",
+          "question_id": "reading",
+          "role": "reading",
+          "duration_seconds": 59.79402,
+          "relative_file": "recordings/reading-B4FCDB10-BFAD-4DFC-A0C3-9D7987FA1120.mov",
+          "file_present": true,
+          "declared_file_sha256": "f99b8d98a8c8da96768f84dd1b1f9962dc41cc4e14e0e3096c6bb32873c4ee1b",
+          "declared_file_bytes": 114650398,
+          "video_duration_seconds": 59.79402,
+          "audio_duration_seconds": 59.55699,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 0,
+          "valid_annotation_count": 0,
+          "substantive_annotation_count": 0,
+          "uncertain_annotation_count": 0,
+          "label_counts": {},
+          "report_coverage": {
+            "covered_seconds": 0,
+            "substantive_seconds": 0,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 59.79402,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 0
+          }
+        }
+      ],
+      "event_count": 169,
+      "event_type_counts": {
+        "participant_opened": 1,
+        "device_preflight_invalidated": 3,
+        "devices_prepared": 2,
+        "device_test_finished": 1,
+        "participant_confirmed_device_playback": 1,
+        "checks_completed": 1,
+        "answer_recording_started": 14,
+        "prompt_displayed": 14,
+        "answer_recording_finished": 14,
+        "review_completed": 30,
+        "follow_up_shown": 3,
+        "annotation_added": 82,
+        "annotation_removed": 1,
+        "session_completed": 1,
+        "export_requested": 1
+      },
+      "metadata_integrity_checks": {
+        "session.json": {
+          "bytes": 45594,
+          "sha256": "d0e7ab98b4fe7278c6d2f3f67b211de1b5ecfa22aa474e8179b4c1e571840a66",
+          "manifest_size_match": true,
+          "manifest_sha256_match": true
+        },
+        "events.jsonl": {
+          "bytes": 57621,
+          "sha256": "d79d223313f55e6f6951a4b5f980c98b8bedad6f22d1bb1ee08af40426aed1bc",
+          "manifest_size_match": true,
+          "manifest_sha256_match": true
+        }
+      },
+      "missing_manifest_files": [],
+      "manifest_size_mismatch_files": [],
+      "invalid_annotations": [],
+      "issues": [],
+      "declared_media_inventory_fingerprint": "fd48cd97539a5899162060ca7350c0ba183665b717a39b88a0caf525b43e3286",
+      "media_fingerprint_is_manifest_declaration_not_rehashed_bytes": true,
+      "declared_media_hashes": [
+        "7ca55f3cea940a31a75c742088feb80938889acee2248b5239ba734dc94b86f3",
+        "4f7c7663573dbd402d308c47ef3d8c90d536151423b05683ce46748e5bca0681",
+        "780187fc75a5c78a82a06a1b9f7098bd4aee18ce571be956a868e6b719f071a2",
+        "ad6675d82c29ad746848c14ec837c98b6450942b9d83286bf23873676cea74d5",
+        "c4d833240a923c0e3926199ffdcf33b9c3df3b5feabead22fa3c2ff08ff0bd2a",
+        "4ec5a5969478e859b4de79d36aa58ca73b8a8b464a6e2c8641ccf9117698aadc",
+        "af126229f13c2b2e55c9fd04ebdec4032b089d603c6e28fd917d9ec9be254f0a",
+        "d6b1edee13c9f2417c4589433eb57c3d36f4d32045037c37be9396cbc82606d3",
+        "a05d022a36621e455ed5a172f60b182034d456c71ee24b303786bb3d82a54391",
+        "14607fdb31c322b628a9530250f5a48a39ccfdfe9515c0bf3f6f9e3e3d027042",
+        "9576ab8945db837eae599703307bc1952abd019fc262f4c05b9f1c84d85ad88b",
+        "85e97930fd6c1e223ac2d91bbd8300ce8e528912991e3cb6ca223bda13b6743e",
+        "76923d9b6a0f6fbc3ca5108e81041dfce97d8727f94d386499fcec77b1ae64c7",
+        "1f9f86fb04bcb0a2acd31b58b71af43f06724bfa39bef8d9d213ed5b2423ba8e",
+        "f99b8d98a8c8da96768f84dd1b1f9962dc41cc4e14e0e3096c6bb32873c4ee1b"
+      ]
+    },
+    {
+      "path": "$LOCAL_HOME/Downloads/397_MMLA project-20261206T224052Z-1-002.zip",
+      "kind": "wrapper_or_nonexport_zip",
+      "entry_count": 1,
+      "nested_zip_members": [
+        {
+          "name": "397_MMLA project/[PRIVATE_STUDY_ARCHIVE].zip",
+          "uncompressed_bytes": 1617697184,
+          "crc32": "2ef383c1"
+        }
+      ],
+      "participant_count_not_incremented": true,
+      "note": "No unique direct study manifest; nested media/archive contents not decompressed"
+    },
+    {
+      "path": "$LOCAL_HOME/Downloads/Copy of [PRIVATE_STUDY_ARCHIVE].zip",
+      "kind": "study_export_zip",
+      "participant_id": "P06",
+      "exported_at": "2026-12-07T02:41:43Z",
+      "manifest_format": "interview-pilot-export-v1",
+      "manifest_sha256": "334098c416473a6782708a30f728c77bb26f6a0f350d5003b12db9357db421a1",
+      "manifest_metadata": {
+        "annotation_protocol": "quotes-10s-union80-v1",
+        "placeholder_questions": "false",
+        "question_bank": "pilot-interview-1"
+      },
+      "session_schema_version": 1,
+      "annotation_protocol_version": "quotes-10s-union80-v1",
+      "question_bank_version": "pilot-interview-1",
+      "stage": "complete",
+      "session_started_at": "2026-12-07T02:04:19Z",
+      "preflight_verified": true,
+      "assigned_condition": "unassisted",
+      "assignment_source": "researcherAssigned",
+      "assigned_at": "2026-12-07T02:04:19Z",
+      "zip_bytes": 1920875087,
+      "source_stable_during_metadata_read": true,
+      "archive_entry_count": 18,
+      "response_count": 14,
+      "response_roles": {
+        "practice": 1,
+        "interview": 12,
+        "reading": 1
+      },
+      "response_duration_seconds_by_role": {
+        "practice": 37.76289,
+        "interview": 1006.8993,
+        "reading": 67.3266
+      },
+      "media_file_count": 15,
+      "unreferenced_media": [
+        "recordings/device-test-64CA096A-4F21-4EC8-8A55-358C8DC3772A.mov"
+      ],
+      "interrupted_recording_count": 0,
+      "active_recording_present": false,
+      "main_question_count": 12,
+      "main_question_response_count": 12,
+      "missing_main_questions": [],
+      "annotation_count": 123,
+      "substantive_annotation_count": 120,
+      "uncertain_annotation_count": 3,
+      "label_counts": {
+        "following": {
+          "label_text": "Following existing wording",
+          "all": 26,
+          "substantive": 26,
+          "uncertain": 0
+        },
+        "mixed": {
+          "label_text": "Mixed / concurrent activity",
+          "all": 33,
+          "substantive": 33,
+          "uncertain": 0
+        },
+        "taking-in": {
+          "label_text": "Taking in information",
+          "all": 11,
+          "substantive": 11,
+          "uncertain": 0
+        },
+        "uncertain": {
+          "label_text": "Cannot remember",
+          "all": 3,
+          "substantive": 0,
+          "uncertain": 3
+        },
+        "wording": {
+          "label_text": "Choosing wording",
+          "all": 15,
+          "substantive": 15,
+          "uncertain": 0
+        },
+        "working-out": {
+          "label_text": "Working out an answer",
+          "all": 35,
+          "substantive": 35,
+          "uncertain": 0
+        }
+      },
+      "label_counts_by_role": {
+        "practice": {
+          "working-out": 1
+        },
+        "interview": {
+          "working-out": 33,
+          "mixed": 29,
+          "following": 25,
+          "wording": 12,
+          "uncertain": 3,
+          "taking-in": 11
+        },
+        "reading": {
+          "working-out": 1,
+          "wording": 3,
+          "following": 1,
+          "mixed": 4
+        }
+      },
+      "coverage_by_role": {
+        "practice": {
+          "recorded_seconds": 37.76289,
+          "reported_union_seconds": 10.0,
+          "substantive_union_seconds": 10.0,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 27.76289,
+          "cross_label_overlap_seconds": 0.0,
+          "max_simultaneous_labels": 1
+        },
+        "interview": {
+          "recorded_seconds": 1006.8993,
+          "reported_union_seconds": 893.4632731679999,
+          "substantive_union_seconds": 870.160248876,
+          "uncertain_only_seconds": 23.303024292000003,
+          "unreported_seconds": 113.43602683200001,
+          "cross_label_overlap_seconds": 133.40822129799997,
+          "max_simultaneous_labels": 3
+        },
+        "reading": {
+          "recorded_seconds": 67.3266,
+          "reported_union_seconds": 67.3266,
+          "substantive_union_seconds": 67.3266,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 0.0,
+          "cross_label_overlap_seconds": 20.0,
+          "max_simultaneous_labels": 2
+        }
+      },
+      "recordings": [
+        {
+          "response_id": "A0C35E88-15A4-47E2-A653-9EFF8F7AAE12",
+          "question_id": "practice",
+          "role": "practice",
+          "duration_seconds": 37.76289,
+          "relative_file": "recordings/practice-A0C35E88-15A4-47E2-A653-9EFF8F7AAE12.mov",
+          "file_present": true,
+          "declared_file_sha256": "dd4958463459c123f10e8bf701973636f4755982cdc8272fd74646b74ab55af2",
+          "declared_file_bytes": 64142694,
+          "video_duration_seconds": 37.76289,
+          "audio_duration_seconds": 37.59758,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 24000,
+          "annotation_count": 1,
+          "valid_annotation_count": 1,
+          "substantive_annotation_count": 1,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "working-out": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 10,
+            "substantive_seconds": 10,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 27.76289,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "89640D2E-86B4-4BAB-BDAF-9899BE251D55",
+          "question_id": "case-01",
+          "role": "interview",
+          "duration_seconds": 70.42629,
+          "relative_file": "recordings/interview-89640D2E-86B4-4BAB-BDAF-9899BE251D55.mov",
+          "file_present": true,
+          "declared_file_sha256": "0bd7690337098a2433e7e79c2d184e34b88643523cb0bc67acaabc9a5bf30989",
+          "declared_file_bytes": 140844873,
+          "video_duration_seconds": 70.42629,
+          "audio_duration_seconds": 70.2864,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 24000,
+          "annotation_count": 7,
+          "valid_annotation_count": 7,
+          "substantive_annotation_count": 7,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "working-out": 2,
+            "mixed": 1,
+            "following": 4
+          },
+          "report_coverage": {
+            "covered_seconds": 65,
+            "substantive_seconds": 65,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 5.4262899999999945,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "91F1E0E6-4705-4A33-9E74-C0D55F12D4CA",
+          "question_id": "case-02",
+          "role": "interview",
+          "duration_seconds": 61.6605,
+          "relative_file": "recordings/interview-91F1E0E6-4705-4A33-9E74-C0D55F12D4CA.mov",
+          "file_present": true,
+          "declared_file_sha256": "72ff0b4ed7d42c5316d70aae00508775c03685c0c3c01e1a1c2501f0e484f8d3",
+          "declared_file_bytes": 123148899,
+          "video_duration_seconds": 61.6605,
+          "audio_duration_seconds": 61.52718,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 24000,
+          "annotation_count": 6,
+          "valid_annotation_count": 6,
+          "substantive_annotation_count": 5,
+          "uncertain_annotation_count": 1,
+          "label_counts": {
+            "working-out": 2,
+            "mixed": 2,
+            "wording": 1,
+            "uncertain": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 53.902139542,
+            "substantive_seconds": 43.9999435,
+            "uncertain_only_seconds": 9.902196042,
+            "unreported_seconds": 7.7583604579999985,
+            "cross_label_overlap_seconds": 6.0000564999999995,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "59DE75D3-E739-4484-89FC-2968714EFFDF",
+          "question_id": "case-03",
+          "role": "interview",
+          "duration_seconds": 61.52718,
+          "relative_file": "recordings/interview-59DE75D3-E739-4484-89FC-2968714EFFDF.mov",
+          "file_present": true,
+          "declared_file_sha256": "e103b6430fbed59eb3287e7045492fe0f8a2ef0312331820167cb2a7e8d9cbf0",
+          "declared_file_bytes": 109005365,
+          "video_duration_seconds": 61.52718,
+          "audio_duration_seconds": 61.39386,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 24000,
+          "annotation_count": 8,
+          "valid_annotation_count": 8,
+          "substantive_annotation_count": 8,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "working-out": 2,
+            "wording": 1,
+            "following": 2,
+            "mixed": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 61.500082584,
+            "substantive_seconds": 61.500082584,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0.027097416000003705,
+            "cross_label_overlap_seconds": 17.500003709,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "BE25365F-F5C5-4D9C-8100-8DAE999157B1",
+          "question_id": "fermi-01",
+          "role": "interview",
+          "duration_seconds": 70.62627,
+          "relative_file": "recordings/interview-BE25365F-F5C5-4D9C-8100-8DAE999157B1.mov",
+          "file_present": true,
+          "declared_file_sha256": "e4b1343898d9a3c2fdcb090c05aa0e514c00e4266bf6ff32c784b60519f12533",
+          "declared_file_bytes": 140493555,
+          "video_duration_seconds": 70.62627,
+          "audio_duration_seconds": 70.46879,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 24000,
+          "annotation_count": 8,
+          "valid_annotation_count": 8,
+          "substantive_annotation_count": 8,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 3,
+            "working-out": 2,
+            "mixed": 3
+          },
+          "report_coverage": {
+            "covered_seconds": 62.89981041600001,
+            "substantive_seconds": 62.89981041600001,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 7.726459583999997,
+            "cross_label_overlap_seconds": 12.700277876000001,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "3BD1DFF0-2903-43F4-A8DA-1E57CECA4690",
+          "question_id": "fermi-02",
+          "role": "interview",
+          "duration_seconds": 70.75959,
+          "relative_file": "recordings/interview-3BD1DFF0-2903-43F4-A8DA-1E57CECA4690.mov",
+          "file_present": true,
+          "declared_file_sha256": "1b6843c3dff24ae5d81a3623569250c23cc9fdf6faaf64016c2ca9c985b95cf4",
+          "declared_file_bytes": 138874179,
+          "video_duration_seconds": 70.75959,
+          "audio_duration_seconds": 70.6062,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 24000,
+          "annotation_count": 7,
+          "valid_annotation_count": 7,
+          "substantive_annotation_count": 7,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "working-out": 2,
+            "mixed": 2,
+            "wording": 1,
+            "following": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 56.600072834,
+            "substantive_seconds": 56.600072834,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 14.159517166,
+            "cross_label_overlap_seconds": 11.898963874999996,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "3BC4A4AE-7E89-4E80-A00A-23F67B0EF723",
+          "question_id": "fermi-03",
+          "role": "interview",
+          "duration_seconds": 93.79062,
+          "relative_file": "recordings/interview-3BC4A4AE-7E89-4E80-A00A-23F67B0EF723.mov",
+          "file_present": true,
+          "declared_file_sha256": "67fa96a349b52ae901a1132ac32f8968550961da2a7bffc96504862730f67596",
+          "declared_file_bytes": 165859318,
+          "video_duration_seconds": 93.79062,
+          "audio_duration_seconds": 93.64396,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 24000,
+          "annotation_count": 10,
+          "valid_annotation_count": 10,
+          "substantive_annotation_count": 9,
+          "uncertain_annotation_count": 1,
+          "label_counts": {
+            "taking-in": 2,
+            "working-out": 3,
+            "wording": 1,
+            "following": 1,
+            "mixed": 2,
+            "uncertain": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 75.100885792,
+            "substantive_seconds": 68.400071708,
+            "uncertain_only_seconds": 6.700814084000001,
+            "unreported_seconds": 18.689734208000004,
+            "cross_label_overlap_seconds": 17.300061666999994,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "8977E40A-FC6A-4940-B09D-A5F0959692FD",
+          "question_id": "logic-01",
+          "role": "interview",
+          "duration_seconds": 20.76459,
+          "relative_file": "recordings/interview-8977E40A-FC6A-4940-B09D-A5F0959692FD.mov",
+          "file_present": true,
+          "declared_file_sha256": "fbe18009082bc1de48724ae0c1748686396e79d6680c8c86be9b9220bdeae252",
+          "declared_file_bytes": 35490680,
+          "video_duration_seconds": 20.76459,
+          "audio_duration_seconds": 20.608,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 24000,
+          "annotation_count": 3,
+          "valid_annotation_count": 3,
+          "substantive_annotation_count": 3,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "working-out": 1,
+            "mixed": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 20.76459,
+            "substantive_seconds": 20.76459,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 7.599928416999997,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "8CBED6A3-3B99-4071-A604-8683386B164F",
+          "question_id": "logic-02",
+          "role": "interview",
+          "duration_seconds": 99.69003,
+          "relative_file": "recordings/interview-8CBED6A3-3B99-4071-A604-8683386B164F.mov",
+          "file_present": true,
+          "declared_file_sha256": "44130404b9c056a2be1756df08e745eeb9bde2498230a581f14b3dd08e9d84b2",
+          "declared_file_bytes": 185852285,
+          "video_duration_seconds": 99.69003,
+          "audio_duration_seconds": 99.55671,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 24000,
+          "annotation_count": 12,
+          "valid_annotation_count": 12,
+          "substantive_annotation_count": 12,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "working-out": 8,
+            "wording": 1,
+            "following": 1,
+            "mixed": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 98.97388595799998,
+            "substantive_seconds": 98.97388595799998,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0.7161440420000105,
+            "cross_label_overlap_seconds": 7.794507501999998,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "91ECA88B-8EB2-4C82-854F-07A39292CF25",
+          "question_id": "logic-03",
+          "role": "interview",
+          "duration_seconds": 144.68553,
+          "relative_file": "recordings/interview-91ECA88B-8EB2-4C82-854F-07A39292CF25.mov",
+          "file_present": true,
+          "declared_file_sha256": "af144c7a326aa4691f70044f1900c520585d66e9c115fa83fa8439374817d82f",
+          "declared_file_bytes": 259749452,
+          "video_duration_seconds": 144.68553,
+          "audio_duration_seconds": 144.5321,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 24000,
+          "annotation_count": 17,
+          "valid_annotation_count": 17,
+          "substantive_annotation_count": 16,
+          "uncertain_annotation_count": 1,
+          "label_counts": {
+            "working-out": 9,
+            "wording": 2,
+            "following": 1,
+            "mixed": 4,
+            "uncertain": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 115.400077916,
+            "substantive_seconds": 108.70006375,
+            "uncertain_only_seconds": 6.7000141660000025,
+            "unreported_seconds": 29.285452084,
+            "cross_label_overlap_seconds": 13.899967249999989,
+            "max_simultaneous_labels": 3
+          }
+        },
+        {
+          "response_id": "329CBE53-1ADD-4CC6-ACFB-DC5487905446",
+          "question_id": "behavioral-01",
+          "role": "interview",
+          "duration_seconds": 95.95707,
+          "relative_file": "recordings/interview-329CBE53-1ADD-4CC6-ACFB-DC5487905446.mov",
+          "file_present": true,
+          "declared_file_sha256": "493509f0c186476d638fee4fc6f17a94611b8b01f888755a80249db9b33c74b6",
+          "declared_file_bytes": 198853945,
+          "video_duration_seconds": 95.95707,
+          "audio_duration_seconds": 95.81334,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 24000,
+          "annotation_count": 12,
+          "valid_annotation_count": 12,
+          "substantive_annotation_count": 12,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "wording": 2,
+            "following": 3,
+            "mixed": 6
+          },
+          "report_coverage": {
+            "covered_seconds": 77.999928126,
+            "substantive_seconds": 77.999928126,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 17.957141874,
+            "cross_label_overlap_seconds": 26.614532957999995,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "7DF8B827-22EC-4EA6-824D-8714E84B0264",
+          "question_id": "behavioral-02",
+          "role": "interview",
+          "duration_seconds": 115.3218,
+          "relative_file": "recordings/interview-7DF8B827-22EC-4EA6-824D-8714E84B0264.mov",
+          "file_present": true,
+          "declared_file_sha256": "f950b48ee10e6484baa5580c3fd7d11fdffa00d68aec0d206a7fc09b0d98bbb4",
+          "declared_file_bytes": 238234769,
+          "video_duration_seconds": 115.3218,
+          "audio_duration_seconds": 115.18848,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 24000,
+          "annotation_count": 14,
+          "valid_annotation_count": 14,
+          "substantive_annotation_count": 14,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "working-out": 1,
+            "wording": 2,
+            "following": 7,
+            "mixed": 4
+          },
+          "report_coverage": {
+            "covered_seconds": 115.3218,
+            "substantive_seconds": 115.3218,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 12.099921543999997,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "122431C1-5368-46BB-BC95-4F9ABB5BBC97",
+          "question_id": "behavioral-03",
+          "role": "interview",
+          "duration_seconds": 101.68983,
+          "relative_file": "recordings/interview-122431C1-5368-46BB-BC95-4F9ABB5BBC97.mov",
+          "file_present": true,
+          "declared_file_sha256": "65679f0a45cdde35d3e69df1900c9b58852a8fdba65f67118fa5837b50376063",
+          "declared_file_bytes": 189587014,
+          "video_duration_seconds": 101.68983,
+          "audio_duration_seconds": 101.55651,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 29.993227005004883,
+          "audio_channels": 1,
+          "audio_sample_rate": 24000,
+          "annotation_count": 9,
+          "valid_annotation_count": 9,
+          "substantive_annotation_count": 9,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "working-out": 1,
+            "wording": 1,
+            "following": 5,
+            "mixed": 2
+          },
+          "report_coverage": {
+            "covered_seconds": 90,
+            "substantive_seconds": 90,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 11.68983,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "2D03BB90-728D-446C-A03F-B0D6364D0258",
+          "question_id": "reading",
+          "role": "reading",
+          "duration_seconds": 67.3266,
+          "relative_file": "recordings/reading-2D03BB90-728D-446C-A03F-B0D6364D0258.mov",
+          "file_present": true,
+          "declared_file_sha256": "141c549680a18dd8ffe8fcbb3fa7d6c3b4ed01a31f26c6e7f92fc6ab7c18a912",
+          "declared_file_bytes": 118463140,
+          "video_duration_seconds": 67.3266,
+          "audio_duration_seconds": 67.19328,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 24000,
+          "annotation_count": 9,
+          "valid_annotation_count": 9,
+          "substantive_annotation_count": 9,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "working-out": 1,
+            "wording": 3,
+            "following": 1,
+            "mixed": 4
+          },
+          "report_coverage": {
+            "covered_seconds": 67.3266,
+            "substantive_seconds": 67.3266,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 20.0,
+            "max_simultaneous_labels": 2
+          }
+        }
+      ],
+      "event_count": 202,
+      "event_type_counts": {
+        "participant_opened": 1,
+        "device_preflight_invalidated": 2,
+        "devices_prepared": 1,
+        "device_test_finished": 1,
+        "participant_confirmed_device_playback": 1,
+        "checks_completed": 1,
+        "answer_recording_started": 14,
+        "prompt_displayed": 14,
+        "placeholder_prompt_speech_requested": 1,
+        "answer_recording_finished": 14,
+        "annotation_added": 133,
+        "review_completed": 14,
+        "follow_up_shown": 3,
+        "session_completed": 1,
+        "export_requested": 1
+      },
+      "metadata_integrity_checks": {
+        "session.json": {
+          "bytes": 60292,
+          "sha256": "e2c0f651a460835bfbc408d1c44682b366b384540f0cd9a1cb4399b81a56f3a3",
+          "manifest_size_match": true,
+          "manifest_sha256_match": true
+        },
+        "events.jsonl": {
+          "bytes": 74409,
+          "sha256": "4b82aa22377197a0a6aa6bc355d37d3411bee87fbf2e70b1019f0a1a958626e4",
+          "manifest_size_match": true,
+          "manifest_sha256_match": true
+        }
+      },
+      "missing_manifest_files": [],
+      "manifest_size_mismatch_files": [],
+      "invalid_annotations": [],
+      "issues": [],
+      "declared_media_inventory_fingerprint": "e7424f159727f80d34971ea48d8afb61fe8e83d5b4e482b4593669f358baae1f",
+      "media_fingerprint_is_manifest_declaration_not_rehashed_bytes": true,
+      "declared_media_hashes": [
+        "e4c968fe72ca6ecea22cb5c0435a0f37c9900c4b45899b25d2b20c0e0c9a9e5f",
+        "65679f0a45cdde35d3e69df1900c9b58852a8fdba65f67118fa5837b50376063",
+        "493509f0c186476d638fee4fc6f17a94611b8b01f888755a80249db9b33c74b6",
+        "67fa96a349b52ae901a1132ac32f8968550961da2a7bffc96504862730f67596",
+        "1b6843c3dff24ae5d81a3623569250c23cc9fdf6faaf64016c2ca9c985b95cf4",
+        "e103b6430fbed59eb3287e7045492fe0f8a2ef0312331820167cb2a7e8d9cbf0",
+        "f950b48ee10e6484baa5580c3fd7d11fdffa00d68aec0d206a7fc09b0d98bbb4",
+        "0bd7690337098a2433e7e79c2d184e34b88643523cb0bc67acaabc9a5bf30989",
+        "fbe18009082bc1de48724ae0c1748686396e79d6680c8c86be9b9220bdeae252",
+        "44130404b9c056a2be1756df08e745eeb9bde2498230a581f14b3dd08e9d84b2",
+        "af144c7a326aa4691f70044f1900c520585d66e9c115fa83fa8439374817d82f",
+        "72ff0b4ed7d42c5316d70aae00508775c03685c0c3c01e1a1c2501f0e484f8d3",
+        "e4b1343898d9a3c2fdcb090c05aa0e514c00e4266bf6ff32c784b60519f12533",
+        "dd4958463459c123f10e8bf701973636f4755982cdc8272fd74646b74ab55af2",
+        "141c549680a18dd8ffe8fcbb3fa7d6c3b4ed01a31f26c6e7f92fc6ab7c18a912"
+      ]
+    },
+    {
+      "path": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "kind": "study_export_zip",
+      "participant_id": "P01",
+      "exported_at": "2026-12-03T21:10:45Z",
+      "manifest_format": "interview-pilot-export-v1",
+      "manifest_sha256": "b3a091ed0ab25507493912be2132dfd9b3b4e4b0600a44183d8a94dc8efd62e2",
+      "manifest_metadata": {
+        "annotation_protocol": "quotes-10s-union80-v1",
+        "placeholder_questions": "false",
+        "question_bank": "pilot-interview-1"
+      },
+      "session_schema_version": 1,
+      "annotation_protocol_version": "quotes-10s-union80-v1",
+      "question_bank_version": "pilot-interview-1",
+      "stage": "complete",
+      "session_started_at": "2026-12-03T20:34:14Z",
+      "preflight_verified": true,
+      "assigned_condition": "unassisted",
+      "assignment_source": "researcherAssigned",
+      "assigned_at": "2026-12-03T20:34:14Z",
+      "zip_bytes": 2373012537,
+      "source_stable_during_metadata_read": true,
+      "archive_entry_count": 18,
+      "response_count": 14,
+      "response_roles": {
+        "practice": 1,
+        "interview": 12,
+        "reading": 1
+      },
+      "response_duration_seconds_by_role": {
+        "practice": 16.53168,
+        "interview": 1296.00785,
+        "reading": 56.42769
+      },
+      "media_file_count": 15,
+      "unreferenced_media": [
+        "recordings/device-test-35363F24-D7A0-48FF-A01B-36F6006E28BA.mov"
+      ],
+      "interrupted_recording_count": 0,
+      "active_recording_present": false,
+      "main_question_count": 12,
+      "main_question_response_count": 12,
+      "missing_main_questions": [],
+      "annotation_count": 146,
+      "substantive_annotation_count": 146,
+      "uncertain_annotation_count": 0,
+      "label_counts": {
+        "following": {
+          "label_text": "Following existing wording",
+          "all": 81,
+          "substantive": 81,
+          "uncertain": 0
+        },
+        "mixed": {
+          "label_text": "Mixed / concurrent activity",
+          "all": 1,
+          "substantive": 1,
+          "uncertain": 0
+        },
+        "remembering": {
+          "label_text": "Remembering information",
+          "all": 2,
+          "substantive": 2,
+          "uncertain": 0
+        },
+        "taking-in": {
+          "label_text": "Taking in information",
+          "all": 20,
+          "substantive": 20,
+          "uncertain": 0
+        },
+        "wording": {
+          "label_text": "Choosing wording",
+          "all": 27,
+          "substantive": 27,
+          "uncertain": 0
+        },
+        "working-out": {
+          "label_text": "Working out an answer",
+          "all": 15,
+          "substantive": 15,
+          "uncertain": 0
+        }
+      },
+      "label_counts_by_role": {
+        "practice": {
+          "working-out": 1,
+          "wording": 1,
+          "mixed": 1
+        },
+        "interview": {
+          "working-out": 14,
+          "wording": 25,
+          "following": 78,
+          "taking-in": 19,
+          "remembering": 1
+        },
+        "reading": {
+          "taking-in": 1,
+          "remembering": 1,
+          "wording": 1,
+          "following": 3
+        }
+      },
+      "coverage_by_role": {
+        "practice": {
+          "recorded_seconds": 16.53168,
+          "reported_union_seconds": 16.53168,
+          "substantive_union_seconds": 16.53168,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 0.0,
+          "cross_label_overlap_seconds": 0.0,
+          "max_simultaneous_labels": 1
+        },
+        "interview": {
+          "recorded_seconds": 1296.00785,
+          "reported_union_seconds": 1296.00785,
+          "substantive_union_seconds": 1296.00785,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 0.0,
+          "cross_label_overlap_seconds": 30.0,
+          "max_simultaneous_labels": 2
+        },
+        "reading": {
+          "recorded_seconds": 56.42769,
+          "reported_union_seconds": 56.42769,
+          "substantive_union_seconds": 56.42769,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 0.0,
+          "cross_label_overlap_seconds": 0.0,
+          "max_simultaneous_labels": 1
+        }
+      },
+      "recordings": [
+        {
+          "response_id": "6770810B-9B8A-440A-B009-E6D6E262CD7C",
+          "question_id": "practice",
+          "role": "practice",
+          "duration_seconds": 16.53168,
+          "relative_file": "recordings/practice-6770810B-9B8A-440A-B009-E6D6E262CD7C.mov",
+          "file_present": true,
+          "declared_file_sha256": "f6d2a5827483eddaa3e77a09c1759ba193c313feae0dbe0dfb7e44985c21316b",
+          "declared_file_bytes": 27060566,
+          "video_duration_seconds": 16.53168,
+          "audio_duration_seconds": 16.3317,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 3,
+          "valid_annotation_count": 3,
+          "substantive_annotation_count": 3,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "working-out": 1,
+            "wording": 1,
+            "mixed": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 16.53168,
+            "substantive_seconds": 16.53168,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "E07A8592-2A4B-4873-AFE1-E65B06D1EA1A",
+          "question_id": "case-01",
+          "role": "interview",
+          "duration_seconds": 50.69493,
+          "relative_file": "recordings/interview-E07A8592-2A4B-4873-AFE1-E65B06D1EA1A.mov",
+          "file_present": true,
+          "declared_file_sha256": "4d2d70ccbc44bff30e70134c341fcfe61a20cfa7d32868ab15dde16d9240db9a",
+          "declared_file_bytes": 94506201,
+          "video_duration_seconds": 50.69493,
+          "audio_duration_seconds": 50.48776,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 6,
+          "valid_annotation_count": 6,
+          "substantive_annotation_count": 6,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "working-out": 1,
+            "wording": 1,
+            "following": 4
+          },
+          "report_coverage": {
+            "covered_seconds": 50.69493,
+            "substantive_seconds": 50.69493,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "E7EDBA61-FD5E-4F13-B5B9-73FE1382AC8B",
+          "question_id": "case-02",
+          "role": "interview",
+          "duration_seconds": 74.35923,
+          "relative_file": "recordings/interview-E7EDBA61-FD5E-4F13-B5B9-73FE1382AC8B.mov",
+          "file_present": true,
+          "declared_file_sha256": "ec17b2b180bbd8b5b84b67f6585eded0ed3f3ea3001afff058694b4000d9e587",
+          "declared_file_bytes": 141285778,
+          "video_duration_seconds": 74.35923,
+          "audio_duration_seconds": 74.14827,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 8,
+          "valid_annotation_count": 8,
+          "substantive_annotation_count": 8,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "working-out": 1,
+            "wording": 1,
+            "following": 5
+          },
+          "report_coverage": {
+            "covered_seconds": 74.35923,
+            "substantive_seconds": 74.35923,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "BB2A5635-087C-4747-AB26-308F497E97A0",
+          "question_id": "case-03",
+          "role": "interview",
+          "duration_seconds": 113.18868,
+          "relative_file": "recordings/interview-BB2A5635-087C-4747-AB26-308F497E97A0.mov",
+          "file_present": true,
+          "declared_file_sha256": "3303467a1a27eaeceba9f4bc5fe4128552a1b82aa0c0f466c98c53cf40fd6adf",
+          "declared_file_bytes": 218823987,
+          "video_duration_seconds": 113.18868,
+          "audio_duration_seconds": 112.97818,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 12,
+          "valid_annotation_count": 12,
+          "substantive_annotation_count": 12,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "working-out": 1,
+            "wording": 1,
+            "following": 8
+          },
+          "report_coverage": {
+            "covered_seconds": 113.18868,
+            "substantive_seconds": 113.18868,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "F607F63F-C5C8-49D0-A98E-B82ABA744A57",
+          "question_id": "fermi-01",
+          "role": "interview",
+          "duration_seconds": 78.29217,
+          "relative_file": "recordings/interview-F607F63F-C5C8-49D0-A98E-B82ABA744A57.mov",
+          "file_present": true,
+          "declared_file_sha256": "b4d19c7c79992808735c72727909eeabf17b0148b8e3a1627b9c5ef178238445",
+          "declared_file_bytes": 150400331,
+          "video_duration_seconds": 78.29217,
+          "audio_duration_seconds": 78.07112,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 8,
+          "valid_annotation_count": 8,
+          "substantive_annotation_count": 8,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "working-out": 1,
+            "wording": 6
+          },
+          "report_coverage": {
+            "covered_seconds": 78.29217,
+            "substantive_seconds": 78.29217,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "A4DDF796-FA94-428D-B298-DEEBE63B1CA8",
+          "question_id": "fermi-02",
+          "role": "interview",
+          "duration_seconds": 103.42299,
+          "relative_file": "recordings/interview-A4DDF796-FA94-428D-B298-DEEBE63B1CA8.mov",
+          "file_present": true,
+          "declared_file_sha256": "8cd13b2adb5b36ea011fa807ca2715bdc39d2028004a280371cbf7ec91e42b08",
+          "declared_file_bytes": 200691794,
+          "video_duration_seconds": 103.42299,
+          "audio_duration_seconds": 103.20834,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 11,
+          "valid_annotation_count": 11,
+          "substantive_annotation_count": 11,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "wording": 1,
+            "following": 9
+          },
+          "report_coverage": {
+            "covered_seconds": 103.42299,
+            "substantive_seconds": 103.42299,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "FF6F22E1-32AD-476A-8701-2F543A2A502E",
+          "question_id": "fermi-03",
+          "role": "interview",
+          "duration_seconds": 109.38906,
+          "relative_file": "recordings/interview-FF6F22E1-32AD-476A-8701-2F543A2A502E.mov",
+          "file_present": true,
+          "declared_file_sha256": "1afc77f46a637cb65b44b7c3b81a1a7947b5f91706358fa62860cb47c76704f6",
+          "declared_file_bytes": 210796690,
+          "video_duration_seconds": 109.38906,
+          "audio_duration_seconds": 109.17939,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 12,
+          "valid_annotation_count": 12,
+          "substantive_annotation_count": 12,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "working-out": 1,
+            "wording": 1,
+            "following": 9
+          },
+          "report_coverage": {
+            "covered_seconds": 109.38906,
+            "substantive_seconds": 109.38906,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 10.0,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "E4F99BC8-5754-4052-B015-FDED65098A06",
+          "question_id": "logic-01",
+          "role": "interview",
+          "duration_seconds": 48.89511,
+          "relative_file": "recordings/interview-E4F99BC8-5754-4052-B015-FDED65098A06.mov",
+          "file_present": true,
+          "declared_file_sha256": "5470f0473a7f6dba0e50baaa2f2d81d683a167be0bbac7a458b3985c48a9bd5e",
+          "declared_file_bytes": 92241284,
+          "video_duration_seconds": 48.89511,
+          "audio_duration_seconds": 48.67404,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 5,
+          "valid_annotation_count": 5,
+          "substantive_annotation_count": 5,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "working-out": 1,
+            "wording": 1,
+            "following": 2
+          },
+          "report_coverage": {
+            "covered_seconds": 48.89511,
+            "substantive_seconds": 48.89511,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "B480614D-2852-430A-89F9-89CD0E0B1525",
+          "question_id": "logic-02",
+          "role": "interview",
+          "duration_seconds": 133.02416,
+          "relative_file": "recordings/interview-B480614D-2852-430A-89F9-89CD0E0B1525.mov",
+          "file_present": true,
+          "declared_file_sha256": "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2",
+          "declared_file_bytes": 239490894,
+          "video_duration_seconds": 133.02416,
+          "audio_duration_seconds": 131.96535,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 29.81890106201172,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 14,
+          "valid_annotation_count": 14,
+          "substantive_annotation_count": 14,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "remembering": 1,
+            "working-out": 6,
+            "wording": 3,
+            "following": 3
+          },
+          "report_coverage": {
+            "covered_seconds": 133.02416,
+            "substantive_seconds": 133.02416,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "03A842E6-6286-4509-A49C-DBDDE40B9565",
+          "question_id": "logic-03",
+          "role": "interview",
+          "duration_seconds": 65.9934,
+          "relative_file": "recordings/interview-03A842E6-6286-4509-A49C-DBDDE40B9565.mov",
+          "file_present": true,
+          "declared_file_sha256": "98af156a6f43f0e332a73bcdf6ddd7558f5652a8587e55b6fcabc18206a9a796",
+          "declared_file_bytes": 124211950,
+          "video_duration_seconds": 65.9934,
+          "audio_duration_seconds": 65.79644,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 7,
+          "valid_annotation_count": 7,
+          "substantive_annotation_count": 7,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "working-out": 1,
+            "wording": 1,
+            "following": 4
+          },
+          "report_coverage": {
+            "covered_seconds": 65.9934,
+            "substantive_seconds": 65.9934,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "BCE36E4A-F1D5-486D-99D7-99134D904776",
+          "question_id": "behavioral-01",
+          "role": "interview",
+          "duration_seconds": 219.41139,
+          "relative_file": "recordings/interview-BCE36E4A-F1D5-486D-99D7-99134D904776.mov",
+          "file_present": true,
+          "declared_file_sha256": "416f27c0857e5f2196c62a7022c006822c1b9ebe235f96234d512a4e2d07bdb9",
+          "declared_file_bytes": 430508699,
+          "video_duration_seconds": 219.41139,
+          "audio_duration_seconds": 219.20172,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 23,
+          "valid_annotation_count": 23,
+          "substantive_annotation_count": 23,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 4,
+            "wording": 3,
+            "following": 15,
+            "working-out": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 219.41139,
+            "substantive_seconds": 219.41139,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 10.0,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "801D8882-95CD-4148-87CD-A2DCAB214746",
+          "question_id": "behavioral-02",
+          "role": "interview",
+          "duration_seconds": 209.77902,
+          "relative_file": "recordings/interview-801D8882-95CD-4148-87CD-A2DCAB214746.mov",
+          "file_present": true,
+          "declared_file_sha256": "5d44728e69ac2c5f50956cf822f774d85eb7ad4b11753ebbc123b7293d980978",
+          "declared_file_bytes": 406408608,
+          "video_duration_seconds": 209.77902,
+          "audio_duration_seconds": 209.58683,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 22,
+          "valid_annotation_count": 22,
+          "substantive_annotation_count": 22,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 3,
+            "wording": 4,
+            "following": 15
+          },
+          "report_coverage": {
+            "covered_seconds": 209.77902,
+            "substantive_seconds": 209.77902,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 10.0,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "774C2F7D-DAC9-4E51-9E7C-BC93F1C8A37D",
+          "question_id": "behavioral-03",
+          "role": "interview",
+          "duration_seconds": 89.55771,
+          "relative_file": "recordings/interview-774C2F7D-DAC9-4E51-9E7C-BC93F1C8A37D.mov",
+          "file_present": true,
+          "declared_file_sha256": "d60ebe58e9d3804f38dccc7ceeea53f2173e00f50008f6371b26b616b2d9ef45",
+          "declared_file_bytes": 175625363,
+          "video_duration_seconds": 89.55771,
+          "audio_duration_seconds": 89.35541,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 9,
+          "valid_annotation_count": 9,
+          "substantive_annotation_count": 9,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 3,
+            "wording": 2,
+            "following": 4
+          },
+          "report_coverage": {
+            "covered_seconds": 89.55771,
+            "substantive_seconds": 89.55771,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "E8B32738-94FE-4487-A6E6-EE0F60414554",
+          "question_id": "reading",
+          "role": "reading",
+          "duration_seconds": 56.42769,
+          "relative_file": "recordings/reading-E8B32738-94FE-4487-A6E6-EE0F60414554.mov",
+          "file_present": true,
+          "declared_file_sha256": "8dadd8812c6a58fd3fd7a75f13b3c0460bb5ac63985223a7ff18448e4e5696d4",
+          "declared_file_bytes": 107558441,
+          "video_duration_seconds": 56.42769,
+          "audio_duration_seconds": 56.20369,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 6,
+          "valid_annotation_count": 6,
+          "substantive_annotation_count": 6,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "remembering": 1,
+            "wording": 1,
+            "following": 3
+          },
+          "report_coverage": {
+            "covered_seconds": 56.42769,
+            "substantive_seconds": 56.42769,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        }
+      ],
+      "event_count": 219,
+      "event_type_counts": {
+        "participant_opened": 1,
+        "device_preflight_invalidated": 2,
+        "devices_prepared": 1,
+        "device_test_finished": 1,
+        "participant_confirmed_device_playback": 1,
+        "checks_completed": 1,
+        "answer_recording_started": 14,
+        "prompt_displayed": 14,
+        "answer_recording_finished": 14,
+        "annotation_added": 150,
+        "review_completed": 14,
+        "placeholder_prompt_speech_requested": 1,
+        "follow_up_shown": 3,
+        "session_completed": 1,
+        "export_requested": 1
+      },
+      "metadata_integrity_checks": {
+        "session.json": {
+          "bytes": 65471,
+          "sha256": "120ca8a6bde43ddde1f3b2af2b0142e95fcc4144f538beae7c24ad8e4df98140",
+          "manifest_size_match": true,
+          "manifest_sha256_match": true
+        },
+        "events.jsonl": {
+          "bytes": 78435,
+          "sha256": "b7f9e1dab070e67d126fac1da0b74446e0b6fce9b1031033fe9e35fa2f5f2907",
+          "manifest_size_match": true,
+          "manifest_sha256_match": true
+        }
+      },
+      "missing_manifest_files": [],
+      "manifest_size_mismatch_files": [],
+      "invalid_annotations": [],
+      "issues": [],
+      "declared_media_inventory_fingerprint": "6ebe2ece6be57b74668f4b35a2ec8a0b3209e5f90bbf2b57678539557a9444d9",
+      "media_fingerprint_is_manifest_declaration_not_rehashed_bytes": true,
+      "declared_media_hashes": [
+        "a3c6030f547ecf8b52f10b4cf9de4e5a38d799b13fce1961091cf851b777c6eb",
+        "98af156a6f43f0e332a73bcdf6ddd7558f5652a8587e55b6fcabc18206a9a796",
+        "d60ebe58e9d3804f38dccc7ceeea53f2173e00f50008f6371b26b616b2d9ef45",
+        "5d44728e69ac2c5f50956cf822f774d85eb7ad4b11753ebbc123b7293d980978",
+        "8cd13b2adb5b36ea011fa807ca2715bdc39d2028004a280371cbf7ec91e42b08",
+        "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2",
+        "3303467a1a27eaeceba9f4bc5fe4128552a1b82aa0c0f466c98c53cf40fd6adf",
+        "416f27c0857e5f2196c62a7022c006822c1b9ebe235f96234d512a4e2d07bdb9",
+        "4d2d70ccbc44bff30e70134c341fcfe61a20cfa7d32868ab15dde16d9240db9a",
+        "5470f0473a7f6dba0e50baaa2f2d81d683a167be0bbac7a458b3985c48a9bd5e",
+        "ec17b2b180bbd8b5b84b67f6585eded0ed3f3ea3001afff058694b4000d9e587",
+        "b4d19c7c79992808735c72727909eeabf17b0148b8e3a1627b9c5ef178238445",
+        "1afc77f46a637cb65b44b7c3b81a1a7947b5f91706358fa62860cb47c76704f6",
+        "f6d2a5827483eddaa3e77a09c1759ba193c313feae0dbe0dfb7e44985c21316b",
+        "8dadd8812c6a58fd3fd7a75f13b3c0460bb5ac63985223a7ff18448e4e5696d4"
+      ]
+    },
+    {
+      "path": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "kind": "study_export_zip",
+      "participant_id": "P02",
+      "exported_at": "2026-12-06T00:10:37Z",
+      "manifest_format": "interview-pilot-export-v1",
+      "manifest_sha256": "d1de2c7308c1aa1700dfd6cfc9fc98d897ef757da0a0f1473bee59d5bc4abd14",
+      "manifest_metadata": {
+        "annotation_protocol": "quotes-10s-union80-v1",
+        "placeholder_questions": "false",
+        "question_bank": "pilot-interview-1"
+      },
+      "session_schema_version": 1,
+      "annotation_protocol_version": "quotes-10s-union80-v1",
+      "question_bank_version": "pilot-interview-1",
+      "stage": "complete",
+      "session_started_at": "2026-12-05T23:16:42Z",
+      "preflight_verified": true,
+      "assigned_condition": "assisted",
+      "assignment_source": "researcherAssigned",
+      "assigned_at": "2026-12-05T23:16:42Z",
+      "zip_bytes": 2342772913,
+      "source_stable_during_metadata_read": true,
+      "archive_entry_count": 18,
+      "response_count": 14,
+      "response_roles": {
+        "practice": 1,
+        "interview": 12,
+        "reading": 1
+      },
+      "response_duration_seconds_by_role": {
+        "practice": 33.09669,
+        "interview": 1202.37975,
+        "reading": 105.78942
+      },
+      "media_file_count": 15,
+      "unreferenced_media": [
+        "recordings/device-test-2008FFD9-D7DF-4D9E-9449-E0D4CCE2D392.mov"
+      ],
+      "interrupted_recording_count": 0,
+      "active_recording_present": false,
+      "main_question_count": 12,
+      "main_question_response_count": 12,
+      "missing_main_questions": [],
+      "annotation_count": 140,
+      "substantive_annotation_count": 140,
+      "uncertain_annotation_count": 0,
+      "label_counts": {
+        "custom:done": {
+          "label_text": "done",
+          "all": 1,
+          "substantive": 1,
+          "uncertain": 0
+        },
+        "custom:irrelevant": {
+          "label_text": "irrelevant",
+          "all": 1,
+          "substantive": 1,
+          "uncertain": 0
+        },
+        "custom:used cluely strucure but my own answer": {
+          "label_text": "used cluely strucure but my own answer",
+          "all": 3,
+          "substantive": 3,
+          "uncertain": 0
+        },
+        "custom:used cluely strucutre to make an answer": {
+          "label_text": "used cluely strucutre to make an answer",
+          "all": 7,
+          "substantive": 7,
+          "uncertain": 0
+        },
+        "custom:used cluelys structure answer but had to figure out eveyrthing by myself": {
+          "label_text": "used cluelys structure answer but had to figure out eveyrthing by myself",
+          "all": 11,
+          "substantive": 11,
+          "uncertain": 0
+        },
+        "following": {
+          "label_text": "Following existing wording",
+          "all": 25,
+          "substantive": 25,
+          "uncertain": 0
+        },
+        "mixed": {
+          "label_text": "Mixed / concurrent activity",
+          "all": 8,
+          "substantive": 8,
+          "uncertain": 0
+        },
+        "taking-in": {
+          "label_text": "Taking in information",
+          "all": 24,
+          "substantive": 24,
+          "uncertain": 0
+        },
+        "wording": {
+          "label_text": "Choosing wording",
+          "all": 43,
+          "substantive": 43,
+          "uncertain": 0
+        },
+        "working-out": {
+          "label_text": "Working out an answer",
+          "all": 17,
+          "substantive": 17,
+          "uncertain": 0
+        }
+      },
+      "label_counts_by_role": {
+        "practice": {
+          "taking-in": 1
+        },
+        "interview": {
+          "taking-in": 19,
+          "wording": 43,
+          "custom:irrelevant": 1,
+          "following": 25,
+          "mixed": 8,
+          "working-out": 10,
+          "custom:done": 1,
+          "custom:used cluelys structure answer but had to figure out eveyrthing by myself": 11,
+          "custom:used cluely strucutre to make an answer": 7,
+          "custom:used cluely strucure but my own answer": 3
+        },
+        "reading": {
+          "taking-in": 4,
+          "working-out": 7
+        }
+      },
+      "coverage_by_role": {
+        "practice": {
+          "recorded_seconds": 33.09669,
+          "reported_union_seconds": 10.0,
+          "substantive_union_seconds": 10.0,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 23.096690000000002,
+          "cross_label_overlap_seconds": 0.0,
+          "max_simultaneous_labels": 1
+        },
+        "interview": {
+          "recorded_seconds": 1202.37975,
+          "reported_union_seconds": 1202.06185,
+          "substantive_union_seconds": 1202.06185,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 0.3178999999999945,
+          "cross_label_overlap_seconds": 20.0,
+          "max_simultaneous_labels": 2
+        },
+        "reading": {
+          "recorded_seconds": 105.78942,
+          "reported_union_seconds": 105.78942,
+          "substantive_union_seconds": 105.78942,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 0.0,
+          "cross_label_overlap_seconds": 0.0,
+          "max_simultaneous_labels": 1
+        }
+      },
+      "recordings": [
+        {
+          "response_id": "36578734-857E-409E-B2FC-FF8816C735FF",
+          "question_id": "practice",
+          "role": "practice",
+          "duration_seconds": 33.09669,
+          "relative_file": "recordings/practice-36578734-857E-409E-B2FC-FF8816C735FF.mov",
+          "file_present": true,
+          "declared_file_sha256": "bd2691c7af11990812e04d3214931dbae992db705c2a0760cf69c93874ac62a6",
+          "declared_file_bytes": 62126362,
+          "video_duration_seconds": 33.09669,
+          "audio_duration_seconds": 32.86696,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 1,
+          "valid_annotation_count": 1,
+          "substantive_annotation_count": 1,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 10,
+            "substantive_seconds": 10,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 23.096690000000002,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "30FE0CDF-4D6E-4BE9-81EF-7F62E8A67839",
+          "question_id": "case-01",
+          "role": "interview",
+          "duration_seconds": 90.6576,
+          "relative_file": "recordings/interview-30FE0CDF-4D6E-4BE9-81EF-7F62E8A67839.mov",
+          "file_present": true,
+          "declared_file_sha256": "0194dcd019eed2af4cebd6fe53ed9344fdf15c36aac19cb1b2cd859154d0e2b3",
+          "declared_file_bytes": 177364475,
+          "video_duration_seconds": 90.6576,
+          "audio_duration_seconds": 90.42503,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 10,
+          "valid_annotation_count": 10,
+          "substantive_annotation_count": 10,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "wording": 8
+          },
+          "report_coverage": {
+            "covered_seconds": 90.6576,
+            "substantive_seconds": 90.6576,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "FE72037F-2678-474A-8F66-02885D6FE1AD",
+          "question_id": "case-02",
+          "role": "interview",
+          "duration_seconds": 122.42109,
+          "relative_file": "recordings/interview-FE72037F-2678-474A-8F66-02885D6FE1AD.mov",
+          "file_present": true,
+          "declared_file_sha256": "124e6be38a84fad26df10acb3d872f65b3d6baf34c242577d17945a8e41fbaca",
+          "declared_file_bytes": 240115226,
+          "video_duration_seconds": 122.42109,
+          "audio_duration_seconds": 122.18367,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 13,
+          "valid_annotation_count": 13,
+          "substantive_annotation_count": 13,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "custom:irrelevant": 1,
+            "wording": 5,
+            "following": 5
+          },
+          "report_coverage": {
+            "covered_seconds": 122.42109,
+            "substantive_seconds": 122.42109,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "6C299934-D90F-471F-B943-4D8D4D0CEC2D",
+          "question_id": "case-03",
+          "role": "interview",
+          "duration_seconds": 104.05626,
+          "relative_file": "recordings/interview-6C299934-D90F-471F-B943-4D8D4D0CEC2D.mov",
+          "file_present": true,
+          "declared_file_sha256": "d3f1eb0246ab8f5dce9fe770de01e97fdefd425f1660f64cd157ef388043feae",
+          "declared_file_bytes": 202584863,
+          "video_duration_seconds": 104.05626,
+          "audio_duration_seconds": 103.82776,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 12,
+          "valid_annotation_count": 12,
+          "substantive_annotation_count": 12,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "wording": 2,
+            "mixed": 3,
+            "following": 5
+          },
+          "report_coverage": {
+            "covered_seconds": 104,
+            "substantive_seconds": 104,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0.05625999999999465,
+            "cross_label_overlap_seconds": 10.0,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "E8D5A171-805A-4C86-B62B-2AA607942C87",
+          "question_id": "fermi-01",
+          "role": "interview",
+          "duration_seconds": 82.02513,
+          "relative_file": "recordings/interview-E8D5A171-805A-4C86-B62B-2AA607942C87.mov",
+          "file_present": true,
+          "declared_file_sha256": "b4edd3bda8f5f8d79201e414e5d92d2e9ce26986e3915400ab602f82f946820c",
+          "declared_file_bytes": 157949888,
+          "video_duration_seconds": 82.02513,
+          "audio_duration_seconds": 81.81146,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 9,
+          "valid_annotation_count": 9,
+          "substantive_annotation_count": 9,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "working-out": 3,
+            "wording": 3,
+            "mixed": 1,
+            "custom:done": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 82.02513,
+            "substantive_seconds": 82.02513,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "52A6D40D-6944-4A14-9FEB-AFB9D0DF64E6",
+          "question_id": "fermi-02",
+          "role": "interview",
+          "duration_seconds": 82.85838,
+          "relative_file": "recordings/interview-52A6D40D-6944-4A14-9FEB-AFB9D0DF64E6.mov",
+          "file_present": true,
+          "declared_file_sha256": "1e692e366bc7613b1be1b6a11de34b333f0e350296a94dffed63d57e35102dfc",
+          "declared_file_bytes": 160767984,
+          "video_duration_seconds": 82.85838,
+          "audio_duration_seconds": 82.63448,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 9,
+          "valid_annotation_count": 9,
+          "substantive_annotation_count": 9,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "wording": 4,
+            "mixed": 1,
+            "following": 3
+          },
+          "report_coverage": {
+            "covered_seconds": 82.85838,
+            "substantive_seconds": 82.85838,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "4ECB66F2-3EE8-4B43-A2A6-82143ABA9EED",
+          "question_id": "fermi-03",
+          "role": "interview",
+          "duration_seconds": 84.39156,
+          "relative_file": "recordings/interview-4ECB66F2-3EE8-4B43-A2A6-82143ABA9EED.mov",
+          "file_present": true,
+          "declared_file_sha256": "fb532214d6bc9d3b3db145e19586621d6a8fcc94a7c47f6f6c73e15b014cf362",
+          "declared_file_bytes": 165693914,
+          "video_duration_seconds": 84.39156,
+          "audio_duration_seconds": 84.15487,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 9,
+          "valid_annotation_count": 9,
+          "substantive_annotation_count": 9,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "wording": 7
+          },
+          "report_coverage": {
+            "covered_seconds": 84.39156,
+            "substantive_seconds": 84.39156,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "42016FCE-B05A-4639-B3C5-8271574650A3",
+          "question_id": "logic-01",
+          "role": "interview",
+          "duration_seconds": 50.26164,
+          "relative_file": "recordings/interview-42016FCE-B05A-4639-B3C5-8271574650A3.mov",
+          "file_present": true,
+          "declared_file_sha256": "94ad03f6848bb760e9d2fa25b372a6d25eec16174cfc641fdec937d6b4ee10a7",
+          "declared_file_bytes": 95630974,
+          "video_duration_seconds": 50.26164,
+          "audio_duration_seconds": 50.03259,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 5,
+          "valid_annotation_count": 5,
+          "substantive_annotation_count": 5,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "working-out": 2,
+            "wording": 1,
+            "mixed": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 50,
+            "substantive_seconds": 50,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0.2616399999999999,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "56DA5524-4E62-4738-A891-843FB5603934",
+          "question_id": "logic-02",
+          "role": "interview",
+          "duration_seconds": 56.22771,
+          "relative_file": "recordings/interview-56DA5524-4E62-4738-A891-843FB5603934.mov",
+          "file_present": true,
+          "declared_file_sha256": "2c35b136b44b5956a869cbd35f80e607311fc9aee5732dd65a35dd71fe385041",
+          "declared_file_bytes": 105621104,
+          "video_duration_seconds": 56.22771,
+          "audio_duration_seconds": 56.02,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 6,
+          "valid_annotation_count": 6,
+          "substantive_annotation_count": 6,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "wording": 5
+          },
+          "report_coverage": {
+            "covered_seconds": 56.22771,
+            "substantive_seconds": 56.22771,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "91A672AA-6FFA-45AB-B841-E845511E383F",
+          "question_id": "logic-03",
+          "role": "interview",
+          "duration_seconds": 188.71446,
+          "relative_file": "recordings/interview-91A672AA-6FFA-45AB-B841-E845511E383F.mov",
+          "file_present": true,
+          "declared_file_sha256": "d6adc55f7fd3cabf94869c7c9d5071e4e075372321d767a79959bf767650ab6d",
+          "declared_file_bytes": 372822898,
+          "video_duration_seconds": 188.71446,
+          "audio_duration_seconds": 188.48731,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 19,
+          "valid_annotation_count": 19,
+          "substantive_annotation_count": 19,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "wording": 4,
+            "mixed": 1,
+            "following": 12
+          },
+          "report_coverage": {
+            "covered_seconds": 188.71446,
+            "substantive_seconds": 188.71446,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "355F48BD-89C7-4B5A-9FDF-DEA0B1296EDB",
+          "question_id": "behavioral-01",
+          "role": "interview",
+          "duration_seconds": 124.22091,
+          "relative_file": "recordings/interview-355F48BD-89C7-4B5A-9FDF-DEA0B1296EDB.mov",
+          "file_present": true,
+          "declared_file_sha256": "e7722b0a779d888133e46e2a05ca052e5205caf08018fa4f6b32547c358eeddc",
+          "declared_file_bytes": 239237976,
+          "video_duration_seconds": 124.22091,
+          "audio_duration_seconds": 124.0178,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 13,
+          "valid_annotation_count": 13,
+          "substantive_annotation_count": 13,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "working-out": 1,
+            "custom:used cluelys structure answer but had to figure out eveyrthing by myself": 11
+          },
+          "report_coverage": {
+            "covered_seconds": 124.22091,
+            "substantive_seconds": 124.22091,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "19A044B4-BAAA-4BC3-9E65-681A273BA2E5",
+          "question_id": "behavioral-02",
+          "role": "interview",
+          "duration_seconds": 106.55601,
+          "relative_file": "recordings/interview-19A044B4-BAAA-4BC3-9E65-681A273BA2E5.mov",
+          "file_present": true,
+          "declared_file_sha256": "36d8d0994b2689c47d9a4273b1598a626914fd005effe062b2f2a9513d8bcf3a",
+          "declared_file_bytes": 202816950,
+          "video_duration_seconds": 106.55601,
+          "audio_duration_seconds": 106.35401,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 12,
+          "valid_annotation_count": 12,
+          "substantive_annotation_count": 12,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "custom:used cluely strucutre to make an answer": 7,
+            "wording": 3
+          },
+          "report_coverage": {
+            "covered_seconds": 106.55601,
+            "substantive_seconds": 106.55601,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 10.0,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "A472C848-BAAC-429D-B7B3-C918E1FE518D",
+          "question_id": "behavioral-03",
+          "role": "interview",
+          "duration_seconds": 109.989,
+          "relative_file": "recordings/interview-A472C848-BAAC-429D-B7B3-C918E1FE518D.mov",
+          "file_present": true,
+          "declared_file_sha256": "2d998ef0a7eab40a43746cd9ecf125d7072555dd566558ae64d534ac40842031",
+          "declared_file_bytes": 210765491,
+          "video_duration_seconds": 109.989,
+          "audio_duration_seconds": 109.78162,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 11,
+          "valid_annotation_count": 11,
+          "substantive_annotation_count": 11,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "custom:used cluely strucure but my own answer": 3,
+            "wording": 1,
+            "working-out": 4,
+            "mixed": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 109.989,
+            "substantive_seconds": 109.989,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "BBF1E7F5-355E-443D-99F5-F89762FB1385",
+          "question_id": "reading",
+          "role": "reading",
+          "duration_seconds": 105.78942,
+          "relative_file": "recordings/reading-BBF1E7F5-355E-443D-99F5-F89762FB1385.mov",
+          "file_present": true,
+          "declared_file_sha256": "7bfb7713bab8313499007628f9f150d6f08a3dc6590f13835d279f318f171f3f",
+          "declared_file_bytes": 207746379,
+          "video_duration_seconds": 105.78942,
+          "audio_duration_seconds": 105.55133,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 11,
+          "valid_annotation_count": 11,
+          "substantive_annotation_count": 11,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 4,
+            "working-out": 7
+          },
+          "report_coverage": {
+            "covered_seconds": 105.78942,
+            "substantive_seconds": 105.78942,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        }
+      ],
+      "event_count": 279,
+      "event_type_counts": {
+        "participant_opened": 1,
+        "device_preflight_invalidated": 2,
+        "devices_prepared": 1,
+        "device_test_finished": 1,
+        "participant_confirmed_cluely_ready": 1,
+        "participant_confirmed_cluely_heard_prompt": 1,
+        "placeholder_prompt_speech_requested": 19,
+        "participant_confirmed_device_playback": 1,
+        "checks_completed": 1,
+        "participant_confirmed_cluely_started_for_answer": 13,
+        "answer_recording_started": 14,
+        "prompt_displayed": 14,
+        "answer_recording_finished": 14,
+        "participant_confirmed_cluely_stopped_for_review": 15,
+        "annotation_added": 156,
+        "review_completed": 14,
+        "annotation_removed": 2,
+        "annotation_edited": 3,
+        "cluely_open_requested": 1,
+        "follow_up_shown": 3,
+        "session_completed": 1,
+        "export_requested": 1
+      },
+      "metadata_integrity_checks": {
+        "session.json": {
+          "bytes": 65184,
+          "sha256": "5614bd69f4a87e9bdb06055daee59678253b7d802d3472d18b62196d0df6a2f4",
+          "manifest_size_match": true,
+          "manifest_sha256_match": true
+        },
+        "events.jsonl": {
+          "bytes": 98502,
+          "sha256": "e1b879ceea25f45ab78c8fc51f1fa277d028687dbb6cc90301fc05cb3b7ae41a",
+          "manifest_size_match": true,
+          "manifest_sha256_match": true
+        }
+      },
+      "missing_manifest_files": [],
+      "manifest_size_mismatch_files": [],
+      "invalid_annotations": [],
+      "issues": [],
+      "declared_media_inventory_fingerprint": "4676f92eb2d10fe6ee0dd791a0abb9aa455530324ae8aee59308a1af4af6c123",
+      "media_fingerprint_is_manifest_declaration_not_rehashed_bytes": true,
+      "declared_media_hashes": [
+        "981e76ae79f1529449ffbbf0cde7048a23a04a057e14171c05b19abfaae3f8c0",
+        "36d8d0994b2689c47d9a4273b1598a626914fd005effe062b2f2a9513d8bcf3a",
+        "0194dcd019eed2af4cebd6fe53ed9344fdf15c36aac19cb1b2cd859154d0e2b3",
+        "e7722b0a779d888133e46e2a05ca052e5205caf08018fa4f6b32547c358eeddc",
+        "94ad03f6848bb760e9d2fa25b372a6d25eec16174cfc641fdec937d6b4ee10a7",
+        "fb532214d6bc9d3b3db145e19586621d6a8fcc94a7c47f6f6c73e15b014cf362",
+        "1e692e366bc7613b1be1b6a11de34b333f0e350296a94dffed63d57e35102dfc",
+        "2c35b136b44b5956a869cbd35f80e607311fc9aee5732dd65a35dd71fe385041",
+        "d3f1eb0246ab8f5dce9fe770de01e97fdefd425f1660f64cd157ef388043feae",
+        "d6adc55f7fd3cabf94869c7c9d5071e4e075372321d767a79959bf767650ab6d",
+        "2d998ef0a7eab40a43746cd9ecf125d7072555dd566558ae64d534ac40842031",
+        "b4edd3bda8f5f8d79201e414e5d92d2e9ce26986e3915400ab602f82f946820c",
+        "124e6be38a84fad26df10acb3d872f65b3d6baf34c242577d17945a8e41fbaca",
+        "bd2691c7af11990812e04d3214931dbae992db705c2a0760cf69c93874ac62a6",
+        "7bfb7713bab8313499007628f9f150d6f08a3dc6590f13835d279f318f171f3f"
+      ]
+    },
+    {
+      "path": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "kind": "study_export_zip",
+      "participant_id": "P03",
+      "exported_at": "2026-12-07T07:47:08Z",
+      "manifest_format": "interview-pilot-export-v1",
+      "manifest_sha256": "e0b7c54a12206ea4d199292c567fc452c3454285dbe7b4962b0fae5a453d2b63",
+      "manifest_metadata": {
+        "annotation_protocol": "quotes-10s-union80-v1",
+        "placeholder_questions": "false",
+        "question_bank": "pilot-interview-1"
+      },
+      "session_schema_version": 1,
+      "annotation_protocol_version": "quotes-10s-union80-v1",
+      "question_bank_version": "pilot-interview-1",
+      "stage": "complete",
+      "session_started_at": "2026-12-07T07:07:57Z",
+      "preflight_verified": true,
+      "assigned_condition": "unassisted",
+      "assignment_source": "researcherAssigned",
+      "assigned_at": "2026-12-07T07:07:57Z",
+      "zip_bytes": 2405955656,
+      "source_stable_during_metadata_read": true,
+      "archive_entry_count": 18,
+      "response_count": 14,
+      "response_roles": {
+        "practice": 1,
+        "interview": 12,
+        "reading": 1
+      },
+      "response_duration_seconds_by_role": {
+        "practice": 14.06526,
+        "interview": 1290.8709,
+        "reading": 72.39276
+      },
+      "media_file_count": 15,
+      "unreferenced_media": [
+        "recordings/device-test-55955910-B690-4D0E-B693-56E04024C501.mov"
+      ],
+      "interrupted_recording_count": 0,
+      "active_recording_present": false,
+      "main_question_count": 12,
+      "main_question_response_count": 12,
+      "missing_main_questions": [],
+      "annotation_count": 162,
+      "substantive_annotation_count": 162,
+      "uncertain_annotation_count": 0,
+      "label_counts": {
+        "mixed": {
+          "label_text": "Mixed / concurrent activity",
+          "all": 39,
+          "substantive": 39,
+          "uncertain": 0
+        },
+        "remembering": {
+          "label_text": "Remembering information",
+          "all": 30,
+          "substantive": 30,
+          "uncertain": 0
+        },
+        "taking-in": {
+          "label_text": "Taking in information",
+          "all": 34,
+          "substantive": 34,
+          "uncertain": 0
+        },
+        "wording": {
+          "label_text": "Choosing wording",
+          "all": 11,
+          "substantive": 11,
+          "uncertain": 0
+        },
+        "working-out": {
+          "label_text": "Working out an answer",
+          "all": 48,
+          "substantive": 48,
+          "uncertain": 0
+        }
+      },
+      "label_counts_by_role": {
+        "practice": {
+          "taking-in": 1
+        },
+        "interview": {
+          "taking-in": 30,
+          "working-out": 47,
+          "mixed": 39,
+          "remembering": 30,
+          "wording": 6
+        },
+        "reading": {
+          "taking-in": 3,
+          "wording": 5,
+          "working-out": 1
+        }
+      },
+      "coverage_by_role": {
+        "practice": {
+          "recorded_seconds": 14.06526,
+          "reported_union_seconds": 4.877961643666667,
+          "substantive_union_seconds": 4.877961643666667,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 9.187298356333333,
+          "cross_label_overlap_seconds": 0.0,
+          "max_simultaneous_labels": 1
+        },
+        "interview": {
+          "recorded_seconds": 1290.8709,
+          "reported_union_seconds": 1280.1708474559998,
+          "substantive_union_seconds": 1280.1708474559998,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 10.700052544000002,
+          "cross_label_overlap_seconds": 121.29825575199999,
+          "max_simultaneous_labels": 2
+        },
+        "reading": {
+          "recorded_seconds": 72.39276,
+          "reported_union_seconds": 72.39276,
+          "substantive_union_seconds": 72.39276,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 0.0,
+          "cross_label_overlap_seconds": 8.899879206999998,
+          "max_simultaneous_labels": 2
+        }
+      },
+      "recordings": [
+        {
+          "response_id": "26DFA41D-976A-4EFB-85B8-6AC955515717",
+          "question_id": "practice",
+          "role": "practice",
+          "duration_seconds": 14.06526,
+          "relative_file": "recordings/practice-26DFA41D-976A-4EFB-85B8-6AC955515717.mov",
+          "file_present": true,
+          "declared_file_sha256": "feaddc754e3ef20b335b4c6d5968692a8936ab96e5f3cd26ded8f23c1d3b62b9",
+          "declared_file_bytes": 30450147,
+          "video_duration_seconds": 14.06526,
+          "audio_duration_seconds": 13.92835,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 1,
+          "valid_annotation_count": 1,
+          "substantive_annotation_count": 1,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 4.877961643666667,
+            "substantive_seconds": 4.877961643666667,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 9.187298356333333,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "677AEC12-75E9-4737-9260-5435EC4B4D4A",
+          "question_id": "case-01",
+          "role": "interview",
+          "duration_seconds": 112.72206,
+          "relative_file": "recordings/interview-677AEC12-75E9-4737-9260-5435EC4B4D4A.mov",
+          "file_present": true,
+          "declared_file_sha256": "fc181c973d72b5ed1690fc5c69bcabf6c84b97fff7221f87d59d1865f89bd9fa",
+          "declared_file_bytes": 246184648,
+          "video_duration_seconds": 112.72206,
+          "audio_duration_seconds": 112.55852,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 13,
+          "valid_annotation_count": 13,
+          "substantive_annotation_count": 13,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 4,
+            "working-out": 3,
+            "mixed": 6
+          },
+          "report_coverage": {
+            "covered_seconds": 112.72206,
+            "substantive_seconds": 112.72206,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 3.0999317509999997,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "7F82D0A0-BA00-47D2-A5A1-38AA59EC3386",
+          "question_id": "case-02",
+          "role": "interview",
+          "duration_seconds": 92.62407,
+          "relative_file": "recordings/interview-7F82D0A0-BA00-47D2-A5A1-38AA59EC3386.mov",
+          "file_present": true,
+          "declared_file_sha256": "a2404c689194355f070deb043a97b71874e80885a24a37efa3aa5bca74dd3668",
+          "declared_file_bytes": 183023824,
+          "video_duration_seconds": 92.62407,
+          "audio_duration_seconds": 92.46778,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 13,
+          "valid_annotation_count": 13,
+          "substantive_annotation_count": 13,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "working-out": 2,
+            "taking-in": 3,
+            "mixed": 8
+          },
+          "report_coverage": {
+            "covered_seconds": 92.62407,
+            "substantive_seconds": 92.62407,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 16.39998329,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "4A834FCD-1FFB-4F5A-9EF1-98FF55FACC05",
+          "question_id": "case-03",
+          "role": "interview",
+          "duration_seconds": 62.72706,
+          "relative_file": "recordings/interview-4A834FCD-1FFB-4F5A-9EF1-98FF55FACC05.mov",
+          "file_present": true,
+          "declared_file_sha256": "65a415dc998e647828a227b41b6f3c90bfb97415710e04179fa73086b6ab96e0",
+          "declared_file_bytes": 118799232,
+          "video_duration_seconds": 62.72706,
+          "audio_duration_seconds": 62.56167,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 7,
+          "valid_annotation_count": 7,
+          "substantive_annotation_count": 7,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "mixed": 3,
+            "working-out": 2
+          },
+          "report_coverage": {
+            "covered_seconds": 62.72706,
+            "substantive_seconds": 62.72706,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "46EDA2C8-6425-409E-9243-853AEC1CA0FA",
+          "question_id": "fermi-01",
+          "role": "interview",
+          "duration_seconds": 78.35883,
+          "relative_file": "recordings/interview-46EDA2C8-6425-409E-9243-853AEC1CA0FA.mov",
+          "file_present": true,
+          "declared_file_sha256": "0ee739f6d7199ce179b5cf9053b1457532be911fce3969fc2989efd1d40f1c5c",
+          "declared_file_bytes": 163353607,
+          "video_duration_seconds": 78.35883,
+          "audio_duration_seconds": 78.21306,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 9,
+          "valid_annotation_count": 9,
+          "substantive_annotation_count": 9,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 3,
+            "working-out": 6
+          },
+          "report_coverage": {
+            "covered_seconds": 78.35883,
+            "substantive_seconds": 78.35883,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 10.0,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "D8C0FAC1-AC1A-45E7-A75E-E5BA822EC145",
+          "question_id": "fermi-02",
+          "role": "interview",
+          "duration_seconds": 83.69163,
+          "relative_file": "recordings/interview-D8C0FAC1-AC1A-45E7-A75E-E5BA822EC145.mov",
+          "file_present": true,
+          "declared_file_sha256": "c5baf8e5f314da2d2503c53903e18b6ee2590247daa97d1b3c1b6d8904dd0b28",
+          "declared_file_bytes": 172621853,
+          "video_duration_seconds": 83.69163,
+          "audio_duration_seconds": 83.52109,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 10,
+          "valid_annotation_count": 10,
+          "substantive_annotation_count": 10,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "working-out": 8
+          },
+          "report_coverage": {
+            "covered_seconds": 83.69163,
+            "substantive_seconds": 83.69163,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 10.0,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "CADA0058-2ABE-479D-B345-766250B90F29",
+          "question_id": "fermi-03",
+          "role": "interview",
+          "duration_seconds": 80.89191,
+          "relative_file": "recordings/interview-CADA0058-2ABE-479D-B345-766250B90F29.mov",
+          "file_present": true,
+          "declared_file_sha256": "552933cb08c6d1cc6c3a8b96cca419e770acdfc11101464f4eccb00dd23b7cb7",
+          "declared_file_bytes": 179184540,
+          "video_duration_seconds": 80.89191,
+          "audio_duration_seconds": 80.72131,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 9,
+          "valid_annotation_count": 9,
+          "substantive_annotation_count": 9,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "remembering": 2,
+            "working-out": 5
+          },
+          "report_coverage": {
+            "covered_seconds": 80.89191,
+            "substantive_seconds": 80.89191,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 4.3999655929999975,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "5281A06A-98F0-4E35-BAB4-63781F4637C4",
+          "question_id": "logic-01",
+          "role": "interview",
+          "duration_seconds": 23.331,
+          "relative_file": "recordings/interview-5281A06A-98F0-4E35-BAB4-63781F4637C4.mov",
+          "file_present": true,
+          "declared_file_sha256": "d304fca767369a181e019d6aaacf91f34035ca6ed792e4672cd8df389f4a33f4",
+          "declared_file_bytes": 42099048,
+          "video_duration_seconds": 23.331,
+          "audio_duration_seconds": 23.07498,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 3,
+          "valid_annotation_count": 3,
+          "substantive_annotation_count": 3,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "working-out": 2
+          },
+          "report_coverage": {
+            "covered_seconds": 23.331,
+            "substantive_seconds": 23.331,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "664F5A1A-B08B-4BA8-A5C9-366E24D7849B",
+          "question_id": "logic-02",
+          "role": "interview",
+          "duration_seconds": 151.38486,
+          "relative_file": "recordings/interview-664F5A1A-B08B-4BA8-A5C9-366E24D7849B.mov",
+          "file_present": true,
+          "declared_file_sha256": "c9171a1744d5555a98b851d21a9cbacd75d21fc76746e52da7cadf911798e9c3",
+          "declared_file_bytes": 272417574,
+          "video_duration_seconds": 151.38486,
+          "audio_duration_seconds": 151.13947,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 20,
+          "valid_annotation_count": 20,
+          "substantive_annotation_count": 20,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 3,
+            "working-out": 11,
+            "remembering": 3,
+            "mixed": 3
+          },
+          "report_coverage": {
+            "covered_seconds": 151.38486,
+            "substantive_seconds": 151.38486,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 20.898501627000005,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "DDEFCB2B-7310-406D-944D-05A804652D64",
+          "question_id": "logic-03",
+          "role": "interview",
+          "duration_seconds": 326.9673,
+          "relative_file": "recordings/interview-DDEFCB2B-7310-406D-944D-05A804652D64.mov",
+          "file_present": true,
+          "declared_file_sha256": "7e39a1b615efa78c8ce8c5a2f7b18e3832eb7940f41a27df046fdf0a703dab78",
+          "declared_file_bytes": 665978220,
+          "video_duration_seconds": 326.9673,
+          "audio_duration_seconds": 326.79376,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 34,
+          "valid_annotation_count": 34,
+          "substantive_annotation_count": 34,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 3,
+            "working-out": 8,
+            "remembering": 4,
+            "mixed": 19
+          },
+          "report_coverage": {
+            "covered_seconds": 316.9673,
+            "substantive_seconds": 316.9673,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 10.0,
+            "cross_label_overlap_seconds": 20.0,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "214F1E7B-39F6-4C51-94D6-A30DB0C6BB4A",
+          "question_id": "behavioral-01",
+          "role": "interview",
+          "duration_seconds": 94.75719,
+          "relative_file": "recordings/interview-214F1E7B-39F6-4C51-94D6-A30DB0C6BB4A.mov",
+          "file_present": true,
+          "declared_file_sha256": "6e7976eec4a291076477cd8b945dafa3ff2031b649ef0ae798404c9cc14ea2b3",
+          "declared_file_bytes": 197651361,
+          "video_duration_seconds": 94.75719,
+          "audio_duration_seconds": 94.59723,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 11,
+          "valid_annotation_count": 11,
+          "substantive_annotation_count": 11,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 3,
+            "remembering": 8
+          },
+          "report_coverage": {
+            "covered_seconds": 94.75719,
+            "substantive_seconds": 94.75719,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 6.099948456,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "9D4809D2-D8E3-4BE2-B1C8-EF35921EF5A5",
+          "question_id": "behavioral-02",
+          "role": "interview",
+          "duration_seconds": 76.42569,
+          "relative_file": "recordings/interview-9D4809D2-D8E3-4BE2-B1C8-EF35921EF5A5.mov",
+          "file_present": true,
+          "declared_file_sha256": "1f2347f4ae8ee6f690a0daf877267b6126079e1f8b033b01c9c5267e83bacc2d",
+          "declared_file_bytes": 164240483,
+          "video_duration_seconds": 76.42569,
+          "audio_duration_seconds": 76.25686,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 8,
+          "valid_annotation_count": 8,
+          "substantive_annotation_count": 8,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "remembering": 6
+          },
+          "report_coverage": {
+            "covered_seconds": 75.725637456,
+            "substantive_seconds": 75.725637456,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0.7000525440000018,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "21804EDF-9D62-4341-9076-D3EA22541717",
+          "question_id": "behavioral-03",
+          "role": "interview",
+          "duration_seconds": 106.9893,
+          "relative_file": "recordings/interview-21804EDF-9D62-4341-9076-D3EA22541717.mov",
+          "file_present": true,
+          "declared_file_sha256": "664663ca93b4ae83de3307a6a98f6c828e8edd0d7d481755f0209fcb1551b203",
+          "declared_file_bytes": 193107671,
+          "video_duration_seconds": 106.9893,
+          "audio_duration_seconds": 106.75691,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 15,
+          "valid_annotation_count": 15,
+          "substantive_annotation_count": 15,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "remembering": 7,
+            "wording": 6
+          },
+          "report_coverage": {
+            "covered_seconds": 106.9893,
+            "substantive_seconds": 106.9893,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 30.399925035000003,
+            "max_simultaneous_labels": 2
+          }
+        },
+        {
+          "response_id": "420AD4C3-D1D1-4064-999E-90C8C819F140",
+          "question_id": "reading",
+          "role": "reading",
+          "duration_seconds": 72.39276,
+          "relative_file": "recordings/reading-420AD4C3-D1D1-4064-999E-90C8C819F140.mov",
+          "file_present": true,
+          "declared_file_sha256": "958d2d0ccce9b756d3e5370d862260f42fbbca79fbb37958e14e05371af58cb3",
+          "declared_file_bytes": 128076348,
+          "video_duration_seconds": 72.39276,
+          "audio_duration_seconds": 72.22493,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 9,
+          "valid_annotation_count": 9,
+          "substantive_annotation_count": 9,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 3,
+            "wording": 5,
+            "working-out": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 72.39276,
+            "substantive_seconds": 72.39276,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 8.899879206999998,
+            "max_simultaneous_labels": 2
+          }
+        }
+      ],
+      "event_count": 247,
+      "event_type_counts": {
+        "participant_opened": 1,
+        "device_preflight_invalidated": 2,
+        "devices_prepared": 1,
+        "device_test_finished": 1,
+        "participant_confirmed_device_playback": 1,
+        "checks_completed": 1,
+        "answer_recording_started": 14,
+        "prompt_displayed": 14,
+        "placeholder_prompt_speech_requested": 2,
+        "answer_recording_finished": 14,
+        "annotation_added": 176,
+        "review_completed": 14,
+        "annotation_edited": 1,
+        "follow_up_shown": 3,
+        "session_completed": 1,
+        "export_requested": 1
+      },
+      "metadata_integrity_checks": {
+        "session.json": {
+          "bytes": 71325,
+          "sha256": "5e6853d6387091750db5cf0636b0740de56467231e95a646f2a276afdbd4297b",
+          "manifest_size_match": true,
+          "manifest_sha256_match": true
+        },
+        "events.jsonl": {
+          "bytes": 91364,
+          "sha256": "308786d9a4cf96eda4605dafe9f61050f2db62b91273d7125971b90520cde4d4",
+          "manifest_size_match": true,
+          "manifest_sha256_match": true
+        }
+      },
+      "missing_manifest_files": [],
+      "manifest_size_mismatch_files": [],
+      "invalid_annotations": [],
+      "issues": [],
+      "declared_media_inventory_fingerprint": "fd3512fede73818911f094c7fbf082667e3d3f249fc66bfd80ed54d6b28e0691",
+      "media_fingerprint_is_manifest_declaration_not_rehashed_bytes": true,
+      "declared_media_hashes": [
+        "b094d68f952881f91373f0c6fb638c1341c2e4f7607ad1cf782643db4273be36",
+        "6e7976eec4a291076477cd8b945dafa3ff2031b649ef0ae798404c9cc14ea2b3",
+        "664663ca93b4ae83de3307a6a98f6c828e8edd0d7d481755f0209fcb1551b203",
+        "0ee739f6d7199ce179b5cf9053b1457532be911fce3969fc2989efd1d40f1c5c",
+        "65a415dc998e647828a227b41b6f3c90bfb97415710e04179fa73086b6ab96e0",
+        "d304fca767369a181e019d6aaacf91f34035ca6ed792e4672cd8df389f4a33f4",
+        "c9171a1744d5555a98b851d21a9cbacd75d21fc76746e52da7cadf911798e9c3",
+        "fc181c973d72b5ed1690fc5c69bcabf6c84b97fff7221f87d59d1865f89bd9fa",
+        "a2404c689194355f070deb043a97b71874e80885a24a37efa3aa5bca74dd3668",
+        "1f2347f4ae8ee6f690a0daf877267b6126079e1f8b033b01c9c5267e83bacc2d",
+        "552933cb08c6d1cc6c3a8b96cca419e770acdfc11101464f4eccb00dd23b7cb7",
+        "c5baf8e5f314da2d2503c53903e18b6ee2590247daa97d1b3c1b6d8904dd0b28",
+        "7e39a1b615efa78c8ce8c5a2f7b18e3832eb7940f41a27df046fdf0a703dab78",
+        "feaddc754e3ef20b335b4c6d5968692a8936ab96e5f3cd26ded8f23c1d3b62b9",
+        "958d2d0ccce9b756d3e5370d862260f42fbbca79fbb37958e14e05371af58cb3"
+      ]
+    },
+    {
+      "path": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "kind": "study_export_zip",
+      "participant_id": "P04",
+      "exported_at": "2026-12-03T20:24:22Z",
+      "manifest_format": "interview-pilot-export-v1",
+      "manifest_sha256": "f82591845788b7a3ec577bb4f74adc7829805e10c4a82e81e48a8711e7eba081",
+      "manifest_metadata": {
+        "annotation_protocol": "quotes-10s-union80-v1",
+        "placeholder_questions": "false",
+        "question_bank": "pilot-interview-1"
+      },
+      "session_schema_version": 1,
+      "annotation_protocol_version": "quotes-10s-union80-v1",
+      "question_bank_version": "pilot-interview-1",
+      "stage": "complete",
+      "session_started_at": "2026-12-03T19:45:46Z",
+      "preflight_verified": true,
+      "assigned_condition": "assisted",
+      "assignment_source": "researcherAssigned",
+      "assigned_at": "2026-12-03T19:45:46Z",
+      "zip_bytes": 778345857,
+      "source_stable_during_metadata_read": true,
+      "archive_entry_count": 18,
+      "response_count": 14,
+      "response_roles": {
+        "practice": 1,
+        "interview": 12,
+        "reading": 1
+      },
+      "response_duration_seconds_by_role": {
+        "practice": 24.1425,
+        "interview": 874.7577,
+        "reading": 51.1821
+      },
+      "media_file_count": 15,
+      "unreferenced_media": [
+        "recordings/device-test-AA9E487C-1A7A-40FD-AB36-031EE2F4EB5F.mov"
+      ],
+      "interrupted_recording_count": 0,
+      "active_recording_present": false,
+      "main_question_count": 12,
+      "main_question_response_count": 12,
+      "missing_main_questions": [],
+      "annotation_count": 103,
+      "substantive_annotation_count": 103,
+      "uncertain_annotation_count": 0,
+      "label_counts": {
+        "following": {
+          "label_text": "Following existing wording",
+          "all": 36,
+          "substantive": 36,
+          "uncertain": 0
+        },
+        "mixed": {
+          "label_text": "Mixed / concurrent activity",
+          "all": 3,
+          "substantive": 3,
+          "uncertain": 0
+        },
+        "taking-in": {
+          "label_text": "Taking in information",
+          "all": 20,
+          "substantive": 20,
+          "uncertain": 0
+        },
+        "wording": {
+          "label_text": "Choosing wording",
+          "all": 33,
+          "substantive": 33,
+          "uncertain": 0
+        },
+        "working-out": {
+          "label_text": "Working out an answer",
+          "all": 11,
+          "substantive": 11,
+          "uncertain": 0
+        }
+      },
+      "label_counts_by_role": {
+        "interview": {
+          "taking-in": 18,
+          "wording": 29,
+          "following": 36,
+          "working-out": 11,
+          "mixed": 3
+        },
+        "reading": {
+          "taking-in": 2,
+          "wording": 4
+        }
+      },
+      "coverage_by_role": {
+        "practice": {
+          "recorded_seconds": 24.1425,
+          "reported_union_seconds": 0.0,
+          "substantive_union_seconds": 0.0,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 24.1425,
+          "cross_label_overlap_seconds": 0.0,
+          "max_simultaneous_labels": 0
+        },
+        "interview": {
+          "recorded_seconds": 874.7577,
+          "reported_union_seconds": 864.8041,
+          "substantive_union_seconds": 864.8041,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 9.953600000000002,
+          "cross_label_overlap_seconds": 0.0,
+          "max_simultaneous_labels": 1
+        },
+        "reading": {
+          "recorded_seconds": 51.1821,
+          "reported_union_seconds": 51.1821,
+          "substantive_union_seconds": 51.1821,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 0.0,
+          "cross_label_overlap_seconds": 0.0,
+          "max_simultaneous_labels": 1
+        }
+      },
+      "recordings": [
+        {
+          "response_id": "F9041AB0-CC9C-4ACC-BBB5-0FFFE3B3C450",
+          "question_id": "practice",
+          "role": "practice",
+          "duration_seconds": 24.1425,
+          "relative_file": "recordings/practice-F9041AB0-CC9C-4ACC-BBB5-0FFFE3B3C450.mov",
+          "file_present": true,
+          "declared_file_sha256": "1916ec3dfc42c70d18a91f20dd9b1829e263dc872705479841321bd8fdb5d63e",
+          "declared_file_bytes": 34175085,
+          "video_duration_seconds": 24.1425,
+          "audio_duration_seconds": 23.99339,
+          "video_width": 1280,
+          "video_height": 720,
+          "nominal_fps": 30.030029296875,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 0,
+          "valid_annotation_count": 0,
+          "substantive_annotation_count": 0,
+          "uncertain_annotation_count": 0,
+          "label_counts": {},
+          "report_coverage": {
+            "covered_seconds": 0,
+            "substantive_seconds": 0,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 24.1425,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 0
+          }
+        },
+        {
+          "response_id": "8FD0BED5-0C15-43DE-BEDD-6C86763247DA",
+          "question_id": "case-01",
+          "role": "interview",
+          "duration_seconds": 75.6576,
+          "relative_file": "recordings/interview-8FD0BED5-0C15-43DE-BEDD-6C86763247DA.mov",
+          "file_present": true,
+          "declared_file_sha256": "8f0e57a945ac71e9aee5b902239ab13e8a031169d963668bc2828212161d882d",
+          "declared_file_bytes": 69062959,
+          "video_duration_seconds": 75.6576,
+          "audio_duration_seconds": 75.52348,
+          "video_width": 1280,
+          "video_height": 720,
+          "nominal_fps": 30.030029296875,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 9,
+          "valid_annotation_count": 9,
+          "substantive_annotation_count": 9,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "wording": 3,
+            "following": 4
+          },
+          "report_coverage": {
+            "covered_seconds": 75.6576,
+            "substantive_seconds": 75.6576,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "DE742211-F9A2-44CE-B4C9-9807507AB278",
+          "question_id": "case-02",
+          "role": "interview",
+          "duration_seconds": 93.0402,
+          "relative_file": "recordings/interview-DE742211-F9A2-44CE-B4C9-9807507AB278.mov",
+          "file_present": true,
+          "declared_file_sha256": "2423e95cad3d61e00e338335f7f620d07063adbf3d784a596c0d4661c7dda018",
+          "declared_file_bytes": 123536783,
+          "video_duration_seconds": 93.0402,
+          "audio_duration_seconds": 92.90104,
+          "video_width": 1280,
+          "video_height": 720,
+          "nominal_fps": 30.030029296875,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 11,
+          "valid_annotation_count": 11,
+          "substantive_annotation_count": 11,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "working-out": 3,
+            "following": 6
+          },
+          "report_coverage": {
+            "covered_seconds": 93.0402,
+            "substantive_seconds": 93.0402,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "6051A1C6-69BD-48DE-81AA-1A27C0765646",
+          "question_id": "case-03",
+          "role": "interview",
+          "duration_seconds": 84.9816,
+          "relative_file": "recordings/interview-6051A1C6-69BD-48DE-81AA-1A27C0765646.mov",
+          "file_present": true,
+          "declared_file_sha256": "5618db3ea126fa3ad60f1f57bf9b53bb0c83e92d0ee17bf8d504ce3ccb15eda9",
+          "declared_file_bytes": 95805547,
+          "video_duration_seconds": 84.9816,
+          "audio_duration_seconds": 84.84005,
+          "video_width": 1280,
+          "video_height": 720,
+          "nominal_fps": 30.030029296875,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 10,
+          "valid_annotation_count": 10,
+          "substantive_annotation_count": 10,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 3,
+            "following": 7
+          },
+          "report_coverage": {
+            "covered_seconds": 84.9816,
+            "substantive_seconds": 84.9816,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "ACD3C3A0-2C7D-4860-B1E0-168BA7B8EF2E",
+          "question_id": "fermi-01",
+          "role": "interview",
+          "duration_seconds": 62.2044,
+          "relative_file": "recordings/interview-ACD3C3A0-2C7D-4860-B1E0-168BA7B8EF2E.mov",
+          "file_present": true,
+          "declared_file_sha256": "b61d527bd7543382d4d080eb09bd1a5b06d12423766b8c15d3c9c74e64d1030f",
+          "declared_file_bytes": 69856531,
+          "video_duration_seconds": 62.2044,
+          "audio_duration_seconds": 62.06697,
+          "video_width": 1280,
+          "video_height": 720,
+          "nominal_fps": 30.030029296875,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 6,
+          "valid_annotation_count": 6,
+          "substantive_annotation_count": 6,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "working-out": 4
+          },
+          "report_coverage": {
+            "covered_seconds": 53,
+            "substantive_seconds": 53,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 9.2044,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "6245FB5C-310B-436D-B6D2-81245B3C2EC5",
+          "question_id": "fermi-02",
+          "role": "interview",
+          "duration_seconds": 47.0196,
+          "relative_file": "recordings/interview-6245FB5C-310B-436D-B6D2-81245B3C2EC5.mov",
+          "file_present": true,
+          "declared_file_sha256": "a6cfdd5e990aa426ad11c35541a9e2f9d6cf07895cd45226af9c1e3631655c24",
+          "declared_file_bytes": 60649407,
+          "video_duration_seconds": 47.0196,
+          "audio_duration_seconds": 46.87555,
+          "video_width": 1280,
+          "video_height": 720,
+          "nominal_fps": 30.030029296875,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 5,
+          "valid_annotation_count": 5,
+          "substantive_annotation_count": 5,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "following": 4
+          },
+          "report_coverage": {
+            "covered_seconds": 47.0196,
+            "substantive_seconds": 47.0196,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "C8CF761F-6F2A-4421-8A05-1C92B686C057",
+          "question_id": "fermi-03",
+          "role": "interview",
+          "duration_seconds": 2.7972,
+          "relative_file": "recordings/interview-C8CF761F-6F2A-4421-8A05-1C92B686C057.mov",
+          "file_present": true,
+          "declared_file_sha256": "5b415f0d27440846025274057e3fa02b86eb9c0ae8b9b58b021173ef63710891",
+          "declared_file_bytes": 4339137,
+          "video_duration_seconds": 2.7972,
+          "audio_duration_seconds": 2.65906,
+          "video_width": 1280,
+          "video_height": 720,
+          "nominal_fps": 30.030029296875,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 1,
+          "valid_annotation_count": 1,
+          "substantive_annotation_count": 1,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "mixed": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 2.7972,
+            "substantive_seconds": 2.7972,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "ABF1559A-7BD7-4668-8326-11D2ECA45CB0",
+          "question_id": "logic-01",
+          "role": "interview",
+          "duration_seconds": 24.9417,
+          "relative_file": "recordings/interview-ABF1559A-7BD7-4668-8326-11D2ECA45CB0.mov",
+          "file_present": true,
+          "declared_file_sha256": "275d55f2707f7abf04da6c070e919a7c16539f3ae2bba8f78aa93c1f2cc0fa5d",
+          "declared_file_bytes": 23272391,
+          "video_duration_seconds": 24.9417,
+          "audio_duration_seconds": 24.78934,
+          "video_width": 1280,
+          "video_height": 720,
+          "nominal_fps": 30.030029296875,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 4,
+          "valid_annotation_count": 4,
+          "substantive_annotation_count": 4,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "working-out": 2
+          },
+          "report_coverage": {
+            "covered_seconds": 24.9417,
+            "substantive_seconds": 24.9417,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "E1762A25-3542-44DA-9434-7B74934C489E",
+          "question_id": "logic-02",
+          "role": "interview",
+          "duration_seconds": 50.7492,
+          "relative_file": "recordings/interview-E1762A25-3542-44DA-9434-7B74934C489E.mov",
+          "file_present": true,
+          "declared_file_sha256": "9444dc2ebf6cb1dd04b134b7675c20511a8daaf491042573ebf044d57c1ce205",
+          "declared_file_bytes": 67385579,
+          "video_duration_seconds": 50.7492,
+          "audio_duration_seconds": 50.60792,
+          "video_width": 1280,
+          "video_height": 720,
+          "nominal_fps": 30.030029296875,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 5,
+          "valid_annotation_count": 5,
+          "substantive_annotation_count": 5,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "following": 3,
+            "mixed": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 50,
+            "substantive_seconds": 50,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0.7492000000000019,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "74BB06BF-4B95-43F1-B05E-512C8090E5B4",
+          "question_id": "logic-03",
+          "role": "interview",
+          "duration_seconds": 145.9539,
+          "relative_file": "recordings/interview-74BB06BF-4B95-43F1-B05E-512C8090E5B4.mov",
+          "file_present": true,
+          "declared_file_sha256": "ebbd2a6fc5b588aaa899fcc3e671a7f6e508445a69729cc46c658670ca5445e0",
+          "declared_file_bytes": 178353341,
+          "video_duration_seconds": 145.9539,
+          "audio_duration_seconds": 145.81297,
+          "video_width": 1280,
+          "video_height": 720,
+          "nominal_fps": 30.030029296875,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 15,
+          "valid_annotation_count": 15,
+          "substantive_annotation_count": 15,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "following": 12,
+            "mixed": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 145.9539,
+            "substantive_seconds": 145.9539,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "BA7F178E-BCF8-418A-A00C-1729B3227745",
+          "question_id": "behavioral-01",
+          "role": "interview",
+          "duration_seconds": 115.3179,
+          "relative_file": "recordings/interview-BA7F178E-BCF8-418A-A00C-1729B3227745.mov",
+          "file_present": true,
+          "declared_file_sha256": "a414ba8e7af69f087f923ecf9f6d532ce8800106aa14b5038edbdfd76bec2806",
+          "declared_file_bytes": 123679871,
+          "video_duration_seconds": 115.3179,
+          "audio_duration_seconds": 115.17247,
+          "video_width": 1280,
+          "video_height": 720,
+          "nominal_fps": 30.030029296875,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 12,
+          "valid_annotation_count": 12,
+          "substantive_annotation_count": 12,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "working-out": 1,
+            "wording": 10
+          },
+          "report_coverage": {
+            "covered_seconds": 115.3179,
+            "substantive_seconds": 115.3179,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "00291FC1-F090-4158-9F80-739A4795C307",
+          "question_id": "behavioral-02",
+          "role": "interview",
+          "duration_seconds": 94.8384,
+          "relative_file": "recordings/interview-00291FC1-F090-4158-9F80-739A4795C307.mov",
+          "file_present": true,
+          "declared_file_sha256": "da97a6fc2aaaf07b72a50741bba1916bd5f1d81ed62a4767e0a337ad95c1b4cd",
+          "declared_file_bytes": 80043045,
+          "video_duration_seconds": 94.8384,
+          "audio_duration_seconds": 94.6982,
+          "video_width": 1280,
+          "video_height": 720,
+          "nominal_fps": 30.030029296875,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 11,
+          "valid_annotation_count": 11,
+          "substantive_annotation_count": 11,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "working-out": 1,
+            "wording": 9
+          },
+          "report_coverage": {
+            "covered_seconds": 94.8384,
+            "substantive_seconds": 94.8384,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "17E4CEA2-A786-4B69-958F-CDA6EC6F832A",
+          "question_id": "behavioral-03",
+          "role": "interview",
+          "duration_seconds": 77.256,
+          "relative_file": "recordings/interview-17E4CEA2-A786-4B69-958F-CDA6EC6F832A.mov",
+          "file_present": true,
+          "declared_file_sha256": "f6c74d16e73b52631482b5c4773c0cd014435e34f661de2efc174ff7e88a3c92",
+          "declared_file_bytes": 67132827,
+          "video_duration_seconds": 77.256,
+          "audio_duration_seconds": 77.11461,
+          "video_width": 1280,
+          "video_height": 720,
+          "nominal_fps": 30.030029296875,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 8,
+          "valid_annotation_count": 8,
+          "substantive_annotation_count": 8,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "wording": 7
+          },
+          "report_coverage": {
+            "covered_seconds": 77.256,
+            "substantive_seconds": 77.256,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "F3B1B49C-17BC-4DD9-BE7B-57ECD1F27BCA",
+          "question_id": "reading",
+          "role": "reading",
+          "duration_seconds": 51.1821,
+          "relative_file": "recordings/reading-F3B1B49C-17BC-4DD9-BE7B-57ECD1F27BCA.mov",
+          "file_present": true,
+          "declared_file_sha256": "14818af989e43db67a61cd95c19490e477443ae295abb10156d49ba29de3f2d2",
+          "declared_file_bytes": 63005790,
+          "video_duration_seconds": 51.1821,
+          "audio_duration_seconds": 51.04357,
+          "video_width": 1280,
+          "video_height": 720,
+          "nominal_fps": 30.030029296875,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 6,
+          "valid_annotation_count": 6,
+          "substantive_annotation_count": 6,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "wording": 4
+          },
+          "report_coverage": {
+            "covered_seconds": 51.1821,
+            "substantive_seconds": 51.1821,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        }
+      ],
+      "event_count": 216,
+      "event_type_counts": {
+        "participant_opened": 1,
+        "device_preflight_invalidated": 2,
+        "devices_prepared": 1,
+        "cluely_open_requested": 4,
+        "participant_confirmed_cluely_ready": 1,
+        "device_test_finished": 1,
+        "participant_confirmed_cluely_heard_prompt": 1,
+        "placeholder_prompt_speech_requested": 1,
+        "participant_confirmed_device_playback": 1,
+        "checks_completed": 1,
+        "participant_confirmed_cluely_started_for_answer": 13,
+        "answer_recording_started": 14,
+        "prompt_displayed": 14,
+        "answer_recording_finished": 14,
+        "participant_confirmed_cluely_stopped_for_review": 16,
+        "review_completed": 15,
+        "annotation_added": 108,
+        "annotation_edited": 3,
+        "follow_up_shown": 3,
+        "session_completed": 1,
+        "export_requested": 1
+      },
+      "metadata_integrity_checks": {
+        "session.json": {
+          "bytes": 52970,
+          "sha256": "1a2538ba2bada25a4cdfa179008c3e368d49f32960f0b24bd72e8e1a31efd843",
+          "manifest_size_match": true,
+          "manifest_sha256_match": true
+        },
+        "events.jsonl": {
+          "bytes": 73022,
+          "sha256": "73a71c0e93aaff3ea914f6141217bb56f11474b69c3c9af679423501b1942276",
+          "manifest_size_match": true,
+          "manifest_sha256_match": true
+        }
+      },
+      "missing_manifest_files": [],
+      "manifest_size_mismatch_files": [],
+      "invalid_annotations": [],
+      "issues": [],
+      "declared_media_inventory_fingerprint": "67dee068b6d6d907a8158e73a40dcf59cc72c396bafa0cd5d10c2f167433c9e9",
+      "media_fingerprint_is_manifest_declaration_not_rehashed_bytes": true,
+      "declared_media_hashes": [
+        "6a67bb8d839629c436eeeac011ac21dfe2da4a026f0d00a596012a4bb711c4fd",
+        "da97a6fc2aaaf07b72a50741bba1916bd5f1d81ed62a4767e0a337ad95c1b4cd",
+        "f6c74d16e73b52631482b5c4773c0cd014435e34f661de2efc174ff7e88a3c92",
+        "5618db3ea126fa3ad60f1f57bf9b53bb0c83e92d0ee17bf8d504ce3ccb15eda9",
+        "a6cfdd5e990aa426ad11c35541a9e2f9d6cf07895cd45226af9c1e3631655c24",
+        "ebbd2a6fc5b588aaa899fcc3e671a7f6e508445a69729cc46c658670ca5445e0",
+        "8f0e57a945ac71e9aee5b902239ab13e8a031169d963668bc2828212161d882d",
+        "275d55f2707f7abf04da6c070e919a7c16539f3ae2bba8f78aa93c1f2cc0fa5d",
+        "b61d527bd7543382d4d080eb09bd1a5b06d12423766b8c15d3c9c74e64d1030f",
+        "a414ba8e7af69f087f923ecf9f6d532ce8800106aa14b5038edbdfd76bec2806",
+        "5b415f0d27440846025274057e3fa02b86eb9c0ae8b9b58b021173ef63710891",
+        "2423e95cad3d61e00e338335f7f620d07063adbf3d784a596c0d4661c7dda018",
+        "9444dc2ebf6cb1dd04b134b7675c20511a8daaf491042573ebf044d57c1ce205",
+        "1916ec3dfc42c70d18a91f20dd9b1829e263dc872705479841321bd8fdb5d63e",
+        "14818af989e43db67a61cd95c19490e477443ae295abb10156d49ba29de3f2d2"
+      ]
+    },
+    {
+      "path": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "kind": "study_export_zip",
+      "participant_id": "P05",
+      "exported_at": "2026-12-04T07:57:07Z",
+      "manifest_format": "interview-pilot-export-v1",
+      "manifest_sha256": "083035bb709eb28234713962afc0759087b55179391d68e033afd791b9ed7d1c",
+      "manifest_metadata": {
+        "annotation_protocol": "quotes-10s-union80-v1",
+        "placeholder_questions": "false",
+        "question_bank": "pilot-interview-1"
+      },
+      "session_schema_version": 1,
+      "annotation_protocol_version": "quotes-10s-union80-v1",
+      "question_bank_version": "pilot-interview-1",
+      "stage": "complete",
+      "session_started_at": "2026-12-01T00:20:00Z",
+      "preflight_verified": true,
+      "assigned_condition": "assisted",
+      "assignment_source": "researcherAssigned",
+      "assigned_at": "2026-12-01T00:20:00Z",
+      "zip_bytes": 2103147167,
+      "source_stable_during_metadata_read": true,
+      "archive_entry_count": 18,
+      "response_count": 14,
+      "response_roles": {
+        "practice": 1,
+        "interview": 12,
+        "reading": 1
+      },
+      "response_duration_seconds_by_role": {
+        "practice": 31.16355,
+        "interview": 1121.98779,
+        "reading": 35.16315
+      },
+      "media_file_count": 15,
+      "unreferenced_media": [
+        "recordings/device-test-84D8B3A5-D2D1-48E0-9F78-37CE6D510613.mov"
+      ],
+      "interrupted_recording_count": 0,
+      "active_recording_present": false,
+      "main_question_count": 12,
+      "main_question_response_count": 12,
+      "missing_main_questions": [],
+      "annotation_count": 127,
+      "substantive_annotation_count": 127,
+      "uncertain_annotation_count": 0,
+      "label_counts": {
+        "custom:Prompting": {
+          "label_text": "Prompting",
+          "all": 2,
+          "substantive": 2,
+          "uncertain": 0
+        },
+        "custom:paraphrasing ai answer": {
+          "label_text": "paraphrasing ai answer",
+          "all": 6,
+          "substantive": 6,
+          "uncertain": 0
+        },
+        "following": {
+          "label_text": "Following existing wording",
+          "all": 57,
+          "substantive": 57,
+          "uncertain": 0
+        },
+        "mixed": {
+          "label_text": "Mixed / concurrent activity",
+          "all": 1,
+          "substantive": 1,
+          "uncertain": 0
+        },
+        "taking-in": {
+          "label_text": "Taking in information",
+          "all": 20,
+          "substantive": 20,
+          "uncertain": 0
+        },
+        "wording": {
+          "label_text": "Choosing wording",
+          "all": 26,
+          "substantive": 26,
+          "uncertain": 0
+        },
+        "working-out": {
+          "label_text": "Working out an answer",
+          "all": 15,
+          "substantive": 15,
+          "uncertain": 0
+        }
+      },
+      "label_counts_by_role": {
+        "practice": {
+          "working-out": 1
+        },
+        "interview": {
+          "taking-in": 20,
+          "custom:paraphrasing ai answer": 6,
+          "working-out": 14,
+          "wording": 26,
+          "following": 57,
+          "mixed": 1,
+          "custom:Prompting": 2
+        }
+      },
+      "coverage_by_role": {
+        "practice": {
+          "recorded_seconds": 31.16355,
+          "reported_union_seconds": 2.0,
+          "substantive_union_seconds": 2.0,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 29.16355,
+          "cross_label_overlap_seconds": 0.0,
+          "max_simultaneous_labels": 1
+        },
+        "interview": {
+          "recorded_seconds": 1121.98779,
+          "reported_union_seconds": 1116.55716,
+          "substantive_union_seconds": 1116.55716,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 5.430629999999994,
+          "cross_label_overlap_seconds": 0.0,
+          "max_simultaneous_labels": 1
+        },
+        "reading": {
+          "recorded_seconds": 35.16315,
+          "reported_union_seconds": 0.0,
+          "substantive_union_seconds": 0.0,
+          "uncertain_only_seconds": 0.0,
+          "unreported_seconds": 35.16315,
+          "cross_label_overlap_seconds": 0.0,
+          "max_simultaneous_labels": 0
+        }
+      },
+      "recordings": [
+        {
+          "response_id": "9F17C381-0C58-4285-9AC3-1AC33DEA2A7A",
+          "question_id": "practice",
+          "role": "practice",
+          "duration_seconds": 31.16355,
+          "relative_file": "recordings/practice-9F17C381-0C58-4285-9AC3-1AC33DEA2A7A.mov",
+          "file_present": true,
+          "declared_file_sha256": "ba23ba71f5951d04205ee87b81efbac46a0abfc66dc89ac0c3e9e3d35bdd77c4",
+          "declared_file_bytes": 59426053,
+          "video_duration_seconds": 31.16355,
+          "audio_duration_seconds": 30.92796,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 1,
+          "valid_annotation_count": 1,
+          "substantive_annotation_count": 1,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "working-out": 1
+          },
+          "report_coverage": {
+            "covered_seconds": 2,
+            "substantive_seconds": 2,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 29.16355,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "FAE61ED8-2AEC-4682-95BB-3B8824C74815",
+          "question_id": "case-01",
+          "role": "interview",
+          "duration_seconds": 64.86018,
+          "relative_file": "recordings/interview-FAE61ED8-2AEC-4682-95BB-3B8824C74815.mov",
+          "file_present": true,
+          "declared_file_sha256": "b794e74743f7f5312123e383a4570c81fa620c9d19c2eed75501a56565a644f3",
+          "declared_file_bytes": 128404913,
+          "video_duration_seconds": 64.86018,
+          "audio_duration_seconds": 64.60168,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 9,
+          "valid_annotation_count": 9,
+          "substantive_annotation_count": 9,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 3,
+            "custom:paraphrasing ai answer": 6
+          },
+          "report_coverage": {
+            "covered_seconds": 64.86,
+            "substantive_seconds": 64.86,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0.00018000000000029104,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "228132A9-33A3-4EEC-BA17-2A05EC1FDF13",
+          "question_id": "case-02",
+          "role": "interview",
+          "duration_seconds": 106.9893,
+          "relative_file": "recordings/interview-228132A9-33A3-4EEC-BA17-2A05EC1FDF13.mov",
+          "file_present": true,
+          "declared_file_sha256": "301922815f9374660ac3ed8b23a085f49caa1c97d8aae39f46a485de5dd97eb0",
+          "declared_file_bytes": 200340953,
+          "video_duration_seconds": 106.9893,
+          "audio_duration_seconds": 106.81443,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 12,
+          "valid_annotation_count": 12,
+          "substantive_annotation_count": 12,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "working-out": 2,
+            "wording": 2,
+            "following": 6
+          },
+          "report_coverage": {
+            "covered_seconds": 106,
+            "substantive_seconds": 106,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0.9893000000000001,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "7C1DDA85-1914-480A-8FAF-76E319FEF5B2",
+          "question_id": "case-03",
+          "role": "interview",
+          "duration_seconds": 80.9919,
+          "relative_file": "recordings/interview-7C1DDA85-1914-480A-8FAF-76E319FEF5B2.mov",
+          "file_present": true,
+          "declared_file_sha256": "31737cb85fb7301b55b48167496eee0305a91a178db40e94b36d477686a7fb10",
+          "declared_file_bytes": 160328751,
+          "video_duration_seconds": 80.9919,
+          "audio_duration_seconds": 80.7404,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 9,
+          "valid_annotation_count": 9,
+          "substantive_annotation_count": 9,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "working-out": 1,
+            "following": 6
+          },
+          "report_coverage": {
+            "covered_seconds": 80,
+            "substantive_seconds": 80,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0.9919000000000011,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "A3A45806-201F-4BE4-9E59-4149C0B20767",
+          "question_id": "fermi-01",
+          "role": "interview",
+          "duration_seconds": 48.82845,
+          "relative_file": "recordings/interview-A3A45806-201F-4BE4-9E59-4149C0B20767.mov",
+          "file_present": true,
+          "declared_file_sha256": "fb81b6e40c27527af6832487d79d5f3f730937e2865dc35f60e33a0d6e01e2cd",
+          "declared_file_bytes": 94165096,
+          "video_duration_seconds": 48.82845,
+          "audio_duration_seconds": 48.59863,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 6,
+          "valid_annotation_count": 6,
+          "substantive_annotation_count": 6,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "working-out": 1,
+            "wording": 4
+          },
+          "report_coverage": {
+            "covered_seconds": 48,
+            "substantive_seconds": 48,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0.8284499999999966,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "F5BDE440-0F3D-4F67-87D4-7A037E5E0A03",
+          "question_id": "fermi-02",
+          "role": "interview",
+          "duration_seconds": 76.59234,
+          "relative_file": "recordings/interview-F5BDE440-0F3D-4F67-87D4-7A037E5E0A03.mov",
+          "file_present": true,
+          "declared_file_sha256": "a8acdc3792bf91da0fdca48aa7c749b2cb6b3b8ab6cfa7a3f855f529765c6a85",
+          "declared_file_bytes": 147812492,
+          "video_duration_seconds": 76.59234,
+          "audio_duration_seconds": 76.3599,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 8,
+          "valid_annotation_count": 8,
+          "substantive_annotation_count": 8,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "working-out": 2,
+            "wording": 5
+          },
+          "report_coverage": {
+            "covered_seconds": 75,
+            "substantive_seconds": 75,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 1.592339999999993,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "88BAC969-C666-443D-A4D0-741F39CC6EC5",
+          "question_id": "fermi-03",
+          "role": "interview",
+          "duration_seconds": 100.38996,
+          "relative_file": "recordings/interview-88BAC969-C666-443D-A4D0-741F39CC6EC5.mov",
+          "file_present": true,
+          "declared_file_sha256": "327fc22260d7f59b64995c9fd9599ed42c47dd9a53c8b4c8e46c50832e4857e5",
+          "declared_file_bytes": 192714595,
+          "video_duration_seconds": 100.38996,
+          "audio_duration_seconds": 100.18123,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 11,
+          "valid_annotation_count": 11,
+          "substantive_annotation_count": 11,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "working-out": 1,
+            "wording": 8
+          },
+          "report_coverage": {
+            "covered_seconds": 100,
+            "substantive_seconds": 100,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0.3899600000000021,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "F5BAADD4-4E17-4A84-8E42-F85AB189A51F",
+          "question_id": "logic-01",
+          "role": "interview",
+          "duration_seconds": 33.23001,
+          "relative_file": "recordings/interview-F5BAADD4-4E17-4A84-8E42-F85AB189A51F.mov",
+          "file_present": true,
+          "declared_file_sha256": "6e24d4872654034bc7da236318718783fefd64a58909cb3416bd5631455bda06",
+          "declared_file_bytes": 63840371,
+          "video_duration_seconds": 33.23001,
+          "audio_duration_seconds": 32.98757,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 4,
+          "valid_annotation_count": 4,
+          "substantive_annotation_count": 4,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "working-out": 1,
+            "wording": 2
+          },
+          "report_coverage": {
+            "covered_seconds": 33,
+            "substantive_seconds": 33,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0.23001000000000005,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "06ED096F-FD43-419A-892D-843C21DF90CC",
+          "question_id": "logic-02",
+          "role": "interview",
+          "duration_seconds": 67.89321,
+          "relative_file": "recordings/interview-06ED096F-FD43-419A-892D-843C21DF90CC.mov",
+          "file_present": true,
+          "declared_file_sha256": "ece2f643a1957af53b4f492aa561fdebae8e4080e065d0eec2a704e0a272f9f6",
+          "declared_file_bytes": 130911863,
+          "video_duration_seconds": 67.89321,
+          "audio_duration_seconds": 67.6696,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 8,
+          "valid_annotation_count": 8,
+          "substantive_annotation_count": 8,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "working-out": 1,
+            "wording": 1,
+            "following": 4
+          },
+          "report_coverage": {
+            "covered_seconds": 67.89321,
+            "substantive_seconds": 67.89321,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "66FC6A85-B3D0-4DD2-B9CF-63BD736418BC",
+          "question_id": "logic-03",
+          "role": "interview",
+          "duration_seconds": 248.40849,
+          "relative_file": "recordings/interview-66FC6A85-B3D0-4DD2-B9CF-63BD736418BC.mov",
+          "file_present": true,
+          "declared_file_sha256": "dfcf131f35c509a97b54687c9748714270b8a57c67a1be2898b3493f97de8790",
+          "declared_file_bytes": 490404983,
+          "video_duration_seconds": 248.40849,
+          "audio_duration_seconds": 248.1784,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 25,
+          "valid_annotation_count": 25,
+          "substantive_annotation_count": 25,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "working-out": 4,
+            "wording": 2,
+            "following": 17
+          },
+          "report_coverage": {
+            "covered_seconds": 248,
+            "substantive_seconds": 248,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0.40849000000000046,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "339BA76B-C099-4668-883E-632C28D5902C",
+          "question_id": "behavioral-01",
+          "role": "interview",
+          "duration_seconds": 99.09009,
+          "relative_file": "recordings/interview-339BA76B-C099-4668-883E-632C28D5902C.mov",
+          "file_present": true,
+          "declared_file_sha256": "05feffd471b30179b56748e346e9573c8725c28048d3af434c32e709329e2a81",
+          "declared_file_bytes": 193528359,
+          "video_duration_seconds": 99.09009,
+          "audio_duration_seconds": 98.85948,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 12,
+          "valid_annotation_count": 12,
+          "substantive_annotation_count": 12,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "mixed": 1,
+            "custom:Prompting": 1,
+            "wording": 1,
+            "following": 8
+          },
+          "report_coverage": {
+            "covered_seconds": 99.09009,
+            "substantive_seconds": 99.09009,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "CE0C932D-DD70-4D29-90F1-794427DBDFD6",
+          "question_id": "behavioral-02",
+          "role": "interview",
+          "duration_seconds": 99.49005,
+          "relative_file": "recordings/interview-CE0C932D-DD70-4D29-90F1-794427DBDFD6.mov",
+          "file_present": true,
+          "declared_file_sha256": "f9d42ba20f7aedb3ff98bf182274eea94b3b69b1436b272f74a2e1b342791225",
+          "declared_file_bytes": 193898709,
+          "video_duration_seconds": 99.49005,
+          "audio_duration_seconds": 99.26575,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 12,
+          "valid_annotation_count": 12,
+          "substantive_annotation_count": 12,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 2,
+            "custom:Prompting": 1,
+            "wording": 1,
+            "following": 8
+          },
+          "report_coverage": {
+            "covered_seconds": 99.49005,
+            "substantive_seconds": 99.49005,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "FFE86268-36A6-440D-ADA8-4DDA4405326E",
+          "question_id": "behavioral-03",
+          "role": "interview",
+          "duration_seconds": 95.22381,
+          "relative_file": "recordings/interview-FFE86268-36A6-440D-ADA8-4DDA4405326E.mov",
+          "file_present": true,
+          "declared_file_sha256": "75042f90501c1f9d618964904be04a83572c8a4f3a2b80bcbefc18fec4841eb0",
+          "declared_file_bytes": 184910816,
+          "video_duration_seconds": 95.22381,
+          "audio_duration_seconds": 94.99731,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 10,
+          "valid_annotation_count": 10,
+          "substantive_annotation_count": 10,
+          "uncertain_annotation_count": 0,
+          "label_counts": {
+            "taking-in": 1,
+            "working-out": 1,
+            "following": 8
+          },
+          "report_coverage": {
+            "covered_seconds": 95.22381,
+            "substantive_seconds": 95.22381,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 0,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 1
+          }
+        },
+        {
+          "response_id": "30CECBD6-AD9C-4E67-8954-C3FF9C4F18AF",
+          "question_id": "reading",
+          "role": "reading",
+          "duration_seconds": 35.16315,
+          "relative_file": "recordings/reading-30CECBD6-AD9C-4E67-8954-C3FF9C4F18AF.mov",
+          "file_present": true,
+          "declared_file_sha256": "193239d7f99b35c5975efedd1389d3baacf6359008ebd21530c5f2c6cae4ace6",
+          "declared_file_bytes": 67255398,
+          "video_duration_seconds": 35.16315,
+          "audio_duration_seconds": 34.94271,
+          "video_width": 1920,
+          "video_height": 1080,
+          "nominal_fps": 30.003000259399414,
+          "audio_channels": 1,
+          "audio_sample_rate": 48000,
+          "annotation_count": 0,
+          "valid_annotation_count": 0,
+          "substantive_annotation_count": 0,
+          "uncertain_annotation_count": 0,
+          "label_counts": {},
+          "report_coverage": {
+            "covered_seconds": 0,
+            "substantive_seconds": 0,
+            "uncertain_only_seconds": 0,
+            "unreported_seconds": 35.16315,
+            "cross_label_overlap_seconds": 0.0,
+            "max_simultaneous_labels": 0
+          }
+        }
+      ],
+      "event_count": 306,
+      "event_type_counts": {
+        "participant_opened": 1,
+        "device_preflight_invalidated": 2,
+        "devices_prepared": 1,
+        "device_test_finished": 1,
+        "participant_confirmed_device_playback": 1,
+        "participant_confirmed_cluely_ready": 3,
+        "participant_confirmed_cluely_heard_prompt": 1,
+        "checks_completed": 1,
+        "participant_confirmed_cluely_started_for_answer": 13,
+        "answer_recording_started": 14,
+        "prompt_displayed": 14,
+        "placeholder_prompt_speech_requested": 17,
+        "answer_recording_finished": 14,
+        "participant_confirmed_cluely_stopped_for_review": 36,
+        "annotation_added": 134,
+        "review_completed": 37,
+        "cluely_open_requested": 1,
+        "follow_up_shown": 3,
+        "annotation_removed": 5,
+        "annotation_edited": 5,
+        "session_completed": 1,
+        "export_requested": 1
+      },
+      "metadata_integrity_checks": {
+        "session.json": {
+          "bytes": 59895,
+          "sha256": "314937a3e594170272458080ae6875f9a2147be6b253cc6dd333b0f6c92377a6",
+          "manifest_size_match": true,
+          "manifest_sha256_match": true
+        },
+        "events.jsonl": {
+          "bytes": 102495,
+          "sha256": "d1744158d473bad83b7b9831fa0cb75917277ae2dad37971336c23e39739b326",
+          "manifest_size_match": true,
+          "manifest_sha256_match": true
+        }
+      },
+      "missing_manifest_files": [],
+      "manifest_size_mismatch_files": [],
+      "invalid_annotations": [],
+      "issues": [],
+      "declared_media_inventory_fingerprint": "62f62d761570fe96bee0a1987723a9852038aa98f0196b81d5e2e95bbb9ef7f0",
+      "media_fingerprint_is_manifest_declaration_not_rehashed_bytes": true,
+      "declared_media_hashes": [
+        "d785b0e66d8a4408b28ab6d463aec2618012942bd63908806b97ea9fbbb8a17e",
+        "ece2f643a1957af53b4f492aa561fdebae8e4080e065d0eec2a704e0a272f9f6",
+        "301922815f9374660ac3ed8b23a085f49caa1c97d8aae39f46a485de5dd97eb0",
+        "05feffd471b30179b56748e346e9573c8725c28048d3af434c32e709329e2a81",
+        "dfcf131f35c509a97b54687c9748714270b8a57c67a1be2898b3493f97de8790",
+        "31737cb85fb7301b55b48167496eee0305a91a178db40e94b36d477686a7fb10",
+        "327fc22260d7f59b64995c9fd9599ed42c47dd9a53c8b4c8e46c50832e4857e5",
+        "fb81b6e40c27527af6832487d79d5f3f730937e2865dc35f60e33a0d6e01e2cd",
+        "f9d42ba20f7aedb3ff98bf182274eea94b3b69b1436b272f74a2e1b342791225",
+        "6e24d4872654034bc7da236318718783fefd64a58909cb3416bd5631455bda06",
+        "a8acdc3792bf91da0fdca48aa7c749b2cb6b3b8ab6cfa7a3f855f529765c6a85",
+        "b794e74743f7f5312123e383a4570c81fa620c9d19c2eed75501a56565a644f3",
+        "75042f90501c1f9d618964904be04a83572c8a4f3a2b80bcbefc18fec4841eb0",
+        "ba23ba71f5951d04205ee87b81efbac46a0abfc66dc89ac0c3e9e3d35bdd77c4",
+        "193239d7f99b35c5975efedd1389d3baacf6359008ebd21530c5f2c6cae4ace6"
+      ]
+    }
+  ],
+  "participant_groups": [
+    {
+      "participant_id": "P07",
+      "export_count": 1,
+      "exports": [
+        "$LOCAL_HOME/Downloads/397_MMLA project/[PRIVATE_STUDY_ARCHIVE].zip"
+      ],
+      "latest_export_by_manifest_time": "$LOCAL_HOME/Downloads/397_MMLA project/[PRIVATE_STUDY_ARCHIVE].zip",
+      "replacement_export_present": false,
+      "same_declared_media_inventory": true,
+      "same_session_metadata": true
+    },
+    {
+      "participant_id": "P06",
+      "export_count": 1,
+      "exports": [
+        "$LOCAL_HOME/Downloads/Copy of [PRIVATE_STUDY_ARCHIVE].zip"
+      ],
+      "latest_export_by_manifest_time": "$LOCAL_HOME/Downloads/Copy of [PRIVATE_STUDY_ARCHIVE].zip",
+      "replacement_export_present": false,
+      "same_declared_media_inventory": true,
+      "same_session_metadata": true
+    },
+    {
+      "participant_id": "P01",
+      "export_count": 1,
+      "exports": [
+        "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip"
+      ],
+      "latest_export_by_manifest_time": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "replacement_export_present": false,
+      "same_declared_media_inventory": true,
+      "same_session_metadata": true
+    },
+    {
+      "participant_id": "P02",
+      "export_count": 1,
+      "exports": [
+        "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip"
+      ],
+      "latest_export_by_manifest_time": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "replacement_export_present": false,
+      "same_declared_media_inventory": true,
+      "same_session_metadata": true
+    },
+    {
+      "participant_id": "P03",
+      "export_count": 1,
+      "exports": [
+        "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip"
+      ],
+      "latest_export_by_manifest_time": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "replacement_export_present": false,
+      "same_declared_media_inventory": true,
+      "same_session_metadata": true
+    },
+    {
+      "participant_id": "P04",
+      "export_count": 1,
+      "exports": [
+        "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip"
+      ],
+      "latest_export_by_manifest_time": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "replacement_export_present": false,
+      "same_declared_media_inventory": true,
+      "same_session_metadata": true
+    },
+    {
+      "participant_id": "P05",
+      "export_count": 1,
+      "exports": [
+        "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip"
+      ],
+      "latest_export_by_manifest_time": "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip",
+      "replacement_export_present": false,
+      "same_declared_media_inventory": true,
+      "same_session_metadata": true
+    }
+  ],
+  "counts": {
+    "direct_study_exports": 7,
+    "unique_participant_uuids": 7,
+    "conditions_by_unique_participant": {
+      "unassisted": 4,
+      "assisted": 3
+    },
+    "completed_response_records": 98,
+    "media_files_manifest_declared": 105,
+    "unique_latest_response_records": 98,
+    "unique_latest_media_files": 105,
+    "unique_latest_roles": {
+      "practice": 7,
+      "interview": 84,
+      "reading": 7
+    },
+    "unique_latest_duration_seconds_by_role": {
+      "practice": 187.92611999999997,
+      "interview": 7637.918780000001,
+      "reading": 448.07574
+    }
+  },
+  "interview_label_support": {
+    "taking-in": {
+      "positive_participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "interview_report_events": 139,
+      "participants_by_condition": {
+        "unassisted": 4,
+        "assisted": 3
+      }
+    },
+    "remembering": {
+      "positive_participants": [
+        "P01",
+        "P03",
+        "P07"
+      ],
+      "interview_report_events": 40,
+      "participants_by_condition": {
+        "unassisted": 3
+      }
+    },
+    "working-out": {
+      "positive_participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "interview_report_events": 170,
+      "participants_by_condition": {
+        "unassisted": 4,
+        "assisted": 3
+      }
+    },
+    "wording": {
+      "positive_participants": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07"
+      ],
+      "interview_report_events": 143,
+      "participants_by_condition": {
+        "unassisted": 4,
+        "assisted": 3
+      }
+    },
+    "following": {
+      "positive_participants": [
+        "P01",
+        "P02",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "interview_report_events": 221,
+      "participants_by_condition": {
+        "unassisted": 2,
+        "assisted": 3
+      }
+    },
+    "mixed": {
+      "positive_participants": [
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "interview_report_events": 80,
+      "participants_by_condition": {
+        "unassisted": 2,
+        "assisted": 3
+      }
+    }
+  },
+  "custom_interview_label_support": {
+    "custom:Prompting": {
+      "positive_participants": [
+        "P05"
+      ],
+      "interview_report_events": 2,
+      "participants_by_condition": {
+        "assisted": 1
+      },
+      "reference_only": true,
+      "is_assistance_assignment": false,
+      "predictor_use_permitted": false
+    },
+    "custom:done": {
+      "positive_participants": [
+        "P02"
+      ],
+      "interview_report_events": 1,
+      "participants_by_condition": {
+        "assisted": 1
+      },
+      "reference_only": true,
+      "is_assistance_assignment": false,
+      "predictor_use_permitted": false
+    },
+    "custom:irrelevant": {
+      "positive_participants": [
+        "P02"
+      ],
+      "interview_report_events": 1,
+      "participants_by_condition": {
+        "assisted": 1
+      },
+      "reference_only": true,
+      "is_assistance_assignment": false,
+      "predictor_use_permitted": false
+    },
+    "custom:paraphrasing ai answer": {
+      "positive_participants": [
+        "P05"
+      ],
+      "interview_report_events": 6,
+      "participants_by_condition": {
+        "assisted": 1
+      },
+      "reference_only": true,
+      "is_assistance_assignment": false,
+      "predictor_use_permitted": false
+    },
+    "custom:used cluely strucure but my own answer": {
+      "positive_participants": [
+        "P02"
+      ],
+      "interview_report_events": 3,
+      "participants_by_condition": {
+        "assisted": 1
+      },
+      "reference_only": true,
+      "is_assistance_assignment": false,
+      "predictor_use_permitted": false
+    },
+    "custom:used cluely strucutre to make an answer": {
+      "positive_participants": [
+        "P02"
+      ],
+      "interview_report_events": 7,
+      "participants_by_condition": {
+        "assisted": 1
+      },
+      "reference_only": true,
+      "is_assistance_assignment": false,
+      "predictor_use_permitted": false
+    },
+    "custom:used cluelys structure answer but had to figure out eveyrthing by myself": {
+      "positive_participants": [
+        "P02"
+      ],
+      "interview_report_events": 11,
+      "participants_by_condition": {
+        "assisted": 1
+      },
+      "reference_only": true,
+      "is_assistance_assignment": false,
+      "predictor_use_permitted": false
+    }
+  },
+  "metadata_separation_policy": {
+    "condition_source": "session.assignment.condition bound to participant UUID, never report label inference",
+    "report_labels_are_predictors": false,
+    "custom_labels_merged_with_protocol_labels": false,
+    "single_person_custom_labels": "Retained as source references; insufficient participant support for participant-generalized mode claims."
+  },
+  "duplicate_checks": {
+    "repeated_participant_uuid_groups": 0,
+    "participant_code_reused_across_uuids": false,
+    "participant_ids_with_matching_private_code": [],
+    "declared_media_sha_reused_across_participant_uuids": [],
+    "participant_codes_and_names_not_persisted": true
+  },
+  "limitations": [
+    "Unique export UUIDs are not proof of distinct biological people.",
+    "Recording durations and media hashes are source metadata/declarations, not fresh decode or media hash verification.",
+    "Labels are overlapping retrospective participant reports, not independent mental-state truth.",
+    "Assistance class support is recorded assignment metadata; it is not inferred from report labels. Observed participant counts: {\"assisted\": 3, \"unassisted\": 4}",
+    "Outer wrapper ZIP members are inventoried by name/size only; nested archives are not decompressed."
+  ]
+}

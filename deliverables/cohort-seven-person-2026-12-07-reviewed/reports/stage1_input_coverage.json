@@ -1,0 +1,190 @@
+{
+  "rows": 1487,
+  "features": [
+    "research_speech.conditional_phrase_candidate_count",
+    "research_speech.immediate_repetition_count",
+    "research_speech.phrase_repetition_count",
+    "research_speech.silent_pause_count",
+    "research_speech.silent_pause_fraction",
+    "research_speech.silent_pause_rate_per_valid_minute",
+    "research_speech.tentative_phrase_candidate_count",
+    "research_visual.head_pitch_mean_deg",
+    "research_visual.head_relative_hold_fraction",
+    "research_visual.head_speed_mean_deg_s",
+    "research_visual.head_yaw_mean_deg",
+    "research_visual.model_gaze_pitch_mean_deg",
+    "research_visual.model_gaze_speed_mean_deg_s",
+    "research_visual.model_gaze_yaw_mean_deg",
+    "research_visual.relative_gaze_excursion_count",
+    "research_visual.relative_gaze_excursion_during_nonvad_fraction",
+    "research_visual.relative_gaze_excursion_occupancy",
+    "research_visual.relative_gaze_return_count"
+  ],
+  "joint_observed_rows": 1111,
+  "per_feature": [
+    {
+      "feature": "research_speech.conditional_phrase_candidate_count",
+      "all_rows": 1487,
+      "observed_rows": 1393,
+      "qualifying_rows": 1393,
+      "observed_qualifying_rows": 1393,
+      "observed_fraction_all": 0.9367854741089442,
+      "completion_fraction_qualifying": 1.0
+    },
+    {
+      "feature": "research_speech.immediate_repetition_count",
+      "all_rows": 1487,
+      "observed_rows": 1393,
+      "qualifying_rows": 1393,
+      "observed_qualifying_rows": 1393,
+      "observed_fraction_all": 0.9367854741089442,
+      "completion_fraction_qualifying": 1.0
+    },
+    {
+      "feature": "research_speech.phrase_repetition_count",
+      "all_rows": 1487,
+      "observed_rows": 1393,
+      "qualifying_rows": 1393,
+      "observed_qualifying_rows": 1393,
+      "observed_fraction_all": 0.9367854741089442,
+      "completion_fraction_qualifying": 1.0
+    },
+    {
+      "feature": "research_speech.silent_pause_count",
+      "all_rows": 1487,
+      "observed_rows": 1487,
+      "qualifying_rows": 1487,
+      "observed_qualifying_rows": 1487,
+      "observed_fraction_all": 1.0,
+      "completion_fraction_qualifying": 1.0
+    },
+    {
+      "feature": "research_speech.silent_pause_fraction",
+      "all_rows": 1487,
+      "observed_rows": 1487,
+      "qualifying_rows": 1487,
+      "observed_qualifying_rows": 1487,
+      "observed_fraction_all": 1.0,
+      "completion_fraction_qualifying": 1.0
+    },
+    {
+      "feature": "research_speech.silent_pause_rate_per_valid_minute",
+      "all_rows": 1487,
+      "observed_rows": 1487,
+      "qualifying_rows": 1487,
+      "observed_qualifying_rows": 1487,
+      "observed_fraction_all": 1.0,
+      "completion_fraction_qualifying": 1.0
+    },
+    {
+      "feature": "research_speech.tentative_phrase_candidate_count",
+      "all_rows": 1487,
+      "observed_rows": 1393,
+      "qualifying_rows": 1393,
+      "observed_qualifying_rows": 1393,
+      "observed_fraction_all": 0.9367854741089442,
+      "completion_fraction_qualifying": 1.0
+    },
+    {
+      "feature": "research_visual.head_pitch_mean_deg",
+      "all_rows": 1487,
+      "observed_rows": 1461,
+      "qualifying_rows": 1461,
+      "observed_qualifying_rows": 1461,
+      "observed_fraction_all": 0.9825151311365165,
+      "completion_fraction_qualifying": 1.0
+    },
+    {
+      "feature": "research_visual.head_relative_hold_fraction",
+      "all_rows": 1487,
+      "observed_rows": 1337,
+      "qualifying_rows": 1337,
+      "observed_qualifying_rows": 1337,
+      "observed_fraction_all": 0.8991257565568258,
+      "completion_fraction_qualifying": 1.0
+    },
+    {
+      "feature": "research_visual.head_speed_mean_deg_s",
+      "all_rows": 1487,
+      "observed_rows": 1461,
+      "qualifying_rows": 1461,
+      "observed_qualifying_rows": 1461,
+      "observed_fraction_all": 0.9825151311365165,
+      "completion_fraction_qualifying": 1.0
+    },
+    {
+      "feature": "research_visual.head_yaw_mean_deg",
+      "all_rows": 1487,
+      "observed_rows": 1461,
+      "qualifying_rows": 1461,
+      "observed_qualifying_rows": 1461,
+      "observed_fraction_all": 0.9825151311365165,
+      "completion_fraction_qualifying": 1.0
+    },
+    {
+      "feature": "research_visual.model_gaze_pitch_mean_deg",
+      "all_rows": 1487,
+      "observed_rows": 1444,
+      "qualifying_rows": 1444,
+      "observed_qualifying_rows": 1444,
+      "observed_fraction_all": 0.9710827168796234,
+      "completion_fraction_qualifying": 1.0
+    },
+    {
+      "feature": "research_visual.model_gaze_speed_mean_deg_s",
+      "all_rows": 1487,
+      "observed_rows": 1420,
+      "qualifying_rows": 1420,
+      "observed_qualifying_rows": 1420,
+      "observed_fraction_all": 0.9549428379287155,
+      "completion_fraction_qualifying": 1.0
+    },
+    {
+      "feature": "research_visual.model_gaze_yaw_mean_deg",
+      "all_rows": 1487,
+      "observed_rows": 1444,
+      "qualifying_rows": 1444,
+      "observed_qualifying_rows": 1444,
+      "observed_fraction_all": 0.9710827168796234,
+      "completion_fraction_qualifying": 1.0
+    },
+    {
+      "feature": "research_visual.relative_gaze_excursion_count",
+      "all_rows": 1487,
+      "observed_rows": 1444,
+      "qualifying_rows": 1444,
+      "observed_qualifying_rows": 1444,
+      "observed_fraction_all": 0.9710827168796234,
+      "completion_fraction_qualifying": 1.0
+    },
+    {
+      "feature": "research_visual.relative_gaze_excursion_during_nonvad_fraction",
+      "all_rows": 1487,
+      "observed_rows": 1334,
+      "qualifying_rows": 1334,
+      "observed_qualifying_rows": 1334,
+      "observed_fraction_all": 0.8971082716879624,
+      "completion_fraction_qualifying": 1.0
+    },
+    {
+      "feature": "research_visual.relative_gaze_excursion_occupancy",
+      "all_rows": 1487,
+      "observed_rows": 1444,
+      "qualifying_rows": 1444,
+      "observed_qualifying_rows": 1444,
+      "observed_fraction_all": 0.9710827168796234,
+      "completion_fraction_qualifying": 1.0
+    },
+    {
+      "feature": "research_visual.relative_gaze_return_count",
+      "all_rows": 1487,
+      "observed_rows": 1444,
+      "qualifying_rows": 1444,
+      "observed_qualifying_rows": 1444,
+      "observed_fraction_all": 0.9710827168796234,
+      "completion_fraction_qualifying": 1.0
+    }
+  ],
+  "interpretation": "Observed input coverage before imputation. Qualification is the predeclared channel/opportunity mask; missing values remain blank in X. Fold-training imputation is not observed data.",
+  "joint_observed_fraction": 0.7471418964357768
+}

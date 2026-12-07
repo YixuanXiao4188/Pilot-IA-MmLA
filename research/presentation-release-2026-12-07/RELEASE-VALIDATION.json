@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "date": "2026-12-07",
+  "canonical_source_tests": {
+    "command": ".local-data/ml-env/bin/python -m pytest analysis/tests -q",
+    "passed": 488,
+    "subtests_passed": 154
+  },
+  "publication_worktree_tests": {
+    "command": "PYTHONPATH=analysis <prepared-python> -m pytest analysis/tests -q",
+    "passed": 487,
+    "skipped": 1,
+    "subtests_passed": 154,
+    "skip_reason": "Cached Silero model is unavailable in the publication checkout; no download is triggered by the test"
+  },
+  "publication_manifest_hashes_verified": 2449,
+  "publication_hash_mismatches": 0,
+  "raw_recordings_or_transcript_context_included": false,
+  "presentation": {
+    "main_slides": 24,
+    "backup_slides": 8,
+    "native_charts": 6,
+    "native_tables": 17,
+    "embedded_chart_workbooks": 6,
+    "speaker_note_slides": 32,
+    "all_slides_reviewed_full_size": true,
+    "pptx_sha256": "d53617f3e9cb3ef1a8a92e95f92895367bcc259f67c5a87744cc65e589b4d302"
+  },
+  "canonical_model_and_extraction_manifests_unchanged": true,
+  "no_new_ml_fits": true
+}

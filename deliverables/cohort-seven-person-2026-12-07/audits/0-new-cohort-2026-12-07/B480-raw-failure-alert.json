@@ -1,0 +1,97 @@
+{
+  "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/B480614D-2852-430A-89F9-89CD0E0B1525/extraction.json",
+  "receipt_sha256": "fb920722ec6830f9fd68c69674911180659a51b58d3b470387bed32a885d9d3f",
+  "flags": {
+    "profile": "research",
+    "code_fingerprint": "73b4282e8fe8680afbfc6d3d896087ea93538889802cf6c06044533888ee94ec",
+    "extractors_completed": false,
+    "suite_steps_finished": false,
+    "implementation_unchanged_during_run": true,
+    "source_unchanged_during_extraction": true
+  },
+  "component_statuses": {
+    "visual": "complete",
+    "openface": "ok",
+    "audio": "unavailable",
+    "visual_events": "complete",
+    "openface_summaries": "ok",
+    "acoustics": "unavailable",
+    "language": "unavailable",
+    "research": "partial",
+    "all_content.visual_events": "complete",
+    "all_content.openface_summaries": "ok",
+    "all_content.acoustics": "unavailable",
+    "all_content.language": "unavailable"
+  },
+  "component_errors": {
+    "visual": {
+      "status": "complete",
+      "error": null,
+      "warnings": [
+        "Blendshapes are not FACS action units.",
+        "No calibrated gaze, screen area, attention, emotion or assistance inference is produced.",
+        "Head angles are mathematical matrix rotations; anatomical sign, mirroring and accuracy need footage validation.",
+        "Hand proximity is projected 2D landmark distance, not physical contact."
+      ]
+    },
+    "openface": {
+      "status": "ok",
+      "error": null,
+      "warnings": [
+        "Finite model output does not establish calibrated gaze accuracy or screen/application gaze.",
+        "Clipped faces, multiple faces, and invalid predictions are excluded from primary gaze/AU evidence.",
+        "Expression category scores describe this model's learned output, not a verified emotion or psychological state."
+      ]
+    },
+    "audio": {
+      "status": "unavailable",
+      "error": null,
+      "warnings": [
+        "Audio contains all recorded sources. Human source-time response-region masks must exclude spoken prompts, background voices and technical gaps.",
+        "ASR is an English draft and can omit fillers, partial words and repetitions or hallucinate text. Word probabilities are not accuracy guarantees.",
+        "Audio decode unavailable: ValueError: Overlapping/nonmonotonic decoded audio"
+      ]
+    },
+    "visual_events": {
+      "status": "complete",
+      "error": null,
+      "warnings": [
+        "All event labels are versioned rule candidates, not validated behavioral ground truth.",
+        "Eye closures require blendshape/eyelid agreement; glasses, clipping, head rotation and missing exposure can suppress detections.",
+        "Gaze excursions are relative uncalibrated model angles; no application/screen targets are assigned.",
+        "Near-face/mouth and chin-support events describe projected proximity, never confirmed physical contact or writing.",
+        "Handedness and image mirroring are unverified; ambiguous assignments restart or invalidate tracks."
+      ]
+    },
+    "research": {
+      "status": "partial",
+      "error": null,
+      "warnings": null
+    }
+  },
+  "timing_recovery": {
+    "policy": "exact-duplicate-video-PTS-quarantine-v1",
+    "source_sha256": "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2",
+    "decoded_video_frames": 3991,
+    "presented_video_frames": 3990,
+    "discarded_zero_exposure_frame_indices": [
+      31
+    ],
+    "retained_duplicate_frame_index": 32,
+    "duplicate_pts_seconds": 1.09986,
+    "masked_visual_windows": [
+      [
+        0,
+        5
+      ]
+    ],
+    "original_media_status": "fail",
+    "original_media_issues": [
+      "Nonmonotonic video PTS"
+    ],
+    "no_source_bytes_changed": true,
+    "no_clock_shift": true,
+    "runtime_trace_sha256": "a6f4ecb4396db6978e7694d9b46a8ec3650c808741625abfa101997147e9765a",
+    "runtime_full_trace_checked": true
+  }
+}

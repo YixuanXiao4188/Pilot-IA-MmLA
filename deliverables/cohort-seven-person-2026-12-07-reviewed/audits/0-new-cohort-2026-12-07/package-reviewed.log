@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "delivery": "/Users/yixuanxiao/Downloads/Pilot-IA-MmLA-main/deliverables/cohort-seven-person-2026-12-07-reviewed",
+  "package": "/Users/yixuanxiao/Downloads/Pilot-IA-MmLA-main/deliverables/cohort-seven-person-2026-12-07-reviewed/COHORT-RESEARCH-RESULTS.zip",
+  "bytes": 19365466,
+  "sha256": "311245ebcc388039b6840a2e4215f85b4e28a94757f2203c33cde0fd3e209abd",
+  "participants": 7,
+  "source_recordings": 105,
+  "stage2_status": "fit_complete_no_validation_claim"
+}

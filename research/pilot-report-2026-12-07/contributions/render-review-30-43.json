@@ -1,0 +1,112 @@
+{
+  "reviewed_utc": "2026-12-07T20:30:00.655360+00:00",
+  "render_version": "v3",
+  "render_directory": "$PROJECT_ROOT/research/pilot-report-2026-12-07/rendered-v3",
+  "source_DOCX_sha256": "9b90e818e56fdcf23da4a1d8297e7db92c325ec84c9b2dd7ea569fef00b60d43",
+  "inspection_method": "Viewed every completePNGatnative1547x2002resolution; no contact-sheet-only acceptance",
+  "pages_checked": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+  ],
+  "all14pages_inspected": true,
+  "blocking_issues": [],
+  "minor_issues": [
+    {
+      "page": 43,
+      "type": "orphaned_final_paragraph_tail",
+      "description": "Two continuationlines alone at topof43; nearlyempty finalpage. Text intact andlegible.",
+      "suggestion": "Shorten redundant finalModelreminders paragraph enough tofit42; preserveclaimboundaries."
+    }
+  ],
+  "page_notes": [
+    {
+      "page": 30,
+      "notes": "Final source-review table continuation; readable. Short page precedes deliberateAppendixA break.",
+      "image_sha256": "a2c3da5531a730ff0a781144c965b594f00b532b0209be9dc77326c5d1a9ea04"
+    },
+    {
+      "page": 31,
+      "notes": "AppendixA definitions/denominators and material table; speech table starts withcaption/header/data kepttogether.",
+      "image_sha256": "c930e4eba3f94c6f2fd120f841a4c9f7f9f33d362d75aaf773f3a3704b37b8b1"
+    },
+    {
+      "page": 32,
+      "notes": "Speech table continuation; headersrepeat, units/values/statuswrap legibly.",
+      "image_sha256": "0bc24b34cbd88666caf816c22daa4f4b1c353b64d5e07a878bfd9cfedcba6096"
+    },
+    {
+      "page": 33,
+      "notes": "Speech table continuation; onset-unavailable rows andlimitedsupportclearlyshown.",
+      "image_sha256": "3c32a5924aa68abeed4531434e29106b022073d6b46e81a26b6d1a6dbbfc756d"
+    },
+    {
+      "page": 34,
+      "notes": "Speech table continuation; count-equivalent,token-rate andmsunits readable; no clipped cells.",
+      "image_sha256": "40e5149335758ebefbada8b30d5777dcdc8957b790ea8bf5a21511c47eabf18d"
+    },
+    {
+      "page": 35,
+      "notes": "Speech end andvisual table start; caption/headerwithdata, dBFS versus dBdifference visible.",
+      "image_sha256": "0347e9180d5a7f4b8dceb14e68e5ca8a4baad223cb0df8cf20e66ef4b8ffd964"
+    },
+    {
+      "page": 36,
+      "notes": "Visual angles/hold/contact proxies readable; explicitunits/support/limits.",
+      "image_sha256": "40afceb3f72c7ca70de9636a5ac7e41bfad6735edc834ad567b4b26b3ecbe8ea"
+    },
+    {
+      "page": 37,
+      "notes": "Visual proximity/gaze/pupil rows; percentageopportunity andunavailablemarkers readable; no losttext.",
+      "image_sha256": "8a17b071a02709f39531d745b43907843280e27e4b036ba7e21e6607c4d3f34e"
+    },
+    {
+      "page": 38,
+      "notes": "Visual end andqualitydiagnostics; groupseparationandtwoquality-onlyrows clear.",
+      "image_sha256": "6dd715763a34aabdcb5b588f2e96d6507aa70a5f61d6271fcbef78478464a30a"
+    },
+    {
+      "page": 39,
+      "notes": "AppendixBpracticeandquestions1–8; readable headings/text; no clippedstimuli.",
+      "image_sha256": "845548dbaafc311896423c2e28462068fb5523b09b25b241f5f2cf6992987b42"
+    },
+    {
+      "page": 40,
+      "notes": "Questions9–12,followups,finalpassageandassistedinstructions readable.",
+      "image_sha256": "bdd147162f83ea0591fc4e4ca3c85da7cdc9d75190b9fde0c338d55f3a902931"
+    },
+    {
+      "page": 41,
+      "notes": "Unassistedinstructions readable; shortpagebeforeintentionalAppendixC break.",
+      "image_sha256": "242dad10482fc97612459e4aa50c493e153e2ffa4087b454b6260c19a1a7bfba"
+    },
+    {
+      "page": 42,
+      "notes": "AppendixCsourcepaths/tableandscopereminders readable; longpaths wrapwithincolumns.",
+      "image_sha256": "42f77a702df84bcd80f25c32d778563b5569885b5de449b4483ff3a4b0fb67c3"
+    },
+    {
+      "page": 43,
+      "notes": "OnlytwolinescontinuingfinalModelremindersparagraph; no losttext but avoidable mostlyblank finalpage.",
+      "image_sha256": "8a61cb5e68ceb88a548c909b0c4c1f3e2ece6ba7cf28f1b6ddbeebbf2315fa47"
+    }
+  ],
+  "tables": {
+    "all_appendix_rows_legible": true,
+    "repeated_headers_visible": true,
+    "no_clipped_cells_or_missing_glyphs_found": true,
+    "79_grouping_units_and_status_supported": true
+  },
+  "status": "passed_with_one_minor_pagination_issue"
+}

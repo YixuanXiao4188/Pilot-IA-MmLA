@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "started_utc": "2026-12-07T12:23:46.096367+00:00",
+  "completed_utc": "2026-12-07T12:23:57.579909+00:00",
+  "command": [
+    "$PROJECT_ROOT/.local-data/ml-env/bin/python",
+    "-m",
+    "pytest",
+    "analysis/tests",
+    "-q"
+  ],
+  "returncode": 0,
+  "tests_passed": 445,
+  "subtests_passed": 154,
+  "code_fingerprint": "28025a1069d2555c8c650f2871783b01df3ce24fa119a9f62fbadd1fb8057ab6",
+  "code_unchanged_during_tests": true,
+  "log": "$PROJECT_ROOT/.local-data/extraction-audit/new-cohort-2026-12-07/boundary-admission-tests.log"
+}

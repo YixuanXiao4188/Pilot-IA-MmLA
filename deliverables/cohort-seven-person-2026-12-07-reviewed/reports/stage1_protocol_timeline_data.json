@@ -1,0 +1,1338 @@
+{
+  "status": "complete",
+  "selection_rule": "Longest eligible interview source duration, source SHA256 lexical tie break; fixed before score inspection",
+  "participant_id": "P03",
+  "response_id": "DDEFCB2B-7310-406D-944D-05A804652D64",
+  "source_sha256": "7e39a1b615efa78c8ce8c5a2f7b18e3832eb7940f41a27df046fdf0a703dab78",
+  "duration_seconds": 327.106875,
+  "plotted_modes": [
+    "taking-in",
+    "remembering",
+    "working-out",
+    "wording",
+    "following",
+    "mixed"
+  ],
+  "window_count": 65,
+  "series_sha256": "7a2c666f6d867f4fcb1143aea9a5657bed2a0a72899a4fd4bc165caeec9e2034",
+  "data": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "probabilities": {
+        "taking-in": 0.5315527068622203,
+        "remembering": 0.029037113466198403,
+        "working-out": 0.1282642759305232,
+        "wording": 0.2722978352892719,
+        "following": 0.09185303520395562,
+        "mixed": 0.06530452740591204
+      },
+      "reference_targets": {
+        "taking-in": 1.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 5.0,
+      "end": 10.0,
+      "probabilities": {
+        "taking-in": 0.2335130606969275,
+        "remembering": 0.03100333225845476,
+        "working-out": 0.2766102374203286,
+        "wording": 0.17202986236695336,
+        "following": 0.10584374160677114,
+        "mixed": 0.16957486571952365
+      },
+      "reference_targets": {
+        "taking-in": 1.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 10.0,
+      "end": 15.0,
+      "probabilities": {
+        "taking-in": 0.105400425732706,
+        "remembering": 0.013041248947534508,
+        "working-out": 0.20676192719303205,
+        "wording": 0.2424444485052244,
+        "following": 0.19901808038344745,
+        "mixed": 0.04171919510386625
+      },
+      "reference_targets": {
+        "taking-in": 1.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 15.0,
+      "end": 20.0,
+      "probabilities": {
+        "taking-in": 0.19407643660831275,
+        "remembering": 0.08168278049166394,
+        "working-out": 0.7108146686422769,
+        "wording": 0.10672758907025308,
+        "following": 0.027564395163089582,
+        "mixed": 0.012789298991487175
+      },
+      "reference_targets": {
+        "taking-in": 1.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 20.0,
+      "end": 25.0,
+      "probabilities": {
+        "taking-in": 0.09207068841864102,
+        "remembering": 0.016431043629547906,
+        "working-out": 0.3068008060970039,
+        "wording": 0.2052025955609083,
+        "following": 0.13524396626293886,
+        "mixed": 0.012948510429714358
+      },
+      "reference_targets": {
+        "taking-in": 1.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 25.0,
+      "end": 30.0,
+      "probabilities": {
+        "taking-in": 0.023555668789018703,
+        "remembering": 0.01982272361357258,
+        "working-out": 0.2269830398891129,
+        "wording": 0.4030747871634847,
+        "following": 0.2046469734009352,
+        "mixed": 0.05634591918243454
+      },
+      "reference_targets": {
+        "taking-in": 1.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 30.0,
+      "end": 35.0,
+      "probabilities": {
+        "taking-in": 0.04208892492427509,
+        "remembering": 0.02819317150961731,
+        "working-out": 0.45272751378252385,
+        "wording": 0.19071099681695974,
+        "following": 0.10368731649379381,
+        "mixed": 0.09675299643628245
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 1.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 35.0,
+      "end": 40.0,
+      "probabilities": {
+        "taking-in": 0.09658749079232813,
+        "remembering": 0.03762834513599913,
+        "working-out": 0.6268025441339095,
+        "wording": 0.15973222868375225,
+        "following": 0.03343819671890317,
+        "mixed": 0.021222046891244007
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 1.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 40.0,
+      "end": 45.0,
+      "probabilities": {
+        "taking-in": 0.09374884356962371,
+        "remembering": 0.028798745413421447,
+        "working-out": 0.6495166730633719,
+        "wording": 0.1446288689077917,
+        "following": 0.03958010362513484,
+        "mixed": 0.0650043669445772
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 1.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 45.0,
+      "end": 50.0,
+      "probabilities": {
+        "taking-in": 0.11645949267990163,
+        "remembering": 0.008616176934017155,
+        "working-out": 0.21170879448933372,
+        "wording": 0.31009141553650954,
+        "following": 0.09812625787918311,
+        "mixed": 0.18934015741959412
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 1.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 50.0,
+      "end": 55.0,
+      "probabilities": {
+        "taking-in": 0.07953365928731616,
+        "remembering": 0.01827615029794246,
+        "working-out": 0.3128513554703382,
+        "wording": 0.1972917315754944,
+        "following": 0.1845664715753953,
+        "mixed": 0.08239927638417319
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 1.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 55.0,
+      "end": 60.0,
+      "probabilities": {
+        "taking-in": 0.1101588766505238,
+        "remembering": 0.04501318220142513,
+        "working-out": 0.5779722081798895,
+        "wording": 0.20014368628750084,
+        "following": 0.02834114826470471,
+        "mixed": 0.2993090076305366
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 1.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 60.0,
+      "end": 65.0,
+      "probabilities": {
+        "taking-in": 0.026911842040239338,
+        "remembering": 0.002408847229176531,
+        "working-out": 0.2540120211564463,
+        "wording": 0.4239819001958421,
+        "following": 0.14591045104088457,
+        "mixed": 0.10545046088359737
+      },
+      "reference_targets": {
+        "taking-in": null,
+        "remembering": null,
+        "working-out": null,
+        "wording": null,
+        "following": null,
+        "mixed": null
+      }
+    },
+    {
+      "start": 65.0,
+      "end": 70.0,
+      "probabilities": {
+        "taking-in": 0.057714489458573735,
+        "remembering": 0.00048574957300773555,
+        "working-out": 0.05691057285258433,
+        "wording": 0.4550659690290574,
+        "following": 0.5449880679219479,
+        "mixed": 0.23438894227384746
+      },
+      "reference_targets": {
+        "taking-in": null,
+        "remembering": null,
+        "working-out": null,
+        "wording": null,
+        "following": null,
+        "mixed": null
+      }
+    },
+    {
+      "start": 70.0,
+      "end": 75.0,
+      "probabilities": {
+        "taking-in": 0.07634822893464277,
+        "remembering": 0.0015886322472500399,
+        "working-out": 0.08028936674434593,
+        "wording": 0.4250188102085331,
+        "following": 0.38618515429461425,
+        "mixed": 0.2618914496165994
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 1.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 75.0,
+      "end": 80.0,
+      "probabilities": {
+        "taking-in": 0.1749838853966459,
+        "remembering": 0.008105984716297648,
+        "working-out": 0.18654101168453566,
+        "wording": 0.37510978116721405,
+        "following": 0.09173745076701635,
+        "mixed": 0.3769854214587993
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 1.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 80.0,
+      "end": 85.0,
+      "probabilities": {
+        "taking-in": 0.16717870883809724,
+        "remembering": 0.00814746301038927,
+        "working-out": 0.14503605274372708,
+        "wording": 0.25422775406241793,
+        "following": 0.24084497334525218,
+        "mixed": 0.05787047377915061
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 1.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 85.0,
+      "end": 90.0,
+      "probabilities": {
+        "taking-in": 0.3536456096705142,
+        "remembering": 0.020071925299673585,
+        "working-out": 0.1809831068678943,
+        "wording": 0.18599914285533226,
+        "following": 0.15624403468206186,
+        "mixed": 0.002702840006692529
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 1.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 90.0,
+      "end": 95.0,
+      "probabilities": {
+        "taking-in": 0.24588328607818735,
+        "remembering": 0.028261884572183014,
+        "working-out": 0.34588079228915725,
+        "wording": 0.13071174287781612,
+        "following": 0.13140148981596628,
+        "mixed": 0.02032980997151196
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 1.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 95.0,
+      "end": 100.0,
+      "probabilities": {
+        "taking-in": 0.08723238873273077,
+        "remembering": 0.022570450542918386,
+        "working-out": 0.21636885700904687,
+        "wording": 0.27597574448179096,
+        "following": 0.19656182296753305,
+        "mixed": 0.08048910336642075
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 1.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 100.0,
+      "end": 105.0,
+      "probabilities": {
+        "taking-in": 0.29307472194328077,
+        "remembering": 0.029808412636184937,
+        "working-out": 0.35096402588050374,
+        "wording": 0.1571035695278825,
+        "following": 0.09509575460089167,
+        "mixed": 0.09075911467561865
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 1.0,
+        "working-out": 1.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 105.0,
+      "end": 110.0,
+      "probabilities": {
+        "taking-in": 0.029067132442326647,
+        "remembering": 0.0035800880009005786,
+        "working-out": 0.2342770825432517,
+        "wording": 0.2389164484206518,
+        "following": 0.4700442893947472,
+        "mixed": 0.12334732073323877
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 1.0,
+        "working-out": 1.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 110.0,
+      "end": 115.0,
+      "probabilities": {
+        "taking-in": 0.07835094282561726,
+        "remembering": 0.012985431737211011,
+        "working-out": 0.34417427441621473,
+        "wording": 0.24097277391095934,
+        "following": 0.09077393693858243,
+        "mixed": 0.028085384355057086
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 1.0,
+        "working-out": 1.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 115.0,
+      "end": 120.0,
+      "probabilities": {
+        "taking-in": 0.06291384072156439,
+        "remembering": 0.020389786024009194,
+        "working-out": 0.34658570481102596,
+        "wording": 0.18920272825094245,
+        "following": 0.19989568869630941,
+        "mixed": 0.11623040181237511
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 1.0,
+        "working-out": 1.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 120.0,
+      "end": 125.0,
+      "probabilities": {
+        "taking-in": 0.03416278199607218,
+        "remembering": 0.009389743071066027,
+        "working-out": 0.237221833690837,
+        "wording": 0.24799467881809134,
+        "following": 0.2967605634112658,
+        "mixed": 0.08217425537147945
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 1.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 125.0,
+      "end": 130.0,
+      "probabilities": {
+        "taking-in": 0.05784550068062553,
+        "remembering": 0.01003286320079901,
+        "working-out": 0.24415605969689452,
+        "wording": 0.30427267300586625,
+        "following": 0.1498973813246879,
+        "mixed": 0.048829698305733325
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 1.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 130.0,
+      "end": 135.0,
+      "probabilities": {
+        "taking-in": 0.06040549842637269,
+        "remembering": 0.01697916741993775,
+        "working-out": 0.3115864758483897,
+        "wording": 0.30310049784472004,
+        "following": 0.09139065072685211,
+        "mixed": 0.09150746090401846
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 1.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 135.0,
+      "end": 140.0,
+      "probabilities": {
+        "taking-in": 0.0804116288639016,
+        "remembering": 0.00618876638222809,
+        "working-out": 0.21593561916568943,
+        "wording": 0.2603031255532991,
+        "following": 0.2202457044339205,
+        "mixed": 0.03793432662836555
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 1.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 0.0
+      }
+    },
+    {
+      "start": 140.0,
+      "end": 145.0,
+      "probabilities": {
+        "taking-in": 0.0875424468802138,
+        "remembering": 0.012275590660406253,
+        "working-out": 0.23019933846834906,
+        "wording": 0.24943494455721055,
+        "following": 0.17326061534939574,
+        "mixed": 0.13601049061607134
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 145.0,
+      "end": 150.0,
+      "probabilities": {
+        "taking-in": 0.023465590908958923,
+        "remembering": 0.010846663473210325,
+        "working-out": 0.29003130328961707,
+        "wording": 0.22974726114689786,
+        "following": 0.34719403205147553,
+        "mixed": 0.02866679833071459
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 150.0,
+      "end": 155.0,
+      "probabilities": {
+        "taking-in": 0.07875149192303789,
+        "remembering": 0.055288958945791895,
+        "working-out": 0.5185932049025959,
+        "wording": 0.18702507309427033,
+        "following": 0.06671311867032952,
+        "mixed": 0.05188797777686242
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 155.0,
+      "end": 160.0,
+      "probabilities": {
+        "taking-in": 0.13924979996620426,
+        "remembering": 0.02882574278607239,
+        "working-out": 0.32850803880871615,
+        "wording": 0.2375448164822739,
+        "following": 0.06817913008283374,
+        "mixed": 0.012177913889690636
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 160.0,
+      "end": 165.0,
+      "probabilities": {
+        "taking-in": 0.0565902218318876,
+        "remembering": 0.02943304488436855,
+        "working-out": 0.5458909646102075,
+        "wording": 0.1620844518284043,
+        "following": 0.09069269187926671,
+        "mixed": 0.01682411756157323
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 165.0,
+      "end": 170.0,
+      "probabilities": {
+        "taking-in": 0.09688017635945653,
+        "remembering": 0.027326712792428695,
+        "working-out": 0.5289485947324944,
+        "wording": 0.17831263184622997,
+        "following": 0.043166595168116134,
+        "mixed": 0.014738303044579112
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 170.0,
+      "end": 175.0,
+      "probabilities": {
+        "taking-in": 0.07379651126890269,
+        "remembering": 0.04430879321398289,
+        "working-out": 0.6342093091610027,
+        "wording": 0.16698887144062557,
+        "following": 0.04886722821513229,
+        "mixed": 0.020565240630278172
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 175.0,
+      "end": 180.0,
+      "probabilities": {
+        "taking-in": 0.07976783105139054,
+        "remembering": 0.08025549540029663,
+        "working-out": 0.7244254457018389,
+        "wording": 0.11232975813460844,
+        "following": 0.03314191522306812,
+        "mixed": 0.024601958814365575
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 180.0,
+      "end": 185.0,
+      "probabilities": {
+        "taking-in": 0.11068018774667099,
+        "remembering": 0.10567069897395077,
+        "working-out": 0.7399095834896916,
+        "wording": 0.09823560758373431,
+        "following": 0.027872365769733287,
+        "mixed": 0.008238572076996529
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 185.0,
+      "end": 190.0,
+      "probabilities": {
+        "taking-in": 0.10316778708441642,
+        "remembering": 0.0672108741889037,
+        "working-out": 0.6717012684317586,
+        "wording": 0.09920231435862971,
+        "following": 0.04564004843104825,
+        "mixed": 0.0070127441471150055
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 190.0,
+      "end": 195.0,
+      "probabilities": {
+        "taking-in": 0.12190115611925814,
+        "remembering": 0.10731670375234591,
+        "working-out": 0.7481282143278655,
+        "wording": 0.09048747127669225,
+        "following": 0.030562050328604064,
+        "mixed": 0.0067199529431955785
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 195.0,
+      "end": 200.0,
+      "probabilities": {
+        "taking-in": 0.11897732883587038,
+        "remembering": 0.08991823018667379,
+        "working-out": 0.7147051747647003,
+        "wording": 0.10075959638990047,
+        "following": 0.03101646866380167,
+        "mixed": 0.007791488655165062
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 200.0,
+      "end": 205.0,
+      "probabilities": {
+        "taking-in": 0.07273495868905033,
+        "remembering": 0.039873607947656535,
+        "working-out": 0.5510105910992525,
+        "wording": 0.12088780664904786,
+        "following": 0.08407284312913862,
+        "mixed": 0.011890195117001307
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 205.0,
+      "end": 210.0,
+      "probabilities": {
+        "taking-in": 0.06410673407075801,
+        "remembering": 0.011463394487316864,
+        "working-out": 0.3204307277996618,
+        "wording": 0.2248730620094016,
+        "following": 0.1594462777489619,
+        "mixed": 0.005783897615643985
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 210.0,
+      "end": 215.0,
+      "probabilities": {
+        "taking-in": 0.16125935550391612,
+        "remembering": 0.0174865012367175,
+        "working-out": 0.14989878818756375,
+        "wording": 0.296321456737695,
+        "following": 0.14445140923454328,
+        "mixed": 0.02727038237873414
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 215.0,
+      "end": 220.0,
+      "probabilities": {
+        "taking-in": 0.060917736066194154,
+        "remembering": 0.006861765065108375,
+        "working-out": 0.5016654138586846,
+        "wording": 0.280966090184208,
+        "following": 0.08346756339643766,
+        "mixed": 0.012771851064590722
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 220.0,
+      "end": 225.0,
+      "probabilities": {
+        "taking-in": 0.06712379229104834,
+        "remembering": 0.017986842627347396,
+        "working-out": 0.48504404439798776,
+        "wording": 0.17619894131745653,
+        "following": 0.11235876189382712,
+        "mixed": 0.008274867935617705
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 225.0,
+      "end": 230.0,
+      "probabilities": {
+        "taking-in": 0.11064566968562947,
+        "remembering": 0.030292899523289896,
+        "working-out": 0.569018549676734,
+        "wording": 0.16109982033410675,
+        "following": 0.03989461759627207,
+        "mixed": 0.008739436416777368
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 230.0,
+      "end": 235.0,
+      "probabilities": {
+        "taking-in": 0.1216857218565272,
+        "remembering": 0.06313657972624775,
+        "working-out": 0.6960067888044577,
+        "wording": 0.14426699784493627,
+        "following": 0.024918977121815795,
+        "mixed": 0.005645744478337702
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 235.0,
+      "end": 240.0,
+      "probabilities": {
+        "taking-in": 0.1177935696224162,
+        "remembering": 0.01965221671716113,
+        "working-out": 0.3346190937282524,
+        "wording": 0.19325585791339953,
+        "following": 0.10652323649979069,
+        "mixed": 0.014150510425122375
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 240.0,
+      "end": 245.0,
+      "probabilities": {
+        "taking-in": 0.016172867696031802,
+        "remembering": 0.002507394778652766,
+        "working-out": 0.1167137766522131,
+        "wording": 0.21396738420986347,
+        "following": 0.7420875799340857,
+        "mixed": 0.03673748191814794
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 245.0,
+      "end": 250.0,
+      "probabilities": {
+        "taking-in": 0.02451320186545285,
+        "remembering": 0.002906408407251353,
+        "working-out": 0.24005596638985444,
+        "wording": 0.16664898250342144,
+        "following": 0.5227237623732823,
+        "mixed": 0.046348241494253636
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 250.0,
+      "end": 255.0,
+      "probabilities": {
+        "taking-in": 0.07653523079796615,
+        "remembering": 0.009988606890931187,
+        "working-out": 0.22860346473258625,
+        "wording": 0.19755651645652536,
+        "following": 0.23694045276390197,
+        "mixed": 0.04099218930453396
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 255.0,
+      "end": 260.0,
+      "probabilities": {
+        "taking-in": 0.041370308869348636,
+        "remembering": 0.005718109284657662,
+        "working-out": 0.2745240650006767,
+        "wording": 0.18803679837559345,
+        "following": 0.32034174254230485,
+        "mixed": 0.04464940414634223
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 260.0,
+      "end": 265.0,
+      "probabilities": {
+        "taking-in": 0.04361330693572866,
+        "remembering": 0.04715914649023938,
+        "working-out": 0.5803781038908943,
+        "wording": 0.18795988403829642,
+        "following": 0.0575908722791715,
+        "mixed": 0.07206746615235951
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 265.0,
+      "end": 270.0,
+      "probabilities": {
+        "taking-in": 0.018253734312027304,
+        "remembering": 0.0068250459583648615,
+        "working-out": 0.2433795614330102,
+        "wording": 0.2274995288442728,
+        "following": 0.3884119831180338,
+        "mixed": 0.13641287292340723
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 270.0,
+      "end": 275.0,
+      "probabilities": {
+        "taking-in": 0.04322614735676301,
+        "remembering": 0.0035443105148265366,
+        "working-out": 0.17083776740967202,
+        "wording": 0.17806007289271214,
+        "following": 0.5032889271393152,
+        "mixed": 0.05051681096497694
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 275.0,
+      "end": 280.0,
+      "probabilities": {
+        "taking-in": 0.03328505816088586,
+        "remembering": 0.004906318873832573,
+        "working-out": 0.20770692232426335,
+        "wording": 0.18391024679226642,
+        "following": 0.46771016649846736,
+        "mixed": 0.04102382553711271
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 280.0,
+      "end": 285.0,
+      "probabilities": {
+        "taking-in": 0.08197217246037306,
+        "remembering": 0.004646734217376071,
+        "working-out": 0.15083461919294064,
+        "wording": 0.22639476241282688,
+        "following": 0.3305277287112256,
+        "mixed": 0.04746868894074869
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 285.0,
+      "end": 290.0,
+      "probabilities": {
+        "taking-in": 0.024255441475006963,
+        "remembering": 0.0072135915740289104,
+        "working-out": 0.4464189973630312,
+        "wording": 0.19677158338476913,
+        "following": 0.1681354574127839,
+        "mixed": 0.04458663433232146
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 290.0,
+      "end": 295.0,
+      "probabilities": {
+        "taking-in": 0.08389705935632193,
+        "remembering": 0.015912537276463332,
+        "working-out": 0.21169877315507338,
+        "wording": 0.26185205009222473,
+        "following": 0.16119657058264497,
+        "mixed": 0.029783921496209217
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 295.0,
+      "end": 300.0,
+      "probabilities": {
+        "taking-in": 0.05831659854521653,
+        "remembering": 0.03441698015833087,
+        "working-out": 0.36872375124253776,
+        "wording": 0.25583271803411073,
+        "following": 0.07982915579400038,
+        "mixed": 0.1415569018547911
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 300.0,
+      "end": 305.0,
+      "probabilities": {
+        "taking-in": 0.14615615933378073,
+        "remembering": 0.01624076184615675,
+        "working-out": 0.24631776639369957,
+        "wording": 0.241651105613239,
+        "following": 0.10963931936117327,
+        "mixed": 0.19955668734446
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 305.0,
+      "end": 310.0,
+      "probabilities": {
+        "taking-in": 0.05343849093232913,
+        "remembering": 0.03130655578109904,
+        "working-out": 0.5261027175144672,
+        "wording": 0.1691974462289025,
+        "following": 0.07534664642603585,
+        "mixed": 0.12082148554665505
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 310.0,
+      "end": 315.0,
+      "probabilities": {
+        "taking-in": 0.09061199055434377,
+        "remembering": 0.027764709636804972,
+        "working-out": 0.3121615643928276,
+        "wording": 0.2210813864967687,
+        "following": 0.10603084787222564,
+        "mixed": 0.014052148566773861
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 315.0,
+      "end": 320.0,
+      "probabilities": {
+        "taking-in": 0.06289946491468551,
+        "remembering": 0.015315593318001012,
+        "working-out": 0.14702998756375074,
+        "wording": 0.23805572048691268,
+        "following": 0.3636111069612557,
+        "mixed": 0.025891920471953152
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    },
+    {
+      "start": 320.0,
+      "end": 325.0,
+      "probabilities": {
+        "taking-in": 0.1670733177363524,
+        "remembering": 0.060965909321119394,
+        "working-out": 0.5005856003363678,
+        "wording": 0.14007353468269745,
+        "following": 0.06518006081683338,
+        "mixed": 0.015746435226930585
+      },
+      "reference_targets": {
+        "taking-in": 0.0,
+        "remembering": 0.0,
+        "working-out": 0.0,
+        "wording": 0.0,
+        "following": 0.0,
+        "mixed": 1.0
+      }
+    }
+  ],
+  "figure_png": "stage1_protocol_timeline.png",
+  "figure_pdf": "stage1_protocol_timeline.pdf",
+  "prediction_coverage_by_mode": {
+    "taking-in": 65,
+    "remembering": 65,
+    "working-out": 65,
+    "wording": 65,
+    "following": 65,
+    "mixed": 65
+  },
+  "reference_coverage_by_mode": {
+    "taking-in": 63,
+    "remembering": 63,
+    "working-out": 63,
+    "wording": 63,
+    "following": 63,
+    "mixed": 63
+  }
+}

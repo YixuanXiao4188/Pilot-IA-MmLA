@@ -1,0 +1,71 @@
+{
+  "reviewed_utc": "2026-12-07T20:30:00.653536+00:00",
+  "status": "passed",
+  "source_files_sha256": {
+    "research/pilot-report-2026-12-07/manuscript.md": "182fdfd60f33f8197106d295fa899db83ff721e500b16365dca2f35eb56ab8a6",
+    "deliverables/pilot-report-2026-12-07/AI-Assistance-Mock-Interview-Pilot-Report.docx": "9b90e818e56fdcf23da4a1d8297e7db92c325ec84c9b2dd7ea569fef00b60d43",
+    "research/pilot-report-2026-12-07/contributions/numeric-manifest.json": "ba26fd0a4b84bd63665b046d03edefccdb8edaa1009c1eaf8213d029be9a57c0",
+    "research/pilot-report-2026-12-07/contributions/feature-appendix.json": "6d955f56d7f46e2e79190c0195eccf5d22887a206c4572fa6aab84b47245f384"
+  },
+  "scope": "Independent numeric/claim review; not full literature or rendered-page certification",
+  "tables_markdown_and_actual_DOCX_cell_exact_match": 22,
+  "appendix_rows_individually_checked_against_sealed_readable_values": 79,
+  "appendix_unavailable_fields": 13,
+  "appendix_quality_diagnostics": 2,
+  "appendix_support_units_scale_and_status_preserved": true,
+  "checked_numeric_tables": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    18,
+    19,
+    20,
+    21
+  ],
+  "checked_numeric_scopes": [
+    "7independentpeople/3A4U;105/84/83recordings;1487/1410/1423/64windows;82modeeligibleclips",
+    "Source-media versus session clock durations and unit conversion",
+    "All6reportedmode groupmeans/effects/p/BH; individualwording/following descriptions",
+    "All18ranking rows/competitionties, univariatecounts, top3frequency,8scopechanged scores",
+    "Feature-pairrho,4taskconditional rates andsigneddifferences",
+    "Gaze3.61/1.68/paired1.93/P05minus.10 pluscorrelations/support",
+    "Stage1six.5/.3recalls/precision/accuracy;probabilitylosses/prior comparisons andtagcoverage",
+    "Originaltwo-stage/direct18/sparsefull-selected counts,Brier/CE;separate recordingunit andpersonaverage",
+    "Three-representation per-person case matrix",
+    "79appendixlabels/units/A-Udisplay/support/status and13/2grouping"
+  ],
+  "blocking_issues": [],
+  "other_material_numeric_errors_found": [],
+  "claim_boundaries_present": [
+    "assignedconditionnotverifieduse",
+    "retrospectivereportreferencenotoracle",
+    "nogloballyreversedtestscorevalidation",
+    "marginalrankscore_notaccuracy",
+    "LOOrange_notCI",
+    "scopeexploration_notuntouchedvalidation",
+    "unknownreference_notnegativebehavior",
+    "camera-relativeangle_notcalibratedtarget"
+  ],
+  "visual_review": "Everyv3page30–43inspectedatfullresolution; separate render-review-30-43.json includes one minor final-page orphan-tail issue",
+  "resolved_issues": [
+    {
+      "severity": "blocking_numeric_denominator_wording",
+      "section": "6.1",
+      "claim": "apparent95.6% qualification of a hand-near-face proxy",
+      "evidence": "95.59% is assisted mean projected-near-face occupancy, not qualification. Selected coverage is106/1410=7.52%;observed/qualifying completion=100%. Support2A/4U.",
+      "source": "deliverables/readable-feature-comparison-2026-12-07/all_features_readable.json; .local-data/results/cohort-seven-person-features-2026-12-07/coverage_interview.csv",
+      "requested_correction": "Call95.6% assisted occupancy within qualified opportunities; state106/1410observedwindows and2A/4Usupport.",
+      "resolution": "Verified corrected occupancy wording and106/1410support in regeneratedMarkdown andactualDOCX"
+    }
+  ]
+}

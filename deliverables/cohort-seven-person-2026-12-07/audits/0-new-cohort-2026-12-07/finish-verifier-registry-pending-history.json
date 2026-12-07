@@ -1,0 +1,4 @@
+{
+  "error_type": "RuntimeError",
+  "error": "verify_combined failed (1); inspect its saved log"
+}

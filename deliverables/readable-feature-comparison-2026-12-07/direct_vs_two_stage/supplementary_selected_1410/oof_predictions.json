@@ -1,0 +1,114 @@
+[
+  {
+    "participant_id": "P01",
+    "target": 0,
+    "probability": 0.8550425534405857,
+    "prediction": 1,
+    "abstention_reason": null,
+    "imputed_features": [],
+    "training_participants": [
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07"
+    ]
+  },
+  {
+    "participant_id": "P02",
+    "target": 1,
+    "probability": 0.3066508794881878,
+    "prediction": 0,
+    "abstention_reason": null,
+    "imputed_features": [],
+    "training_participants": [
+      "P01",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07"
+    ]
+  },
+  {
+    "participant_id": "P03",
+    "target": 0,
+    "probability": 0.61110217812893,
+    "prediction": 1,
+    "abstention_reason": null,
+    "imputed_features": [],
+    "training_participants": [
+      "P01",
+      "P02",
+      "P04",
+      "P05",
+      "P06",
+      "P07"
+    ]
+  },
+  {
+    "participant_id": "P04",
+    "target": 1,
+    "probability": 0.10559922441115539,
+    "prediction": 0,
+    "abstention_reason": null,
+    "imputed_features": [],
+    "training_participants": [
+      "P01",
+      "P02",
+      "P03",
+      "P05",
+      "P06",
+      "P07"
+    ]
+  },
+  {
+    "participant_id": "P05",
+    "target": 1,
+    "probability": 0.16711252919765257,
+    "prediction": 0,
+    "abstention_reason": null,
+    "imputed_features": [],
+    "training_participants": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P06",
+      "P07"
+    ]
+  },
+  {
+    "participant_id": "P06",
+    "target": 0,
+    "probability": 0.165700945496327,
+    "prediction": 0,
+    "abstention_reason": null,
+    "imputed_features": [],
+    "training_participants": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P07"
+    ]
+  },
+  {
+    "participant_id": "P07",
+    "target": 0,
+    "probability": 0.6463101272969252,
+    "prediction": 1,
+    "abstention_reason": null,
+    "imputed_features": [],
+    "training_participants": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ]
+  }
+]

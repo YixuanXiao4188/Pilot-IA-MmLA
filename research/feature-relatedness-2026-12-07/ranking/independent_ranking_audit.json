@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "no_new_models_or_association_tests": true,
+  "independent_people": 7,
+  "assisted": 3,
+  "unassisted": 4,
+  "checked_counts": {
+    "raw_to_selected_person_means": 126,
+    "leave_one_effect_rank_tie_rows": 126,
+    "existing_sparse_training_only_selections": 28,
+    "complete_ranking_rows": 18
+  },
+  "all18_signed_effects_and100abs_scores_competition_ties_verified": true,
+  "source_selected1410_means_and_full1487_effects_verified": true,
+  "all126_leave_one_effects_ranks_ties_verified": true,
+  "existing_training_only_fixed123_and_nested_selection_lists_verified": true,
+  "existing_univariate126_predictions_metrics_verified": true,
+  "coverage_and_original63_family_p_fields_preserved": true,
+  "source_code_and_policy_hashes_current": true,
+  "maximum_absolute_error": 1.4210854715202004e-14,
+  "top3_frequencies": {
+    "research_speech.conditional_phrase_candidate_count": 7,
+    "research_visual.model_gaze_pitch_mean_deg": 7,
+    "research_speech.silent_pause_fraction": 1,
+    "research_visual.model_gaze_yaw_mean_deg": 1,
+    "research_speech.immediate_repetition_count": 4,
+    "research_visual.head_relative_hold_fraction": 1
+  },
+  "nested_frequencies": {
+    "research_speech.conditional_phrase_candidate_count": 7,
+    "research_speech.immediate_repetition_count": 1,
+    "research_visual.model_gaze_pitch_mean_deg": 1
+  },
+  "original63_family_BH_all18_equal1": true,
+  "interpretation": "Marginal raw-value rank ordering, not unique predictive importance;12A-U pairs reuse7people; tied ranks and lexical model tie-breaking are explicit; LOO is descriptive sensitivity, not confidence intervals"
+}

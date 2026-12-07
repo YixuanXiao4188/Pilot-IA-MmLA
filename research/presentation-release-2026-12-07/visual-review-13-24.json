@@ -1,0 +1,170 @@
+{
+  "reviewer": "deck_story",
+  "scope": "Rendered slide13–24 full individual image inspection and numeric/caveat comparison to supplied slide-content.json and audited report. No modification to live deck or main source.",
+  "overall_status": "requires_one_fix",
+  "numeric_errors": [],
+  "blocking_issues": [
+    {
+      "slide": 15,
+      "type": "label_overlap",
+      "observation": "The negative −0.1 bar label overlaps the Omit P05 x-category label near the zero baseline.",
+      "requested_fix": "Move the P05 value label away from the category line, for example an editable callout above/aside the bar or a larger negative-axis space. Retain native value and category."
+    }
+  ],
+  "nonblocking_suggestions": [
+    {
+      "slide": 17,
+      "observation": "The retrospective report reference requires post-recording reports. Ensure the presenter notes retain this distinction; a short visible line would improve standalone clarity."
+    },
+    {
+      "slide": 24,
+      "observation": "Closing5/7 statement could explicitly name selected-window sparse models so it does not encompass full-window sparse3/7.",
+      "suggested_text": "Two-stage and sparse selected-window models each reach5/7"
+    }
+  ],
+  "slides": [
+    {
+      "slide": 13,
+      "full_size_individual_inspection": true,
+      "image_sha256": "2fbd71b78bfd9257191033f6a909f21d5063fc1e83ee1696ac35b2b8a7f076c0",
+      "checks": [
+        "All eight conditional rates round correctly to one decimal",
+        "Token denominator and n=3/4 visible",
+        "Task/item/order caveat visible",
+        "One-line title and clear plot labels"
+      ],
+      "status": "passed"
+    },
+    {
+      "slide": 14,
+      "full_size_individual_inspection": true,
+      "image_sha256": "6ecf2f72bc2c6cabf9cd26dffe0959583e11bdfe55632113b31fbacb2c887aaa",
+      "checks": [
+        "All three gaze contrasts match audited means",
+        "Degree unit visible on every cell",
+        "Camera-relative/model/no-target caveat visible",
+        "No clipping or wrapping problem"
+      ],
+      "status": "passed"
+    },
+    {
+      "slide": 15,
+      "full_size_individual_inspection": true,
+      "image_sha256": "8e49194e9510ff3e40ba3338509c88fb1b4e9d06edce9a90d778d4e5c6ccb381",
+      "checks": [
+        "All eight omission contrasts round correctly",
+        "Primary P05 retention and non-exclusion caveat visible",
+        "One overlap: negative P05 value label touches Omit P05 category"
+      ],
+      "status": "requires_one_label_overlap_fix"
+    },
+    {
+      "slide": 16,
+      "full_size_individual_inspection": true,
+      "image_sha256": "c87bbd5554c8e2708af37b749c64c4a47982aa12fece7929b1a515b901c580e8",
+      "checks": [
+        "All twelve recall bars match .5/.3 saved thresholds",
+        "Any-tag20.5%/76.5% correct",
+        "Same continuous Stage2 score caveat visible",
+        "No clipped labels"
+      ],
+      "status": "passed"
+    },
+    {
+      "slide": 17,
+      "full_size_individual_inspection": true,
+      "image_sha256": "1dd2c0afb6f845221f984b06a89a67dc4c6ecbe8520ed1ce2360ee5fbd8b2041",
+      "checks": [
+        "Correct-person/class counts and four Brier values match saved outputs",
+        "Source/method unit and no untouched test caveat visible",
+        "All table cells legible",
+        "Optional visible report-reference requirement"
+      ],
+      "status": "passed"
+    },
+    {
+      "slide": 18,
+      "full_size_individual_inspection": true,
+      "image_sha256": "8a16f28f9df611b9f3a16a15fc35c1eae36ab177751aaaf8dc76b389924a8569",
+      "checks": [
+        "All five policy rows match full/selected saved results",
+        "Within-training-fold selection and repeated-inspection caveat visible",
+        "Table fit passes"
+      ],
+      "status": "passed"
+    },
+    {
+      "slide": 19,
+      "full_size_individual_inspection": true,
+      "image_sha256": "dfcf58ded596ae880343f64f9d3eb44e5165d01637cf07ad1fa88028a89a104a",
+      "checks": [
+        "Every A/U decision and highlight matches source case matrix",
+        "Different scope/no ensemble caveat visible",
+        "All cells readable"
+      ],
+      "status": "passed"
+    },
+    {
+      "slide": 20,
+      "full_size_individual_inspection": true,
+      "image_sha256": "b8d3cab2f7e0972defa4a7fce185e8e2c2995d178f0ed8c514f41c34949ef3a4",
+      "checks": [
+        "81.98%,70.53h,16.27min,6–19s and96.31% match audited source",
+        "Delay described as first-add",
+        "No clipping"
+      ],
+      "status": "passed"
+    },
+    {
+      "slide": 21,
+      "full_size_individual_inspection": true,
+      "image_sha256": "203252356bd91306b9662c5f1071bb0abb1e0bbb7131ef8813ca9275d021ace5",
+      "checks": [
+        "All explanations explicitly marked generated hypotheses",
+        "Evidence matches already completed analyses",
+        "Two-column table readable"
+      ],
+      "status": "passed"
+    },
+    {
+      "slide": 22,
+      "full_size_individual_inspection": true,
+      "image_sha256": "7e8732e15dd68035eaabb554f05ad09457a394beb8f466a7affb2044940142f8",
+      "checks": [
+        "Missing information and actual-use limits accurately stated",
+        "No external randomization or demographics invented",
+        "All text readable"
+      ],
+      "status": "passed"
+    },
+    {
+      "slide": 23,
+      "full_size_individual_inspection": true,
+      "image_sha256": "d9be19466edbed86bf2dd5f1a8482c0e64f75c03def399c9f113d4207bc0a47f",
+      "checks": [
+        "Four proposed next steps match report priorities",
+        "Pupil response explicitly future extension",
+        "No implementation or evidence claimed for missing measurements",
+        "Readable two-column steps"
+      ],
+      "status": "passed"
+    },
+    {
+      "slide": 24,
+      "full_size_individual_inspection": true,
+      "image_sha256": "1bcc1da2562df4cc3eb888db95e6383dee3c3668badb52bb88a2ba6264b3d054",
+      "checks": [
+        "Closing distinguishes computability/exploratory outcomes from reliable detector",
+        "5/7 applies to original two-stage and sparse selected scope",
+        "Optional add selected-window wording to make scope explicit",
+        "No clipping"
+      ],
+      "status": "passed"
+    }
+  ],
+  "source_hashes": {
+    "research/presentation-release-2026-12-07/slide-content.json": "0fd8830139a44da55e60a6f9f92647718c794633a055590c67e8a870783911b6",
+    "research/pilot-report-2026-12-07/contributions/numeric-manifest.json": "ba26fd0a4b84bd63665b046d03edefccdb8edaa1009c1eaf8213d029be9a57c0"
+  },
+  "not_verified_by_raster": "Native editability, notes persistence and live saved-object structure require the parent authoring/validation checks."
+}

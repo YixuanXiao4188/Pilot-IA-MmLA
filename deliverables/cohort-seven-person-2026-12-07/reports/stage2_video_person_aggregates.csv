@@ -1,0 +1,8 @@
+participant_id,target,eligible,recordings_total,eligible_recordings,predicted_eligible_recordings,probability,prediction,training_prior_probability,abstention_reason,probability_calibrated,development_person
+P01,0,True,12,12,12,0.24867714758169063,0,0.5,,False,False
+P02,1,True,12,12,12,0.4412849853360854,0,0.3333333333333333,,False,False
+P03,0,True,12,12,12,0.3935039147253995,0,0.5,,False,False
+P04,1,True,12,11,11,0.29346710225501244,0,0.3333333333333333,,False,False
+P05,1,True,12,12,12,0.37769784387814587,0,0.3333333333333333,,False,False
+P06,0,True,12,12,12,0.3900603921588851,0,0.5,,False,False
+P07,0,True,12,12,12,0.33969911262715763,0,0.5,,False,True

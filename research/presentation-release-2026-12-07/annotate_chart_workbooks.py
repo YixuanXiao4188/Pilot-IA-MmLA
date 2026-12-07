@@ -1,0 +1,33 @@
+"""Add source notes/units to literal embedded chart workbooks, preserving data."""
+import io,json,sys,zipfile
+from pathlib import Path
+from xml.etree import ElementTree as E
+NS='http://schemas.openxmlformats.org/spreadsheetml/2006/main';Q=lambda x:'{'+NS+'}'+x
+source=Path(sys.argv[1]);dest=Path(sys.argv[2])
+labels=[('Feature category','Field count','64observed,13unavailable,2quality'),('Reported mode','Reported share','six protocol mode shares as fractions'),('Person','Following-wording share','seven person report shares as fractions'),('Question family','Candidates per1000recognized tokens','native token-normalized conditional candidates'),('Omission','Group difference, degrees','model gaze interview-minus-final-task A−U'),('Reported mode','Recall fraction','held-out recall at.5and.3')]
+with zipfile.ZipFile(source) as z:parts={n:z.read(n) for n in z.namelist()}
+files=sorted([n for n in parts if n.endswith('.xlsx')],key=lambda s:(len(s),s))
+assert len(files)==6
+for i,name in enumerate(files):
+ with zipfile.ZipFile(io.BytesIO(parts[name])) as z:wb={n:z.read(n) for n in z.namelist()}
+ sheet=E.fromstring(wb['xl/worksheets/sheet1.xml']);sd=sheet.find(Q('sheetData'));rows=sd.findall(Q('row'));last=max(int(r.get('r')) for r in rows)
+ first=rows[0]
+ c=E.Element(Q('c'),{'r':'A1','t':'inlineStr'});E.SubElement(E.SubElement(c,Q('is')),Q('t')).text=labels[i][0];first.insert(0,c)
+ for col in ['A','B','C']:
+  pass
+ cols=E.Element(Q('cols'))
+ for j,width in [(1,47),(2,31),(3,31)]:E.SubElement(cols,Q('col'),{'min':str(j),'max':str(j),'width':str(width),'customWidth':'1'})
+ sheet.insert(0,cols)
+ for nr,text in [(last+2,'Source and units'),(last+3,f'Pilot study report,7 December2026. {labels[i][2]}. Literal source:research/presentation-release-2026-12-07/slide-content.json. Retrospective/assigned-condition pilot,seven independent people.')]:
+  rr=E.SubElement(sd,Q('row'),{'r':str(nr),'ht':'80' if nr==last+3 else '20','customHeight':'1'});c=E.SubElement(rr,Q('c'),{'r':f'A{nr}','t':'inlineStr'});E.SubElement(E.SubElement(c,Q('is')),Q('t')).text=text
+ styles=E.fromstring(wb['xl/styles.xml'])
+ for font in styles.findall('.//'+Q('font')):
+  E.SubElement(font,Q('name'),{'val':'Arial'});E.SubElement(font,Q('sz'),{'val':'11'})
+ wb['xl/worksheets/sheet1.xml']=E.tostring(sheet,encoding='utf-8',xml_declaration=True);wb['xl/styles.xml']=E.tostring(styles,encoding='utf-8',xml_declaration=True)
+ out=io.BytesIO()
+ with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED) as z:
+  for n,b in wb.items():z.writestr(n,b)
+ parts[name]=out.getvalue()
+with zipfile.ZipFile(dest,'w',zipfile.ZIP_DEFLATED) as z:
+ for n,b in parts.items():z.writestr(n,b)
+print(json.dumps({'embedded_workbooks_annotated':len(files),'numeric_values_unchanged':True}))

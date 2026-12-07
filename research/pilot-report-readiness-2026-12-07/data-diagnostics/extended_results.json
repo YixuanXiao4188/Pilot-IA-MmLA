@@ -1,0 +1,155 @@
+{
+  "exploratory": true,
+  "no_significance_tests": true,
+  "scope": "Task-normalized rates are post hoc extensions of previously selected two lexical fields, not additional confirmatory tests.",
+  "source_token_rates_sha256": "8d94603dbb833b2d9a55c848436343dc09cc1ecb2062c7e3dd554feb7904ca0a",
+  "source_gaze_contrasts_sha256": "4c3c028d17791323125aa04c2b3b4df451c3454426edc2cffa8781a5629170af",
+  "task_groups": [
+    {
+      "feature": "research_speech.conditional_phrase_candidate_count",
+      "task": "case",
+      "n_assisted": 3,
+      "n_unassisted": 4,
+      "assisted_per100tokens": 0.576142455467907,
+      "unassisted_per100tokens": 0.860784738334819,
+      "difference_per100tokens": -0.28464228286691207
+    },
+    {
+      "feature": "research_speech.conditional_phrase_candidate_count",
+      "task": "fermi",
+      "n_assisted": 3,
+      "n_unassisted": 4,
+      "assisted_per100tokens": 1.0760678856331978,
+      "unassisted_per100tokens": 0.15290519877675843,
+      "difference_per100tokens": 0.9231626868564393
+    },
+    {
+      "feature": "research_speech.conditional_phrase_candidate_count",
+      "task": "logic",
+      "n_assisted": 3,
+      "n_unassisted": 4,
+      "assisted_per100tokens": 1.765321473908357,
+      "unassisted_per100tokens": 1.0258117972860803,
+      "difference_per100tokens": 0.7395096766222766
+    },
+    {
+      "feature": "research_speech.conditional_phrase_candidate_count",
+      "task": "behavioral",
+      "n_assisted": 3,
+      "n_unassisted": 4,
+      "assisted_per100tokens": 0.2754717669803483,
+      "unassisted_per100tokens": 0.41615756885070404,
+      "difference_per100tokens": -0.14068580187035573
+    },
+    {
+      "feature": "research_speech.immediate_repetition_count",
+      "task": "case",
+      "n_assisted": 3,
+      "n_unassisted": 4,
+      "assisted_per100tokens": 0.0,
+      "unassisted_per100tokens": 0.0,
+      "difference_per100tokens": 0.0
+    },
+    {
+      "feature": "research_speech.immediate_repetition_count",
+      "task": "fermi",
+      "n_assisted": 3,
+      "n_unassisted": 4,
+      "assisted_per100tokens": 0.0,
+      "unassisted_per100tokens": 0.06766381766381767,
+      "difference_per100tokens": -0.06766381766381767
+    },
+    {
+      "feature": "research_speech.immediate_repetition_count",
+      "task": "logic",
+      "n_assisted": 3,
+      "n_unassisted": 4,
+      "assisted_per100tokens": 0.0,
+      "unassisted_per100tokens": 0.08169934640522876,
+      "difference_per100tokens": -0.08169934640522876
+    },
+    {
+      "feature": "research_speech.immediate_repetition_count",
+      "task": "behavioral",
+      "n_assisted": 3,
+      "n_unassisted": 4,
+      "assisted_per100tokens": 0.06385696040868453,
+      "unassisted_per100tokens": 0.07857590850703969,
+      "difference_per100tokens": -0.014718948098355153
+    }
+  ],
+  "gaze_case_influence": [
+    {
+      "omitted_participant": "none",
+      "omitted_alias": "none",
+      "n_assisted": 3,
+      "n_unassisted": 4,
+      "assisted_task_change": 3.9700235881477486,
+      "unassisted_task_change": 2.0387431007286683,
+      "difference": 1.9312804874190803
+    },
+    {
+      "omitted_participant": "P01",
+      "omitted_alias": "P01",
+      "n_assisted": 3,
+      "n_unassisted": 3,
+      "assisted_task_change": 3.9700235881477486,
+      "unassisted_task_change": 1.9343961787597495,
+      "difference": 2.035627409387999
+    },
+    {
+      "omitted_participant": "P02",
+      "omitted_alias": "P02",
+      "n_assisted": 2,
+      "n_unassisted": 4,
+      "assisted_task_change": 4.8576289368285925,
+      "unassisted_task_change": 2.0387431007286683,
+      "difference": 2.8188858360999243
+    },
+    {
+      "omitted_participant": "P03",
+      "omitted_alias": "P03",
+      "n_assisted": 3,
+      "n_unassisted": 3,
+      "assisted_task_change": 3.9700235881477486,
+      "unassisted_task_change": 2.5449581779528243,
+      "difference": 1.4250654101949243
+    },
+    {
+      "omitted_participant": "P04",
+      "omitted_alias": "P04",
+      "n_assisted": 2,
+      "n_unassisted": 4,
+      "assisted_task_change": 5.117056087824176,
+      "unassisted_task_change": 2.0387431007286683,
+      "difference": 3.078312987095508
+    },
+    {
+      "omitted_participant": "P05",
+      "omitted_alias": "P05",
+      "n_assisted": 2,
+      "n_unassisted": 4,
+      "assisted_task_change": 1.935385739790477,
+      "unassisted_task_change": 2.0387431007286683,
+      "difference": -0.10335736093819126
+    },
+    {
+      "omitted_participant": "P06",
+      "omitted_alias": "P06",
+      "n_assisted": 3,
+      "n_unassisted": 3,
+      "assisted_task_change": 3.9700235881477486,
+      "unassisted_task_change": 2.3744977368387747,
+      "difference": 1.5955258513089738
+    },
+    {
+      "omitted_participant": "P07",
+      "omitted_alias": "P07",
+      "n_assisted": 3,
+      "n_unassisted": 3,
+      "assisted_task_change": 3.9700235881477486,
+      "unassisted_task_change": 1.301120309363325,
+      "difference": 2.6689032787844233
+    }
+  ]
+}

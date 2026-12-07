@@ -1,0 +1,951 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          25
+        ]
+      ],
+      "date-time": "2026-09-25T23:38:16Z",
+      "timestamp": 1790379496319,
+      "version": "4.1.0"
+    },
+    "reference-count": 62,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2023-10-01T00:00:00Z",
+          "timestamp": 1696118400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2023-10-01T00:00:00Z",
+          "timestamp": 1696118400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              9,
+              21
+            ]
+          ],
+          "date-time": "2023-09-21T00:00:00Z",
+          "timestamp": 1695254400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100009160",
+        "name": "Universite Paul Sabatier",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100009160",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Acta Psychologica"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2023,
+          10
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.actpsy.2023.104041",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2023,
+          9,
+          26
+        ]
+      ],
+      "date-time": "2023-09-26T23:09:28Z",
+      "timestamp": 1695769768000
+    },
+    "page": "104041",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 13,
+    "special_numbering": "C",
+    "title": [
+      "Why and when do you look away when trying to remember? Gaze aversion as a marker of the attentional switch to the internal world during memory retrieval"
+    ],
+    "prefix": "10.1016",
+    "volume": "240",
+    "author": [
+      {
+        "given": "Anaïs",
+        "family": "Servais",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Noémie",
+        "family": "Préa",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Christophe",
+        "family": "Hurter",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Emmanuel J.",
+        "family": "Barbeau",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0005",
+        "doi-asserted-by": "crossref",
+        "first-page": "99",
+        "DOI": "10.1016/j.cognition.2017.06.021",
+        "article-title": "Just look away: Gaze aversions as an overt attentional disengagement mechanism",
+        "volume": "168",
+        "author": "Abeles",
+        "year": "2017",
+        "journal-title": "Cognition"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.actpsy.2023.104041_bb0010",
+        "doi-asserted-by": "crossref",
+        "first-page": "1363",
+        "DOI": "10.1016/j.neuropsychologia.2006.10.016",
+        "article-title": "Remembering the past and imagining the future: Common and distinct neural substrates during event construction and elaboration",
+        "volume": "45",
+        "author": "Addis",
+        "year": "2007",
+        "journal-title": "Neuropsychologia"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0015",
+        "series-title": "9th ACM/IEEE international conference on human-robot interaction (HRI)",
+        "first-page": "25",
+        "article-title": "Conversational gaze aversion for humanlike robots",
+        "author": "Andrist",
+        "year": "2014"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0020",
+        "series-title": "13th IEEE international conference on Automatic Face & Gesture Recognition",
+        "first-page": "59",
+        "article-title": "Openface 2.0: Facial behavior analysis toolkit",
+        "author": "Baltrusaitis",
+        "year": "2018"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0025",
+        "doi-asserted-by": "crossref",
+        "first-page": "172",
+        "DOI": "10.1111/j.1468-0017.1992.tb00203.x",
+        "article-title": "Reading the eyes: Evidence for the role of perception in the development of a theory of mind",
+        "volume": "7",
+        "author": "Baron-Cohen",
+        "year": "1992",
+        "journal-title": "Mind & Language"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0030",
+        "doi-asserted-by": "crossref",
+        "first-page": "243",
+        "DOI": "10.1111/j.2044-8309.1981.tb00493.x",
+        "article-title": "A further investigation of the cognitive interference hypothesis of gaze patterns during conversation",
+        "volume": "20",
+        "author": "Beattie",
+        "year": "1981",
+        "journal-title": "British Journal of Social Psychology"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0035",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.3389/fpsyg.2017.01092",
+        "article-title": "Eye behavior associated with internally versus externally directed cognition",
+        "volume": "8",
+        "author": "Benedek",
+        "year": "2017",
+        "journal-title": "Frontiers in Psychology"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.actpsy.2023.104041_bb0040",
+        "doi-asserted-by": "crossref",
+        "first-page": "1075",
+        "DOI": "10.1093/cercor/bhy014",
+        "article-title": "Eye movement reinstatement and neural reactivation during mental imagery",
+        "volume": "29",
+        "author": "Bone",
+        "year": "2019",
+        "journal-title": "Cerebral Cortex"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.actpsy.2023.104041_bb0045",
+        "doi-asserted-by": "crossref",
+        "first-page": "421",
+        "DOI": "10.1515/revneuro-2015-0053",
+        "article-title": "The mental time travel continuum: On the architecture, capacity, versatility and extension of the mental bridge into the past and future",
+        "volume": "27",
+        "author": "Breeden",
+        "year": "2016",
+        "journal-title": "Reviews in the Neurosciences"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0050",
+        "series-title": "d2-R: Test d’attention concentrée révisé",
+        "author": "Brickenkamp",
+        "year": "2015"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.actpsy.2023.104041_bb0055",
+        "doi-asserted-by": "crossref",
+        "first-page": "290",
+        "DOI": "10.1016/j.tics.2007.05.004",
+        "article-title": "The gateway hypothesis of rostral prefrontal cortex (area 10) function",
+        "volume": "11",
+        "author": "Burgess",
+        "year": "2007",
+        "journal-title": "Trends in Cognitive Sciences"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0060",
+        "doi-asserted-by": "crossref",
+        "first-page": "29",
+        "DOI": "10.1016/j.cortex.2021.07.005",
+        "article-title": "Neurophysiological indicators of internal attention: An fMRI–eye-tracking coregistration study",
+        "volume": "143",
+        "author": "Ceh",
+        "year": "2021",
+        "journal-title": "Cortex"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.actpsy.2023.104041_bb0065",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.18637/jss.v061.i06",
+        "article-title": "NbClust: An R package for determining the relevant number of clusters in a data set",
+        "volume": "61",
+        "author": "Charrad",
+        "year": "2014",
+        "journal-title": "Journal of Statistical Software"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0070",
+        "doi-asserted-by": "crossref",
+        "first-page": "82",
+        "DOI": "10.1016/j.neubiorev.2015.11.011",
+        "article-title": "Dissociating memory traces and scenario construction in mental time travel",
+        "volume": "60",
+        "author": "Cheng",
+        "year": "2016",
+        "journal-title": "Neuroscience and Biobehavioral Reviews"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0075",
+        "doi-asserted-by": "crossref",
+        "first-page": "73",
+        "DOI": "10.1146/annurev.psych.093008.100427",
+        "article-title": "A taxonomy of external and internal attention",
+        "volume": "62",
+        "author": "Chun",
+        "year": "2011",
+        "journal-title": "Annual Reviews of Psychology"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.actpsy.2023.104041_bb0080",
+        "doi-asserted-by": "crossref",
+        "first-page": "1828",
+        "DOI": "10.1016/j.neuropsychologia.2008.03.022",
+        "article-title": "Top-down and bottom-up attention to memory: A hypothesis (AtoM) on the role of the posterior parietal cortex in memory retrieval",
+        "volume": "46",
+        "author": "Ciaramelli",
+        "year": "2008",
+        "journal-title": "Neuropsychologia"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.actpsy.2023.104041_bb0085",
+        "doi-asserted-by": "crossref",
+        "first-page": "222",
+        "DOI": "10.1017/S1355617708080260",
+        "article-title": "Cognitive complaint in mild cognitive impairment and Alzheimer's disease",
+        "volume": "14",
+        "author": "Clément",
+        "year": "2008",
+        "journal-title": "Journal of the International Neuropsychological Society"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.actpsy.2023.104041_bb0090",
+        "doi-asserted-by": "crossref",
+        "first-page": "217",
+        "DOI": "10.1093/cercor/bhm048",
+        "article-title": "The spatiotemporal dynamics of autobiographical memory: Neural correlates of recall, emotional intensity, and reliving",
+        "volume": "18",
+        "author": "Daselaar",
+        "year": "2008",
+        "journal-title": "Cerebral Cortex"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.actpsy.2023.104041_bb0095",
+        "doi-asserted-by": "crossref",
+        "first-page": "10022",
+        "DOI": "10.1038/s41598-020-65705-7",
+        "article-title": "A cognitive profile of multi-sensory imagery, memory and dreaming in aphantasia",
+        "volume": "10",
+        "author": "Dawes",
+        "year": "2020",
+        "journal-title": "Scientific Reports"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0100",
+        "first-page": "8",
+        "article-title": "A critical review of past research into the neuro-linguistic programming eye-accessing cues model",
+        "volume": "1",
+        "author": "Diamantopoulos",
+        "year": "2009",
+        "journal-title": "Current Research in NLP"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0105",
+        "doi-asserted-by": "crossref",
+        "first-page": "321",
+        "DOI": "10.1016/j.neuropsychologia.2014.05.024",
+        "article-title": "A framework for understanding the relationship between externally and internally directed cognition",
+        "volume": "62",
+        "author": "Dixon",
+        "year": "2014",
+        "journal-title": "Neuropsychologia"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.actpsy.2023.104041_bb0110",
+        "doi-asserted-by": "crossref",
+        "first-page": "438",
+        "DOI": "10.1037/0012-1649.38.3.438",
+        "article-title": "Development of gaze aversion as disengagement from visual information",
+        "volume": "38",
+        "author": "Doherty-Sneddon",
+        "year": "2002",
+        "journal-title": "Developmental Psychology"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.actpsy.2023.104041_bb0115",
+        "doi-asserted-by": "crossref",
+        "first-page": "727",
+        "DOI": "10.3758/BF03195338",
+        "article-title": "Gaze aversion: A response to cognitive or social difficulty?",
+        "volume": "33",
+        "author": "Doherty-Sneddon",
+        "year": "2005",
+        "journal-title": "Memory & Cognition"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.actpsy.2023.104041_bb0120",
+        "doi-asserted-by": "crossref",
+        "first-page": "96",
+        "DOI": "10.1177/0963721412436810",
+        "article-title": "Why do people move their eyes when they think?",
+        "volume": "21",
+        "author": "Ehrlichman",
+        "year": "2012",
+        "journal-title": "Current Directions in Psychological Science"
+      },
+      {
+        "issue": "27",
+        "key": "10.1016/j.actpsy.2023.104041_bb0125",
+        "doi-asserted-by": "crossref",
+        "first-page": "9673",
+        "DOI": "10.1073/pnas.0504136102",
+        "article-title": "The human brain is intrinsically organized into dynamic, anticorrelated functional networks",
+        "volume": "102",
+        "author": "Fox",
+        "year": "2005",
+        "journal-title": "Proceedings of the National Academy of Sciences of the United States of America"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.actpsy.2023.104041_bb0130",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1371/journal.pone.0256463",
+        "article-title": "Adapting the coordination of eyes and head to differences in task and environment during fully-mobile visual exploration",
+        "volume": "16",
+        "author": "Franchak",
+        "year": "2021",
+        "journal-title": "PLoS One"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.actpsy.2023.104041_bb0135",
+        "doi-asserted-by": "crossref",
+        "first-page": "651",
+        "DOI": "10.3758/BF03211385",
+        "article-title": "Averting the gaze disengages the environment and facilitates remembering",
+        "volume": "26",
+        "author": "Glenberg",
+        "year": "1998",
+        "journal-title": "Memory & Cognition"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0140",
+        "doi-asserted-by": "crossref",
+        "first-page": "1367",
+        "DOI": "10.1093/brain/122.7.1367",
+        "article-title": "Right prefrontal cortex and episodic memory retrieval: A functional MRI test of the monitoring hypothesis",
+        "volume": "122",
+        "author": "Henson",
+        "year": "1999",
+        "journal-title": "Brain: A Journal of Neurology"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0145",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1016/j.visres.2019.01.004",
+        "article-title": "Do pupil-based binocular video eye trackers reliably measure vergence?",
+        "volume": "156",
+        "author": "Hooge",
+        "year": "2019",
+        "journal-title": "Vision Research"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0150",
+        "series-title": "MM 2019 - proceedings of the 27th ACM international conference on multimedia",
+        "first-page": "2254",
+        "article-title": "Moment-to-moment detection of internal thought during video viewing from eye vergence behaviour",
+        "author": "Huang",
+        "year": "2019"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0155",
+        "series-title": "Proceedings of the 38th annual meeting of the Cognitive Science Society, Recognizing and Representing Events, CogSci 2016, Philadelphia, PA, USA, August 10-13, 2016",
+        "first-page": "253",
+        "article-title": "Blink durations reflect mind wandering during reading",
+        "author": "Huette",
+        "year": "2016"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0160",
+        "doi-asserted-by": "crossref",
+        "first-page": "208",
+        "DOI": "10.1016/j.neuropsychologia.2017.09.020",
+        "article-title": "Dynamic changes in large-scale functional network organization during autobiographical memory retrieval",
+        "volume": "110",
+        "author": "Inman",
+        "year": "2018",
+        "journal-title": "Neuropsychologia"
+      },
+      {
+        "issue": "1976",
+        "key": "10.1016/j.actpsy.2023.104041_bb0165",
+        "first-page": "20220964",
+        "article-title": "Eye-movement replay supports episodic remembering",
+        "volume": "289",
+        "author": "Johansson",
+        "year": "2022",
+        "journal-title": "Proceedings. Biological Sciences"
+      },
+      {
+        "issue": "4034",
+        "key": "10.1016/j.actpsy.2023.104041_bb0170",
+        "doi-asserted-by": "crossref",
+        "first-page": "539",
+        "DOI": "10.1126/science.176.4034.539",
+        "article-title": "Eye and head turning indicates cerebral lateralization",
+        "volume": "176",
+        "author": "Kinsbourne",
+        "year": "1972",
+        "journal-title": "Science"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0175",
+        "series-title": "Looking and acting: Vision and eye movements in natural behaviour",
+        "author": "Land",
+        "year": "2009"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.actpsy.2023.104041_bb0180",
+        "doi-asserted-by": "crossref",
+        "first-page": "231",
+        "DOI": "10.1080/09658211.2018.1501068",
+        "article-title": "Don’t stare, unless you don’t want to remember: Maintaining fixation compromises autobiographical memory retrieval",
+        "volume": "27",
+        "author": "Lenoble",
+        "year": "2019",
+        "journal-title": "Memory"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.actpsy.2023.104041_bb0185",
+        "doi-asserted-by": "crossref",
+        "first-page": "553",
+        "DOI": "10.1348/000712608X371762",
+        "article-title": "Effects of gaze-aversion on visual-spatial imagination",
+        "volume": "100",
+        "author": "Markson",
+        "year": "2009",
+        "journal-title": "British Journal of Psychology"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.actpsy.2023.104041_bb0190",
+        "doi-asserted-by": "crossref",
+        "first-page": "314",
+        "DOI": "10.3758/s13428-011-0168-7",
+        "article-title": "OpenSesame: An open-source, graphical experiment builder for the social sciences",
+        "volume": "44",
+        "author": "Mathôt",
+        "year": "2012",
+        "journal-title": "Behavior Research Methods"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.actpsy.2023.104041_bb0195",
+        "doi-asserted-by": "crossref",
+        "first-page": "717",
+        "DOI": "10.1177/0022022106292079",
+        "article-title": "Cultural display rules drive eye gaze during thinking",
+        "volume": "37",
+        "author": "McCarthy",
+        "year": "2006",
+        "journal-title": "Journal of Cross-Cultural Psychology"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.actpsy.2023.104041_bb0200",
+        "doi-asserted-by": "crossref",
+        "first-page": "1297",
+        "DOI": "10.1093/cercor/bht324",
+        "article-title": "Functional and effective hippocampal-neocortical connectivity during construction and elaboration of autobiographical memory retrieval",
+        "volume": "25",
+        "author": "McCormick",
+        "year": "2015",
+        "journal-title": "Cerebral Cortex"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.actpsy.2023.104041_bb0205",
+        "doi-asserted-by": "crossref",
+        "first-page": "210",
+        "DOI": "10.1016/j.bandc.2010.07.014",
+        "article-title": "Why do we move our eyes while trying to remember? The relationship between non-visual gaze patterns and memory",
+        "volume": "74",
+        "author": "Micic",
+        "year": "2010",
+        "journal-title": "Brain and Cognition"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.actpsy.2023.104041_bb0210",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1371/journal.pone.0092284",
+        "article-title": "Why do we move our head to look at an object in our peripheral region? Lateral viewing interferes with attentive search",
+        "volume": "9",
+        "author": "Nakashima",
+        "year": "2014",
+        "journal-title": "PLoS One"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.actpsy.2023.104041_bb0215",
+        "doi-asserted-by": "crossref",
+        "first-page": "314",
+        "DOI": "10.1007/s10979-007-9109-5",
+        "article-title": "How can we help witnesses to remember more? It’s an (eyes) open and shut case",
+        "volume": "32",
+        "author": "Perfect",
+        "year": "2008",
+        "journal-title": "Law and Human Behavior"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.actpsy.2023.104041_bb0220",
+        "doi-asserted-by": "crossref",
+        "first-page": "763",
+        "DOI": "10.3758/s13428-021-01657-8",
+        "article-title": "Gaze-angle dependency of pupil-size measurements in head-mounted eye tracking",
+        "volume": "54",
+        "author": "Petersch",
+        "year": "2022",
+        "journal-title": "Behavior Research Methods"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.actpsy.2023.104041_bb0225",
+        "first-page": "1",
+        "article-title": "La mémoire autobiographique: Théorie et pratique en neuropsychologie",
+        "volume": "27",
+        "author": "Piolino",
+        "year": "2006",
+        "journal-title": "Revue Québécoise de Psychologie"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0230",
+        "doi-asserted-by": "crossref",
+        "first-page": "7",
+        "DOI": "10.1016/j.actpsy.2004.10.012",
+        "article-title": "Why your “head is in the clouds” during thinking: The relationship between cognition and upper space",
+        "volume": "118",
+        "author": "Previc",
+        "year": "2005",
+        "journal-title": "Acta Psychologica"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0235",
+        "doi-asserted-by": "crossref",
+        "first-page": "247",
+        "DOI": "10.7202/1051231ar",
+        "article-title": "La synergologie révisée par les pairs, analyse d'une publication",
+        "volume": "39",
+        "author": "Rochat",
+        "year": "2018",
+        "journal-title": "Revue Québécoise de Psychologie"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0240",
+        "doi-asserted-by": "crossref",
+        "first-page": "161",
+        "DOI": "10.3389/fpsyg.2016.00161",
+        "article-title": "Looking for creativity: Where do we look when we look for new ideas?",
+        "volume": "7",
+        "author": "Salvi",
+        "year": "2016",
+        "journal-title": "Frontiers in Psychology"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.actpsy.2023.104041_bb0245",
+        "doi-asserted-by": "crossref",
+        "first-page": "920",
+        "DOI": "10.3758/MC.36.5.920",
+        "article-title": "Involuntary autobiographical memories in and outside the laboratory: How different are they from voluntary autobiographical memories?",
+        "volume": "36",
+        "author": "Schlagman",
+        "year": "2008",
+        "journal-title": "Memory & Cognition"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0250",
+        "doi-asserted-by": "crossref",
+        "first-page": "1063228",
+        "DOI": "10.3389/fpsyg.2022.1063228",
+        "article-title": "Gaze direction as facial cue of memory retrieval state",
+        "volume": "13",
+        "author": "Servais",
+        "year": "2022",
+        "journal-title": "Frontiers in Psychology"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0255",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3758/s13423-023-02270-w",
+        "article-title": "Attentional switch to memory: An early and critical phase of the cognitive cascade allowing autobiographical memory retrieval",
+        "author": "Servais",
+        "year": "2023",
+        "journal-title": "Psychonomic Bulletin & Review"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0260",
+        "series-title": "Proceedings of the 1st international conference on cognitive aircraft systems - ICCAS",
+        "first-page": "24",
+        "article-title": "Can we use EOG to identify when attention switches away from the outside world to focus on our mental thoughts?",
+        "author": "Servais",
+        "year": "2023"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0265",
+        "first-page": "2",
+        "article-title": "A new protocol to study mind-wandering for air traffic controllers: A pilot study",
+        "author": "Servais",
+        "year": "2023",
+        "journal-title": "Aviation Psychology and Applied Human Factors"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0270",
+        "doi-asserted-by": "crossref",
+        "first-page": "135",
+        "DOI": "10.1111/nyas.12189",
+        "article-title": "The development of mental scenario building and episodic foresight",
+        "volume": "1296",
+        "author": "Suddendorf",
+        "year": "2013",
+        "journal-title": "Annals of the New York Academy of Sciences"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.actpsy.2023.104041_bb0275",
+        "doi-asserted-by": "crossref",
+        "first-page": "330",
+        "DOI": "10.1016/j.tics.2012.05.001",
+        "article-title": "Neural correlates of establishing, maintaining, and switching brain states",
+        "volume": "16",
+        "author": "Tang",
+        "year": "2012",
+        "journal-title": "Trends in Cognitive Sciences"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0280",
+        "first-page": "1",
+        "article-title": "Episodic memory: From mind to brain",
+        "volume": "53",
+        "author": "Tulving",
+        "year": "2002",
+        "journal-title": "Annual Reviews"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0285",
+        "series-title": "Un questionnaire d’auto-évaluation de la mémoire (QAM)",
+        "author": "Van der Linden",
+        "year": "1989"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.actpsy.2023.104041_bb0290",
+        "doi-asserted-by": "crossref",
+        "first-page": "1253",
+        "DOI": "10.3758/s13421-011-0098-8",
+        "article-title": "Eye closure helps memory by reducing cognitive load and enhancing visualisation",
+        "volume": "39",
+        "author": "Vredeveldt",
+        "year": "2011",
+        "journal-title": "Memory & Cognition"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0295",
+        "doi-asserted-by": "crossref",
+        "first-page": "165",
+        "DOI": "10.1016/j.concog.2017.06.009",
+        "article-title": "Looking for ideas: Eye behavior during goal-directed internally focused cognition",
+        "volume": "53",
+        "author": "Walcher",
+        "year": "2017",
+        "journal-title": "Consciousness and Cognition"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.actpsy.2023.104041_bb0300",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1371/journal.pone.0040259",
+        "article-title": "The eyes don’t have it: Lie detection and neuro-linguistic programming",
+        "volume": "7",
+        "author": "Wiseman",
+        "year": "2012",
+        "journal-title": "PLoS One"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.actpsy.2023.104041_bb0305",
+        "doi-asserted-by": "crossref",
+        "first-page": "21",
+        "DOI": "10.3390/vision3020021",
+        "article-title": "Eye movements actively reinstate spatiotemporal mnemonic content",
+        "volume": "3",
+        "author": "Wynn",
+        "year": "2019",
+        "journal-title": "Vision"
+      },
+      {
+        "key": "10.1016/j.actpsy.2023.104041_bb0310",
+        "doi-asserted-by": "crossref",
+        "first-page": "378",
+        "DOI": "10.1016/j.cortex.2015.05.019",
+        "article-title": "Lives without imagery - congenital aphantasia",
+        "volume": "73",
+        "author": "Zeman",
+        "year": "2015",
+        "journal-title": "Cortex"
+      }
+    ],
+    "container-title": [
+      "Acta Psychologica"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0001691823002172?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0001691823002172?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          11
+        ]
+      ],
+      "date-time": "2025-09-11T00:04:51Z",
+      "timestamp": 1757549091000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0001691823002172"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          10
+        ]
+      ]
+    },
+    "references-count": 62,
+    "alternative-id": [
+      "S0001691823002172"
+    ],
+    "URL": "https://doi.org/10.1016/j.actpsy.2023.104041",
+    "relation": {},
+    "ISSN": [
+      "0001-6918"
+    ],
+    "issn-type": [
+      {
+        "value": "0001-6918",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          10
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Why and when do you look away when trying to remember? Gaze aversion as a marker of the attentional switch to the internal world during memory retrieval",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Acta Psychologica",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.actpsy.2023.104041",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2023 The Authors. Published by Elsevier B.V.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "104041"
+  }
+}

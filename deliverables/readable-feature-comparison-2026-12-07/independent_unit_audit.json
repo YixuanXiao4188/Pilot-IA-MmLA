@@ -1,0 +1,149 @@
+{
+  "schema": "independent-readable-unit-audit-v1",
+  "status": "pass",
+  "checked_utc": "2026-12-07T16:01:22.674386+00:00",
+  "scope": "Display-only conversion of all79 primary source rows, both group means, differences, missingness, source metadata/inference preservation, CSV/JSON/Markdown agreement and two separately labeled posthoc token-rate displays. No models were fitted by this audit.",
+  "independent_implementation": "Handwritten stdlib validator; did not import or invoke readable_feature_comparison.display_policy/build/fmt.",
+  "validator_sha256": "6b39a8dbba681552cbbe3858b919d201691512af10bb181dc891f2a5fe22938f",
+  "checks": {
+    "field_level_units_and_positive_scales": 79,
+    "scaled_group_value_and_display": 158,
+    "scaled_differences": 79,
+    "unchanged_support_and_coverage": 474,
+    "unchanged_definition_or_inference": 474,
+    "unchanged_exact_p_and_prediction_score": 79,
+    "evidence_and_support_labels": 79,
+    "readme_table_rows_match_json_csv": 79,
+    "unit_interpretation_notes_and_posthoc_separation": 6,
+    "supplementary_token_rate_display": 2
+  },
+  "evidence_counts": {
+    "无测值，不能评价": 13,
+    "当前未见预测证据": 47,
+    "探索候选，未确认": 2,
+    "人数不全，预测待评": 14,
+    "稀少事件线索，未确认": 1,
+    "质量项，不作行为判别": 2
+  },
+  "numeric_group_pairs": 66,
+  "missing_group_pairs_preserved": 13,
+  "nonzero_group_values_not_rounded_to_zero": 129,
+  "partial_support_fields": [
+    {
+      "field": "research_speech.filled_pause_duration_median_s",
+      "assisted_people": 3,
+      "unassisted_people": 3,
+      "observed_windows": 88
+    },
+    {
+      "field": "research_speech.filled_pause_following_silence_median_s",
+      "assisted_people": 3,
+      "unassisted_people": 3,
+      "observed_windows": 62
+    },
+    {
+      "field": "research_speech.filled_pause_preceding_silence_median_s",
+      "assisted_people": 3,
+      "unassisted_people": 3,
+      "observed_windows": 61
+    },
+    {
+      "field": "research_speech.matched_prompt_to_first_token_s",
+      "assisted_people": 3,
+      "unassisted_people": 2,
+      "observed_windows": 25
+    },
+    {
+      "field": "research_speech.matched_prompt_to_vocalization_s",
+      "assisted_people": 3,
+      "unassisted_people": 3,
+      "observed_windows": 26
+    },
+    {
+      "field": "research_speech.repair_resumption_gap_median_s",
+      "assisted_people": 1,
+      "unassisted_people": 2,
+      "observed_windows": 5
+    },
+    {
+      "field": "research_visual.posture_relative_hold_count",
+      "assisted_people": 2,
+      "unassisted_people": 3,
+      "observed_windows": 324
+    },
+    {
+      "field": "research_visual.posture_relative_hold_fraction",
+      "assisted_people": 2,
+      "unassisted_people": 3,
+      "observed_windows": 324
+    },
+    {
+      "field": "research_visual.posture_relative_release_count",
+      "assisted_people": 2,
+      "unassisted_people": 3,
+      "observed_windows": 324
+    },
+    {
+      "field": "research_visual.projected_chin_support_count",
+      "assisted_people": 2,
+      "unassisted_people": 4,
+      "observed_windows": 82
+    },
+    {
+      "field": "research_visual.projected_chin_support_fraction",
+      "assisted_people": 2,
+      "unassisted_people": 4,
+      "observed_windows": 82
+    },
+    {
+      "field": "research_visual.projected_near_face_count",
+      "assisted_people": 2,
+      "unassisted_people": 4,
+      "observed_windows": 106
+    },
+    {
+      "field": "research_visual.projected_near_face_fraction",
+      "assisted_people": 2,
+      "unassisted_people": 4,
+      "observed_windows": 106
+    },
+    {
+      "field": "research_visual.upperbody_relative_hold_fraction",
+      "assisted_people": 2,
+      "unassisted_people": 3,
+      "observed_windows": 326
+    }
+  ],
+  "rare_display_controls": {
+    "research_speech.repair_cue_candidate_count": [
+      "0.0694",
+      "0.51"
+    ],
+    "research_visual.posture_relative_hold_count": [
+      "0",
+      "0.0617"
+    ]
+  },
+  "source_and_table_hashes": {
+    "$PROJECT_ROOT/deliverables/direct-feature-assistance-2026-12-07/feature_associations.csv": "e7327f6fe6728080f8b6f65cac7e2d0a4537bc6e86bbf0146853939303798ad1",
+    "$PROJECT_ROOT/deliverables/readable-feature-comparison-2026-12-07/display_policy.json": "621ce3c7a7b0eda1fb63499c486f81840e6f8a96af97d25fd569ea9e2b91cf70",
+    "$PROJECT_ROOT/deliverables/readable-feature-comparison-2026-12-07/all_features_readable.json": "e9a113c049f0a5ea288dd30f156dd68872f33215b05271950e6b792606f1f0a4",
+    "$PROJECT_ROOT/deliverables/readable-feature-comparison-2026-12-07/all_features_readable.csv": "9c6a4b25be6c5dafec042d1d75c240119a98f3b8e53ad2fd7188f6422cd3153c",
+    "$PROJECT_ROOT/analysis/pilot_features/readable_feature_comparison.py": "a30f7714b71a8bf76556c02467e30702c05dd5ed3ad1b4ad146d9813ab484f2b"
+  },
+  "supplementary_native_results_sha256": "25dd8a4c84dcceec0e90d220d5a70523d161e62a18fd6db9add1bdccb965f504",
+  "readme_audited_main_table_sha256": "ac404f777cbe833c6c6cb66486bd6f9116f115893cf660950266662b0336aae1",
+  "readme_audited_snapshot_sha256": "974739ff1ad522639caaf2979491ccfd722b69aaef8d0c142e056d8d34c24113",
+  "readme_scope_note": "Unit notes, 79-row table and token supplement checked at captured snapshot. Later narrative additions require their own review and do not change the bound CSV/JSON table.",
+  "resolved_findings": [
+    "Removed three embedded per100-token labels when values/unit are per1000 tokens.",
+    "All14 partial-support labels now include observed window counts and A/U people.",
+    "Rare nonzero counts .0617/.0694 are preserved.",
+    "Negative dBFS median and positive dB range are correctly distinguished."
+  ],
+  "limitations": [
+    "Display conversions do not establish behavioral validity, prediction generalization or causal assistance effects.",
+    "Equivalent10-minute counts are linear rescalings, not pooled actual event totals.",
+    "Conditional event opportunities and incomplete participant support remain unchanged."
+  ]
+}

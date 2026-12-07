@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          6
+        ]
+      ],
+      "date-time": "2026-12-06T11:12:35Z",
+      "timestamp": 1796555555938,
+      "version": "4.11.3"
+    },
+    "reference-count": 0,
+    "publisher": "American Psychological Association (APA)",
+    "issue": "4",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Psychological Review"
+    ],
+    "DOI": "10.1037/0033-295x.87.4.329",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2006,
+          6,
+          9
+        ]
+      ],
+      "date-time": "2006-06-09T05:53:16Z",
+      "timestamp": 1149832396000
+    },
+    "page": "329-354",
+    "source": "Crossref",
+    "is-referenced-by-count": 2977,
+    "title": [
+      "A theory of reading: From eye fixations to comprehension."
+    ],
+    "prefix": "10.1037",
+    "volume": "87",
+    "author": [
+      {
+        "given": "Marcel A.",
+        "family": "Just",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Patricia A.",
+        "family": "Carpenter",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "15",
+    "published-online": {
+      "date-parts": [
+        [
+          1980
+        ]
+      ]
+    },
+    "container-title": [
+      "Psychological Review"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "http://psycnet.apa.org/journals/rev/87/4/329.pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2024,
+          2,
+          6
+        ]
+      ],
+      "date-time": "2024-02-06T16:27:26Z",
+      "timestamp": 1707236846000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://doi.apa.org/doi/10.1037/0033-295X.87.4.329"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          1980
+        ]
+      ]
+    },
+    "references-count": 0,
+    "aliases": [
+      "10.1037//0033-295x.87.4.329",
+      "10.1037//0033-295x.87.4.329"
+    ],
+    "journal-issue": {
+      "issue": "4",
+      "published-online": {
+        "date-parts": [
+          [
+            1980
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "1980-27123-001",
+      "7413885"
+    ],
+    "URL": "https://doi.org/10.1037/0033-295x.87.4.329",
+    "relation": {},
+    "ISSN": [
+      "1939-1471",
+      "0033-295X"
+    ],
+    "issn-type": [
+      {
+        "value": "1939-1471",
+        "type": "electronic"
+      },
+      {
+        "value": "0033-295X",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          1980
+        ]
+      ]
+    }
+  }
+}

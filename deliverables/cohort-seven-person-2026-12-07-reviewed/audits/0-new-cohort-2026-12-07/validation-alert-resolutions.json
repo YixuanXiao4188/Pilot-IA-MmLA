@@ -1,0 +1,219 @@
+[
+  {
+    "resolved_utc": "2026-12-07T12:26:23.923351+00:00",
+    "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/ACD3C3A0-2C7D-4860-B1E0-168BA7B8EF2E/extraction.json",
+    "unchanged_receipt_sha256": "a8af213fd1ecd60a0c92fdcea2fbf69716b23d0cb3256160ec179a34a8691a93",
+    "admission_policy": "successful-raw-inference-with-selected-region-word-boundary-v1",
+    "original_validation_record": {
+      "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/ACD3C3A0-2C7D-4860-B1E0-168BA7B8EF2E/extraction.json",
+      "receipt_sha256": "a8af213fd1ecd60a0c92fdcea2fbf69716b23d0cb3256160ec179a34a8691a93",
+      "source_group_label": "P04",
+      "response_id": "ACD3C3A0-2C7D-4860-B1E0-168BA7B8EF2E",
+      "validated_utc": "2026-12-07T12:20:01.150110+00:00",
+      "validation": "validation_failed",
+      "literal_statuses": {
+        "visual": "complete",
+        "openface": "ok",
+        "audio": "complete",
+        "visual_events": "complete",
+        "openface_summaries": "ok",
+        "acoustics": "complete",
+        "language": "partial",
+        "research": "complete",
+        "asr_status": "complete",
+        "vad_status": "complete",
+        "pitch_status": "complete",
+        "all_content.visual_events": "complete",
+        "all_content.openface_summaries": "ok",
+        "all_content.acoustics": "complete",
+        "all_content.language": "complete"
+      },
+      "participant_id": "P04",
+      "source_sha256": "b61d527bd7543382d4d080eb09bd1a5b06d12423766b8c15d3c9c74e64d1030f",
+      "role": "interview",
+      "question_id": "fermi-01",
+      "code_fingerprint": "e3d30015f661b964ddce9265b89343bd35fce130082da52646a6a4873cd6b691",
+      "original_suite_steps_finished": false,
+      "declared_asr_language": "en",
+      "timed_word_count": 154,
+      "untimed_word_count": 0,
+      "validation_error": "ValueError: Partial derivation reuse requires successful ASR with preserved untimed words"
+    },
+    "original_alerts": [
+      {
+        "utc": "2026-12-07T12:20:01.153331+00:00",
+        "reason": "Raw suite is partial outside known successful untimed-ASR case",
+        "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/ACD3C3A0-2C7D-4860-B1E0-168BA7B8EF2E/extraction.json"
+      },
+      {
+        "utc": "2026-12-07T12:20:01.190180+00:00",
+        "reason": "ValueError: Partial derivation reuse requires successful ASR with preserved untimed words",
+        "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/ACD3C3A0-2C7D-4860-B1E0-168BA7B8EF2E/extraction.json"
+      }
+    ],
+    "validator_code_fingerprint": "28025a1069d2555c8c650f2871783b01df3ce24fa119a9f62fbadd1fb8057ab6",
+    "admission_evidence": {
+      "policy": "successful-raw-inference-with-selected-region-word-boundary-v1",
+      "original_suite_steps_finished": false,
+      "original_partial_components": [
+        "language"
+      ],
+      "raw_engines_completed": true,
+      "source_asr_status": "complete",
+      "original_flags_and_artifacts_unchanged": true,
+      "selected_region_boundary_word_count": 1,
+      "selected_region_boundary_count_independently_recomputed": true,
+      "full_source_research_was_complete": true,
+      "measurement_policy": "Re-derive full-source research features from sealed raw artifacts; preserve original selected-region exclusions and untimed-word uncertainty. No word times are imputed."
+    },
+    "resolution": "Revalidated sealed original artifacts under explicitly reviewed boundary-uncertainty policy; raw status/flags/bytes unchanged."
+  },
+  {
+    "resolved_utc": "2026-12-07T12:46:00.078753+00:00",
+    "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/C8CF761F-6F2A-4421-8A05-1C92B686C057/extraction.json",
+    "unchanged_receipt_sha256": "c36331c7890b7248c22d506459b46cbbe56883c37f78aa0caa09e27fbebaa4a4",
+    "admission_policy": "successful-raw-inference-with-no-full-window-v1",
+    "original_validation_record": {
+      "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/C8CF761F-6F2A-4421-8A05-1C92B686C057/extraction.json",
+      "receipt_sha256": "c36331c7890b7248c22d506459b46cbbe56883c37f78aa0caa09e27fbebaa4a4",
+      "source_group_label": "P04",
+      "response_id": "C8CF761F-6F2A-4421-8A05-1C92B686C057",
+      "validated_utc": "2026-12-07T12:45:13.094247+00:00",
+      "validation": "validation_failed",
+      "literal_statuses": {
+        "visual": "complete",
+        "openface": "ok",
+        "audio": "complete",
+        "visual_events": "complete",
+        "openface_summaries": "ok",
+        "acoustics": "complete",
+        "language": "unavailable",
+        "research": "partial",
+        "asr_status": "insufficient_speech",
+        "vad_status": "complete",
+        "pitch_status": "complete",
+        "all_content.visual_events": "complete",
+        "all_content.openface_summaries": "ok",
+        "all_content.acoustics": "complete",
+        "all_content.language": "unavailable"
+      },
+      "participant_id": "P04",
+      "source_sha256": "5b415f0d27440846025274057e3fa02b86eb9c0ae8b9b58b021173ef63710891",
+      "role": "interview",
+      "question_id": "fermi-03",
+      "code_fingerprint": "e3d30015f661b964ddce9265b89343bd35fce130082da52646a6a4873cd6b691",
+      "original_suite_steps_finished": false,
+      "declared_asr_language": null,
+      "timed_word_count": null,
+      "untimed_word_count": null,
+      "validation_error": "ValueError: No-full-window admission requires sealed source duration below five seconds"
+    },
+    "original_alerts": [
+      {
+        "utc": "2026-12-07T12:29:24.332990+00:00",
+        "reason": "Unexpected literal ASR status: insufficient_speech",
+        "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/C8CF761F-6F2A-4421-8A05-1C92B686C057/extraction.json"
+      },
+      {
+        "utc": "2026-12-07T12:29:24.361651+00:00",
+        "reason": "ValueError: Partial derivation reuse requires successful ASR with preserved untimed words",
+        "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/C8CF761F-6F2A-4421-8A05-1C92B686C057/extraction.json"
+      },
+      {
+        "utc": "2026-12-07T12:45:13.356196+00:00",
+        "reason": "Unexpected literal ASR status: insufficient_speech",
+        "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/C8CF761F-6F2A-4421-8A05-1C92B686C057/extraction.json"
+      },
+      {
+        "utc": "2026-12-07T12:45:13.363757+00:00",
+        "reason": "ValueError: No-full-window admission requires sealed source duration below five seconds",
+        "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/C8CF761F-6F2A-4421-8A05-1C92B686C057/extraction.json"
+      }
+    ],
+    "validator_code_fingerprint": "b5d921714847338bc5ead41b235b94caabaf2725e2e4b3fea9ef098f80ea3a16",
+    "validator_module_sha256": "92ac58d0995dfd59a7f14101d58fec781f872d43baedcdf30b093b90a53fa901",
+    "admission_evidence": {
+      "policy": "successful-raw-inference-with-no-full-window-v1",
+      "original_suite_steps_finished": false,
+      "original_partial_components": [
+        "all_content.language",
+        "language",
+        "research"
+      ],
+      "raw_engines_completed": true,
+      "source_asr_status": "insufficient_speech",
+      "asr_executed": false,
+      "original_flags_and_artifacts_unchanged": true,
+      "sealed_duration_seconds": 2.935354,
+      "detected_speech_seconds": 0.4159999999999999,
+      "empty_window_grid": true,
+      "measurement_policy": "Retain physical source measurements and original unavailable language status. No full five-second ML window, label or probability is fabricated."
+    },
+    "resolution": "Revalidated sealed original artifacts under the explicitly recorded strict reuse policy; raw status/flags/bytes unchanged. No completed-ASR or ML-window claim is added."
+  },
+  {
+    "resolved_utc": "2026-12-07T13:23:30.521590+00:00",
+    "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/B480614D-2852-430A-89F9-89CD0E0B1525/extraction.json",
+    "new_canonical_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/B480614D-2852-430A-89F9-89CD0E0B1525/attempts/audio-recovery/extraction.json",
+    "policy": "superseded-by-sealed-audio-only-recovery-v1",
+    "original_validation_record": {
+      "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/B480614D-2852-430A-89F9-89CD0E0B1525/extraction.json",
+      "receipt_sha256": "fb920722ec6830f9fd68c69674911180659a51b58d3b470387bed32a885d9d3f",
+      "source_group_label": "P01",
+      "response_id": "B480614D-2852-430A-89F9-89CD0E0B1525",
+      "validated_utc": "2026-12-07T13:05:33.024297+00:00",
+      "validation": "validation_failed",
+      "literal_statuses": {
+        "visual": "complete",
+        "openface": "ok",
+        "audio": "unavailable",
+        "visual_events": "complete",
+        "openface_summaries": "ok",
+        "acoustics": "unavailable",
+        "language": "unavailable",
+        "research": "partial",
+        "asr_status": "not_run",
+        "vad_status": "not_run",
+        "pitch_status": "not_run",
+        "all_content.visual_events": "complete",
+        "all_content.openface_summaries": "ok",
+        "all_content.acoustics": "unavailable",
+        "all_content.language": "unavailable"
+      },
+      "participant_id": "P01",
+      "source_sha256": "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2",
+      "role": "interview",
+      "question_id": "logic-02",
+      "code_fingerprint": "73b4282e8fe8680afbfc6d3d896087ea93538889802cf6c06044533888ee94ec",
+      "original_suite_steps_finished": false,
+      "declared_asr_language": null,
+      "timed_word_count": null,
+      "untimed_word_count": null,
+      "validation_error": "ValueError: Research reuse requires original completion and source/code stability: extractors_completed"
+    },
+    "original_alerts": [
+      {
+        "utc": "2026-12-07T13:04:47.962585+00:00",
+        "reason": "Unexpected literal ASR status: not_run",
+        "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/B480614D-2852-430A-89F9-89CD0E0B1525/extraction.json"
+      },
+      {
+        "utc": "2026-12-07T13:04:47.962878+00:00",
+        "reason": "ValueError: Research reuse requires original completion and source/code stability: extractors_completed",
+        "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/B480614D-2852-430A-89F9-89CD0E0B1525/extraction.json"
+      }
+    ],
+    "old_receipt_sha256": "fb920722ec6830f9fd68c69674911180659a51b58d3b470387bed32a885d9d3f",
+    "new_receipt_sha256": "cc6119412954d89a5900fcf499b46bc9fc6add46aa09934befa4d5be2eea7d86",
+    "evidence": {
+      "parent_receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P01/clips/B480614D-2852-430A-89F9-89CD0E0B1525/extraction.json",
+      "parent_receipt_sha256": "fb920722ec6830f9fd68c69674911180659a51b58d3b470387bed32a885d9d3f",
+      "audio_recovery_proof_sha256": "9cec1eb3c7ede5ac69aee62a2bc3568499a33da4a8ed58a93f3a434f70ebe4cc",
+      "raw_visual_reuse_sha256": "c1f2111476d2dd6250fb3039d9217e17374755e4ccc2ddf29b86eb166a4cc99e",
+      "all_four_neural_raw_files_bitwise_equal": true,
+      "invalid_audio_sample_count": 2656,
+      "valid_audio_excludes_all_masks": true
+    },
+    "resolution": "Old raw failure remains unchanged. A separately validated complete audio-only attempt supersedes it for this one distinct source; copied neural raw files are bitwise identical."
+  }
+]

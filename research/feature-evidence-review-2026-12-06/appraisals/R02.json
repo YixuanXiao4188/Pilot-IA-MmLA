@@ -1,0 +1,95 @@
+{
+  "id": "R02",
+  "modality": "visual_gaze_eyes_head",
+  "citation": "Doherty-Sneddon, G., & Phelps, F. G. (2005). Gaze aversion: A response to cognitive or social difficulty? Memory & Cognition, 33(4), 727–733.",
+  "doi": "10.3758/BF03195338",
+  "primary_url": "https://link.springer.com/content/pdf/10.3758/BF03195338.pdf",
+  "access": {
+    "version": "Publisher version of record, seven pages, full numbered primary web extraction.",
+    "local_fulltext": "sources/R02.web-extract.txt",
+    "local_pdf": null,
+    "retrieval_limit": "Publisher returned HTML challenge to direct download; retained separately as R02.download-failed.html. Complete web extraction570/570 lines read; no local original PDF. Web screenshot returned no inspectable image payload.",
+    "full_text_read": true,
+    "read_sections": [
+      "pp.727–729: introduction, rival social/cognitive hypotheses",
+      "pp.729–730: all methods including video-tunnel apparatus and reliability",
+      "pp.730–731: accuracy and gaze analyses; Tables1–2",
+      "pp.731–733: full discussion and references"
+    ],
+    "visual_inspection": "Both tables checked as complete row/column text in publisher extraction; no graph estimates used."
+  },
+  "aim_construct": "Separate effects of question difficulty from effects of face-to-face versus live-video social context on gaze away from an interviewer.",
+  "design_unit_sample": "36 analyzed English-first-language children (16boys,20girls; mean8y5m); 19 face-to-face,17 live-video, randomized; two additional live-video allocations did not yield data. Person × question;108 arithmetic, verbal, autobiographical and paired-associate episodic questions; three teacher-rated difficulty levels.",
+  "feature_operationalization": [
+    "Video-coded percentage of time gaze was averted in the interval from question offset to response onset, including pauses/hesitations/repetition requests, divided by total interval duration. The phase is called thinking; that term is a temporal task label, not direct access to thought.",
+    "Frontal head/shoulder video; same questioner maintained gaze. Live-video tunnels enabled direct eye contact and roughly life-sized face/upper-body images. No camera-coordinate angular threshold is specified."
+  ],
+  "label_reference": "Teacher-rated question difficulty, answer accuracy, randomized interview medium; no direct self-consciousness measure or independent thinking-display label. Reliability on1,296 episodes from11.11% of participants:87.04% agreement; duration r=.62.",
+  "verified_results": [
+    {
+      "finding": "Thinking-phase aversion46.10%/67.03%/72.26% for easy/medium/hard; difficulty F(2,66)=156.04,p<.0001.",
+      "locator": "p.731, Gaze Aversion During Thinking Stage; web lines330–349"
+    },
+    {
+      "finding": "Face-to-face65.86% versus live-video56.59%;F(1,33)=4.58,p<.05. Difficulty×medium interaction F(2,66)=.082,p=.92.",
+      "locator": "p.731; web lines349–368"
+    },
+    {
+      "finding": "Autobiographical questions elicited more aversion than verbal questions despite comparable response accuracy.",
+      "locator": "p.732; web lines396–410"
+    }
+  ],
+  "statistics_not_extracted": "No standardized effects or detector performance extracted. The reported nonsignificant interaction is not treated as proof of equivalence or complete absence of social influence.",
+  "critical_appraisal": [
+    "The factorial design is directly useful because it treats social setting as a cause of baseline gaze behavior rather than assuming that all departures reflect difficulty. Difficulty is manipulated within child and interview medium randomized between children. Both should be retained when interpreting an observable episode.",
+    "The temporal interval is observable; its name does not establish the presence or type of internal thought. Repetition, uncertainty, remembering, planning speech, and waiting can occupy the same interval. Thus the findings support conditional use of gaze during response preparation, not a frame-level thinking truth label.",
+    "The medium manipulation is not a pure manipulation of self-consciousness. Two-dimensional display properties, depth, monitoring affordances and conversational norms also change; reduced intimidation is inferred partly from earlier research, not independently measured here. A strong difficulty effect in both settings weakens a social-only account but cannot identify each aversion’s cause.",
+    "Personally relevant questions remain a competing social explanation: comparable accuracy does not imply equal cognitive processing, emotional salience, retrieval strategy, or interpersonal stakes. Deliberate turn holding is discussed but not behaviorally distinguished or experimentally labeled in this study.",
+    "Repeated participant-level averages and one interviewer do not demonstrate a portable detector. Moderate duration-coding correlation also cautions against treating event boundaries as exact. There is no prospective threshold, held-out participant/task/interviewer test, or sensitivity/specificity for observed displays. Cultural and age generalizations require independent evidence, rather than the discussion’s broad examples."
+  ],
+  "generalization": "Evidence spans four question categories within an eight-year-old sample and two delivery settings. No trained detector, new-person/task validation, multiple-interviewer validation or independent adult/cross-cultural replication within this study.",
+  "evidence_level": "Randomized social-context comparison plus within-person difficulty association. Supports context-sensitive gaze measurement; does not validate thinking, understanding, learning readiness or social-emotion detection.",
+  "feature_decision": {
+    "decision": "Prioritize partner-relative gaze aversion measured within labeled response-preparation intervals, with interview medium/task type as context. Keep interpretation at the observable level until separately validated.",
+    "candidate_features": [
+      "averted fraction of question-to-response interval",
+      "phase-specific aversion onset, dwell, return and transition counts",
+      "baseline-adjusted partner-versus-task gaze by conversational role"
+    ],
+    "capture_prerequisites": [
+      "interlocutor and task target locations; synchronized eye/head video and audio",
+      "annotated question offset/response onset with explicit repetition rules",
+      "within-person baselines and task difficulty/context",
+      "independent sequential human coding of display function; age/context-aware held-out evaluation"
+    ],
+    "not_supported": [
+      "gaze aversion as unambiguous cognitive load or embarrassment",
+      "reading gaze avoidance as disengagement or deception",
+      "treating webcam non-eye-contact as equivalent to partner aversion"
+    ]
+  },
+  "source_locator_paraphrases": [
+    {
+      "locator": "pp.729–730, Participants/Procedure",
+      "paraphrase": "Children were randomized to interview medium, and aversion was normalized by the response-preparation interval."
+    },
+    {
+      "locator": "p.731, Table2 and gaze analyses",
+      "paraphrase": "Question difficulty affected aversion in both media, while face-to-face interaction raised its overall level."
+    },
+    {
+      "locator": "p.732, Discussion",
+      "paraphrase": "Personal relevance and deliberate social signaling remain possible contributors to gaze aversion."
+    }
+  ],
+  "quoted_words": 0,
+  "reviewed_utc": "2026-12-07T03:03:22.713455+00:00",
+  "reviewer_scope": "Independent full-paper critical appraisal; no current pipeline/data availability used as evidence.",
+  "evidence_profile": {
+    "evidence_kind": "Randomized medium comparison with repeated difficulty/task contrasts.",
+    "target_directness": "Direct for partner-relative gaze during response preparation; proposed cognitive/social function not individually identified.",
+    "measurement": "Manual phase-normalized duration,87.04% agreement and moderate duration correlation; no state-label reference.",
+    "confounding": "Social distance inferred from delivery medium; visual affordances and personal relevance also vary.",
+    "generalization": "One child age band and interviewer; four question categories, no external/person-held-out display validation."
+  }
+}

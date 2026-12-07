@@ -1,0 +1,10 @@
+{
+  "unit_tests": "8passed",
+  "independent_model_refits": 876,
+  "heldout_person_leakage": "nonefound",
+  "per_person_export_rows": 56,
+  "both_scopes_retained": true,
+  "prior_results_preserved": true,
+  "posthoc_inversion_not_a_validated_model": true,
+  "exploratory": true
+}

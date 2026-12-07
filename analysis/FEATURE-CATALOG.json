@@ -1,0 +1,512 @@
+{
+  "version": "interview-video-suite-v2",
+  "family_count": 55,
+  "families": [
+    {
+      "id": "face_landmarks",
+      "component": "visual",
+      "description": "478-point face mesh and validity",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "facial_transform",
+      "component": "visual",
+      "description": "Raw facial transformation matrix",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "head_orientation",
+      "component": "visual",
+      "description": "Pitch, yaw and roll in documented matrix axes",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "shoulder_geometry",
+      "component": "visual",
+      "description": "Shoulder width, midpoint and image tilt",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "body_pose",
+      "component": "visual",
+      "description": "Image/world pose landmarks with model visibility",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "hand_landmarks",
+      "component": "visual",
+      "description": "Hand keypoints, handedness and availability",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "face_blendshapes",
+      "component": "visual",
+      "description": "52 model blendshape scores, distinct from FACS AUs",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "blink_events",
+      "component": "visual_events",
+      "description": "Bookended eye-closure candidates with duration and rate",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "eye_closure_events",
+      "component": "visual_events",
+      "description": "Prolonged closure candidates and valid-eye exposure",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "wink_events",
+      "component": "visual_events",
+      "description": "Unilateral eye-closure candidates",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "head_motion",
+      "component": "visual_events",
+      "description": "Shoulder-relative head movement and stillness",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "head_gesture_candidates",
+      "component": "visual_events",
+      "description": "Rule-defined nod/shake candidates",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "gaze_excursions",
+      "component": "visual_events",
+      "description": "Camera-angle excursions and return candidates",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "posture_dynamics",
+      "component": "visual_events",
+      "description": "Shoulder tilt and upper-body changes",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "arm_geometry",
+      "component": "visual_events",
+      "description": "Observable shoulder/elbow/wrist geometry",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "hand_motion",
+      "component": "visual_events",
+      "description": "Track-consistent hand speed and acceleration",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "hand_face_proximity",
+      "component": "visual_events",
+      "description": "Projected near-face/mouth/chin candidates, not confirmed contact",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "hand_gesture_scores",
+      "component": "gestures",
+      "description": "Pretrained hand-gesture category scores",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "gaze_angles",
+      "component": "openface",
+      "description": "OpenFace camera-relative yaw and pitch",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "facial_action_units",
+      "component": "openface",
+      "description": "Eight raw AU scores, not calibrated muscle intensity",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "facial_expression_scores",
+      "component": "openface",
+      "description": "Pretrained expression-head scores, not a person's verified emotion",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "speech_activity",
+      "component": "audio",
+      "description": "Silero probabilities and unpadded speech intervals",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "pitch_trajectory",
+      "component": "audio",
+      "description": "Praat voiced F0 with missing unvoiced samples",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "amplitude_trajectory",
+      "component": "audio",
+      "description": "Uncalibrated RMS amplitude",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "draft_transcript",
+      "component": "audio",
+      "description": "Local English ASR draft and segments",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "word_timestamps",
+      "component": "audio",
+      "description": "Timed words, probabilities and separately unresolved words",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "pause_structure",
+      "component": "acoustics",
+      "description": "Within-response pause lengths and exposure",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "first_vocalization",
+      "component": "acoustics",
+      "description": "Observed detected-speech onset",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "pitch_dynamics",
+      "component": "acoustics",
+      "description": "Pitch range, variation and slopes",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "amplitude_dynamics",
+      "component": "acoustics",
+      "description": "RMS range and variation",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "voice_quality",
+      "component": "acoustics",
+      "description": "Eligible HNR, jitter and shimmer estimates",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "formants",
+      "component": "acoustics",
+      "description": "Praat formant estimates with eligibility masks",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "spectral_descriptors",
+      "component": "acoustics",
+      "description": "Frame/window spectral measurements",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "terminal_intonation",
+      "component": "acoustics",
+      "description": "Utterance-ending pitch-contour descriptors",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "prolongation_candidates",
+      "component": "acoustics",
+      "description": "Rule-defined sustained-voicing candidates",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "filled_pauses",
+      "component": "language",
+      "description": "Recognized filler identity, timing and neighboring gaps",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "repeat_repair_candidates",
+      "component": "language",
+      "description": "Lexical repetitions and repair-marker candidates",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "metatalk",
+      "component": "language",
+      "description": "Explicit versioned lexical cues",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "hedges",
+      "component": "language",
+      "description": "Lexical hedge candidates, not confidence measurements",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "recall_nonanswer_cues",
+      "component": "language",
+      "description": "Explicit recall/nonanswer wording",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "source_admission_cues",
+      "component": "language",
+      "description": "Explicit source/tool words; kept out of primary automatic predictors",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "lexical_diversity",
+      "component": "language",
+      "description": "Draft-derived token/type summaries",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "answer_onset_candidate",
+      "component": "language",
+      "description": "Heuristic first substantive-token timing",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "remote_pulse_estimate",
+      "component": "ez",
+      "description": "POS/CHROM skin-color pulse estimate with signal-quality abstention",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "object_detection",
+      "component": "ez",
+      "description": "Pretrained COCO object boxes and scores",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "color_tracking",
+      "component": "ez",
+      "description": "Versioned image-color tracks",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "fiducial_tracking",
+      "component": "ez",
+      "description": "ArUco marker detections and geometry",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "speech_expression_scores",
+      "component": "ez",
+      "description": "EZ-MMLA referenced speech-model class scores, not verified emotion",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "compact_predictors",
+      "component": "primary",
+      "description": "The plan's fixed 12+2 window dictionary",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "response_regions",
+      "component": "admission",
+      "description": "Recorded/provisional response-region provenance",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "transcript_reference",
+      "component": "review",
+      "description": "Reference import, edit provenance, WER/CER when supported",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "participant_reports",
+      "component": "study",
+      "description": "Original retrospective interval labels, uncertainty and window overlap; not private-thought ground truth",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "assignment_provenance",
+      "component": "study",
+      "description": "Recorded assistance availability and assignment source outside all automatic predictors",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "grouped_research_benchmarks",
+      "component": "learning",
+      "description": "Fixed L2 learner with training-only transforms, participant holdouts and explicit target provenance",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    },
+    {
+      "id": "data_integrity_and_missingness",
+      "component": "quality",
+      "description": "Hashes, clocks, missing exposure, failures and source-preserving QA",
+      "implementation": "implemented",
+      "measurement_accuracy": "requires_source_specific_evaluation",
+      "runtime_status": "not_run"
+    }
+  ],
+  "ez_mmla_mapping": [
+    {
+      "capability": "body_pose",
+      "implementation": "MediaPipe Pose Tasks",
+      "relationship": "same measurement family; modern local alternative to PoseNet/RTMPose",
+      "source": "https://mmla.gse.harvard.edu/tools/rtmpose/"
+    },
+    {
+      "capability": "hand_keypoints_and_gestures",
+      "implementation": "MediaPipe Hands and GestureRecognizer",
+      "relationship": "same measurement family; local multi-hand path",
+      "source": "https://mmla.gse.harvard.edu/tools/handpose/"
+    },
+    {
+      "capability": "gaze",
+      "implementation": "OpenFace 3.0",
+      "relationship": "camera-angle gaze; no retrospective WebGazer calibration",
+      "source": "https://mmla.gse.harvard.edu/tools/gaze-estimation-js/"
+    },
+    {
+      "capability": "facial_expression",
+      "implementation": "OpenFace pretrained expression head",
+      "relationship": "model scores kept separate from psychological interpretation",
+      "source": "https://mmla.gse.harvard.edu/tools/"
+    },
+    {
+      "capability": "speech_expression",
+      "implementation": "EZ-referenced Wav2Vec2 ONNX model",
+      "relationship": "same referenced model run locally",
+      "source": "https://mmla.gse.harvard.edu/tools/speech-emotion-recognition/"
+    },
+    {
+      "capability": "speech_transcription",
+      "implementation": "faster-whisper small.en",
+      "relationship": "local Whisper implementation with word times",
+      "source": "https://mmla.gse.harvard.edu/tools/speech-to-text/"
+    },
+    {
+      "capability": "remote_pulse",
+      "implementation": "POS and CHROM",
+      "relationship": "classical signal-processing alternatives; not the EZ TS-CAN neural model",
+      "source": "https://mmla.gse.harvard.edu/tools/rppg-toolbox/"
+    },
+    {
+      "capability": "objects_colors_markers",
+      "implementation": "torchvision SSDLite COCO and OpenCV color/ArUco",
+      "relationship": "local prerecorded-video implementations",
+      "source": "https://mmla.gse.harvard.edu/tools/"
+    }
+  ],
+  "not_observable_from_current_capture": [
+    {
+      "id": "calibrated_screen_application_gaze",
+      "reason": "No recorded calibration/screen geometry establishes application-level point of gaze."
+    },
+    {
+      "id": "actual_cluely_consultation",
+      "reason": "Ordinary camera/microphone recordings and confirmations are not tool-use telemetry."
+    },
+    {
+      "id": "private_cognitive_state",
+      "reason": "Visible/audible measurements and model scores do not establish private thought."
+    }
+  ],
+  "legacy_parity": "The original 35-family registry was not supplied. This is an explicit replacement inventory, not certified one-to-one parity.",
+  "predictor_policy": "Expanded measurements are research outputs. The primary model whitelist remains the predeclared 12+2 dictionary."
+}

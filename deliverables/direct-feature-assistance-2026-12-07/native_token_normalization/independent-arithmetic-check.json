@@ -1,0 +1,29 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "feature": "research_speech.conditional_phrase_candidate_count",
+      "recordings": 84,
+      "observed_recordings": 83,
+      "missing_recordings": 1,
+      "participants": 7,
+      "permutations": 35,
+      "tail": 1,
+      "p": 0.02857142857142857,
+      "numeric_csv_replay": "pass"
+    },
+    {
+      "feature": "research_speech.immediate_repetition_count",
+      "recordings": 84,
+      "observed_recordings": 83,
+      "missing_recordings": 1,
+      "participants": 7,
+      "permutations": 35,
+      "tail": 6,
+      "p": 0.17142857142857143,
+      "numeric_csv_replay": "pass"
+    }
+  ],
+  "all_bound_source_hashes_match": true,
+  "source_file_count": 173
+}

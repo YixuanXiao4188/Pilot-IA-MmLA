@@ -1,0 +1,2912 @@
+{
+  "status": "pass",
+  "model_root": "$PROJECT_ROOT/.local-data/models/cohort-seven-person-2026-12-07",
+  "source_model_run_sha256": "0157ad2706e87dcafc05d9153c38ca5df59ebda4a6613d36e9d44267836a7134",
+  "checks_passed": 31457,
+  "checks_total": 31457,
+  "failed_checks": [],
+  "people": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07"
+  ],
+  "counts": {
+    "training_windows": 1487,
+    "inference_windows": 1614
+  },
+  "participant_roles": {
+    "development_person": "P07",
+    "new_held_out_people": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "development_person_is_untouched_test": false
+  },
+  "max_train_transform_difference": 3.552713678800501e-15,
+  "max_serialized_probability_difference": 3.3306690738754696e-16,
+  "following_positive_people": [
+    "P01",
+    "P02",
+    "P04",
+    "P05",
+    "P06"
+  ],
+  "stage2_status": "fit_complete_no_validation_claim",
+  "stage2_audit": {
+    "class_support_people": {
+      "0": 4,
+      "1": 3
+    },
+    "status": "fit_complete_no_validation_claim",
+    "headline_metrics": {
+      "people_scored": 7,
+      "people_total": 7,
+      "confusion": {
+        "tp": 1,
+        "tn": 4,
+        "fp": 0,
+        "fn": 2
+      },
+      "accuracy": 0.7142857142857143,
+      "sensitivity": 0.3333333333333333,
+      "specificity": 1.0,
+      "balanced_accuracy": 0.6666666666666666,
+      "brier_score": 0.20762571802048524
+    },
+    "evaluation_status": "complete_provenance_checked_nested_evaluation",
+    "people_scored": 7,
+    "people_total": 7,
+    "incomplete_headline_suppressed": false,
+    "held_out_predictions": [
+      {
+        "participant_id": "P01",
+        "target": 0,
+        "probability": 0.3056059838462156,
+        "prediction": 0,
+        "abstention_reason": null,
+        "training_prior_probability": 0.5,
+        "fold_status": "complete"
+      },
+      {
+        "participant_id": "P02",
+        "target": 1,
+        "probability": 0.5473272302963339,
+        "prediction": 1,
+        "abstention_reason": null,
+        "training_prior_probability": 0.3333333333333333,
+        "fold_status": "complete"
+      },
+      {
+        "participant_id": "P03",
+        "target": 0,
+        "probability": 0.20568117860995389,
+        "prediction": 0,
+        "abstention_reason": null,
+        "training_prior_probability": 0.5,
+        "fold_status": "complete"
+      },
+      {
+        "participant_id": "P04",
+        "target": 1,
+        "probability": 0.21638735739775777,
+        "prediction": 0,
+        "abstention_reason": null,
+        "training_prior_probability": 0.3333333333333333,
+        "fold_status": "complete"
+      },
+      {
+        "participant_id": "P05",
+        "target": 1,
+        "probability": 0.3904858864183041,
+        "prediction": 0,
+        "abstention_reason": null,
+        "training_prior_probability": 0.3333333333333333,
+        "fold_status": "complete"
+      },
+      {
+        "participant_id": "P06",
+        "target": 0,
+        "probability": 0.3464488080077424,
+        "prediction": 0,
+        "abstention_reason": null,
+        "training_prior_probability": 0.5,
+        "fold_status": "complete"
+      },
+      {
+        "participant_id": "P07",
+        "target": 0,
+        "probability": 0.08476213921250207,
+        "prediction": 0,
+        "abstention_reason": null,
+        "training_prior_probability": 0.5,
+        "fold_status": "complete"
+      }
+    ]
+  },
+  "per_person_fold_metrics": {
+    "taking-in": {
+      "P01": {
+        "model": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.40670802989245425,
+            "expected_brier": 0.12276518192051661,
+            "squared_error_to_occupancy": 0.12276518192051661
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.43408672947138444,
+            "expected_brier": 0.13087760109368765,
+            "squared_error_to_occupancy": 0.13087760109368765
+          }
+        }
+      },
+      "P02": {
+        "model": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.45712841023800477,
+            "expected_brier": 0.13554135245413984,
+            "squared_error_to_occupancy": 0.13376357467636202
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.44513561192556705,
+            "expected_brier": 0.13577268704656362,
+            "squared_error_to_occupancy": 0.13399490926878582
+          }
+        }
+      },
+      "P03": {
+        "model": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.5822987197001831,
+            "expected_brier": 0.19673239222031752,
+            "squared_error_to_occupancy": 0.1946559900947524
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.6073534929974895,
+            "expected_brier": 0.20570608145105482,
+            "squared_error_to_occupancy": 0.2036296793254897
+          }
+        }
+      },
+      "P04": {
+        "model": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.5073230361609017,
+            "expected_brier": 0.16170894932166743,
+            "squared_error_to_occupancy": 0.15098009862498044
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.5187278826904981,
+            "expected_brier": 0.167937935034531,
+            "squared_error_to_occupancy": 0.15720908433784403
+          }
+        }
+      },
+      "P05": {
+        "model": {
+          "eligible_windows": 218,
+          "scored_windows": 218,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.4062167507348303,
+            "expected_brier": 0.1227148166239166,
+            "squared_error_to_occupancy": 0.11866218504496921
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 218,
+          "scored_windows": 218,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.4567758870384399,
+            "expected_brier": 0.14091070077825554,
+            "squared_error_to_occupancy": 0.13685806919930818
+          }
+        }
+      },
+      "P06": {
+        "model": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.42760765010117235,
+            "expected_brier": 0.13097402267991445,
+            "squared_error_to_occupancy": 0.12936108095276339
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.45261725544066805,
+            "expected_brier": 0.13907731486386532,
+            "squared_error_to_occupancy": 0.13746437313671428
+          }
+        }
+      },
+      "P07": {
+        "model": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.834049326723704,
+            "expected_brier": 0.2397754875940949,
+            "squared_error_to_occupancy": 0.23790222626078644
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.6487064328098194,
+            "expected_brier": 0.22312456575274037,
+            "squared_error_to_occupancy": 0.2212513044194319
+          }
+        }
+      }
+    },
+    "remembering": {
+      "P01": {
+        "model": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.04424644501825936,
+            "expected_brier": 0.006874034100923364,
+            "squared_error_to_occupancy": 0.006874034100923364
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.07865551018813884,
+            "expected_brier": 0.009144932763324213,
+            "squared_error_to_occupancy": 0.009144932763324213
+          }
+        }
+      },
+      "P02": {
+        "model": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.046141966797549935,
+            "expected_brier": 0.004244623147568302,
+            "squared_error_to_occupancy": 0.004244623147568302
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.062082566491880466,
+            "expected_brier": 0.0036234034536544502,
+            "squared_error_to_occupancy": 0.0036234034536544502
+          }
+        }
+      },
+      "P03": {
+        "model": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.8481435391814003,
+            "expected_brier": 0.20694454456981254,
+            "squared_error_to_occupancy": 0.2009736130446168
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.8385022459985239,
+            "expected_brier": 0.20787209865247344,
+            "squared_error_to_occupancy": 0.20190116712727776
+          }
+        }
+      },
+      "P04": {
+        "model": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.13077260883441513,
+            "expected_brier": 0.0202660536731105,
+            "squared_error_to_occupancy": 0.0202660536731105
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.061180857716936404,
+            "expected_brier": 0.0035220545373748917,
+            "squared_error_to_occupancy": 0.0035220545373748917
+          }
+        }
+      },
+      "P05": {
+        "model": {
+          "eligible_windows": 218,
+          "scored_windows": 218,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.05997963527010041,
+            "expected_brier": 0.00518613595594101,
+            "squared_error_to_occupancy": 0.00518613595594101
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 218,
+          "scored_windows": 218,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.06208256649188001,
+            "expected_brier": 0.003623403453654453,
+            "squared_error_to_occupancy": 0.003623403453654453
+          }
+        }
+      },
+      "P06": {
+        "model": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.059563337590129224,
+            "expected_brier": 0.004873641074469472,
+            "squared_error_to_occupancy": 0.004873641074469472
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.062082566491880035,
+            "expected_brier": 0.003623403453654441,
+            "squared_error_to_occupancy": 0.003623403453654441
+          }
+        }
+      },
+      "P07": {
+        "model": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.4776897306330866,
+            "expected_brier": 0.12800874890390007,
+            "squared_error_to_occupancy": 0.1255032124742455
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.4884009208947299,
+            "expected_brier": 0.12991013886787375,
+            "squared_error_to_occupancy": 0.1274046024382192
+          }
+        }
+      }
+    },
+    "working-out": {
+      "P01": {
+        "model": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.37329613819460333,
+            "expected_brier": 0.10357396214686733,
+            "squared_error_to_occupancy": 0.10224062881353399
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.4289257990532207,
+            "expected_brier": 0.12625765117505938,
+            "squared_error_to_occupancy": 0.12492431784172604
+          }
+        }
+      },
+      "P02": {
+        "model": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.38528182330361377,
+            "expected_brier": 0.11292098868412222,
+            "squared_error_to_occupancy": 0.11292098868412222
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.41050552958909825,
+            "expected_brier": 0.11759515322709446,
+            "squared_error_to_occupancy": 0.11759515322709446
+          }
+        }
+      },
+      "P03": {
+        "model": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.710384538029102,
+            "expected_brier": 0.24880328102128824,
+            "squared_error_to_occupancy": 0.24523843421345048
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.6851459667325138,
+            "expected_brier": 0.24173037215185889,
+            "squared_error_to_occupancy": 0.23816552534402113
+          }
+        }
+      },
+      "P04": {
+        "model": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.46373608200580585,
+            "expected_brier": 0.14104815397679343,
+            "squared_error_to_occupancy": 0.13047041413800892
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.4388857402959687,
+            "expected_brier": 0.1310141393146243,
+            "squared_error_to_occupancy": 0.1204363994758398
+          }
+        }
+      },
+      "P05": {
+        "model": {
+          "eligible_windows": 218,
+          "scored_windows": 218,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.429592593438894,
+            "expected_brier": 0.12783546253346614,
+            "squared_error_to_occupancy": 0.12514158498244574
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 218,
+          "scored_windows": 218,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.4177152225320361,
+            "expected_brier": 0.12099234165900426,
+            "squared_error_to_occupancy": 0.11829846410798384
+          }
+        }
+      },
+      "P06": {
+        "model": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.6712657464994017,
+            "expected_brier": 0.2302536854481475,
+            "squared_error_to_occupancy": 0.2068911483507117
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.6766439076794387,
+            "expected_brier": 0.2380327602672884,
+            "squared_error_to_occupancy": 0.21467022316985265
+          }
+        }
+      },
+      "P07": {
+        "model": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 1.0302553663685663,
+            "expected_brier": 0.3456854714994041,
+            "squared_error_to_occupancy": 0.3429681278362443
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.9887278757023122,
+            "expected_brier": 0.36959113739565413,
+            "squared_error_to_occupancy": 0.3668737937324944
+          }
+        }
+      }
+    },
+    "wording": {
+      "P01": {
+        "model": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.5469033182381069,
+            "expected_brier": 0.181244929628853,
+            "squared_error_to_occupancy": 0.17857826296218635
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.5175062343693153,
+            "expected_brier": 0.16727955542109663,
+            "squared_error_to_occupancy": 0.16461288875443003
+          }
+        }
+      },
+      "P02": {
+        "model": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.9211524495466877,
+            "expected_brier": 0.3094535928241352,
+            "squared_error_to_occupancy": 0.30700914837969073
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.8185656542060116,
+            "expected_brier": 0.28975062482199276,
+            "squared_error_to_occupancy": 0.28730618037754835
+          }
+        }
+      },
+      "P03": {
+        "model": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.32462673977188705,
+            "expected_brier": 0.08325424013088498,
+            "squared_error_to_occupancy": 0.0808002367817029
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.2998967562489973,
+            "expected_brier": 0.07121733086554813,
+            "squared_error_to_occupancy": 0.06876332751636609
+          }
+        }
+      },
+      "P04": {
+        "model": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.714193552660131,
+            "expected_brier": 0.2250880582030206,
+            "squared_error_to_occupancy": 0.2231971870511048
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.5948582990294793,
+            "expected_brier": 0.19989055716616444,
+            "squared_error_to_occupancy": 0.1979996860142487
+          }
+        }
+      },
+      "P05": {
+        "model": {
+          "eligible_windows": 218,
+          "scored_windows": 218,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.6338207031441253,
+            "expected_brier": 0.20571942464225224,
+            "squared_error_to_occupancy": 0.1997054887035042
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 218,
+          "scored_windows": 218,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.5839989735989403,
+            "expected_brier": 0.19529701682568953,
+            "squared_error_to_occupancy": 0.18928308088694162
+          }
+        }
+      },
+      "P06": {
+        "model": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.417844623072671,
+            "expected_brier": 0.12469135705034723,
+            "squared_error_to_occupancy": 0.11172186311907109
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.40368312867554684,
+            "expected_brier": 0.117918694747585,
+            "squared_error_to_occupancy": 0.10494920081630874
+          }
+        }
+      },
+      "P07": {
+        "model": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.36351026712251105,
+            "expected_brier": 0.1021627195204867,
+            "squared_error_to_occupancy": 0.1021627195204867
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.3195497086596717,
+            "expected_brier": 0.08043034441308962,
+            "squared_error_to_occupancy": 0.08043034441308962
+          }
+        }
+      }
+    },
+    "following": {
+      "P01": {
+        "model": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.9296741338324248,
+            "expected_brier": 0.34154463410192665,
+            "squared_error_to_occupancy": 0.3402113007685933
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.9729756907092368,
+            "expected_brier": 0.36214551530135713,
+            "squared_error_to_occupancy": 0.36081218196802384
+          }
+        }
+      },
+      "P02": {
+        "model": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.4642668384734895,
+            "expected_brier": 0.1484047386754294,
+            "squared_error_to_occupancy": 0.1477380720087627
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.44429520575449705,
+            "expected_brier": 0.13345683582744425,
+            "squared_error_to_occupancy": 0.1327901691607776
+          }
+        }
+      },
+      "P03": {
+        "model": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.17641511060071255,
+            "expected_brier": 0.03344424600890691,
+            "squared_error_to_occupancy": 0.03344424600890691
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.32946071882730404,
+            "expected_brier": 0.07878601156315403,
+            "squared_error_to_occupancy": 0.07878601156315403
+          }
+        }
+      },
+      "P04": {
+        "model": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.7020014337579488,
+            "expected_brier": 0.24676141471373525,
+            "squared_error_to_occupancy": 0.24423458421906852
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.7114586041569969,
+            "expected_brier": 0.2532598642607332,
+            "squared_error_to_occupancy": 0.2507330337660663
+          }
+        }
+      },
+      "P05": {
+        "model": {
+          "eligible_windows": 218,
+          "scored_windows": 218,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.8733622731131112,
+            "expected_brier": 0.2879253946393206,
+            "squared_error_to_occupancy": 0.2832720029182596
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 218,
+          "scored_windows": 218,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.751312234850047,
+            "expected_brier": 0.27019669520159084,
+            "squared_error_to_occupancy": 0.26554330348052996
+          }
+        }
+      },
+      "P06": {
+        "model": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.6360064785823242,
+            "expected_brier": 0.19718327246101752,
+            "squared_error_to_occupancy": 0.18268936742681335
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.5567425945401463,
+            "expected_brier": 0.1849511496972622,
+            "squared_error_to_occupancy": 0.17045724466305812
+          }
+        }
+      },
+      "P07": {
+        "model": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.34614980201734336,
+            "expected_brier": 0.10736465321092938,
+            "squared_error_to_occupancy": 0.10736465321092938
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.32397973579963363,
+            "expected_brier": 0.07658231633792018,
+            "squared_error_to_occupancy": 0.07658231633792018
+          }
+        }
+      }
+    },
+    "mixed": {
+      "P01": {
+        "model": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.07513864049885993,
+            "expected_brier": 0.007997747269644837,
+            "squared_error_to_occupancy": 0.007997747269644837
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.11154180636734287,
+            "expected_brier": 0.011139958802207984,
+            "squared_error_to_occupancy": 0.011139958802207984
+          }
+        }
+      },
+      "P02": {
+        "model": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.30091317026228215,
+            "expected_brier": 0.07696002127093726,
+            "squared_error_to_occupancy": 0.07562668793760392
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.2674206279945985,
+            "expected_brier": 0.06934857910969741,
+            "squared_error_to_occupancy": 0.06801524577636407
+          }
+        }
+      },
+      "P03": {
+        "model": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.7451247316404016,
+            "expected_brier": 0.19599118946607064,
+            "squared_error_to_occupancy": 0.19427878863680692
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.6236462966174149,
+            "expected_brier": 0.18773577718724474,
+            "squared_error_to_occupancy": 0.18602337635798102
+          }
+        }
+      },
+      "P04": {
+        "model": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.12277451811314351,
+            "expected_brier": 0.02497208616967143,
+            "squared_error_to_occupancy": 0.02497208616967143
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.1593135374497817,
+            "expected_brier": 0.02960217858508311,
+            "squared_error_to_occupancy": 0.02960217858508311
+          }
+        }
+      },
+      "P05": {
+        "model": {
+          "eligible_windows": 218,
+          "scored_windows": 218,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.11904044668251916,
+            "expected_brier": 0.01760145300696961,
+            "squared_error_to_occupancy": 0.01654882142802223
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 218,
+          "scored_windows": 218,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.11496045775610687,
+            "expected_brier": 0.012461667317310552,
+            "squared_error_to_occupancy": 0.011409035738363169
+          }
+        }
+      },
+      "P06": {
+        "model": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.9300490927925563,
+            "expected_brier": 0.27292286754457085,
+            "squared_error_to_occupancy": 0.25306580182383237
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.9310499203304932,
+            "expected_brier": 0.27497503739332024,
+            "squared_error_to_occupancy": 0.2551179716725817
+          }
+        }
+      },
+      "P07": {
+        "model": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.2605400745180838,
+            "expected_brier": 0.07576604409893752,
+            "squared_error_to_occupancy": 0.07576604409893752
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.10988120729779279,
+            "expected_brier": 0.010828367016627469,
+            "squared_error_to_occupancy": 0.010828367016627469
+          }
+        }
+      }
+    },
+    "custom:Prompting": {
+      "P01": {
+        "model": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0017313900089693036,
+            "expected_brier": 3.2583722353653547e-06,
+            "squared_error_to_occupancy": 3.2583722353653547e-06
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.00150489117942029,
+            "expected_brier": 2.2612923285657684e-06,
+            "squared_error_to_occupancy": 2.2612923285657684e-06
+          }
+        }
+      },
+      "P02": {
+        "model": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0014283871044400945,
+            "expected_brier": 2.191231705070698e-06,
+            "squared_error_to_occupancy": 2.191231705070698e-06
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0015048911794203002,
+            "expected_brier": 2.261292328565784e-06,
+            "squared_error_to_occupancy": 2.261292328565784e-06
+          }
+        }
+      },
+      "P03": {
+        "model": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0013404133288583628,
+            "expected_brier": 2.1795054818417453e-06,
+            "squared_error_to_occupancy": 2.1795054818417453e-06
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0015048911794202785,
+            "expected_brier": 2.261292328565775e-06,
+            "squared_error_to_occupancy": 2.261292328565775e-06
+          }
+        }
+      },
+      "P04": {
+        "model": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0012002165570588808,
+            "expected_brier": 1.487344448246921e-06,
+            "squared_error_to_occupancy": 1.487344448246921e-06
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0014836797973919026,
+            "expected_brier": 2.1980425332220408e-06,
+            "squared_error_to_occupancy": 2.1980425332220408e-06
+          }
+        }
+      },
+      "P05": {
+        "model": {
+          "eligible_windows": 218,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 218,
+          "scored_windows": 218,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.30297172276237533,
+            "expected_brier": 0.00877192982456142,
+            "squared_error_to_occupancy": 0.006666666666666678
+          }
+        }
+      },
+      "P06": {
+        "model": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0012938813235509686,
+            "expected_brier": 1.816278449772594e-06,
+            "squared_error_to_occupancy": 1.816278449772594e-06
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0015048911794202885,
+            "expected_brier": 2.2612923285657748e-06,
+            "squared_error_to_occupancy": 2.2612923285657748e-06
+          }
+        }
+      },
+      "P07": {
+        "model": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0020418616376097027,
+            "expected_brier": 5.258650810373676e-06,
+            "squared_error_to_occupancy": 5.258650810373676e-06
+          }
+        },
+        "fold_training_prior": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0014836797973918961,
+            "expected_brier": 2.198042533222036e-06,
+            "squared_error_to_occupancy": 2.198042533222036e-06
+          }
+        }
+      }
+    },
+    "custom:done": {
+      "P01": {
+        "model": {
+          "eligible_windows": 251,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 1.0000000000000046e-15,
+            "expected_brier": 0.0,
+            "squared_error_to_occupancy": 0.0
+          }
+        }
+      },
+      "P02": {
+        "model": {
+          "eligible_windows": 235,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 1.000000000000007e-15,
+            "expected_brier": 0.0,
+            "squared_error_to_occupancy": 0.0
+          }
+        }
+      },
+      "P03": {
+        "model": {
+          "eligible_windows": 250,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 9.999999999999971e-16,
+            "expected_brier": 0.0,
+            "squared_error_to_occupancy": 0.0
+          }
+        }
+      },
+      "P04": {
+        "model": {
+          "eligible_windows": 168,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 11,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 1.0000000000000034e-15,
+            "expected_brier": 0.0,
+            "squared_error_to_occupancy": 0.0
+          }
+        }
+      },
+      "P05": {
+        "model": {
+          "eligible_windows": 218,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 218,
+          "scored_windows": 218,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 1.0000000000000064e-15,
+            "expected_brier": 0.0,
+            "squared_error_to_occupancy": 0.0
+          }
+        }
+      },
+      "P06": {
+        "model": {
+          "eligible_windows": 167,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 1.0000000000000032e-15,
+            "expected_brier": 0.0,
+            "squared_error_to_occupancy": 0.0
+          }
+        }
+      },
+      "P07": {
+        "model": {
+          "eligible_windows": 134,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 11,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 1.0000000000000013e-15,
+            "expected_brier": 0.0,
+            "squared_error_to_occupancy": 0.0
+          }
+        }
+      }
+    },
+    "custom:irrelevant": {
+      "P01": {
+        "model": {
+          "eligible_windows": 251,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0011911853701531245,
+            "expected_brier": 1.4172335600907002e-06,
+            "squared_error_to_occupancy": 1.4172335600907002e-06
+          }
+        }
+      },
+      "P02": {
+        "model": {
+          "eligible_windows": 235,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.23985261385354845,
+            "expected_brier": 0.006944444444444477,
+            "squared_error_to_occupancy": 0.006944444444444477
+          }
+        }
+      },
+      "P03": {
+        "model": {
+          "eligible_windows": 250,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0011911853701531212,
+            "expected_brier": 1.4172335600907047e-06,
+            "squared_error_to_occupancy": 1.4172335600907047e-06
+          }
+        }
+      },
+      "P04": {
+        "model": {
+          "eligible_windows": 168,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 11,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0011743982559415983,
+            "expected_brier": 1.377592629328403e-06,
+            "squared_error_to_occupancy": 1.377592629328403e-06
+          }
+        }
+      },
+      "P05": {
+        "model": {
+          "eligible_windows": 218,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 218,
+          "scored_windows": 218,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0011911853701531267,
+            "expected_brier": 1.417233560090705e-06,
+            "squared_error_to_occupancy": 1.417233560090705e-06
+          }
+        }
+      },
+      "P06": {
+        "model": {
+          "eligible_windows": 167,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0011911853701531243,
+            "expected_brier": 1.4172335600907062e-06,
+            "squared_error_to_occupancy": 1.4172335600907062e-06
+          }
+        }
+      },
+      "P07": {
+        "model": {
+          "eligible_windows": 134,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 11,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0011743982559415988,
+            "expected_brier": 1.3775926293283957e-06,
+            "squared_error_to_occupancy": 1.3775926293283957e-06
+          }
+        }
+      }
+    },
+    "custom:paraphrasing ai answer": {
+      "P01": {
+        "model": {
+          "eligible_windows": 251,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.011253560640706152,
+            "expected_brier": 0.0001252267573696148,
+            "squared_error_to_occupancy": 0.0001252267573696148
+          }
+        }
+      },
+      "P02": {
+        "model": {
+          "eligible_windows": 235,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.011253560640706164,
+            "expected_brier": 0.00012522675736961473,
+            "squared_error_to_occupancy": 0.00012522675736961473
+          }
+        }
+      },
+      "P03": {
+        "model": {
+          "eligible_windows": 250,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.011253560640706038,
+            "expected_brier": 0.00012522675736961484,
+            "squared_error_to_occupancy": 0.00012522675736961484
+          }
+        }
+      },
+      "P04": {
+        "model": {
+          "eligible_windows": 168,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 11,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.01109417728439964,
+            "expected_brier": 0.00012172408472745731,
+            "squared_error_to_occupancy": 0.00012172408472745731
+          }
+        }
+      },
+      "P05": {
+        "model": {
+          "eligible_windows": 218,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 218,
+          "scored_windows": 218,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 2.2546145702233407,
+            "expected_brier": 0.0652777777777779,
+            "squared_error_to_occupancy": 0.06361111111111124
+          }
+        }
+      },
+      "P06": {
+        "model": {
+          "eligible_windows": 167,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.011253560640706142,
+            "expected_brier": 0.00012522675736961438,
+            "squared_error_to_occupancy": 0.00012522675736961438
+          }
+        }
+      },
+      "P07": {
+        "model": {
+          "eligible_windows": 134,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 11,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.011094177284399577,
+            "expected_brier": 0.00012172408472745735,
+            "squared_error_to_occupancy": 0.00012172408472745735
+          }
+        }
+      }
+    },
+    "custom:used cluely strucure but my own answer": {
+      "P01": {
+        "model": {
+          "eligible_windows": 251,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0039037134804733517,
+            "expected_brier": 1.5179625569235983e-05,
+            "squared_error_to_occupancy": 1.5179625569235983e-05
+          }
+        }
+      },
+      "P02": {
+        "model": {
+          "eligible_windows": 235,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.784972190793429,
+            "expected_brier": 0.02272727272727284,
+            "squared_error_to_occupancy": 0.02272727272727284
+          }
+        }
+      },
+      "P03": {
+        "model": {
+          "eligible_windows": 250,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0039037134804733517,
+            "expected_brier": 1.5179625569235986e-05,
+            "squared_error_to_occupancy": 1.5179625569235986e-05
+          }
+        }
+      },
+      "P04": {
+        "model": {
+          "eligible_windows": 168,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 11,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0038486256612943817,
+            "expected_brier": 1.4755041715781898e-05,
+            "squared_error_to_occupancy": 1.4755041715781898e-05
+          }
+        }
+      },
+      "P05": {
+        "model": {
+          "eligible_windows": 218,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 218,
+          "scored_windows": 218,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.003903713480473353,
+            "expected_brier": 1.5179625569235991e-05,
+            "squared_error_to_occupancy": 1.5179625569235991e-05
+          }
+        }
+      },
+      "P06": {
+        "model": {
+          "eligible_windows": 167,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.0039037134804733482,
+            "expected_brier": 1.5179625569235956e-05,
+            "squared_error_to_occupancy": 1.5179625569235956e-05
+          }
+        }
+      },
+      "P07": {
+        "model": {
+          "eligible_windows": 134,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 11,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.003848625661294368,
+            "expected_brier": 1.4755041715781813e-05,
+            "squared_error_to_occupancy": 1.4755041715781813e-05
+          }
+        }
+      }
+    },
+    "custom:used cluely strucutre to make an answer": {
+      "P01": {
+        "model": {
+          "eligible_windows": 251,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.009569451016150702,
+            "expected_brier": 9.070294784580481e-05,
+            "squared_error_to_occupancy": 9.070294784580481e-05
+          }
+        }
+      },
+      "P02": {
+        "model": {
+          "eligible_windows": 235,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 1.9188209108283802,
+            "expected_brier": 0.05555555555555582,
+            "squared_error_to_occupancy": 0.05555555555555582
+          }
+        }
+      },
+      "P03": {
+        "model": {
+          "eligible_windows": 250,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.009569451016150742,
+            "expected_brier": 9.07029478458051e-05,
+            "squared_error_to_occupancy": 9.07029478458051e-05
+          }
+        }
+      },
+      "P04": {
+        "model": {
+          "eligible_windows": 168,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 11,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.009434032233358623,
+            "expected_brier": 8.816592827701779e-05,
+            "squared_error_to_occupancy": 8.816592827701779e-05
+          }
+        }
+      },
+      "P05": {
+        "model": {
+          "eligible_windows": 218,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 218,
+          "scored_windows": 218,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.009569451016150723,
+            "expected_brier": 9.070294784580513e-05,
+            "squared_error_to_occupancy": 9.070294784580513e-05
+          }
+        }
+      },
+      "P06": {
+        "model": {
+          "eligible_windows": 167,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.009569451016150702,
+            "expected_brier": 9.07029478458052e-05,
+            "squared_error_to_occupancy": 9.07029478458052e-05
+          }
+        }
+      },
+      "P07": {
+        "model": {
+          "eligible_windows": 134,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 11,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.009434032233358597,
+            "expected_brier": 8.816592827701733e-05,
+            "squared_error_to_occupancy": 8.816592827701733e-05
+          }
+        }
+      }
+    },
+    "custom:used cluelys structure answer but had to figure out eveyrthing by myself": {
+      "P01": {
+        "model": {
+          "eligible_windows": 251,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 251,
+          "scored_windows": 251,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.011976191046715698,
+            "expected_brier": 0.00014172335600907073,
+            "squared_error_to_occupancy": 0.00014172335600907073
+          }
+        }
+      },
+      "P02": {
+        "model": {
+          "eligible_windows": 235,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 235,
+          "scored_windows": 235,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 2.398526138535476,
+            "expected_brier": 0.06944444444444475,
+            "squared_error_to_occupancy": 0.06944444444444475
+          }
+        }
+      },
+      "P03": {
+        "model": {
+          "eligible_windows": 250,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 250,
+          "scored_windows": 250,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.01197619104671562,
+            "expected_brier": 0.00014172335600907057,
+            "squared_error_to_occupancy": 0.00014172335600907057
+          }
+        }
+      },
+      "P04": {
+        "model": {
+          "eligible_windows": 168,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 11,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 168,
+          "scored_windows": 168,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.011806512586989039,
+            "expected_brier": 0.00013775926293284018,
+            "squared_error_to_occupancy": 0.00013775926293284018
+          }
+        }
+      },
+      "P05": {
+        "model": {
+          "eligible_windows": 218,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 218,
+          "scored_windows": 218,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.011976191046715724,
+            "expected_brier": 0.0001417233560090709,
+            "squared_error_to_occupancy": 0.0001417233560090709
+          }
+        }
+      },
+      "P06": {
+        "model": {
+          "eligible_windows": 167,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 12,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 167,
+          "scored_windows": 167,
+          "coverage": 1.0,
+          "eligible_recordings": 12,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.011976191046715705,
+            "expected_brier": 0.00014172335600907054,
+            "squared_error_to_occupancy": 0.00014172335600907054
+          }
+        }
+      },
+      "P07": {
+        "model": {
+          "eligible_windows": 134,
+          "scored_windows": 0,
+          "coverage": 0.0,
+          "eligible_recordings": 11,
+          "status": "incomplete",
+          "metrics": null
+        },
+        "fold_training_prior": {
+          "eligible_windows": 134,
+          "scored_windows": 134,
+          "coverage": 1.0,
+          "eligible_recordings": 11,
+          "status": "complete",
+          "metrics": {
+            "soft_cross_entropy": 0.011806512586989034,
+            "expected_brier": 0.0001377592629328397,
+            "squared_error_to_occupancy": 0.0001377592629328397
+          }
+        }
+      }
+    }
+  },
+  "metric_comparison": {
+    "taking-in": {
+      "recording_weighted_model": {
+        "eligible_windows": 1423,
+        "scored_windows": 1423,
+        "coverage": 1.0,
+        "eligible_recordings": 82,
+        "status": "complete",
+        "metrics": {
+          "soft_cross_entropy": 0.5135928136552458,
+          "expected_brier": 0.15757392679096277,
+          "squared_error_to_occupancy": 0.154490264951411
+        }
+      },
+      "recording_weighted_prior": {
+        "eligible_windows": 1423,
+        "scored_windows": 1423,
+        "coverage": 1.0,
+        "eligible_recordings": 82,
+        "status": "complete",
+        "metrics": {
+          "soft_cross_entropy": 0.5072366486949462,
+          "expected_brier": 0.16255878209098773,
+          "squared_error_to_occupancy": 0.15947512025143606
+        }
+      },
+      "equal_person_macro_model": {
+        "soft_cross_entropy": 0.5173331319358929,
+        "expected_brier": 0.1586017432592239,
+        "squared_error_to_occupancy": 0.1554414767964472
+      },
+      "equal_person_macro_prior": {
+        "soft_cross_entropy": 0.5090576131962666,
+        "expected_brier": 0.16334384086009976,
+        "squared_error_to_occupancy": 0.1601835743973231
+      },
+      "all_declared_people_complete": true,
+      "new_people_only_macro_model": {
+        "soft_cross_entropy": 0.4645470994712577,
+        "expected_brier": 0.14507278587007874,
+        "squared_error_to_occupancy": 0.14169801855239067
+      },
+      "new_people_only_macro_prior": {
+        "soft_cross_entropy": 0.4857828099273412,
+        "expected_brier": 0.1533803867113263,
+        "squared_error_to_occupancy": 0.15000561939363827
+      },
+      "all_new_people_complete": true
+    },
+    "remembering": {
+      "recording_weighted_model": {
+        "eligible_windows": 1423,
+        "scored_windows": 1423,
+        "coverage": 1.0,
+        "eligible_recordings": 82,
+        "status": "complete",
+        "metrics": {
+          "soft_cross_entropy": 0.23646322951745982,
+          "expected_brier": 0.053274372860142284,
+          "squared_error_to_occupancy": 0.052064469457355114
+        }
+      },
+      "recording_weighted_prior": {
+        "eligible_windows": 1423,
+        "scored_windows": 1423,
+        "coverage": 1.0,
+        "eligible_recordings": 82,
+        "status": "complete",
+        "metrics": {
+          "soft_cross_entropy": 0.23519835405702275,
+          "expected_brier": 0.05124879303388844,
+          "squared_error_to_occupancy": 0.05003888963110139
+        }
+      },
+      "equal_person_macro_model": {
+        "soft_cross_entropy": 0.238076751903563,
+        "expected_brier": 0.05377111163224647,
+        "squared_error_to_occupancy": 0.05256018763869642
+      },
+      "equal_person_macro_prior": {
+        "soft_cross_entropy": 0.23614103346770993,
+        "expected_brier": 0.05161706216885852,
+        "squared_error_to_occupancy": 0.050406138175308486
+      },
+      "all_declared_people_complete": true,
+      "new_people_only_macro_model": {
+        "soft_cross_entropy": 0.1981412554486424,
+        "expected_brier": 0.041398172086970865,
+        "squared_error_to_occupancy": 0.040403016832771574
+      },
+      "new_people_only_macro_prior": {
+        "soft_cross_entropy": 0.19409771889653993,
+        "expected_brier": 0.03856821605235598,
+        "squared_error_to_occupancy": 0.0375730607981567
+      },
+      "all_new_people_complete": true
+    },
+    "working-out": {
+      "recording_weighted_model": {
+        "eligible_windows": 1423,
+        "scored_windows": 1423,
+        "coverage": 1.0,
+        "eligible_recordings": 82,
+        "status": "complete",
+        "metrics": {
+          "soft_cross_entropy": 0.5764848293378677,
+          "expected_brier": 0.18578924924688753,
+          "squared_error_to_occupancy": 0.17947582173473012
+        }
+      },
+      "recording_weighted_prior": {
+        "eligible_windows": 1423,
+        "scored_windows": 1423,
+        "coverage": 1.0,
+        "eligible_recordings": 82,
+        "status": "complete",
+        "metrics": {
+          "soft_cross_entropy": 0.5747681327197135,
+          "expected_brier": 0.19075557787288566,
+          "squared_error_to_occupancy": 0.18444215036072822
+        }
+      },
+      "equal_person_macro_model": {
+        "soft_cross_entropy": 0.5805446125485696,
+        "expected_brier": 0.187160143615727,
+        "squared_error_to_occupancy": 0.18083876100264534
+      },
+      "equal_person_macro_prior": {
+        "soft_cross_entropy": 0.578078577369227,
+        "expected_brier": 0.19217336502722626,
+        "squared_error_to_occupancy": 0.1858519824141446
+      },
+      "all_declared_people_complete": true,
+      "new_people_only_macro_model": {
+        "soft_cross_entropy": 0.5055928202452368,
+        "expected_brier": 0.16073925563511415,
+        "squared_error_to_occupancy": 0.15381719986371217
+      },
+      "new_people_only_macro_prior": {
+        "soft_cross_entropy": 0.5096370276470461,
+        "expected_brier": 0.16260373629915495,
+        "squared_error_to_occupancy": 0.155681680527753
+      },
+      "all_new_people_complete": true
+    },
+    "wording": {
+      "recording_weighted_model": {
+        "eligible_windows": 1423,
+        "scored_windows": 1423,
+        "coverage": 1.0,
+        "eligible_recordings": 82,
+        "status": "complete",
+        "metrics": {
+          "soft_cross_entropy": 0.5608160490596388,
+          "expected_brier": 0.17624537910092855,
+          "squared_error_to_occupancy": 0.17210657282489336
+        }
+      },
+      "recording_weighted_prior": {
+        "eligible_windows": 1423,
+        "scored_windows": 1423,
+        "coverage": 1.0,
+        "eligible_recordings": 82,
+        "status": "complete",
+        "metrics": {
+          "soft_cross_entropy": 0.5066133786556842,
+          "expected_brier": 0.1607449827994462,
+          "squared_error_to_occupancy": 0.15660617652341113
+        }
+      },
+      "equal_person_macro_model": {
+        "soft_cross_entropy": 0.56029309336516,
+        "expected_brier": 0.17594490314285427,
+        "squared_error_to_occupancy": 0.17188212950253526
+      },
+      "equal_person_macro_prior": {
+        "soft_cross_entropy": 0.5054369649697089,
+        "expected_brier": 0.1602548748944523,
+        "squared_error_to_occupancy": 0.1561921012541333
+      },
+      "all_declared_people_complete": true,
+      "new_people_only_macro_model": {
+        "soft_cross_entropy": 0.5930902310722681,
+        "expected_brier": 0.1882419337465822,
+        "squared_error_to_occupancy": 0.18350203116621
+      },
+      "new_people_only_macro_prior": {
+        "soft_cross_entropy": 0.5364181743547151,
+        "expected_brier": 0.17355896330801274,
+        "squared_error_to_occupancy": 0.16881906072764058
+      },
+      "all_new_people_complete": true
+    },
+    "following": {
+      "recording_weighted_model": {
+        "eligible_windows": 1423,
+        "scored_windows": 1423,
+        "coverage": 1.0,
+        "eligible_recordings": 82,
+        "status": "complete",
+        "metrics": {
+          "soft_cross_entropy": 0.5912970927896654,
+          "expected_brier": 0.1950904168025658,
+          "squared_error_to_occupancy": 0.19165672538177903
+        }
+      },
+      "recording_weighted_prior": {
+        "eligible_windows": 1423,
+        "scored_windows": 1423,
+        "coverage": 1.0,
+        "eligible_recordings": 82,
+        "status": "complete",
+        "metrics": {
+          "soft_cross_entropy": 0.5859421838499635,
+          "expected_brier": 0.19491095704481487,
+          "squared_error_to_occupancy": 0.19147726562402817
+        }
+      },
+      "equal_person_macro_model": {
+        "soft_cross_entropy": 0.5896965814824792,
+        "expected_brier": 0.1946611934016094,
+        "squared_error_to_occupancy": 0.1912791752230477
+      },
+      "equal_person_macro_prior": {
+        "soft_cross_entropy": 0.5843178263768374,
+        "expected_brier": 0.19419691259849456,
+        "squared_error_to_occupancy": 0.19081489441993285
+      },
+      "all_declared_people_complete": true,
+      "new_people_only_macro_model": {
+        "soft_cross_entropy": 0.6302877113933352,
+        "expected_brier": 0.20921061676672273,
+        "squared_error_to_occupancy": 0.20526492889173406
+      },
+      "new_people_only_macro_prior": {
+        "soft_cross_entropy": 0.6277075081397047,
+        "expected_brier": 0.21379934530859027,
+        "squared_error_to_occupancy": 0.20985365743360165
+      },
+      "all_new_people_complete": true
+    },
+    "mixed": {
+      "recording_weighted_model": {
+        "eligible_windows": 1423,
+        "scored_windows": 1423,
+        "coverage": 1.0,
+        "eligible_recordings": 82,
+        "status": "complete",
+        "metrics": {
+          "soft_cross_entropy": 0.3690201646519843,
+          "expected_brier": 0.0971438875079631,
+          "squared_error_to_occupancy": 0.09363821461104367
+        }
+      },
+      "recording_weighted_prior": {
+        "eligible_windows": 1423,
+        "scored_windows": 1423,
+        "coverage": 1.0,
+        "eligible_recordings": 82,
+        "status": "complete",
+        "metrics": {
+          "soft_cross_entropy": 0.33590940854895873,
+          "expected_brier": 0.08673985657726989,
+          "squared_error_to_occupancy": 0.08323418368035047
+        }
+      },
+      "equal_person_macro_model": {
+        "soft_cross_entropy": 0.36479723921540663,
+        "expected_brier": 0.09603020126097174,
+        "squared_error_to_occupancy": 0.09260799676635989
+      },
+      "equal_person_macro_prior": {
+        "soft_cross_entropy": 0.3311162648305044,
+        "expected_brier": 0.08515593791592736,
+        "squared_error_to_occupancy": 0.0817337334213155
+      },
+      "all_declared_people_complete": true,
+      "new_people_only_macro_model": {
+        "soft_cross_entropy": 0.3821734333316271,
+        "expected_brier": 0.09940756078797744,
+        "squared_error_to_occupancy": 0.09541498887759695
+      },
+      "new_people_only_macro_prior": {
+        "soft_cross_entropy": 0.3679887744192897,
+        "expected_brier": 0.097543866399144,
+        "squared_error_to_occupancy": 0.09355129448876351
+      },
+      "all_new_people_complete": true
+    },
+    "custom:Prompting": {
+      "recording_weighted_model": {
+        "eligible_windows": 1423,
+        "scored_windows": 1205,
+        "coverage": 0.8468025298664793,
+        "eligible_recordings": 82,
+        "status": "incomplete",
+        "metrics": null
+      },
+      "recording_weighted_prior": {
+        "eligible_windows": 1423,
+        "scored_windows": 1423,
+        "coverage": 1.0,
+        "eligible_recordings": 82,
+        "status": "complete",
+        "metrics": {
+          "soft_cross_entropy": 0.04561629762564973,
+          "expected_brier": 0.0012856104495394852,
+          "squared_error_to_occupancy": 0.0009775231581402573
+        }
+      },
+      "equal_person_macro_model": null,
+      "equal_person_macro_prior": {
+        "soft_cross_entropy": 0.04456552101069147,
+        "expected_brier": 0.0012550530112774468,
+        "squared_error_to_occupancy": 0.0009543011315781979
+      },
+      "all_declared_people_complete": false,
+      "new_people_only_macro_model": null,
+      "new_people_only_macro_prior": {
+        "soft_cross_entropy": 0.051745827879574734,
+        "expected_brier": 0.0014638621727348176,
+        "squared_error_to_occupancy": 0.0011129849797523606
+      },
+      "all_new_people_complete": false
+    },
+    "custom:done": {
+      "recording_weighted_model": {
+        "eligible_windows": 1423,
+        "scored_windows": 0,
+        "coverage": 0.0,
+        "eligible_recordings": 82,
+        "status": "incomplete",
+        "metrics": null
+      },
+      "recording_weighted_prior": {
+        "eligible_windows": 1423,
+        "scored_windows": 1423,
+        "coverage": 1.0,
+        "eligible_recordings": 82,
+        "status": "complete",
+        "metrics": {
+          "soft_cross_entropy": 9.999999999999951e-16,
+          "expected_brier": 0.0,
+          "squared_error_to_occupancy": 0.0
+        }
+      },
+      "equal_person_macro_model": null,
+      "equal_person_macro_prior": {
+        "soft_cross_entropy": 1.0000000000000032e-15,
+        "expected_brier": 0.0,
+        "squared_error_to_occupancy": 0.0
+      },
+      "all_declared_people_complete": false,
+      "new_people_only_macro_model": null,
+      "new_people_only_macro_prior": {
+        "soft_cross_entropy": 1.0000000000000036e-15,
+        "expected_brier": 0.0,
+        "squared_error_to_occupancy": 0.0
+      },
+      "all_new_people_complete": false
+    },
+    "custom:irrelevant": {
+      "recording_weighted_model": {
+        "eligible_windows": 1423,
+        "scored_windows": 0,
+        "coverage": 0.0,
+        "eligible_recordings": 82,
+        "status": "incomplete",
+        "metrics": null
+      },
+      "recording_weighted_prior": {
+        "eligible_windows": 1423,
+        "scored_windows": 1423,
+        "coverage": 1.0,
+        "eligible_recordings": 82,
+        "status": "complete",
+        "metrics": {
+          "soft_cross_entropy": 0.03611274421512938,
+          "expected_brier": 0.001017459360756847,
+          "squared_error_to_occupancy": 0.001017459360756847
+        }
+      },
+      "equal_person_macro_model": null,
+      "equal_person_macro_prior": {
+        "soft_cross_entropy": 0.03528087883514916,
+        "expected_brier": 0.0009932669377062137,
+        "squared_error_to_occupancy": 0.0009932669377062137
+      },
+      "all_declared_people_complete": false,
+      "new_people_only_macro_model": null,
+      "new_people_only_macro_prior": {
+        "soft_cross_entropy": 0.04096529226501709,
+        "expected_brier": 0.0011585818285523614,
+        "squared_error_to_occupancy": 0.0011585818285523614
+      },
+      "all_new_people_complete": false
+    },
+    "custom:paraphrasing ai answer": {
+      "recording_weighted_model": {
+        "eligible_windows": 1423,
+        "scored_windows": 0,
+        "coverage": 0.0,
+        "eligible_recordings": 82,
+        "status": "incomplete",
+        "metrics": null
+      },
+      "recording_weighted_prior": {
+        "eligible_windows": 1423,
+        "scored_windows": 1423,
+        "coverage": 1.0,
+        "eligible_recordings": 82,
+        "status": "complete",
+        "metrics": {
+          "soft_cross_entropy": 0.339507532362078,
+          "expected_brier": 0.009658806677452106,
+          "squared_error_to_occupancy": 0.009414904238427715
+        }
+      },
+      "equal_person_macro_model": null,
+      "equal_person_macro_prior": {
+        "soft_cross_entropy": 0.3316881667649949,
+        "expected_brier": 0.009431733282387327,
+        "squared_error_to_occupancy": 0.009193638044292088
+      },
+      "all_declared_people_complete": false,
+      "new_people_only_macro_model": null,
+      "new_people_only_macro_prior": {
+        "soft_cross_entropy": 0.38512049834509415,
+        "expected_brier": 0.010983401481997303,
+        "squared_error_to_occupancy": 0.010705623704219527
+      },
+      "all_new_people_complete": false
+    },
+    "custom:used cluely strucure but my own answer": {
+      "recording_weighted_model": {
+        "eligible_windows": 1423,
+        "scored_windows": 0,
+        "coverage": 0.0,
+        "eligible_recordings": 82,
+        "status": "incomplete",
+        "metrics": null
+      },
+      "recording_weighted_prior": {
+        "eligible_windows": 1423,
+        "scored_windows": 1423,
+        "coverage": 1.0,
+        "eligible_recordings": 82,
+        "status": "complete",
+        "metrics": {
+          "soft_cross_entropy": 0.11819163781868552,
+          "expected_brier": 0.0033387866545406793,
+          "squared_error_to_occupancy": 0.0033387866545406793
+        }
+      },
+      "equal_person_macro_model": null,
+      "equal_person_macro_prior": {
+        "soft_cross_entropy": 0.11546918514827302,
+        "expected_brier": 0.003259643044711621,
+        "squared_error_to_occupancy": 0.003259643044711621
+      },
+      "all_declared_people_complete": false,
+      "new_people_only_macro_model": null,
+      "new_people_only_macro_prior": {
+        "soft_cross_entropy": 0.13407261172943613,
+        "expected_brier": 0.0038004577118775943,
+        "squared_error_to_occupancy": 0.0038004577118775943
+      },
+      "all_new_people_complete": false
+    },
+    "custom:used cluely strucutre to make an answer": {
+      "recording_weighted_model": {
+        "eligible_windows": 1423,
+        "scored_windows": 0,
+        "coverage": 0.0,
+        "eligible_recordings": 82,
+        "status": "incomplete",
+        "metrics": null
+      },
+      "recording_weighted_prior": {
+        "eligible_windows": 1423,
+        "scored_windows": 1423,
+        "coverage": 1.0,
+        "eligible_recordings": 82,
+        "status": "complete",
+        "metrics": {
+          "soft_cross_entropy": 0.2889357718030406,
+          "expected_brier": 0.008206829982748238,
+          "squared_error_to_occupancy": 0.008206829982748238
+        }
+      },
+      "equal_person_macro_model": null,
+      "equal_person_macro_prior": {
+        "soft_cross_entropy": 0.2822809684799572,
+        "expected_brier": 0.008013528457641868,
+        "squared_error_to_occupancy": 0.008013528457641868
+      },
+      "all_declared_people_complete": false,
+      "new_people_only_macro_model": null,
+      "new_people_only_macro_prior": {
+        "soft_cross_entropy": 0.3277554578543903,
+        "expected_brier": 0.00933442221253601,
+        "squared_error_to_occupancy": 0.00933442221253601
+      },
+      "all_new_people_complete": false
+    },
+    "custom:used cluelys structure answer but had to figure out eveyrthing by myself": {
+      "recording_weighted_model": {
+        "eligible_windows": 1423,
+        "scored_windows": 0,
+        "coverage": 0.0,
+        "eligible_recordings": 82,
+        "status": "incomplete",
+        "metrics": null
+      },
+      "recording_weighted_prior": {
+        "eligible_windows": 1423,
+        "scored_windows": 1423,
+        "coverage": 1.0,
+        "eligible_recordings": 82,
+        "status": "complete",
+        "metrics": {
+          "soft_cross_entropy": 0.3611818793851412,
+          "expected_brier": 0.010282521441539983,
+          "squared_error_to_occupancy": 0.010282521441539983
+        }
+      },
+      "equal_person_macro_model": null,
+      "equal_person_macro_prior": {
+        "soft_cross_entropy": 0.3528634182709024,
+        "expected_brier": 0.010040979484906674,
+        "squared_error_to_occupancy": 0.010040979484906674
+      },
+      "all_declared_people_complete": false,
+      "new_people_only_macro_model": null,
+      "new_people_only_macro_prior": {
+        "soft_cross_entropy": 0.40970623588488797,
+        "expected_brier": 0.011691516188568979,
+        "squared_error_to_occupancy": 0.011691516188568979
+      },
+      "all_new_people_complete": false
+    }
+  },
+  "weighting": {
+    "saved_evaluator": "Each eligible recording has total weight1, pooled across people. People with more eligible recordings receive more aggregate weight.",
+    "independent_equal_person_macro": "Within each held-out person, equal-recording averages; then an equal mean across ALL declared people, only if every person has eligible labels and complete model predictions.",
+    "new_people_only_macro": "The same within-person equal-recording averages, then equal mean over ALL named new people excluding FD23 (or an explicitly requested prefix subgroup). Null if ANY new held-out person has missing/unsupported eligible predictions or no eligible labels.",
+    "training_objective": "Saved Stage1 fits also balance eligible recordings, not people. This audit changes no fitted model or prediction."
+  },
+  "limits": [
+    "Partial/unsupported labels have no aggregate model headline.",
+    "Following support from a single person cannot yield a supported model when that person is held out.",
+    "No assisted people means no assistance classifier, accuracy, or accuracy baseline is estimated.",
+    "FD23 was used for measurement fixes and original availability selection; its held-out fold is not an untouched test. All-person LOPO is descriptive.",
+    "Exact18 predictor names were frozen before additional people. New-person-only macro is reported separately, with unsupported folds retained as null.",
+    "Reported occupancy is retrospective reference, not independently established latent-state truth."
+  ]
+}

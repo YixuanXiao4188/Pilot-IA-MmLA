@@ -1,0 +1,98 @@
+{
+  "id": "R05",
+  "modality": "visual_gaze_eyes_head",
+  "citation": "Smilek, D., Carriere, J. S. A., & Cheyne, J. A. (2010). Out of mind, out of sight: Eye blinking as indicator and embodiment of mind wandering. Psychological Science, 21(6), 786–789.",
+  "doi": "10.1177/0956797610368063",
+  "primary_url": "https://watarts.uwaterloo.ca/~oops/publish/psys368063.pdf",
+  "repository_record": "https://www.arts.uwaterloo.ca/~oops/publications.php",
+  "access": {
+    "version": "Five-page full article print-to-PDF hosted by author’s Waterloo laboratory; online date7April2010. Journal pagination verified separately; physical PDF pages do not correspond one-to-one to786–789.",
+    "local_fulltext": "sources/R05.txt",
+    "local_pdf": "sources/R05.pdf",
+    "retrieval_limit": "Read author-hosted full text, not publisher paywall abstract. Figure is an image and was rendered to inspect axes/caption.",
+    "full_text_read": true,
+    "read_sections": [
+      "physicalPDF1: complete introduction",
+      "PDF2: complete Method/Results",
+      "PDF3: Figure1 image and caption",
+      "PDF4: complete Discussion and start of references",
+      "PDF5: remaining references"
+    ],
+    "visual_inspection": "Figure1 physicalPDF3 viewed at1600px. Blink rate axis is number/5seconds; no numeric aggregate mean inferred from bars."
+  },
+  "aim_construct": "Whether probe-caught mind wandering while reading is associated with increased blinking and reduced fixation frequency. Mind wandering is a self-reported attentional condition, not an observable thinking/planning display.",
+  "design_unit_sample": "15 Waterloo graduate students tested;12 analyzed(7male,5female);three with<4 mind-wandering reports excluded. Two15-minute on-screen Bryson passages/person, ten random auditory thought probes/passage; within-person5-second preprobe intervals.",
+  "feature_operationalization": [
+    "EyeLink1000 desk-mounted pupil/corneal-reflection recording1000Hz. Blink means pupil undetected for≥3 consecutive samples. Figure1 expresses count/5seconds; this is an instrument loss-based event definition, not independently video-verified eyelid closure.",
+    "Fixation frequency calculated over eyes-open time; its numeric unit is not explicitly stated in the report text. Average fixation duration separately analyzed. Blink duration, wink and prolonged closure were not evaluated as distinct predictors."
+  ],
+  "label_reference": "Immediate probe report: on-task versus mind wandering, including earlier/text-related thoughts and unrelated thoughts. No independent task-error, comprehension or observer display label provides ground truth for the preprobe interval.",
+  "verified_results": [
+    {
+      "finding": "Blink count higher during reported mind wandering;one-tailed t(11)=4.25,p=.001;direction in11/12 participants.",
+      "locator": "physicalPDF2 Results;PDF3 Figure1"
+    },
+    {
+      "finding": "Reported fixation rates4.13(mind wandering) versus4.24(on task),numeric unit not explicitly stated;one-tailed t(11)=2.90,p=.007. Fixation-duration difference t(11)=1.14,p=.36.",
+      "locator": "physicalPDF2 Results"
+    },
+    {
+      "finding": "Probe mind-wandering proportions32.5% and37.5% across the two passages.",
+      "locator": "physicalPDF2 Results"
+    }
+  ],
+  "statistics_not_extracted": "No exact aggregate blink mean/rate difference printed; bars not digitized. No standardized effects or classification accuracy extracted. Counts/5seconds are not silently relabeled blinks/second.",
+  "critical_appraisal": [
+    "This is a useful counterexample to a generic more-blinking-means-more-task-thinking rule. The same physical closure family may accompany reduced engagement with the current text. Moreover, the probe definition includes thinking about prior text, so it does not cleanly separate productive reflection from unrelated distraction.",
+    "Within-person contrasts reduce stable baseline differences, but do not establish a transferable absolute threshold. Excluding participants with few mind-wandering reports enriches the analysis for people and sessions in which both classes can be observed; generalization to low-frequency reporters is untested. The small graduate-student sample and two texts leave person/task diversity narrow.",
+    "The probe is a retrospective subjective report about immediate experience, whereas physiology is averaged over the preceding five seconds. Exact onset/duration of the reported state is unknown. Probe response reliability, meta-awareness and elapsed time can affect the label; this is not frame-level independent ground truth.",
+    "Pupil loss can mark a blink but also tracking failure. The≥3ms acquisition rule should not be copied into ordinary video as a biological eyelid-duration threshold. Independent synchronized eyelid video and tracker-quality controls would be needed to establish event validity and distinguish normal blinking from occlusion or prolonged closure.",
+    "Reading changes visual sampling demands and opportunities to blink; time on task, fatigue, ocular conditions, text difficulty and environmental conditions are plausible alternative contributors that this short report does not isolate. These are reviewer confounds to evaluate, not claims that the reported contrast is spurious.",
+    "The Discussion explicitly states that causal direction remains unclear. More blinking could be cause, consequence or fellow traveler of attention changes. No blink manipulation, independent observer display study, or held-out classifier was performed; statistical association is not a validated cognition detector."
+  ],
+  "generalization": "Within-person association over two reading passages;11/12 directional consistency is not unseen-person prediction. No participant-held-out/task-held-out classification, external interview/planning validation or observer-rated display interpretation.",
+  "evidence_level": "Small-sample, probe-labeled within-person association. Useful as a competing explanation and exploratory reading-state correlate; not causal evidence or a validated thinking/mind-wandering detector.",
+  "feature_decision": {
+    "decision": "Retain validated blink count/rate as a descriptive auxiliary measurement with task phase and valid-eye exposure. For observable thinking-display work, do not assign cognitive meaning from blinking alone; require converging sequential/contextual labels.",
+    "candidate_features": [
+      "blink count and rate per valid observation interval",
+      "eyes-open-normalized fixation frequency with known text AOIs",
+      "within-person task/context baseline contrast"
+    ],
+    "capture_prerequisites": [
+      "high-quality eye tracking or independently validated eyelid video",
+      "explicit units and valid-eye/missingness denominators",
+      "text/display mapping and synchronized thought-probe/task labels for replication",
+      "separate observer labels if studying public displays; held-out-person/text/context evaluation"
+    ],
+    "not_supported": [
+      "more blinks as proof of deeper thinking or planning",
+      "blink duration/winks as validated features from this paper",
+      "mind-wandering report as equivalent to observable disengagement or AI use"
+    ]
+  },
+  "source_locator_paraphrases": [
+    {
+      "locator": "physicalPDF2, Method",
+      "paraphrase": "Pupil-signal absence defines blinks; randomly timed probes supply subjective on-task and mind-wandering labels."
+    },
+    {
+      "locator": "physicalPDF2, Results;PDF3,Figure1",
+      "paraphrase": "Preprobe blink counts differ within participants, while fixation rate is normalized by eyes-open exposure."
+    },
+    {
+      "locator": "physicalPDF4, Discussion",
+      "paraphrase": "The authors explicitly leave the causal relation between blinking and mind wandering unresolved."
+    }
+  ],
+  "quoted_words": 0,
+  "reviewed_utc": "2026-12-07T03:03:22.713455+00:00",
+  "reviewer_scope": "Independent full-paper critical appraisal; no current pipeline/data availability used as evidence.",
+  "evidence_profile": {
+    "evidence_kind": "Small within-person probe-labeled observational contrast.",
+    "target_directness": "Direct for instrument-defined blink counts around reported reading attention; indirect for public displays and not a task-thinking label.",
+    "measurement": "1000Hz pupil-loss event rule, five-second preprobe windows; physical eyelid ground truth and precise state boundaries absent.",
+    "confounding": "Few-report exclusions, introspection/probe timing, ocular factors and changing reading demands.",
+    "generalization": "Twelve analyzed graduate students/two passages; no unseen-person/text/context detector validation."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-12-07T03:13:10.674192+00:00",
+  "status": "passed",
+  "checks": [
+    "20 expected IDs",
+    "18 beyond two foundations",
+    "19 distinct normalized DOIs plus R08 permalink",
+    "20 distinct paper identity keys",
+    "no previous recorded source-hash mismatch",
+    "all source files exist",
+    "CSV parse-back preserves paper/artifact grain",
+    "all raw JSON fields preserved",
+    "individual source JSON bytes unchanged during normalization"
+  ],
+  "counts": {
+    "papers": 20,
+    "foundations": 2,
+    "additional_papers": 18,
+    "established_DOIs": 19,
+    "repository_permalink_without_established_DOI": 1,
+    "source_artifacts": 79
+  },
+  "no_local_pdf_but_archived_fulltext": [
+    "R01",
+    "R02",
+    "R10",
+    "R13",
+    "R16"
+  ],
+  "output_sha256": {
+    "evidence_matrix.csv": "e2ba502aa32b296f54a1a92df22d6241dabd5dc42420220be31c861b590b8d1b",
+    "source_register.csv": "3b5dcfc14e4be304a8ee6bf13459b354b85425a7ae0fc89f81d4b1b68678236c",
+    "evidence_matrix.json": "6756cb83b6f6c3222a8e71622a4f19fb52b068b357c57f854e82387d1493591e"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "status": "passed",
+  "reviewer": "deck_story",
+  "scope": "Final local PowerPoint file-copy raster images for every slide13–24; checked individually, not by contact sheet",
+  "slides": [
+    {
+      "slide": 13,
+      "file": "$PROJECT_ROOT/.local-data/presentation-build/local-slide-13.png",
+      "sha256": "af5573ef739e531d1f3bddf922df73cd61c2a9ce1c758808641b76890f489027",
+      "individually_inspected_full_resolution": true,
+      "status": "passed"
+    },
+    {
+      "slide": 14,
+      "file": "$PROJECT_ROOT/.local-data/presentation-build/local-slide-14.png",
+      "sha256": "dd6601b776a1a5c224e377e0d6e60b8233658c2861d33c6e9c0785ec21902af8",
+      "individually_inspected_full_resolution": true,
+      "status": "passed"
+    },
+    {
+      "slide": 15,
+      "file": "$PROJECT_ROOT/.local-data/presentation-build/local-slide-15.png",
+      "sha256": "1c442cf50799263f0f4b7785dd805cc3e59456aec34017fae80fbd2b8e896f84",
+      "individually_inspected_full_resolution": true,
+      "status": "passed"
+    },
+    {
+      "slide": 16,
+      "file": "$PROJECT_ROOT/.local-data/presentation-build/local-slide-16.png",
+      "sha256": "dd66fb4aac73fe04f96fd075fe08deec52659092dd891dc59a442779fec1ae3b",
+      "individually_inspected_full_resolution": true,
+      "status": "passed"
+    },
+    {
+      "slide": 17,
+      "file": "$PROJECT_ROOT/.local-data/presentation-build/local-slide-17.png",
+      "sha256": "14ad5429737fe9ca555f48c560cde0b3c0c52db6f9b5568f57f4a277171c5bc3",
+      "individually_inspected_full_resolution": true,
+      "status": "passed"
+    },
+    {
+      "slide": 18,
+      "file": "$PROJECT_ROOT/.local-data/presentation-build/local-slide-18.png",
+      "sha256": "657e9c73090b11fd158aa8f3e926bf2f24543be38237dd105eb5c733e0eca9f6",
+      "individually_inspected_full_resolution": true,
+      "status": "passed"
+    },
+    {
+      "slide": 19,
+      "file": "$PROJECT_ROOT/.local-data/presentation-build/local-slide-19.png",
+      "sha256": "c91d65ccca5013f447f50df47354521fa3e3f52d8aa500289d7a2ab27b9c5a7e",
+      "individually_inspected_full_resolution": true,
+      "status": "passed"
+    },
+    {
+      "slide": 20,
+      "file": "$PROJECT_ROOT/.local-data/presentation-build/local-slide-20.png",
+      "sha256": "e54816029d171242cd6f04d790d98eb85e9a3830910e45eb978b73b1b11bcbda",
+      "individually_inspected_full_resolution": true,
+      "status": "passed"
+    },
+    {
+      "slide": 21,
+      "file": "$PROJECT_ROOT/.local-data/presentation-build/local-slide-21.png",
+      "sha256": "219fb3ccc929e35aaf8026dd88636d1ad0c9346c7d614ddbdc6bfcbff5e79276",
+      "individually_inspected_full_resolution": true,
+      "status": "passed"
+    },
+    {
+      "slide": 22,
+      "file": "$PROJECT_ROOT/.local-data/presentation-build/local-slide-22.png",
+      "sha256": "c61f5d9b9c23de21857f172307325561c605631a86dfed0ffd7c4718efebfc1e",
+      "individually_inspected_full_resolution": true,
+      "status": "passed"
+    },
+    {
+      "slide": 23,
+      "file": "$PROJECT_ROOT/.local-data/presentation-build/local-slide-23.png",
+      "sha256": "903335f0f372dff11b8b818b6f595ca13bb0051410908c22a522ad1e07e5552f",
+      "individually_inspected_full_resolution": true,
+      "status": "passed"
+    },
+    {
+      "slide": 24,
+      "file": "$PROJECT_ROOT/.local-data/presentation-build/local-slide-24.png",
+      "sha256": "d27562cb5c09664425bee84fa99875c572bea93f69a0e4ffdf04be4686aea7f6",
+      "individually_inspected_full_resolution": true,
+      "status": "passed"
+    }
+  ],
+  "numeric_checks": [
+    "Slide13 conditional-candidate values and recognized-token units match source at displayed precision",
+    "Slide14 all three model-gaze mean/contrast rows match source",
+    "Slide15 all eight omission effects and exact−0.10°callout match source;P05 remains in primary analysis",
+    "Slide16 all twelve .5/.3 mode-recall values and20.5%/76.5%any-tag fractions match saved source",
+    "Slide17 all correct-person/class counts and four Brier values match saved outputs",
+    "Slide18 all five sparse-policy rows match full/selected scope results",
+    "Slide19 all participant calls and error highlights match representation-case matrix",
+    "Slide20 coverage,interval-cap proportion andfirst-add delay figures match audited records",
+    "Slides21–24 generated hypotheses,missing information,futurepupil status and bounded conclusion remain accurate"
+  ],
+  "layout_checks": [
+    "All twelve title lines fit without wrapping",
+    "No clipping,unintended overlap or unreadable tables",
+    "Chart labels and units are legible",
+    "Slide15 prior negativevalue/category label overlap is resolved",
+    "Slide17 report-reference requirement is now visible",
+    "Slide24 now explicitly limits sparse5/7to selected windows"
+  ],
+  "resolved_prior_review": [
+    "visual-review-13-24.json blocking slide15 label overlap",
+    "visual-review-13-24.json suggestion17 visible retrospective-reference caveat",
+    "visual-review-13-24.json suggestion24 selected-window scope"
+  ],
+  "remaining_issues": [],
+  "limitations_of_this_check": "Raster review does not independently prove native chart/workbook/editability or notes-package persistence; parent authoring/finalizer validation covers those separate checks.",
+  "source_hashes": {
+    "research/pilot-report-2026-12-07/contributions/numeric-manifest.json": "ba26fd0a4b84bd63665b046d03edefccdb8edaa1009c1eaf8213d029be9a57c0",
+    "research/presentation-release-2026-12-07/slide-content.json": "0fd8830139a44da55e60a6f9f92647718c794633a055590c67e8a870783911b6"
+  }
+}

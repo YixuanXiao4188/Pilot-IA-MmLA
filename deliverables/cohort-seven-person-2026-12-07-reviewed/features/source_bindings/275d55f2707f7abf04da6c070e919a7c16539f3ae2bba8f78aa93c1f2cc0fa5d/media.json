@@ -1,0 +1,56 @@
+{
+  "path": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/.media-cache/clip-k43uxi2j/source.mov",
+  "size_bytes": 23272391,
+  "timestamp_basis": "decoded PTS minus container start (seconds)",
+  "full_decode_requested": true,
+  "issues": [],
+  "streams": [
+    {
+      "index": 0,
+      "type": "video",
+      "codec": "h264",
+      "start_seconds": 0.0,
+      "duration_seconds": 24.9417,
+      "width": 1280,
+      "height": 720,
+      "nominal_fps": 30.03003003003003,
+      "display_rotation_counterclockwise_degrees": 0.0,
+      "model_input_orientation": {
+        "counterclockwise_quarter_turns": 0,
+        "horizontal_flip_after_rotation": false
+      },
+      "display_width": 1280,
+      "display_height": 720
+    },
+    {
+      "index": 1,
+      "type": "audio",
+      "codec": "aac",
+      "start_seconds": 0.1439375,
+      "duration_seconds": 24.85333333333333,
+      "sample_rate": 48000,
+      "channels": 1
+    }
+  ],
+  "origin_seconds": 0.0,
+  "container_duration_seconds": 24.997271,
+  "decoded": {
+    "0": {
+      "frames": 749,
+      "first_t": 0.0,
+      "last_t": 24.9084,
+      "nonmonotonic": 0,
+      "largest_gap_seconds": 0.03330000000000055
+    },
+    "1": {
+      "frames": 1162,
+      "first_t": 0.1439375,
+      "last_t": 24.9119375,
+      "nonmonotonic": 0,
+      "largest_gap_seconds": 0.021333333333334537
+    }
+  },
+  "first_audio_minus_video_seconds": 0.1439375,
+  "sync_note": "Track timestamp offset only; lip/speech synchronization needs audiovisual review.",
+  "status": "pass"
+}

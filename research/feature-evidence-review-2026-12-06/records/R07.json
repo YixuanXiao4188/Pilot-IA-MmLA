@@ -1,0 +1,84 @@
+{
+  "id": "R07",
+  "citation": "Bortfeld, H., Leon, S. D., Bloom, J. E., Schober, M. F., & Brennan, S. E. (2001). Disfluency rates in conversation: Effects of age, relationship, topic, role, and gender. Language and Speech, 44(2), 123–147.",
+  "doi": "10.1177/00238309010440020101",
+  "publisher_url": "https://doi.org/10.1177/00238309010440020101",
+  "full_text_url": "https://heatherbortfeld.com/wp-content/uploads/2016/09/bortfeld_etal_ls2001.pdf",
+  "source_file": "sources/R07-Bortfeld-2001.pdf",
+  "text_file": "sources/R07-Bortfeld-2001.txt",
+  "version_and_access": "Original 25-page journal paper publicly hosted by the first author; printed pp.123–147. Retrieved 2026-12-06. Ignore a spurious earlier-volume production line on the title page; the article/publisher identify 2001, 44(2).",
+  "read_coverage": "All 25 PDF pages read, including the prior-evidence discussion, corpus/tasks and participants, transcript/coding/reliability, all Results, Tables 1–3, General Discussion and references. Numerics below were checked in the Results, not inferred from the abstract.",
+  "question_and_evidence_type": "Controlled task-conversation corpus analysis separating production-planning burden from interpersonal coordination. Observational/within-task contrasts in surface disfluency; no individual cognitive-state detector.",
+  "design_sample_unit": [
+    "48 mixed-gender pairs, 96 speakers: 16 pairs each in young, middle-aged and older groups; 24 married pairs and 24 stranger pairs. Mean ages about 28y10m, 47y11m, 67y2m. Participants were married, college educated, and without significant reported hearing loss.",
+    "Each pair completed four card-matching trials. Unfamiliar tangrams versus familiar photos of children were crossed with director/matcher roles; role and domain presentation were counterbalanced. A visual barrier allowed speech but prevented direct view of the partner's layout.",
+    "Approximately 192,000 words. One lost trial for one pair left 94 speakers with complete data for the factorial ANOVAs. Units are speakers/trials/turns with repeated observations, not 192,000 independent people."
+  ],
+  "feature_operationalization": [
+    "Surface-coded repetitions, restart/repair, and fillers (including uh, ah, um, er). Editing expressions were coded but too rare for the reported analyses. Definitions deliberately avoid inferred motivation.",
+    "Rates per 100 words include fillers, fragments and repeated/restarted material in the denominator. A repeated stretch counts as one repetition event, with consecutive repeats treated separately.",
+    "Silent pauses and fine phonetic/prosodic phenomena were not coded. This study cannot validate an automatic silence, F0 or RMS feature.",
+    "Turn length, task role, domain difficulty, overlap and filler location are contextual measurements; filler location covers turn onset/end, solitary tokens, fluent phrase boundaries, repair/repeat, or interrupted phrases."
+  ],
+  "reference_or_label": "Reference is manually audited stereo-tape transcription and surface annotation. Two coding teams double-coded 12.5% of trials, blind to experimental cells: 92.8% agreement, Cohen's kappa=.91. Task difficulty was supported by matching errors and ratings; it was not a direct thinking-state ground truth. Interpersonal-coordination explanations are interpretations of the observed contrasts.",
+  "verified_results": [
+    {
+      "finding": "Overall disfluency rate was higher for tangrams than children photos.",
+      "value": "6.37 versus 5.55/100 words; F(1, 82)=14.67, p<.001",
+      "anchor": "PDF p.13 / printed p.135, Results"
+    },
+    {
+      "finding": "Fillers ran in the opposite direction to overall disfluency and expected simple difficulty ordering.",
+      "value": "Children 2.74 versus tangrams 2.38/100 words; F(1, 82)=8.00, p=.006",
+      "anchor": "PDF p.13 / printed p.135"
+    },
+    {
+      "finding": "Directors produced more fillers than matchers.",
+      "value": "3.30 versus 1.81/100 words; F(1, 82)=101.59, p<.001",
+      "anchor": "PDF p.13 / printed p.135"
+    },
+    {
+      "finding": "After matching turns of 6–10 words, filler role difference remained, but restart and repeat differences did not.",
+      "value": "Fillers F(1, 4)=19.42, p=.01; restarts F(1, 4)=.164, n.s.; repeats F(1, 4)=.05, n.s.",
+      "anchor": "PDF p.15 / printed p.137; df pertains to the reported length-matched aggregate comparison"
+    },
+    {
+      "finding": "Filler rate was not significantly associated with simultaneous speech rate.",
+      "value": "r=.195, n.s.",
+      "anchor": "PDF p.16 / printed p.138"
+    }
+  ],
+  "negative_findings_and_alternatives": [
+    "The subtype reversal is central: greater task difficulty does not imply a monotonically higher filler rate. Repeats/restarts and fillers should not be collapsed into one psychological scale.",
+    "Directors' turns were longer (11.4 versus 5.7 words on average). Length can account for a role difference in restart/repeat rates; filler role effects were more persistent.",
+    "No relationship effect (married versus stranger) appeared for any disfluency category. Overlap did not support a simple filler-as-turn-competition explanation; overlaps can also be collaborative.",
+    "Age/gender differences are sample- and role-dependent group contrasts, not personal traits to infer. The authors explicitly call for replication of their post-hoc account of a gender pattern.",
+    "A transcription-reliability coefficient validates reproducibility of surface coding, not the correctness of a hidden planning/coordination label. Domain familiarity, role, utterance length and interlocutor conduct remain essential alternative explanations."
+  ],
+  "validation_and_generalization": "Counterbalanced within-task contrasts provide stronger context control than unconstrained filler correlations, but there is no independent person/task test set, individual calibration, precision/recall or validated mapping from a disfluency to an episode of thinking. The restricted population and card task do not establish interview transportability.",
+  "appraisal_profile": {
+    "target_relevance": "High for how planning and coordination jointly shape public disfluency.",
+    "measurement_validity": "Strongly documented surface-coding reliability; no latent-state reference.",
+    "confound_control": "Role/domain counterbalancing and length-matched secondary analysis; different communicative demands remain.",
+    "independence": "Speaker/pair repeated design; word count is exposure, not independent N.",
+    "transportability": "One restricted English task-conversation corpus; no out-of-task validation."
+  },
+  "feature_decision": "Priority: preserve disfluency subtype, position and rate denominator alongside role, utterance length and task/domain context. Use as observable speech organization in an annotated episode. Exclude undifferentiated filler frequency as a standalone thinking/load measure, and do not use demographic group patterns as classification rules.",
+  "capture_prerequisites": [
+    "Complete verbatim audio transcript retaining repeated/restarted material and unintelligibility.",
+    "Explicit, reproducible event coding with human reliability checks and a declared word-count denominator.",
+    "Task role, speaker turns, utterance length, domain familiarity and interlocutor responses/overlaps; comparable response opportunities."
+  ],
+  "paraphrase_anchors": [
+    "Methods, PDF pp.7–10 / printed pp.129–132: participants, counterbalanced matching task, surface definitions and reliability.",
+    "Results, PDF pp.13–16 / printed pp.135–138: subtype reversal, role/length analysis and weak overlap relation.",
+    "Discussion, PDF pp.18–21 / printed pp.140–143: limitations of one-to-one mappings and interacting cognitive/social functions."
+  ],
+  "not_established": "A thought-state, intention, competence, clinical or demographic inference about an individual; validity of silent-pause/acoustic features; a universal detector.",
+  "direct_quote_words": 0,
+  "source_sha256": "1d7a3ec2112168362acc8e5b7afac36a3a4b8d8e5cdfb2fcfc3ae18f21190ad3",
+  "source_bytes": 308435,
+  "access_date": "2026-12-06",
+  "scope": "Independent literature review of observable thinking/planning/reading displays; no existing extraction code, available features or participant outcomes used to choose the evidence.",
+  "reviewer": "AI-assisted independent speech/planning reading stream; not two independent human reviewers."
+}

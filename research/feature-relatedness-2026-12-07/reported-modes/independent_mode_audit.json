@@ -1,0 +1,152 @@
+{
+  "status": "passed",
+  "scope": "Original intervals from all7ZIPsessions; independent boundary-segment integration, original six reported modes, existing effect/permutation corrections and fixed profile LOPO refits",
+  "source_session_hashes": {
+    "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip::P01/session.json": "120ca8a6bde43ddde1f3b2af2b0142e95fcc4144f538beae7c24ad8e4df98140",
+    "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip::P02/session.json": "5614bd69f4a87e9bdb06055daee59678253b7d802d3472d18b62196d0df6a2f4",
+    "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip::P03/session.json": "5e6853d6387091750db5cf0636b0740de56467231e95a646f2a276afdbd4297b",
+    "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip::P04/session.json": "1a2538ba2bada25a4cdfa179008c3e368d49f32960f0b24bd72e8e1a31efd843",
+    "$LOCAL_HOME/Downloads/[PRIVATE_STUDY_ARCHIVE].zip::P05/session.json": "314937a3e594170272458080ae6875f9a2147be6b253cc6dd333b0f6c92377a6",
+    "$LOCAL_HOME/Downloads/Copy of [PRIVATE_STUDY_ARCHIVE].zip::P06/session.json": "e2c0f651a460835bfbc408d1c44682b366b384540f0cd9a1cb4399b81a56f3a3",
+    "$LOCAL_HOME/Downloads/397_MMLA project/[PRIVATE_STUDY_ARCHIVE].zip::P07/session.json": "d0e7ab98b4fe7278c6d2f3f67b211de1b5ecfa22aa474e8179b4c1e571840a66"
+  },
+  "source_sessions": 7,
+  "source_interviews": 84,
+  "positive_protocol_profiles": 83,
+  "zero_protocol_recordings": [
+    {
+      "alias": "P07",
+      "question": "behavioral-03",
+      "duration": 65.19348
+    }
+  ],
+  "profile83_not_same_as_full_window_feature83": true,
+  "profile_only_recording": [
+    {
+      "alias": "P04",
+      "question": "fermi-03",
+      "duration": 2.7972
+    }
+  ],
+  "feature_only_recording": [
+    {
+      "alias": "P07",
+      "question": "behavioral-03",
+      "duration": 65.19348
+    }
+  ],
+  "original_assignment_joins_verified": true,
+  "custom_uncertain_unreported_excluded_from_primary_denominator": true,
+  "per_mode_union_and_overlap_verified": true,
+  "null_zero_denominator_preserved": true,
+  "maximum_sum_mode_shares": 1.3660042609557905,
+  "equal_recording_then_participant_means_verified": true,
+  "all6_effects_exact35assignments_and_BH_BY_Holm6_verified": true,
+  "exposure_weighted_and11common_question_sensitivities_verified": true,
+  "group_results": [
+    {
+      "mode": "taking-in",
+      "p": 0.9142857142857143,
+      "assisted_mean": 0.20867864780237544,
+      "unassisted_mean": 0.2124223598487539,
+      "mean_difference": -0.0037437120463784668,
+      "rank_biserial": 0.0
+    },
+    {
+      "mode": "remembering",
+      "p": 0.2571428571428571,
+      "assisted_mean": 0.0,
+      "unassisted_mean": 0.08966092309425566,
+      "mean_difference": -0.08966092309425566,
+      "rank_biserial": -0.75
+    },
+    {
+      "mode": "working-out",
+      "p": 0.11428571428571428,
+      "assisted_mean": 0.12969866201824695,
+      "unassisted_mean": 0.3428134948819497,
+      "mean_difference": -0.21311483286370272,
+      "rank_biserial": -0.6666666666666666
+    },
+    {
+      "mode": "wording",
+      "p": 0.05714285714285714,
+      "assisted_mean": 0.3072574799296813,
+      "unassisted_mean": 0.10816704866913977,
+      "mean_difference": 0.1990904312605415,
+      "rank_biserial": 1.0
+    },
+    {
+      "mode": "following",
+      "p": 0.5428571428571428,
+      "assisted_mean": 0.2958876015881118,
+      "unassisted_mean": 0.19591534386306286,
+      "mean_difference": 0.09997225772504892,
+      "rank_biserial": 0.3333333333333333
+    },
+    {
+      "mode": "mixed",
+      "p": 0.45714285714285713,
+      "assisted_mean": 0.06114854883252468,
+      "unassisted_mean": 0.13154079858487538,
+      "mean_difference": -0.0703922497523507,
+      "rank_biserial": 0.0
+    }
+  ],
+  "reference_metrics_verified": {
+    "correct": 5,
+    "assisted_found": 2,
+    "unassisted_correct": 3,
+    "accuracy": 0.7142857142857143,
+    "balanced_accuracy": 0.7083333333333333,
+    "brier": 0.23099354553846943,
+    "cross_entropy": 0.7004556323966378,
+    "auc": 0.6666666666666666
+  },
+  "seven_independent_sklearn_and_SciPy_refits": [
+    {
+      "alias": "P01",
+      "sklearn_probability_absolute_error": 0.0,
+      "scipy_probability_absolute_error": 2.543828481194055e-10,
+      "scipy_converged": true
+    },
+    {
+      "alias": "P02",
+      "sklearn_probability_absolute_error": 2.220446049250313e-16,
+      "scipy_probability_absolute_error": 1.05520425730532e-09,
+      "scipy_converged": true
+    },
+    {
+      "alias": "P03",
+      "sklearn_probability_absolute_error": 5.551115123125783e-17,
+      "scipy_probability_absolute_error": 6.02316599374042e-10,
+      "scipy_converged": true
+    },
+    {
+      "alias": "P04",
+      "sklearn_probability_absolute_error": 0.0,
+      "scipy_probability_absolute_error": 1.7337334901057488e-09,
+      "scipy_converged": true
+    },
+    {
+      "alias": "P05",
+      "sklearn_probability_absolute_error": 0.0,
+      "scipy_probability_absolute_error": 4.024271249569722e-09,
+      "scipy_converged": true
+    },
+    {
+      "alias": "P06",
+      "sklearn_probability_absolute_error": 0.0,
+      "scipy_probability_absolute_error": 2.635676732420933e-09,
+      "scipy_converged": true
+    },
+    {
+      "alias": "P07",
+      "sklearn_probability_absolute_error": 5.551115123125783e-17,
+      "scipy_probability_absolute_error": 2.5772648293287403e-08,
+      "scipy_converged": true
+    }
+  ],
+  "max_absolute_checked_error": 2.5772648293287403e-08,
+  "interpretation": "Retrospective reported-mode reference, not automatic/oracle/private cognition truth; source scope differs from stage1target denominator and full-window feature clips"
+}

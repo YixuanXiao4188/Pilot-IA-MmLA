@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "source_model_run_sha256": "0157ad2706e87dcafc05d9153c38ca5df59ebda4a6613d36e9d44267836a7134",
+  "source_features_run_sha256": "b205af65ed234fd07235fbd22f1b2f6ffda33b926ec5a863aa12f6e64d9da739",
+  "sources": 105,
+  "interviews": 84,
+  "nonempty_interviews": 83,
+  "source_windows": 1614,
+  "oof_windows": 1487,
+  "labels": 13,
+  "nested_stage1_replay": {
+    "status": "passed",
+    "all_nested_generator_replay_established": true,
+    "generating_models": 49,
+    "numeric_probability_cells_replayed": 62038,
+    "missing_probability_cells_checked": 416,
+    "outer_people": 7,
+    "source_input_rows": 1487,
+    "generator_label_channels": 13,
+    "compared_probability_channels": [
+      "taking-in",
+      "remembering",
+      "working-out",
+      "wording",
+      "following",
+      "mixed"
+    ],
+    "scope": "Saved full-schema nested Stage1 models replayed against the six-mode projected nested trajectories; global raw sequences retain all source labels. No refitting."
+  },
+  "recording_unit_coverage": {
+    "recordings_total": 84,
+    "eligible_recordings": 83,
+    "ineligible_recordings": 1,
+    "predicted_eligible_recordings": 83,
+    "eligible_people": 7,
+    "independent_people": 7,
+    "all_eligible_predicted": true,
+    "successful_fold_only_metrics": false
+  },
+  "person_stage2_coverage": {
+    "people_scored": 7,
+    "people_total": 7,
+    "fraction": 1.0,
+    "all_people_scored": true,
+    "successful_fold_only_metrics": false
+  }
+}

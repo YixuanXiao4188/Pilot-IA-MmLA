@@ -1,0 +1,99 @@
+{
+  "id": "R03",
+  "modality": "visual_gaze_eyes_head",
+  "citation": "Doherty-Sneddon, G., Bruce, V., Bonner, L., Longbotham, S., & Doyle, C. (2002). Development of gaze aversion as disengagement from visual information. Developmental Psychology, 38(3), 438–445.",
+  "doi": "10.1037/0012-1649.38.3.438",
+  "primary_url": "https://storre.stir.ac.uk/bitstream/1893/361/1/gazeaversionpaper9.pdf",
+  "repository_record": "https://dspace.stir.ac.uk/handle/1893/361?mode=full",
+  "access": {
+    "version": "Author accepted manuscript,27 physical PDF pages; cover explicitly says not copy of record.",
+    "local_fulltext": "sources/R03.txt",
+    "local_pdf": "sources/R03.pdf",
+    "retrieval_limit": "Accepted-manuscript cover incorrectly prints438–455; final citation438–445 verified from repository canonical fields and primary cross-citations. Manuscript page numbers differ from final journal pages.",
+    "full_text_read": true,
+    "read_sections": [
+      "physicalPDF1–3: cover/title/abstract",
+      "PDF4–10 (manuscriptpp.3–9): full introduction/hypotheses",
+      "PDF11–12 (manuscriptpp.10–11): methods/reliability",
+      "PDF12–15 (manuscriptpp.11–14): all results",
+      "PDF15–18 (manuscriptpp.14–17): full discussion",
+      "PDF19–23: references and question appendix",
+      "PDF24–27: both tables, author note and all footnotes"
+    ],
+    "visual_inspection": "Rendered methods pages11–12 and Table1 physicalPDF24; table cells verified visually."
+  },
+  "aim_construct": "Whether gaze aversion’s relation to task difficulty and question/answer phase differs developmentally between five- and eight-year-olds.",
+  "design_unit_sample": "51 recruited (25older,26younger); three older children excluded(two recording failures,one non-first-language English), leaving48 analyzed:22older,26younger. Cross-sectional age comparison; person × verbal/arithmetic question episode; age-appropriate easy/hard items; difficulty within person.",
+  "feature_operationalization": [
+    "Frontal head/shoulder video; experimenter maintained gaze; children received no gaze instruction. Percentage duration averted over question episode, separately during listening, response-preparation(thinking), and speaking. No numerical eye-angle threshold supplied.",
+    "Episode spans experimenter speech onset through child response end, including pauses, hesitations and repetition. Appendix specifies vocabulary/spelling/list recall and mental-arithmetic tasks."
+  ],
+  "label_reference": "Difficulty chosen from age-appropriate test/school items with teacher consultation; response accuracy verifies difficulty. Temporal phases and age are references, not independently verified internal-state labels. Reliability:457 double-coded episodes;92% agreement on160 positive episodes; duration r=.847.",
+  "verified_results": [
+    {
+      "finding": "Older children: overall arithmetic aversion43%easy/64%hard; younger38%/40%. Age×difficulty F(1,46)=10.2,p<.01.",
+      "locator": "manuscriptpp.11–12 and Table1p.23; physicalPDF12–13,24"
+    },
+    {
+      "finding": "Arithmetic aversion by phase: listening26%,thinking76%,speaking32%;F(2,92)=92.8,p<.001.",
+      "locator": "manuscriptp.12; physicalPDF13"
+    },
+    {
+      "finding": "Younger children showed a verbal difficulty effect F(1,25)=4.56,p<.05, but no corresponding arithmetic difficulty effect.",
+      "locator": "manuscriptpp.13–14; physicalPDF14–15"
+    }
+  ],
+  "statistics_not_extracted": "No standardized effect sizes or detector metrics extracted. The92% figure is agreement on originally positive episodes, not overall classification accuracy, sensitivity, specificity or kappa.",
+  "critical_appraisal": [
+    "The developmental moderation is more useful for design than an undifferentiated gaze–difficulty claim. Similar physical aversion can have different conditional meanings at different ages, and failure to look away cannot be read as absence of effort. Young children may instead seek assistance or monitor an adult.",
+    "The abstract’s51 children is a recruitment count, not the analysis denominator. The age comparison is cross-sectional with age-adjusted tasks; developmental change is therefore not established longitudinally. Differences can reflect language, task demands, classroom experience or interaction expectations as well as an acquired gaze strategy.",
+    "Phase normalization avoids simply counting more opportunities during long responses. However, the label thinking is assigned through interaction timing and includes heterogeneous activity. The manuscript gives no independent thought-content measure, planning label, or observer judgment that the behavior publicly displays thinking to a partner.",
+    "The investigators did not manipulate natural aversion. Mixed and sometimes negative accuracy correlations therefore cannot establish either benefit or harm. The paper itself recognizes that more difficult items can prompt aversion while remaining difficult, making simple aversion–accuracy correlations causally ambiguous.",
+    "Physical coding reliability is incomplete as a detector validation: positive-episode agreement omits the negative class, correlation does not measure absolute timing agreement, and no held-out classification is attempted. The discussion’s claims about concentration or readiness to learn are stronger than the direct references measured here; the latter remains a proposal, not a validated outcome."
+  ],
+  "generalization": "Two age groups and two broad task types provide internal moderation tests. No longitudinal, adult, new-school, new-interviewer, cultural, person-held-out or task-held-out detector validation.",
+  "evidence_level": "Developmentally moderated observational task association. It motivates phase-aware descriptive features and warns against universal inference; it is not a validated cognition/display detector.",
+  "feature_decision": {
+    "decision": "Retain phase-specific gaze aversion with developmental/task context and person baselines. Preserve looking toward the questioner as an observable alternative behavior, not a negative thinking label.",
+    "candidate_features": [
+      "averted duration fraction by listening/response preparation/speaking",
+      "within-person easy–hard/context contrast",
+      "partner gaze versus aversion transitions around questions and responses"
+    ],
+    "capture_prerequisites": [
+      "reliable gaze-to-partner mapping and synchronized speech/turn segmentation",
+      "explicit duration denominators and ambiguous-phase annotations",
+      "age-appropriate task references and independently labeled display function",
+      "separate physical-event reliability and construct-label reliability; held-out-person/task evaluation"
+    ],
+    "not_supported": [
+      "one gaze threshold across developmental groups",
+      "absence of aversion as proof of disengagement",
+      "gaze aversion as a validated readiness-to-learn or accuracy predictor"
+    ]
+  },
+  "source_locator_paraphrases": [
+    {
+      "locator": "manuscriptpp.10–11; physicalPDF11–12",
+      "paraphrase": "Three older children were excluded; aversion was coded separately within listening, preparation and speaking."
+    },
+    {
+      "locator": "manuscriptpp.12–14 and Table1; physicalPDF13–15,24",
+      "paraphrase": "Difficulty changed older children’s aversion more consistently than younger children’s, particularly across arithmetic tasks."
+    },
+    {
+      "locator": "manuscriptp.16; physicalPDF17",
+      "paraphrase": "Natural aversion–accuracy correlations cannot establish whether looking away causally benefits performance."
+    }
+  ],
+  "quoted_words": 0,
+  "reviewed_utc": "2026-12-07T03:03:22.713455+00:00",
+  "reviewer_scope": "Independent full-paper critical appraisal; no current pipeline/data availability used as evidence.",
+  "evidence_profile": {
+    "evidence_kind": "Cross-sectional developmental moderation of task associations.",
+    "target_directness": "Direct for physical gaze and temporal phase; indirect for thought/function and developmental learning mechanism.",
+    "measurement": "Manual duration percentages, incomplete positive-class reliability summary; no predictive classifier.",
+    "confounding": "Age-adjusted questions and cross-sectional groups do not isolate maturation; scaffolding and interactional expectations remain alternatives.",
+    "generalization": "Two developmental groups/two task families; no adult/longitudinal/new-context detector validation."
+  }
+}

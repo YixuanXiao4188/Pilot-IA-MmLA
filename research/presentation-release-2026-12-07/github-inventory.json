@@ -1,0 +1,755 @@
+{
+  "snapshot_utc": "2026-12-07T20:35:22.208076+00:00",
+  "scope": "Regular files under workspace root excluding root .git infrastructure, symlinks, and this inventory output pair. Concurrent new deck/release work may appear after snapshot. Counts use apparent file sizes, not allocated disk blocks.",
+  "root": "$PROJECT_ROOT",
+  "regular_files": 51701,
+  "bytes": 10124384322,
+  "symlink_count": 16,
+  "top_level": {
+    ".gitattributes": {
+      "files": 1,
+      "bytes": 13
+    },
+    ".gitignore": {
+      "files": 1,
+      "bytes": 595
+    },
+    ".local-data": {
+      "files": 48714,
+      "bytes": 9461692857
+    },
+    "Package.swift": {
+      "files": 1,
+      "bytes": 565
+    },
+    "README.md": {
+      "files": 1,
+      "bytes": 18459
+    },
+    "Sources": {
+      "files": 10,
+      "bytes": 143912
+    },
+    "Tests": {
+      "files": 6,
+      "bytes": 116357
+    },
+    "VERIFICATION.md": {
+      "files": 1,
+      "bytes": 17416
+    },
+    "analysis": {
+      "files": 192,
+      "bytes": 3801309
+    },
+    "deliverables": {
+      "files": 2166,
+      "bytes": 460506532
+    },
+    "dist": {
+      "files": 4,
+      "bytes": 1934088
+    },
+    "packaging": {
+      "files": 2,
+      "bytes": 5339
+    },
+    "protocol": {
+      "files": 2,
+      "bytes": 6586
+    },
+    "research": {
+      "files": 574,
+      "bytes": 195600307
+    },
+    "scripts": {
+      "files": 26,
+      "bytes": 539987
+    }
+  },
+  "mutually_exclusive_categories": {
+    "bundled_document_fonts_license_review": {
+      "files": 8,
+      "bytes": 50361754
+    },
+    "copied_participant_derivatives_review": {
+      "files": 1688,
+      "bytes": 401245964
+    },
+    "deliverable_reports_tables_code_snapshots_review": {
+      "files": 476,
+      "bytes": 20454378
+    },
+    "derived_study_package_archives_review": {
+      "files": 3,
+      "bytes": 39306692
+    },
+    "disposable_build_or_python_cache": {
+      "files": 118,
+      "bytes": 2985118
+    },
+    "downloaded_literature_source_material_license_review": {
+      "files": 97,
+      "bytes": 44907176
+    },
+    "implementation_tests_protocol_and_root_docs": {
+      "files": 125,
+      "bytes": 1665420
+    },
+    "local_fitted_models_and_subject_scores": {
+      "files": 102,
+      "bytes": 146909218
+    },
+    "local_pretrained_models_and_caches": {
+      "files": 56,
+      "bytes": 889269445
+    },
+    "local_runtime_and_caches": {
+      "files": 34254,
+      "bytes": 1820095477
+    },
+    "local_source_measurements_and_audits": {
+      "files": 14054,
+      "bytes": 6376399974
+    },
+    "research_analyses_reports_and_provenance_review": {
+      "files": 468,
+      "bytes": 99830875
+    },
+    "reviewed_participant_app_distribution": {
+      "files": 4,
+      "bytes": 1934088
+    },
+    "third_party_tool_checkout": {
+      "files": 248,
+      "bytes": 229018743
+    }
+  },
+  "extension_counts": {
+    ".0": {
+      "files": 2,
+      "bytes": 3990877
+    },
+    ".1": {
+      "files": 3,
+      "bytes": 19574
+    },
+    ".12": {
+      "files": 1,
+      "bytes": 230
+    },
+    ".a": {
+      "files": 2,
+      "bytes": 88840
+    },
+    ".a99": {
+      "files": 2,
+      "bytes": 1752
+    },
+    ".afm": {
+      "files": 61,
+      "bytes": 1363429
+    },
+    ".aiff": {
+      "files": 1,
+      "bytes": 204288
+    },
+    ".al": {
+      "files": 16,
+      "bytes": 7590
+    },
+    ".ani": {
+      "files": 1,
+      "bytes": 4362
+    },
+    ".apache": {
+      "files": 5,
+      "bytes": 50870
+    },
+    ".arff": {
+      "files": 16,
+      "bytes": 210323
+    },
+    ".avi": {
+      "files": 2,
+      "bytes": 6029678
+    },
+    ".b99": {
+      "files": 2,
+      "bytes": 3044
+    },
+    ".bib": {
+      "files": 1,
+      "bytes": 8190
+    },
+    ".body": {
+      "files": 186,
+      "bytes": 380969235
+    },
+    ".bsd": {
+      "files": 6,
+      "bytes": 8223
+    },
+    ".build": {
+      "files": 6,
+      "bytes": 9228
+    },
+    ".bz2": {
+      "files": 4,
+      "bytes": 193975
+    },
+    ".c": {
+      "files": 14,
+      "bytes": 8089530
+    },
+    ".cache-9": {
+      "files": 4,
+      "bytes": 292176
+    },
+    ".cfg": {
+      "files": 3,
+      "bytes": 8384
+    },
+    ".cmake": {
+      "files": 30,
+      "bytes": 275715
+    },
+    ".conf": {
+      "files": 1,
+      "bytes": 737
+    },
+    ".cpp": {
+      "files": 39,
+      "bytes": 132869
+    },
+    ".csh": {
+      "files": 1,
+      "bytes": 965
+    },
+    ".css": {
+      "files": 6,
+      "bytes": 12168
+    },
+    ".csv": {
+      "files": 823,
+      "bytes": 89004643
+    },
+    ".cu": {
+      "files": 1,
+      "bytes": 494
+    },
+    ".cuh": {
+      "files": 60,
+      "bytes": 733994
+    },
+    ".dat": {
+      "files": 28,
+      "bytes": 1855687
+    },
+    ".dll": {
+      "files": 6,
+      "bytes": 1802240
+    },
+    ".docx": {
+      "files": 3,
+      "bytes": 514883
+    },
+    ".dylib": {
+      "files": 72,
+      "bytes": 685033912
+    },
+    ".exe": {
+      "files": 14,
+      "bytes": 854016
+    },
+    ".external": {
+      "files": 1,
+      "bytes": 20022
+    },
+    ".f": {
+      "files": 25,
+      "bytes": 11825
+    },
+    ".f90": {
+      "files": 62,
+      "bytes": 29593
+    },
+    ".f95": {
+      "files": 1,
+      "bytes": 139
+    },
+    ".fbs": {
+      "files": 3,
+      "bytes": 33845
+    },
+    ".fish": {
+      "files": 1,
+      "bytes": 2240
+    },
+    ".fits": {
+      "files": 1,
+      "bytes": 8640
+    },
+    ".g4": {
+      "files": 2,
+      "bytes": 10016
+    },
+    ".gif": {
+      "files": 2,
+      "bytes": 4159458
+    },
+    ".gz": {
+      "files": 6592,
+      "bytes": 5928002125
+    },
+    ".h": {
+      "files": 10152,
+      "bytes": 39472713
+    },
+    ".hpp": {
+      "files": 86,
+      "bytes": 663867
+    },
+    ".html": {
+      "files": 13,
+      "bytes": 1666007
+    },
+    ".idx": {
+      "files": 1,
+      "bytes": 3228
+    },
+    ".in": {
+      "files": 1,
+      "bytes": 199
+    },
+    ".inc": {
+      "files": 1,
+      "bytes": 16
+    },
+    ".ini": {
+      "files": 10,
+      "bytes": 1436
+    },
+    ".ipynb": {
+      "files": 1,
+      "bytes": 80837
+    },
+    ".jinja": {
+      "files": 24,
+      "bytes": 167901
+    },
+    ".jpg": {
+      "files": 207,
+      "bytes": 31908146
+    },
+    ".js": {
+      "files": 5,
+      "bytes": 57884
+    },
+    ".json": {
+      "files": 7470,
+      "bytes": 842674691
+    },
+    ".jsonl": {
+      "files": 4,
+      "bytes": 15993
+    },
+    ".lark": {
+      "files": 2,
+      "bytes": 14158
+    },
+    ".ld": {
+      "files": 1,
+      "bytes": 430
+    },
+    ".lock": {
+      "files": 17,
+      "bytes": 0
+    },
+    ".log": {
+      "files": 118,
+      "bytes": 2773427
+    },
+    ".lua": {
+      "files": 1,
+      "bytes": 189
+    },
+    ".mat": {
+      "files": 111,
+      "bytes": 70756
+    },
+    ".md": {
+      "files": 141,
+      "bytes": 897000
+    },
+    ".mit": {
+      "files": 3,
+      "bytes": 3190
+    },
+    ".mjs": {
+      "files": 2,
+      "bytes": 11308
+    },
+    ".mov": {
+      "files": 8,
+      "bytes": 2174235
+    },
+    ".mp4": {
+      "files": 2,
+      "bytes": 4380619
+    },
+    ".mplstyle": {
+      "files": 31,
+      "bytes": 38799
+    },
+    ".nc": {
+      "files": 3,
+      "bytes": 3432
+    },
+    ".npy": {
+      "files": 15,
+      "bytes": 1459417
+    },
+    ".npz": {
+      "files": 26,
+      "bytes": 4996267
+    },
+    ".onnx": {
+      "files": 7,
+      "bytes": 101289640
+    },
+    ".otf": {
+      "files": 2,
+      "bytes": 50064540
+    },
+    ".pack": {
+      "files": 1,
+      "bytes": 110083778
+    },
+    ".pc": {
+      "files": 1,
+      "bytes": 191
+    },
+    ".pdf": {
+      "files": 52,
+      "bytes": 40912569
+    },
+    ".pem": {
+      "files": 2,
+      "bytes": 462502
+    },
+    ".pkl": {
+      "files": 1,
+      "bytes": 716
+    },
+    ".plist": {
+      "files": 1,
+      "bytes": 1321
+    },
+    ".png": {
+      "files": 427,
+      "bytes": 112773855
+    },
+    ".ps1": {
+      "files": 1,
+      "bytes": 9033
+    },
+    ".pth": {
+      "files": 7,
+      "bytes": 221070923
+    },
+    ".pxd": {
+      "files": 75,
+      "bytes": 329739
+    },
+    ".py": {
+      "files": 11072,
+      "bytes": 192251111
+    },
+    ".pyc": {
+      "files": 10447,
+      "bytes": 224810027
+    },
+    ".pyf": {
+      "files": 8,
+      "bytes": 2763
+    },
+    ".pyi": {
+      "files": 607,
+      "bytes": 6334753
+    },
+    ".pyx": {
+      "files": 7,
+      "bytes": 25206
+    },
+    ".r": {
+      "files": 1,
+      "bytes": 3059
+    },
+    ".refs": {
+      "files": 1,
+      "bytes": 112
+    },
+    ".ris": {
+      "files": 1,
+      "bytes": 7363
+    },
+    ".rst": {
+      "files": 3,
+      "bytes": 25432
+    },
+    ".sample": {
+      "files": 13,
+      "bytes": 23513
+    },
+    ".sav": {
+      "files": 48,
+      "bytes": 216099
+    },
+    ".sh": {
+      "files": 9,
+      "bytes": 25999
+    },
+    ".sha256": {
+      "files": 4,
+      "bytes": 396
+    },
+    ".so": {
+      "files": 269,
+      "bytes": 236622178
+    },
+    ".svg": {
+      "files": 19,
+      "bytes": 98479
+    },
+    ".swift": {
+      "files": 15,
+      "bytes": 248820
+    },
+    ".tab": {
+      "files": 4,
+      "bytes": 49667
+    },
+    ".tag": {
+      "files": 3,
+      "bytes": 573
+    },
+    ".tar": {
+      "files": 1,
+      "bytes": 3827150
+    },
+    ".task": {
+      "files": 4,
+      "bytes": 29349339
+    },
+    ".template": {
+      "files": 1,
+      "bytes": 1792
+    },
+    ".test": {
+      "files": 1,
+      "bytes": 239
+    },
+    ".thrift": {
+      "files": 1,
+      "bytes": 7493
+    },
+    ".tif": {
+      "files": 2,
+      "bytes": 6218
+    },
+    ".tmpl": {
+      "files": 2,
+      "bytes": 356
+    },
+    ".toml": {
+      "files": 4,
+      "bytes": 3212
+    },
+    ".ttf": {
+      "files": 40,
+      "bytes": 7510312
+    },
+    ".txt": {
+      "files": 503,
+      "bytes": 9627553
+    },
+    ".typed": {
+      "files": 59,
+      "bytes": 562
+    },
+    ".uvw": {
+      "files": 1,
+      "bytes": 1081
+    },
+    ".wav": {
+      "files": 22,
+      "bytes": 72226
+    },
+    ".whl": {
+      "files": 1,
+      "bytes": 251829
+    },
+    ".xml": {
+      "files": 19,
+      "bytes": 9816135
+    },
+    ".xrc": {
+      "files": 1,
+      "bytes": 2186
+    },
+    ".xsl": {
+      "files": 3,
+      "bytes": 366181
+    },
+    ".yaml": {
+      "files": 5,
+      "bytes": 844123
+    },
+    ".yml": {
+      "files": 2,
+      "bytes": 4153
+    },
+    ".zi": {
+      "files": 1,
+      "bytes": 105015
+    },
+    ".zip": {
+      "files": 10,
+      "bytes": 63192283
+    },
+    "[none]": {
+      "files": 1342,
+      "bytes": 654060358
+    }
+  },
+  "files_over_100_MiB": [
+    {
+      "category": "third_party_tool_checkout",
+      "bytes": 110083778,
+      "path_sha256": "2429284eb7c002884b1c59bd62201f93d09c0c9d15de667530d827507136febb",
+      "outside_local_data": false
+    },
+    {
+      "category": "local_pretrained_models_and_caches",
+      "bytes": 483545366,
+      "path_sha256": "ac3f7f3527cb0823b91b3fba1f4043c0f33107402c9b324522dcc06dee2e4d35",
+      "outside_local_data": false
+    },
+    {
+      "category": "local_source_measurements_and_audits",
+      "bytes": 106920532,
+      "path_sha256": "05b7379afadca5204b4aa87e55099bab6f9b8e45ec61736d7e0c445aab1efc36",
+      "outside_local_data": false
+    },
+    {
+      "category": "local_source_measurements_and_audits",
+      "bytes": 119206705,
+      "path_sha256": "1bcefe97f3f8a8a936cdd7eadfa9d5480c123e134e79b27fb2c4562de13928e0",
+      "outside_local_data": false
+    },
+    {
+      "category": "local_source_measurements_and_audits",
+      "bytes": 125792568,
+      "path_sha256": "5026a1ea352b46f47113b3c7cd78901b91d39eb1c15a71f87f7c46d2e9f60376",
+      "outside_local_data": false
+    },
+    {
+      "category": "local_source_measurements_and_audits",
+      "bytes": 188257063,
+      "path_sha256": "7312db70d4ffed1aa749dc2a4f25b64e153597fb67c83e3efa2d497c24362258",
+      "outside_local_data": false
+    },
+    {
+      "category": "local_source_measurements_and_audits",
+      "bytes": 140568101,
+      "path_sha256": "a2e429c4fef7fde472cde3ffc9141fd797179a6f5a11c1b7d2d97e598b473b04",
+      "outside_local_data": false
+    },
+    {
+      "category": "local_runtime_and_caches",
+      "bytes": 421820912,
+      "path_sha256": "8522290edfecb94187475c09f995b26490205f88dfa933e90ca0e5ac75cb1538",
+      "outside_local_data": false
+    },
+    {
+      "category": "local_runtime_and_caches",
+      "bytes": 106678272,
+      "path_sha256": "ea1f5acc29ef2cb5670e5a633c2ad604cb61916494781c2c9d439254958f2146",
+      "outside_local_data": false
+    },
+    {
+      "category": "local_runtime_and_caches",
+      "bytes": 138558517,
+      "path_sha256": "b226392988df65eddd4c0192e7b9a9795462c484ba4a6b44d966a731bb4f85de",
+      "outside_local_data": false
+    }
+  ],
+  "outside_local_files_over_100_MiB": 0,
+  "raw_audio_video_counts": {
+    "inside_workspace": 35,
+    "note": "Original participant ZIPs/MOVs referenced from Downloads are outside this workspace and are not inventoried by this scan."
+  },
+  "existing_policy_evidence": [
+    {
+      "file": "README.md",
+      "line": 13,
+      "text": "Repository scope explicitly excludes personal videos/audio, participant/session data, study exports and local build caches."
+    },
+    {
+      "file": ".gitignore",
+      "line": 1,
+      "text": "Local build products and participant/test data stay on this Mac; .local-data ignored."
+    },
+    {
+      "file": ".gitignore",
+      "line": 13,
+      "text": "Recordings and study exports excluded from repository history; AV and ZIP patterns, with reviewed participant-app exceptions."
+    },
+    {
+      "file": "research/pilot-report-2026-12-07/manuscript.md",
+      "section": "8 and Appendix C",
+      "text": "Ethical-review/data-sharing approval and de-identification release are not established by supplied documentation."
+    }
+  ],
+  "outside_local_content_flags": {
+    "known_original_participant_id": {
+      "count": 913,
+      "paths": [],
+      "paths_omitted_for_privacy": true
+    },
+    "absolute_user_home_or_download_locator": {
+      "count": 1027,
+      "paths": [],
+      "paths_omitted_for_privacy": true
+    },
+    "likely_secret_literal": {
+      "count": 1,
+      "paths": [
+        "research/feature-evidence-review-2026-12-06/searchlog-R11-R15.jsonl"
+      ],
+      "paths_omitted_for_privacy": false,
+      "manual_review": {
+        "verified_secret_count": 0,
+        "false_positive_count": 1,
+        "reason": "The sk- regex matched inside a task-related PDF filename in a public literature URL. No credential was present."
+      }
+    },
+    "candidate_transcript_or_word_context": {
+      "count": 484,
+      "paths": [],
+      "paths_omitted_for_privacy": true
+    }
+  },
+  "upload_plan": {
+    "ordinary_git": "Own implementation, tests, protocol, dependency manifests/locks, feature dictionaries, original literature appraisals/bibliography/search records, analysis builders, final report/deck, aggregate tables and source-checked aliases-only outputs after removing source-person crosswalks. Preserve historical analysis policies and explicit limitations.",
+    "review_before_publication": "Existing deliverables/research outputs contain original participant UUIDs, local ZIP/member locators, per-recording predictions, custom-report material and candidate transcript context. They need a derived-data disclosure decision or a sanitized publication copy. A private repository is access-controlled but does not itself establish participant consent.",
+    "keep_local": "Raw recordings/participant ZIPs; .local-data measurements/audits/identity crosswalks; virtual environments, pip/model caches and third-party checkouts; credentials; downloaded fulltexts/fonts without verified redistribution license.",
+    "git_lfs": "Not required for current candidate files by the 100-MiB per-file criterion. Do not use LFS to bypass the existing data-sharing boundary.",
+    "release_assets": "Reviewed app-kit ZIPs are already explicitly exempted; final PPTX/DOCX can live in ordinary Git. Derived study-result ZIPs require the same privacy review as unpacked contents.",
+    "completeness": "Every completed analysis can be represented by code, policy, receipts, aggregate/aliases-only outputs and reports; private/raw inputs remain source-hashed and locally retained. Exclusions must be recorded explicitly in the commit/release notes, never described as literally every byte uploaded."
+  },
+  "no_upload_performed": true,
+  "read_only_sources": true,
+  "no_actual_secret_values_printed_or_saved": true
+}

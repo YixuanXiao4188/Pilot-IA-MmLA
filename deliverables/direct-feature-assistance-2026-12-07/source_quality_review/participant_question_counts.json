@@ -1,0 +1,245 @@
+{
+  "people": [
+    {
+      "participant_id": "P01",
+      "assigned_condition": "unassisted",
+      "assignment_sources": [
+        "researcherAssigned"
+      ],
+      "interview_recordings": 12,
+      "nonempty_all_recordings": 12,
+      "nonempty_selected_recordings": 12,
+      "all_interview_windows": 251,
+      "selected_interview_windows": 249,
+      "excluded_source_windows": 2,
+      "question_ids": [
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03",
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03"
+      ]
+    },
+    {
+      "participant_id": "P02",
+      "assigned_condition": "assisted",
+      "assignment_sources": [
+        "researcherAssigned"
+      ],
+      "interview_recordings": 12,
+      "nonempty_all_recordings": 12,
+      "nonempty_selected_recordings": 12,
+      "all_interview_windows": 235,
+      "selected_interview_windows": 220,
+      "excluded_source_windows": 15,
+      "question_ids": [
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03",
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03"
+      ]
+    },
+    {
+      "participant_id": "P03",
+      "assigned_condition": "unassisted",
+      "assignment_sources": [
+        "researcherAssigned"
+      ],
+      "interview_recordings": 12,
+      "nonempty_all_recordings": 12,
+      "nonempty_selected_recordings": 12,
+      "all_interview_windows": 252,
+      "selected_interview_windows": 246,
+      "excluded_source_windows": 6,
+      "question_ids": [
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03",
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03"
+      ]
+    },
+    {
+      "participant_id": "P04",
+      "assigned_condition": "assisted",
+      "assignment_sources": [
+        "researcherAssigned"
+      ],
+      "interview_recordings": 12,
+      "nonempty_all_recordings": 11,
+      "nonempty_selected_recordings": 11,
+      "all_interview_windows": 170,
+      "selected_interview_windows": 160,
+      "excluded_source_windows": 10,
+      "question_ids": [
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03",
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03"
+      ]
+    },
+    {
+      "participant_id": "P05",
+      "assigned_condition": "assisted",
+      "assignment_sources": [
+        "researcherAssigned"
+      ],
+      "interview_recordings": 12,
+      "nonempty_all_recordings": 12,
+      "nonempty_selected_recordings": 12,
+      "all_interview_windows": 218,
+      "selected_interview_windows": 196,
+      "excluded_source_windows": 22,
+      "question_ids": [
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03",
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03"
+      ]
+    },
+    {
+      "participant_id": "P06",
+      "assigned_condition": "unassisted",
+      "assignment_sources": [
+        "researcherAssigned"
+      ],
+      "interview_recordings": 12,
+      "nonempty_all_recordings": 12,
+      "nonempty_selected_recordings": 12,
+      "all_interview_windows": 197,
+      "selected_interview_windows": 195,
+      "excluded_source_windows": 2,
+      "question_ids": [
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03",
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03"
+      ]
+    },
+    {
+      "participant_id": "P07",
+      "assigned_condition": "unassisted",
+      "assignment_sources": [
+        "researcherAssigned"
+      ],
+      "interview_recordings": 12,
+      "nonempty_all_recordings": 12,
+      "nonempty_selected_recordings": 12,
+      "all_interview_windows": 164,
+      "selected_interview_windows": 144,
+      "excluded_source_windows": 20,
+      "question_ids": [
+        "behavioral-01",
+        "behavioral-02",
+        "behavioral-03",
+        "case-01",
+        "case-02",
+        "case-03",
+        "fermi-01",
+        "fermi-02",
+        "fermi-03",
+        "logic-01",
+        "logic-02",
+        "logic-03"
+      ]
+    }
+  ],
+  "questions": {
+    "unassisted": {
+      "logic-03": 4,
+      "behavioral-03": 4,
+      "behavioral-02": 4,
+      "fermi-02": 4,
+      "logic-02": 4,
+      "case-03": 4,
+      "behavioral-01": 4,
+      "case-01": 4,
+      "logic-01": 4,
+      "case-02": 4,
+      "fermi-01": 4,
+      "fermi-03": 4
+    },
+    "assisted": {
+      "behavioral-02": 3,
+      "case-01": 3,
+      "behavioral-01": 3,
+      "logic-01": 3,
+      "fermi-03": 3,
+      "fermi-02": 3,
+      "logic-02": 3,
+      "case-03": 3,
+      "logic-03": 3,
+      "behavioral-03": 3,
+      "fermi-01": 3,
+      "case-02": 3
+    }
+  },
+  "admissions": [
+    {
+      "condition": "unassisted",
+      "selection": "full_recording",
+      "recordings": 36
+    },
+    {
+      "condition": "unassisted",
+      "selection": "after_automatically_matched_initial_prompt",
+      "recordings": 12
+    },
+    {
+      "condition": "assisted",
+      "selection": "after_automatically_matched_initial_prompt",
+      "recordings": 22
+    },
+    {
+      "condition": "assisted",
+      "selection": "full_recording",
+      "recordings": 14
+    }
+  ]
+}

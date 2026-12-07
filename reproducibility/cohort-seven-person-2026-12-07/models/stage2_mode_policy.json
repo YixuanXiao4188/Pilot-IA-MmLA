@@ -1,0 +1,52 @@
+{
+  "modes": [
+    "taking-in",
+    "remembering",
+    "working-out",
+    "wording",
+    "following",
+    "mixed"
+  ],
+  "features": [
+    "taking-in.probability_mean",
+    "taking-in.probability_std",
+    "taking-in.consecutive_absolute_change_mean",
+    "remembering.probability_mean",
+    "remembering.probability_std",
+    "remembering.consecutive_absolute_change_mean",
+    "working-out.probability_mean",
+    "working-out.probability_std",
+    "working-out.consecutive_absolute_change_mean",
+    "wording.probability_mean",
+    "wording.probability_std",
+    "wording.consecutive_absolute_change_mean",
+    "following.probability_mean",
+    "following.probability_std",
+    "following.consecutive_absolute_change_mean",
+    "mixed.probability_mean",
+    "mixed.probability_std",
+    "mixed.consecutive_absolute_change_mean"
+  ],
+  "feature_count": 18,
+  "configured_modes_present": [
+    "taking-in",
+    "remembering",
+    "working-out",
+    "wording",
+    "following",
+    "mixed"
+  ],
+  "configured_modes_absent": [],
+  "excluded_custom_labels": [
+    "custom:Prompting",
+    "custom:done",
+    "custom:irrelevant",
+    "custom:paraphrasing ai answer",
+    "custom:used cluely strucure but my own answer",
+    "custom:used cluely strucutre to make an answer",
+    "custom:used cluelys structure answer but had to figure out eveyrthing by myself"
+  ],
+  "selection": "Fixed six configured protocol modes and three descriptors each; custom-label availability and assignment metadata never select Stage2 predictors",
+  "missing_mode_policy": "Absent/unsupported probabilities remain null; no hard labels or zeros are substituted",
+  "stage1_export_policy": "All source-schema labels remain in Stage1 models and the original recording probability sequences"
+}

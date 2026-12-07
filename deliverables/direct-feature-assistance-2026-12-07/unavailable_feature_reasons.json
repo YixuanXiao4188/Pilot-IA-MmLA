@@ -1,0 +1,43 @@
+{
+  "research_activity.material_activity_fraction": {
+    "direct_material_activity_not_observed": 1410
+  },
+  "research_activity.material_resumption_after_speech_lag_median_s": {
+    "direct_material_activity_not_observed": 1410
+  },
+  "research_activity.material_speech_overlap_fraction": {
+    "direct_material_activity_not_observed": 1410
+  },
+  "research_activity.material_speech_suspensions_per_minute": {
+    "direct_material_activity_not_observed": 1410
+  },
+  "research_speech.first_recognized_token_from_region_start_s": {
+    "no_fully_observed_boundary_latency_opportunity_in_window": 1316,
+    "ASR_timing_uncertainty_in_containing_segment": 94
+  },
+  "research_speech.first_vocalization_from_region_start_s": {
+    "no_fully_observed_boundary_latency_opportunity_in_window": 1410
+  },
+  "research_speech.heuristic_content_token_from_region_start_s": {
+    "no_fully_observed_boundary_latency_opportunity_in_window": 1316,
+    "ASR_timing_uncertainty_in_containing_segment": 94
+  },
+  "research_speech.self_directed_talk_count": {
+    "independent_addressee_function_reference_unavailable": 1410
+  },
+  "research_speech.substantive_answer_onset_s": {
+    "independent_semantic_answer_reference_unavailable": 1410
+  },
+  "research_visual.confirmed_self_touch_seconds": {
+    "physical_contact_not_established_by_2d_projection": 1410
+  },
+  "research_visual.eye_in_head_yaw_mean_deg": {
+    "no_validated_common_eye_head_transform": 1410
+  },
+  "research_visual.pupil_baseline_corrected_change": {
+    "no_validated_pupil_diameter_luminance_distance_or_baseline": 1410
+  },
+  "research_visual.target_gaze_withdrawal_fraction": {
+    "no_validated_target_mapping": 1410
+  }
+}

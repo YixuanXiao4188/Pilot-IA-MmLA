@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "original_feature_and_model_manifests_unchanged": true,
+  "ranking_features": 18,
+  "zero_net_ordering_fields": 6,
+  "never_selected_top3_fields": 12,
+  "ranked_association_not_accuracy": true,
+  "mode_profiles": 6,
+  "independent_ranking_and_modes_audits": "passed",
+  "figures_visually_inspected": 2,
+  "representation_cases": 7,
+  "new_joint_behavior_models": 0,
+  "new_report_reference": "fixed6profileL2C1personLOPO;notautomatic/oracle",
+  "new_fusion_models": 0,
+  "insight_questions": 10,
+  "local_links": "allresolve",
+  "exploratory": true
+}

@@ -1,0 +1,772 @@
+{
+  "status": "pass",
+  "checks_total": 11846,
+  "checks_passed": 11846,
+  "failures": [],
+  "model_root": "$PROJECT_ROOT/.local-data/models/cohort-seven-person-2026-12-07",
+  "model_run_sha256": "0157ad2706e87dcafc05d9153c38ca5df59ebda4a6613d36e9d44267836a7134",
+  "independent_people": 7,
+  "recordings_retained": 84,
+  "eligible_recordings": 83,
+  "max_train_moment_difference": 5.551115123125783e-17,
+  "max_probability_replay_difference": 0.0,
+  "max_C1_gradient_residual": 1.0791764333793752e-06,
+  "recording_metrics": {
+    "soft_cross_entropy": 0.7379879886339814,
+    "brier_score": 0.26625650941129736,
+    "accuracy": 0.5357142857142858,
+    "precision": 0.4117647058823529,
+    "recall": 0.19444444444444442,
+    "f1": 0.2641509433962264,
+    "specificity": 0.7916666666666667,
+    "balanced_accuracy": 0.4930555555555556,
+    "confusion": {
+      "tp": 0.5833333333333333,
+      "fp": 0.8333333333333334,
+      "tn": 3.166666666666668,
+      "fn": 2.4166666666666665
+    },
+    "recordings_or_people_scored": 83,
+    "independent_people": 7,
+    "weighting": "Each person total weight1 across eligible recordings"
+  },
+  "recording_prior_baseline": {
+    "soft_cross_entropy": 0.8669179411777302,
+    "brier_score": 0.3333333333333336,
+    "accuracy": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "specificity": 0.0,
+    "balanced_accuracy": 0.0,
+    "confusion": {
+      "tp": 0.0,
+      "fp": 4.000000000000003,
+      "tn": 0.0,
+      "fn": 3.000000000000001
+    },
+    "recordings_or_people_scored": 83,
+    "independent_people": 7,
+    "weighting": "Each person total weight1 across eligible recordings"
+  },
+  "person_aggregate_metrics": {
+    "soft_cross_entropy": 0.6733066706898772,
+    "brier_score": 0.24040563257216255,
+    "accuracy": 0.5714285714285714,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.5,
+    "confusion": {
+      "tp": 0.0,
+      "fp": 0.0,
+      "tn": 4.0,
+      "fn": 3.0
+    },
+    "recordings_or_people_scored": 7,
+    "independent_people": 7,
+    "weighting": "One row per person"
+  },
+  "person_prior_baseline": {
+    "soft_cross_entropy": 0.8669179411777301,
+    "brier_score": 0.33333333333333337,
+    "accuracy": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "specificity": 0.0,
+    "balanced_accuracy": 0.0,
+    "confusion": {
+      "tp": 0.0,
+      "fp": 4.0,
+      "tn": 0.0,
+      "fn": 3.0
+    },
+    "recordings_or_people_scored": 7,
+    "independent_people": 7,
+    "weighting": "One row per person"
+  },
+  "final_model_descriptive_probability_replays": [
+    {
+      "identity": [
+        "P07",
+        "04017D4F-E3CC-4BE3-A348-F1B8B43A1198",
+        "4f7c7663573dbd402d308c47ef3d8c90d536151423b05683ce46748e5bca0681"
+      ],
+      "probability": 0.3686330188479794
+    },
+    {
+      "identity": [
+        "P07",
+        "0A707C0A-E4D1-4891-BB29-F1DCB0793E45",
+        "780187fc75a5c78a82a06a1b9f7098bd4aee18ce571be956a868e6b719f071a2"
+      ],
+      "probability": 0.08050466574634962
+    },
+    {
+      "identity": [
+        "P07",
+        "1CC52784-BA28-4B24-B3CE-D6D05C23260B",
+        "ad6675d82c29ad746848c14ec837c98b6450942b9d83286bf23873676cea74d5"
+      ],
+      "probability": 0.048076331923076525
+    },
+    {
+      "identity": [
+        "P07",
+        "2F04018C-77BD-4E30-94F1-C2CC2AB481A5",
+        "c4d833240a923c0e3926199ffdcf33b9c3df3b5feabead22fa3c2ff08ff0bd2a"
+      ],
+      "probability": 0.39143744488460386
+    },
+    {
+      "identity": [
+        "P07",
+        "37DF45F2-0018-4168-B410-DEE48C34B51A",
+        "4ec5a5969478e859b4de79d36aa58ca73b8a8b464a6e2c8641ccf9117698aadc"
+      ],
+      "probability": 0.11984229922817521
+    },
+    {
+      "identity": [
+        "P07",
+        "60309CA6-3F7B-49F3-8332-453E2AAF5C4F",
+        "af126229f13c2b2e55c9fd04ebdec4032b089d603c6e28fd917d9ec9be254f0a"
+      ],
+      "probability": 0.07912431125910165
+    },
+    {
+      "identity": [
+        "P07",
+        "7CEEE766-FFC7-41E7-8D2A-A718AAFCB377",
+        "d6b1edee13c9f2417c4589433eb57c3d36f4d32045037c37be9396cbc82606d3"
+      ],
+      "probability": 0.07854867930233023
+    },
+    {
+      "identity": [
+        "P07",
+        "7DB25400-6F42-49F4-8C19-279A5ADCD9BD",
+        "a05d022a36621e455ed5a172f60b182034d456c71ee24b303786bb3d82a54391"
+      ],
+      "probability": 0.11883826329251014
+    },
+    {
+      "identity": [
+        "P07",
+        "9A83E2B3-09D2-4DB6-AF7F-B4F2C84AEA85",
+        "14607fdb31c322b628a9530250f5a48a39ccfdfe9515c0bf3f6f9e3e3d027042"
+      ],
+      "probability": 0.39172827995500464
+    },
+    {
+      "identity": [
+        "P07",
+        "DC367E89-B175-4069-82AB-D3D4008346D6",
+        "9576ab8945db837eae599703307bc1952abd019fc262f4c05b9f1c84d85ad88b"
+      ],
+      "probability": 0.056672747719675405
+    },
+    {
+      "identity": [
+        "P07",
+        "E867EA5E-4BC1-4025-8085-EF3582BDE9DD",
+        "85e97930fd6c1e223ac2d91bbd8300ce8e528912991e3cb6ca223bda13b6743e"
+      ],
+      "probability": 0.22416718160132498
+    },
+    {
+      "identity": [
+        "P07",
+        "EE91A82B-4EFF-4155-A993-6291E1AE7FA2",
+        "76923d9b6a0f6fbc3ca5108e81041dfce97d8727f94d386499fcec77b1ae64c7"
+      ],
+      "probability": 0.0035068958562720983
+    },
+    {
+      "identity": [
+        "P01",
+        "03A842E6-6286-4509-A49C-DBDDE40B9565",
+        "98af156a6f43f0e332a73bcdf6ddd7558f5652a8587e55b6fcabc18206a9a796"
+      ],
+      "probability": 0.08366519052497662
+    },
+    {
+      "identity": [
+        "P01",
+        "774C2F7D-DAC9-4E51-9E7C-BC93F1C8A37D",
+        "d60ebe58e9d3804f38dccc7ceeea53f2173e00f50008f6371b26b616b2d9ef45"
+      ],
+      "probability": 0.17806917053668062
+    },
+    {
+      "identity": [
+        "P01",
+        "801D8882-95CD-4148-87CD-A2DCAB214746",
+        "5d44728e69ac2c5f50956cf822f774d85eb7ad4b11753ebbc123b7293d980978"
+      ],
+      "probability": 0.12693161589464325
+    },
+    {
+      "identity": [
+        "P01",
+        "A4DDF796-FA94-428D-B298-DEEBE63B1CA8",
+        "8cd13b2adb5b36ea011fa807ca2715bdc39d2028004a280371cbf7ec91e42b08"
+      ],
+      "probability": 0.0670812307000206
+    },
+    {
+      "identity": [
+        "P01",
+        "B480614D-2852-430A-89F9-89CD0E0B1525",
+        "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2"
+      ],
+      "probability": 0.3450243345805517
+    },
+    {
+      "identity": [
+        "P01",
+        "BB2A5635-087C-4747-AB26-308F497E97A0",
+        "3303467a1a27eaeceba9f4bc5fe4128552a1b82aa0c0f466c98c53cf40fd6adf"
+      ],
+      "probability": 0.1195137939248531
+    },
+    {
+      "identity": [
+        "P01",
+        "BCE36E4A-F1D5-486D-99D7-99134D904776",
+        "416f27c0857e5f2196c62a7022c006822c1b9ebe235f96234d512a4e2d07bdb9"
+      ],
+      "probability": 0.19120727217907177
+    },
+    {
+      "identity": [
+        "P01",
+        "E07A8592-2A4B-4873-AFE1-E65B06D1EA1A",
+        "4d2d70ccbc44bff30e70134c341fcfe61a20cfa7d32868ab15dde16d9240db9a"
+      ],
+      "probability": 0.11497264786797713
+    },
+    {
+      "identity": [
+        "P01",
+        "E4F99BC8-5754-4052-B015-FDED65098A06",
+        "5470f0473a7f6dba0e50baaa2f2d81d683a167be0bbac7a458b3985c48a9bd5e"
+      ],
+      "probability": 0.3197698029364181
+    },
+    {
+      "identity": [
+        "P01",
+        "E7EDBA61-FD5E-4F13-B5B9-73FE1382AC8B",
+        "ec17b2b180bbd8b5b84b67f6585eded0ed3f3ea3001afff058694b4000d9e587"
+      ],
+      "probability": 0.20648332006487488
+    },
+    {
+      "identity": [
+        "P01",
+        "F607F63F-C5C8-49D0-A98E-B82ABA744A57",
+        "b4d19c7c79992808735c72727909eeabf17b0148b8e3a1627b9c5ef178238445"
+      ],
+      "probability": 0.07793039518086212
+    },
+    {
+      "identity": [
+        "P01",
+        "FF6F22E1-32AD-476A-8701-2F543A2A502E",
+        "1afc77f46a637cb65b44b7c3b81a1a7947b5f91706358fa62860cb47c76704f6"
+      ],
+      "probability": 0.03821640940203182
+    },
+    {
+      "identity": [
+        "P02",
+        "19A044B4-BAAA-4BC3-9E65-681A273BA2E5",
+        "36d8d0994b2689c47d9a4273b1598a626914fd005effe062b2f2a9513d8bcf3a"
+      ],
+      "probability": 0.8091603365597603
+    },
+    {
+      "identity": [
+        "P02",
+        "30FE0CDF-4D6E-4BE9-81EF-7F62E8A67839",
+        "0194dcd019eed2af4cebd6fe53ed9344fdf15c36aac19cb1b2cd859154d0e2b3"
+      ],
+      "probability": 0.7841965364422148
+    },
+    {
+      "identity": [
+        "P02",
+        "355F48BD-89C7-4B5A-9FDF-DEA0B1296EDB",
+        "e7722b0a779d888133e46e2a05ca052e5205caf08018fa4f6b32547c358eeddc"
+      ],
+      "probability": 0.838205764231926
+    },
+    {
+      "identity": [
+        "P02",
+        "42016FCE-B05A-4639-B3C5-8271574650A3",
+        "94ad03f6848bb760e9d2fa25b372a6d25eec16174cfc641fdec937d6b4ee10a7"
+      ],
+      "probability": 0.9323196272440069
+    },
+    {
+      "identity": [
+        "P02",
+        "4ECB66F2-3EE8-4B43-A2A6-82143ABA9EED",
+        "fb532214d6bc9d3b3db145e19586621d6a8fcc94a7c47f6f6c73e15b014cf362"
+      ],
+      "probability": 0.5228212581547523
+    },
+    {
+      "identity": [
+        "P02",
+        "52A6D40D-6944-4A14-9FEB-AFB9D0DF64E6",
+        "1e692e366bc7613b1be1b6a11de34b333f0e350296a94dffed63d57e35102dfc"
+      ],
+      "probability": 0.633494708272215
+    },
+    {
+      "identity": [
+        "P02",
+        "56DA5524-4E62-4738-A891-843FB5603934",
+        "2c35b136b44b5956a869cbd35f80e607311fc9aee5732dd65a35dd71fe385041"
+      ],
+      "probability": 0.8735169104866697
+    },
+    {
+      "identity": [
+        "P02",
+        "6C299934-D90F-471F-B943-4D8D4D0CEC2D",
+        "d3f1eb0246ab8f5dce9fe770de01e97fdefd425f1660f64cd157ef388043feae"
+      ],
+      "probability": 0.782490027952429
+    },
+    {
+      "identity": [
+        "P02",
+        "91A672AA-6FFA-45AB-B841-E845511E383F",
+        "d6adc55f7fd3cabf94869c7c9d5071e4e075372321d767a79959bf767650ab6d"
+      ],
+      "probability": 0.8638324553573377
+    },
+    {
+      "identity": [
+        "P02",
+        "A472C848-BAAC-429D-B7B3-C918E1FE518D",
+        "2d998ef0a7eab40a43746cd9ecf125d7072555dd566558ae64d534ac40842031"
+      ],
+      "probability": 0.8338905973472147
+    },
+    {
+      "identity": [
+        "P02",
+        "E8D5A171-805A-4C86-B62B-2AA607942C87",
+        "b4edd3bda8f5f8d79201e414e5d92d2e9ce26986e3915400ab602f82f946820c"
+      ],
+      "probability": 0.8599535108591204
+    },
+    {
+      "identity": [
+        "P02",
+        "FE72037F-2678-474A-8F66-02885D6FE1AD",
+        "124e6be38a84fad26df10acb3d872f65b3d6baf34c242577d17945a8e41fbaca"
+      ],
+      "probability": 0.7019289777325943
+    },
+    {
+      "identity": [
+        "P04",
+        "00291FC1-F090-4158-9F80-739A4795C307",
+        "da97a6fc2aaaf07b72a50741bba1916bd5f1d81ed62a4767e0a337ad95c1b4cd"
+      ],
+      "probability": 0.8802600046200741
+    },
+    {
+      "identity": [
+        "P04",
+        "17E4CEA2-A786-4B69-958F-CDA6EC6F832A",
+        "f6c74d16e73b52631482b5c4773c0cd014435e34f661de2efc174ff7e88a3c92"
+      ],
+      "probability": 0.7580226461043649
+    },
+    {
+      "identity": [
+        "P04",
+        "6051A1C6-69BD-48DE-81AA-1A27C0765646",
+        "5618db3ea126fa3ad60f1f57bf9b53bb0c83e92d0ee17bf8d504ce3ccb15eda9"
+      ],
+      "probability": 0.9470040221679249
+    },
+    {
+      "identity": [
+        "P04",
+        "6245FB5C-310B-436D-B6D2-81245B3C2EC5",
+        "a6cfdd5e990aa426ad11c35541a9e2f9d6cf07895cd45226af9c1e3631655c24"
+      ],
+      "probability": 0.8354741615284605
+    },
+    {
+      "identity": [
+        "P04",
+        "74BB06BF-4B95-43F1-B05E-512C8090E5B4",
+        "ebbd2a6fc5b588aaa899fcc3e671a7f6e508445a69729cc46c658670ca5445e0"
+      ],
+      "probability": 0.9488036362946112
+    },
+    {
+      "identity": [
+        "P04",
+        "8FD0BED5-0C15-43DE-BEDD-6C86763247DA",
+        "8f0e57a945ac71e9aee5b902239ab13e8a031169d963668bc2828212161d882d"
+      ],
+      "probability": 0.7724174412118893
+    },
+    {
+      "identity": [
+        "P04",
+        "ABF1559A-7BD7-4668-8326-11D2ECA45CB0",
+        "275d55f2707f7abf04da6c070e919a7c16539f3ae2bba8f78aa93c1f2cc0fa5d"
+      ],
+      "probability": 0.8348196048382199
+    },
+    {
+      "identity": [
+        "P04",
+        "ACD3C3A0-2C7D-4860-B1E0-168BA7B8EF2E",
+        "b61d527bd7543382d4d080eb09bd1a5b06d12423766b8c15d3c9c74e64d1030f"
+      ],
+      "probability": 0.5163978146404582
+    },
+    {
+      "identity": [
+        "P04",
+        "BA7F178E-BCF8-418A-A00C-1729B3227745",
+        "a414ba8e7af69f087f923ecf9f6d532ce8800106aa14b5038edbdfd76bec2806"
+      ],
+      "probability": 0.8783460930547581
+    },
+    {
+      "identity": [
+        "P04",
+        "C8CF761F-6F2A-4421-8A05-1C92B686C057",
+        "5b415f0d27440846025274057e3fa02b86eb9c0ae8b9b58b021173ef63710891"
+      ],
+      "probability": null
+    },
+    {
+      "identity": [
+        "P04",
+        "DE742211-F9A2-44CE-B4C9-9807507AB278",
+        "2423e95cad3d61e00e338335f7f620d07063adbf3d784a596c0d4661c7dda018"
+      ],
+      "probability": 0.5943545267196302
+    },
+    {
+      "identity": [
+        "P04",
+        "E1762A25-3542-44DA-9434-7B74934C489E",
+        "9444dc2ebf6cb1dd04b134b7675c20511a8daaf491042573ebf044d57c1ce205"
+      ],
+      "probability": 0.8795152854164574
+    },
+    {
+      "identity": [
+        "P05",
+        "06ED096F-FD43-419A-892D-843C21DF90CC",
+        "ece2f643a1957af53b4f492aa561fdebae8e4080e065d0eec2a704e0a272f9f6"
+      ],
+      "probability": 0.7281902361391221
+    },
+    {
+      "identity": [
+        "P05",
+        "228132A9-33A3-4EEC-BA17-2A05EC1FDF13",
+        "301922815f9374660ac3ed8b23a085f49caa1c97d8aae39f46a485de5dd97eb0"
+      ],
+      "probability": 0.6337009363515884
+    },
+    {
+      "identity": [
+        "P05",
+        "339BA76B-C099-4668-883E-632C28D5902C",
+        "05feffd471b30179b56748e346e9573c8725c28048d3af434c32e709329e2a81"
+      ],
+      "probability": 0.7905976189547775
+    },
+    {
+      "identity": [
+        "P05",
+        "66FC6A85-B3D0-4DD2-B9CF-63BD736418BC",
+        "dfcf131f35c509a97b54687c9748714270b8a57c67a1be2898b3493f97de8790"
+      ],
+      "probability": 0.8364422128625428
+    },
+    {
+      "identity": [
+        "P05",
+        "7C1DDA85-1914-480A-8FAF-76E319FEF5B2",
+        "31737cb85fb7301b55b48167496eee0305a91a178db40e94b36d477686a7fb10"
+      ],
+      "probability": 0.70595979308918
+    },
+    {
+      "identity": [
+        "P05",
+        "88BAC969-C666-443D-A4D0-741F39CC6EC5",
+        "327fc22260d7f59b64995c9fd9599ed42c47dd9a53c8b4c8e46c50832e4857e5"
+      ],
+      "probability": 0.75762313514277
+    },
+    {
+      "identity": [
+        "P05",
+        "A3A45806-201F-4BE4-9E59-4149C0B20767",
+        "fb81b6e40c27527af6832487d79d5f3f730937e2865dc35f60e33a0d6e01e2cd"
+      ],
+      "probability": 0.37611880345232446
+    },
+    {
+      "identity": [
+        "P05",
+        "CE0C932D-DD70-4D29-90F1-794427DBDFD6",
+        "f9d42ba20f7aedb3ff98bf182274eea94b3b69b1436b272f74a2e1b342791225"
+      ],
+      "probability": 0.6699607051378726
+    },
+    {
+      "identity": [
+        "P05",
+        "F5BAADD4-4E17-4A84-8E42-F85AB189A51F",
+        "6e24d4872654034bc7da236318718783fefd64a58909cb3416bd5631455bda06"
+      ],
+      "probability": 0.6496674292987848
+    },
+    {
+      "identity": [
+        "P05",
+        "F5BDE440-0F3D-4F67-87D4-7A037E5E0A03",
+        "a8acdc3792bf91da0fdca48aa7c749b2cb6b3b8ab6cfa7a3f855f529765c6a85"
+      ],
+      "probability": 0.8248086682719779
+    },
+    {
+      "identity": [
+        "P05",
+        "FAE61ED8-2AEC-4682-95BB-3B8824C74815",
+        "b794e74743f7f5312123e383a4570c81fa620c9d19c2eed75501a56565a644f3"
+      ],
+      "probability": 0.8742766233480909
+    },
+    {
+      "identity": [
+        "P05",
+        "FFE86268-36A6-440D-ADA8-4DDA4405326E",
+        "75042f90501c1f9d618964904be04a83572c8a4f3a2b80bcbefc18fec4841eb0"
+      ],
+      "probability": 0.5787334422238121
+    },
+    {
+      "identity": [
+        "P06",
+        "122431C1-5368-46BB-BC95-4F9ABB5BBC97",
+        "65679f0a45cdde35d3e69df1900c9b58852a8fdba65f67118fa5837b50376063"
+      ],
+      "probability": 0.13173773399478486
+    },
+    {
+      "identity": [
+        "P06",
+        "329CBE53-1ADD-4CC6-ACFB-DC5487905446",
+        "493509f0c186476d638fee4fc6f17a94611b8b01f888755a80249db9b33c74b6"
+      ],
+      "probability": 0.11068021218055067
+    },
+    {
+      "identity": [
+        "P06",
+        "3BC4A4AE-7E89-4E80-A00A-23F67B0EF723",
+        "67fa96a349b52ae901a1132ac32f8968550961da2a7bffc96504862730f67596"
+      ],
+      "probability": 0.33644801323811296
+    },
+    {
+      "identity": [
+        "P06",
+        "3BD1DFF0-2903-43F4-A8DA-1E57CECA4690",
+        "1b6843c3dff24ae5d81a3623569250c23cc9fdf6faaf64016c2ca9c985b95cf4"
+      ],
+      "probability": 0.3044365267291209
+    },
+    {
+      "identity": [
+        "P06",
+        "59DE75D3-E739-4484-89FC-2968714EFFDF",
+        "e103b6430fbed59eb3287e7045492fe0f8a2ef0312331820167cb2a7e8d9cbf0"
+      ],
+      "probability": 0.42000688326845437
+    },
+    {
+      "identity": [
+        "P06",
+        "7DF8B827-22EC-4EA6-824D-8714E84B0264",
+        "f950b48ee10e6484baa5580c3fd7d11fdffa00d68aec0d206a7fc09b0d98bbb4"
+      ],
+      "probability": 0.12192798418582064
+    },
+    {
+      "identity": [
+        "P06",
+        "89640D2E-86B4-4BAB-BDAF-9899BE251D55",
+        "0bd7690337098a2433e7e79c2d184e34b88643523cb0bc67acaabc9a5bf30989"
+      ],
+      "probability": 0.18533614563188922
+    },
+    {
+      "identity": [
+        "P06",
+        "8977E40A-FC6A-4940-B09D-A5F0959692FD",
+        "fbe18009082bc1de48724ae0c1748686396e79d6680c8c86be9b9220bdeae252"
+      ],
+      "probability": 0.3716091834295819
+    },
+    {
+      "identity": [
+        "P06",
+        "8CBED6A3-3B99-4071-A604-8683386B164F",
+        "44130404b9c056a2be1756df08e745eeb9bde2498230a581f14b3dd08e9d84b2"
+      ],
+      "probability": 0.14809472669544718
+    },
+    {
+      "identity": [
+        "P06",
+        "91ECA88B-8EB2-4C82-854F-07A39292CF25",
+        "af144c7a326aa4691f70044f1900c520585d66e9c115fa83fa8439374817d82f"
+      ],
+      "probability": 0.22391713762580567
+    },
+    {
+      "identity": [
+        "P06",
+        "91F1E0E6-4705-4A33-9E74-C0D55F12D4CA",
+        "72ff0b4ed7d42c5316d70aae00508775c03685c0c3c01e1a1c2501f0e484f8d3"
+      ],
+      "probability": 0.21352925337217762
+    },
+    {
+      "identity": [
+        "P06",
+        "BE25365F-F5C5-4D9C-8100-8DAE999157B1",
+        "e4b1343898d9a3c2fdcb090c05aa0e514c00e4266bf6ff32c784b60519f12533"
+      ],
+      "probability": 0.24836354901884308
+    },
+    {
+      "identity": [
+        "P03",
+        "214F1E7B-39F6-4C51-94D6-A30DB0C6BB4A",
+        "6e7976eec4a291076477cd8b945dafa3ff2031b649ef0ae798404c9cc14ea2b3"
+      ],
+      "probability": 0.05710545518955063
+    },
+    {
+      "identity": [
+        "P03",
+        "21804EDF-9D62-4341-9076-D3EA22541717",
+        "664663ca93b4ae83de3307a6a98f6c828e8edd0d7d481755f0209fcb1551b203"
+      ],
+      "probability": 0.419663262287551
+    },
+    {
+      "identity": [
+        "P03",
+        "46EDA2C8-6425-409E-9243-853AEC1CA0FA",
+        "0ee739f6d7199ce179b5cf9053b1457532be911fce3969fc2989efd1d40f1c5c"
+      ],
+      "probability": 0.08024962922773525
+    },
+    {
+      "identity": [
+        "P03",
+        "4A834FCD-1FFB-4F5A-9EF1-98FF55FACC05",
+        "65a415dc998e647828a227b41b6f3c90bfb97415710e04179fa73086b6ab96e0"
+      ],
+      "probability": 0.07574599347623381
+    },
+    {
+      "identity": [
+        "P03",
+        "5281A06A-98F0-4E35-BAB4-63781F4637C4",
+        "d304fca767369a181e019d6aaacf91f34035ca6ed792e4672cd8df389f4a33f4"
+      ],
+      "probability": 0.05040847783252659
+    },
+    {
+      "identity": [
+        "P03",
+        "664F5A1A-B08B-4BA8-A5C9-366E24D7849B",
+        "c9171a1744d5555a98b851d21a9cbacd75d21fc76746e52da7cadf911798e9c3"
+      ],
+      "probability": 0.32755815445929076
+    },
+    {
+      "identity": [
+        "P03",
+        "677AEC12-75E9-4737-9260-5435EC4B4D4A",
+        "fc181c973d72b5ed1690fc5c69bcabf6c84b97fff7221f87d59d1865f89bd9fa"
+      ],
+      "probability": 0.02013594125143844
+    },
+    {
+      "identity": [
+        "P03",
+        "7F82D0A0-BA00-47D2-A5A1-38AA59EC3386",
+        "a2404c689194355f070deb043a97b71874e80885a24a37efa3aa5bca74dd3668"
+      ],
+      "probability": 0.11356691690361562
+    },
+    {
+      "identity": [
+        "P03",
+        "9D4809D2-D8E3-4BE2-B1C8-EF35921EF5A5",
+        "1f2347f4ae8ee6f690a0daf877267b6126079e1f8b033b01c9c5267e83bacc2d"
+      ],
+      "probability": 0.13588345843184552
+    },
+    {
+      "identity": [
+        "P03",
+        "CADA0058-2ABE-479D-B345-766250B90F29",
+        "552933cb08c6d1cc6c3a8b96cca419e770acdfc11101464f4eccb00dd23b7cb7"
+      ],
+      "probability": 0.12587762534371694
+    },
+    {
+      "identity": [
+        "P03",
+        "D8C0FAC1-AC1A-45E7-A75E-E5BA822EC145",
+        "c5baf8e5f314da2d2503c53903e18b6ee2590247daa97d1b3c1b6d8904dd0b28"
+      ],
+      "probability": 0.011895940056186907
+    },
+    {
+      "identity": [
+        "P03",
+        "DDEFCB2B-7310-406D-944D-05A804652D64",
+        "7e39a1b615efa78c8ce8c5a2f7b18e3832eb7940f41a27df046fdf0a703dab78"
+      ],
+      "probability": 0.4244426868621262
+    }
+  ],
+  "existing_person_model_status": "complete_provenance_checked_nested_evaluation",
+  "limits": [
+    "No fitting, tuning, neural inference, production imports or model-tree mutations.",
+    "Final-model replays are descriptive training-input probabilities, verified against the saved C1 objective/gradient; they are not held-out performance.",
+    "Seven independent people, not83 independent experimental units; probabilities uncalibrated.",
+    "Targets are sealed recorded assignment, not verified actual assistance use.",
+    "The fixed >=.5 positive threshold can create a hard-prior tie artifact; CE/Brier retain their probability interpretation."
+  ]
+}

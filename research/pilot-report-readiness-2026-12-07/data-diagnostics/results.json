@@ -1,0 +1,190 @@
+{
+  "status": "complete",
+  "exploratory": true,
+  "p_values_computed": false,
+  "source_hashes": {
+    "$PROJECT_ROOT/.local-data/results/cohort-seven-person-features-2026-12-07/all_source_features.csv": "15f666052364642f9ac3662336f7f5929fdddd7ebde9f97c72e607911f69e6e8",
+    "$PROJECT_ROOT/.local-data/analysis/direct-feature-assistance-2026-12-07/run.json": "c3960563977be59c9536a771491a1d9f305cb2d3725b8d6aabf8984a39ce863e"
+  },
+  "code_sha256": "308d0fda6e9db3178af4022c8b2563e3b7b996fe6122ede2cddcef0106a329da",
+  "rows_by_role": {
+    "interview": 1410,
+    "reading": 87,
+    "practice": 34
+  },
+  "consistency_with_original_interview_means": "all12featuresbothgroupsmatchedwithin1e-10",
+  "gaze_role_results": [
+    {
+      "role": "interview",
+      "feature": "research_visual.model_gaze_pitch_mean_deg",
+      "n_assisted": 3,
+      "n_unassisted": 4,
+      "assisted_mean": 1.9586032055022364,
+      "unassisted_mean": -1.6521332400479343,
+      "difference": 3.6107364455501707
+    },
+    {
+      "role": "reading",
+      "feature": "research_visual.model_gaze_pitch_mean_deg",
+      "n_assisted": 3,
+      "n_unassisted": 4,
+      "assisted_mean": -2.0114203826455124,
+      "unassisted_mean": -3.6908763407766023,
+      "difference": 1.67945595813109
+    },
+    {
+      "role": "practice",
+      "feature": "research_visual.model_gaze_pitch_mean_deg",
+      "n_assisted": 2,
+      "n_unassisted": 4,
+      "assisted_mean": -2.8803574431724384,
+      "unassisted_mean": -1.326456247436609,
+      "difference": -1.5539011957358293
+    }
+  ],
+  "gaze_task_contrast": {
+    "feature": "research_visual.model_gaze_pitch_mean_deg",
+    "n_assisted": 3,
+    "n_unassisted": 4,
+    "assisted_mean": 3.9700235881477486,
+    "unassisted_mean": 2.0387431007286683,
+    "difference": 1.9312804874190803
+  },
+  "relationships": [
+    {
+      "role": "interview",
+      "left": "research_visual.model_gaze_pitch_mean_deg",
+      "right": "research_visual.head_pitch_mean_deg",
+      "n_people": 7,
+      "pearson": 0.006545048043561138,
+      "spearman": 0.03571428571428572,
+      "interpretation": "Descriptive only; repeated tasks do not add independent participants"
+    },
+    {
+      "role": "interview",
+      "left": "research_visual.model_gaze_speed_mean_deg_s",
+      "right": "research_visual.head_speed_mean_deg_s",
+      "n_people": 7,
+      "pearson": 0.7226641380015513,
+      "spearman": 0.7500000000000002,
+      "interpretation": "Descriptive only; repeated tasks do not add independent participants"
+    },
+    {
+      "role": "interview",
+      "left": "research_visual.model_gaze_pitch_mean_deg",
+      "right": "research_visual.relative_gaze_excursion_occupancy",
+      "n_people": 7,
+      "pearson": 0.11928501788567973,
+      "spearman": 0.0,
+      "interpretation": "Descriptive only; repeated tasks do not add independent participants"
+    },
+    {
+      "role": "interview",
+      "left": "research_visual.relative_gaze_excursion_during_nonvad_fraction",
+      "right": "research_speech.silent_pause_fraction",
+      "n_people": 7,
+      "pearson": 0.6576250177292893,
+      "spearman": 0.5357142857142858,
+      "interpretation": "Descriptive only; repeated tasks do not add independent participants"
+    },
+    {
+      "role": "interview",
+      "left": "research_speech.silent_pause_fraction",
+      "right": "research_speech.recognized_tokens_per_speech_second",
+      "n_people": 7,
+      "pearson": -0.29432724947415817,
+      "spearman": -0.5714285714285715,
+      "interpretation": "Descriptive only; repeated tasks do not add independent participants"
+    },
+    {
+      "role": "reading",
+      "left": "research_visual.model_gaze_pitch_mean_deg",
+      "right": "research_visual.head_pitch_mean_deg",
+      "n_people": 7,
+      "pearson": -0.15740869574420777,
+      "spearman": -0.25,
+      "interpretation": "Descriptive only; repeated tasks do not add independent participants"
+    },
+    {
+      "role": "reading",
+      "left": "research_visual.model_gaze_speed_mean_deg_s",
+      "right": "research_visual.head_speed_mean_deg_s",
+      "n_people": 7,
+      "pearson": 0.7608804060208383,
+      "spearman": 0.9285714285714288,
+      "interpretation": "Descriptive only; repeated tasks do not add independent participants"
+    },
+    {
+      "role": "reading",
+      "left": "research_visual.model_gaze_pitch_mean_deg",
+      "right": "research_visual.relative_gaze_excursion_occupancy",
+      "n_people": 7,
+      "pearson": -0.1374857036458603,
+      "spearman": -0.42857142857142866,
+      "interpretation": "Descriptive only; repeated tasks do not add independent participants"
+    },
+    {
+      "role": "reading",
+      "left": "research_visual.relative_gaze_excursion_during_nonvad_fraction",
+      "right": "research_speech.silent_pause_fraction",
+      "n_people": 7,
+      "pearson": 0.2127186419708594,
+      "spearman": 0.14285714285714288,
+      "interpretation": "Descriptive only; repeated tasks do not add independent participants"
+    },
+    {
+      "role": "reading",
+      "left": "research_speech.silent_pause_fraction",
+      "right": "research_speech.recognized_tokens_per_speech_second",
+      "n_people": 7,
+      "pearson": -0.7100633931775643,
+      "spearman": -0.642857142857143,
+      "interpretation": "Descriptive only; repeated tasks do not add independent participants"
+    },
+    {
+      "role": "practice",
+      "left": "research_visual.model_gaze_pitch_mean_deg",
+      "right": "research_visual.head_pitch_mean_deg",
+      "n_people": 6,
+      "pearson": 0.40201197403969713,
+      "spearman": 0.6,
+      "interpretation": "Descriptive only; repeated tasks do not add independent participants"
+    },
+    {
+      "role": "practice",
+      "left": "research_visual.model_gaze_speed_mean_deg_s",
+      "right": "research_visual.head_speed_mean_deg_s",
+      "n_people": 6,
+      "pearson": -0.19128278317528358,
+      "spearman": -0.2571428571428572,
+      "interpretation": "Descriptive only; repeated tasks do not add independent participants"
+    },
+    {
+      "role": "practice",
+      "left": "research_visual.model_gaze_pitch_mean_deg",
+      "right": "research_visual.relative_gaze_excursion_occupancy",
+      "n_people": 6,
+      "pearson": -0.9346616675423763,
+      "spearman": -0.8804062740424288,
+      "interpretation": "Descriptive only; repeated tasks do not add independent participants"
+    },
+    {
+      "role": "practice",
+      "left": "research_visual.relative_gaze_excursion_during_nonvad_fraction",
+      "right": "research_speech.silent_pause_fraction",
+      "n_people": 6,
+      "pearson": 0.36972772697563155,
+      "spearman": 0.3946648814672956,
+      "interpretation": "Descriptive only; repeated tasks do not add independent participants"
+    },
+    {
+      "role": "practice",
+      "left": "research_speech.silent_pause_fraction",
+      "right": "research_speech.recognized_tokens_per_speech_second",
+      "n_people": 7,
+      "pearson": 0.06409053576294467,
+      "spearman": 0.03571428571428572,
+      "interpretation": "Descriptive only; repeated tasks do not add independent participants"
+    }
+  ]
+}

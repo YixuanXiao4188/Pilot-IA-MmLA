@@ -1,5 +1,18 @@
 # Interview Pilot
 
+## Current pilot results, 7 December 2026
+
+The completed pilot contains **seven participants** (three assigned assisted, four unassisted), **84 interview responses**, and 105 source movies including practice, final reading/paraphrase and device checks. The implemented research layer declares 79 numeric fields: **64 observed behavioral fields, 13 unavailable fields and two quality diagnostics**. A 20-field descriptive core is jointly qualified in 1,272 of 1,410 selected-response windows (90.2%). These coverage results establish computability; independent event and gaze-angle accuracy remain unverified.
+
+- [Academic report, editable Word](deliverables/pilot-report-2026-12-07/AI-Assistance-Mock-Interview-Pilot-Report.docx): methods, actual results, all 79 fields, missing information, hypotheses and limitations.
+- [Presentation, editable PowerPoint](deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation.pptx): 24 main slides and eight backups, with speaker notes and editable evidence.
+- [Research and results index](RESEARCH-INDEX.md): literature review, implementation, feature comparison, model outputs and independent checks.
+- [Publication scope](research/presentation-release-2026-12-07/PUBLICATION-SCOPE.md): included work, source-preserving alias remapping and explicit exclusions.
+
+Participant-held-out results are exploratory. The original person-level two-stage route classifies 5/7 correctly, finding 1/3 assigned-assisted and 4/4 unassisted people. Sparse direct models in the selected-response scope reach 5/7, finding 2/3 and 3/4 respectively; full-window sparse models reach 3/7. Automatic reported-mode recognition remains weak. No raw-feature comparison survives its saved multiplicity correction, and no reliable detector of actual AI use has been established. All current outcomes target assigned condition, not authenticated use.
+
+The offline researcher suite is documented in [analysis/README.md](analysis/README.md). The 12+2 compact dictionary and earlier single-person results are historical development inventories, separate from the later literature-derived research layer and seven-person analyses.
+
 A native macOS prototype for the interview study: assignment, equipment checks, the researcher-supplied twelve-question bank, camera/microphone recording, replay annotation, and local export. It presents its own prompts and records through AVFoundation; Zoom is not required.
 
 This is development software. Targeted checks now include a completed native camera/microphone session, replay, saved annotations, restart/rechecks, independently verified GUI export, native question-video playback, and a short real Cluely free-plan transcription/suggestion check alongside recording. The user also reported clear picture and speech, without identifying an exact clip. See `VERIFICATION.md` for the evidence and its scope.
@@ -8,11 +21,11 @@ This is development software. Targeted checks now include a completed native cam
 
 [Download the Mac participant kit, version 0.1.1](dist/InterviewPilot-Mac-Participant-Kit-0.1.1.zip) and follow the included `START HERE.txt`. On the GitHub file page, use the download button to save the ZIP. Participants need macOS 13 or later; the application includes Apple Silicon and Intel support. This update corrects camera setup for 720p cameras and still needs confirmation on the participant's Mac that reported the failure.
 
-The repository contains the application source, tests, build/packaging tools, study prompts, documentation and reviewed participant kits. Personal videos, audio recordings, participant/session data, study exports and local build caches are excluded. Verification receipts referenced below remain local because those directories may contain identifying recordings and session records. The researcher reference answers in `protocol/` are not included in the participant application.
+The repository contains the application source, tests, build/packaging tools, study prompts, documentation, reviewed participant kits, research reports and publication copies of numeric/model results. Personal videos, audio recordings, original participant/session exports, identity/source crosswalks and local build caches are excluded. Publication copies use P01–P07, remove raw transcript context and distinguish their own byte hashes from canonical source hashes. Some older verification receipts still require private local recordings. The researcher reference answers in `protocol/` are not included in the participant application.
 
 ## Build and open
 
-Requirements: macOS 13 or later and an Apple toolchain with Swift Package Manager and the macOS SDK. No Python, Homebrew packages, or third-party Swift dependencies are required by this project.
+Requirements: macOS 13 or later and an Apple toolchain with Swift Package Manager and the macOS SDK. No Python, Homebrew packages, or third-party Swift dependencies are required to build or run the participant application. The optional researcher-side analysis has its own Python environment described in `analysis/README.md`.
 
 ```sh
 bash scripts/build-app.sh
@@ -119,7 +132,7 @@ INTERVIEW_PILOT_DATA_DIR="$PWD/.study-data" ./dist/InterviewPilot.app/Contents/M
 
 Study exports take a private snapshot of regular nonhidden files, preserve media/events/annotations/assignment provenance, and add a SHA-256 manifest without changing original files. Export rejects symbolic links and checks ZIP integrity and exact member names. ZIP exports are saved in the data directory's `Exports/` folder and shown in Finder. Use a researcher-approved transfer method for any resulting export. Filenames can use study codes, but face and voice recordings remain identifiable. No cloud upload service is included.
 
-This first application is a collection/annotation prototype. It does not establish a validated assistance detector, infer private thought, or run OpenFace and other heavy feature-extraction models during participant sessions. Researcher-side processing can be added after source recordings and timestamps are verified. Coarse gaze/head-pose and speech measures are possible offline extensions whose quality must be checked on the actual footage. Exact screen areas of gaze require calibration and validation that are not implemented here.
+This first application is a collection/annotation prototype. It does not establish a validated assistance detector, infer private thought, or run OpenFace and other heavy feature-extraction models during participant sessions. Optional offline researcher-side extraction is implemented under `analysis/`, including source-integrity and timestamp checks. Coarse gaze/head-pose and speech measurement quality still needs validation on the actual participant footage. Exact screen areas of gaze require calibration and validation that are not implemented here.
 
 Study models and JSON protocol/session formats are separate from the SwiftUI/AVFoundation client. Local file locking and archive creation currently use macOS implementations. That boundary leaves room for a future Windows client, but the current executable and packaging are macOS-only. Windows recording, permission handling, UI, and Cluely setup would need their own implementation and testing.
 

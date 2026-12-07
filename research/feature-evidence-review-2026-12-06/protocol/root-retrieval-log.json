@@ -1,0 +1,95 @@
+{
+  "search_date": "2026-12-06",
+  "records": [
+    {
+      "id": "F01_Heller",
+      "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/F01_Heller.pdf",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.636671/pdf",
+      "status": "fetched",
+      "bytes": 4110129,
+      "sha256": "ab1fbab3d76834960c70c54203250dbfb5cc9450f16902c69cc899f71fc44fbc",
+      "error": ""
+    },
+    {
+      "id": "F02_Nielsen",
+      "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/F02_Nielsen.pdf",
+      "url": "https://reference-global.com/download/article/10.2478/plc-2021-0007.pdf",
+      "status": "fetched",
+      "bytes": 687454,
+      "sha256": "9cd679a5b1d9af8b6722c1f0ee55933dded2aa0f1f0c19805b162e0be3c065d9",
+      "error": ""
+    },
+    {
+      "id": "R16_Meziere",
+      "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/R16_Meziere.html",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13132886/",
+      "status": "fetched",
+      "bytes": 287038,
+      "sha256": "b1f78dbad34855f8341a811229ac68398b6add6db908493656eb2cd9a0c74f9f",
+      "error": ""
+    },
+    {
+      "id": "R18_Mathot",
+      "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/R18_Mathot.html",
+      "url": "https://journalofcognition.org/articles/10.5334/joc.18",
+      "status": "fetched",
+      "bytes": 665749,
+      "sha256": "361044c31ac39cf1f111b8e7479306b7e9d5d874fb45ebc28e3eae49ac676b04",
+      "error": ""
+    },
+    {
+      "id": "R06",
+      "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/R06.pdf",
+      "url": "https://www-psych.stanford.edu/~herb/2000s/Clark.FoxTree.02.pdf",
+      "status": "failed",
+      "bytes": 0,
+      "sha256": null,
+      "error": "curl: (6) Could not resolve host: www-psych.stanford.edu\ncurl: (6) Could not resolve host: www-psych.stanford.edu\n"
+    },
+    {
+      "id": "R10",
+      "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/R10.html",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3499954/",
+      "status": "fetched",
+      "bytes": 201313,
+      "sha256": "e09b2546a0fce4f8d01c556cfcd38273e8a74bea3c79ee2122f97f289c7f6c7f",
+      "error": ""
+    },
+    {
+      "id": "R01",
+      "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/R01.pdf",
+      "url": "https://link.springer.com/content/pdf/10.3758/BF03211385.pdf",
+      "status": "not_pdf",
+      "bytes": 3038,
+      "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+      "error": ""
+    },
+    {
+      "id": "R02",
+      "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/R02.pdf",
+      "url": "https://link.springer.com/content/pdf/10.3758/BF03195338.pdf",
+      "status": "not_pdf",
+      "bytes": 3038,
+      "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+      "error": ""
+    },
+    {
+      "id": "R03",
+      "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/R03.pdf",
+      "url": "https://storre.stir.ac.uk/bitstream/1893/361/1/gazeaversionpaper9.pdf",
+      "status": "fetched",
+      "bytes": 86239,
+      "sha256": "fdac8613f5d3751c463b7b7aa2c5835a55de1e0aa0c6db8db14ac42127dd5a3b",
+      "error": ""
+    },
+    {
+      "id": "R05",
+      "file": "$PROJECT_ROOT/research/feature-evidence-review-2026-12-06/sources/R05.pdf",
+      "url": "https://watarts.uwaterloo.ca/~oops/publish/psys368063.pdf",
+      "status": "fetched",
+      "bytes": 472429,
+      "sha256": "de9f817a1fc8ebaf9fed7ad2cd7aa6883af466d0b9cfa1cb9d356509070be672",
+      "error": ""
+    }
+  ]
+}

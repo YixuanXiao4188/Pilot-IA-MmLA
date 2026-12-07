@@ -1,0 +1,74 @@
+{
+  "scope": "Final local PowerPoint backup slides25–32, everyfullsizePNG individuallyinspected. Numerical values additionally checked in actual savedPPTXtableXML. No source/live/git mutations.",
+  "status": "passed",
+  "reviewed_slides": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "dimensions_px": [
+    1280,
+    720
+  ],
+  "pptx_path": "deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation.pptx",
+  "pptx_sha256": "d53617f3e9cb3ef1a8a92e95f92895367bcc259f67c5a87744cc65e589b4d302",
+  "slide_images_sha256": {
+    "25": "3bd25535f856da57d2f65133f8cbb134361ca134236c6f383400d36c059d9e94",
+    "26": "1df38764058d95bf2614eed4faa6922635ad51a25c0fa6694486e2af6983a8bd",
+    "27": "79d192bc956340d13fc4728021f6610650ebd83d75be56a672b819e33496e750",
+    "28": "09b8514ee2697624d9c17d2f687567a11379257e4f3bc89d329f6140db5da5e5",
+    "29": "19d2ab45ee1d2fc512fe6214ab69daafe35362c2f03dfceb1b771c489295d476",
+    "30": "546e51610d8d14a9f55e71a01bac262c4c68e62203cd022ca8e9174316f408bf",
+    "31": "0d1d8af9d34cf4a4413cf3f5c961f82138e6a8f9bb643ae3d742f091791dd3a7",
+    "32": "94de675ea8f7e9fd87e80120a35eb2cb6f509c770b9068a832a554bb04aa2f2e"
+  },
+  "resolved_previous_issues": [
+    {
+      "slides": [
+        26,
+        27
+      ],
+      "fix": "Header now#onone line; narrative descriptors alignedleft."
+    },
+    {
+      "slides": [
+        32
+      ],
+      "fix": "ShortenedQ/Aresponses and reducedpadding. Allsixbodyrows fitabovefooter,whichisfullyreadable."
+    }
+  ],
+  "numeric_checks": [
+    {
+      "check": "SavedPPTX18rankingrows againstoriginalrankingCSV",
+      "status": "passed"
+    },
+    {
+      "check": "SavedPPTX24Stage1lossvalues againstnumericmanifest at3decimals",
+      "status": "passed"
+    },
+    {
+      "check": "Slide29modelcounts/recalls/Brier againstpriorreviewedsource",
+      "status": "passed"
+    },
+    {
+      "check": "Slide25eligiblepopulations/slide30unavailable13/source31refs/slide32Q/A",
+      "status": "passed"
+    }
+  ],
+  "visual_checks": [
+    "All8titlesfitonevisibleline",
+    "Noclipping,overlaporunreadabletablecells",
+    "Sourcefooterandcorrectpagenumbervisibleonceoneachslide",
+    "Allnarrativecolumnsleftalignedandnumericcomparisonsrightaligned",
+    "Scopequalificationsandshortenedanswerspreserveassigned-conditionandretrospectivereferencelimits"
+  ],
+  "unresolved_issues": [],
+  "not_checked_here": [
+    "PowerPointapplicationopening/editing; nativefieldinternals are outside this visual-only review"
+  ]
+}

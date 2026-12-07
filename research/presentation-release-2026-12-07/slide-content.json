@@ -1,0 +1,1991 @@
+{
+  "title": "AI Assistance in Mock Interviews",
+  "subtitle": "An IA-informed multimodal feasibility pilot",
+  "date": "7 December 2026",
+  "language": "English",
+  "audience": "Academic pilot study presentation",
+  "format_assumption": "15–20-minute presentation with 24 main slides including cover, plus 8 backup slides",
+  "main_slide_count": 24,
+  "backup_slide_count": 8,
+  "estimated_main_seconds": 1190,
+  "authorship_status": "Author names and affiliation not supplied. Do not infer them from repository ownership.",
+  "source_report": "$PROJECT_ROOT/deliverables/pilot-report-2026-12-07/AI-Assistance-Mock-Interview-Pilot-Report.docx",
+  "source_sha256": {
+    "research/pilot-report-2026-12-07/contributions/numeric-manifest.json": "ba26fd0a4b84bd63665b046d03edefccdb8edaa1009c1eaf8213d029be9a57c0",
+    "research/pilot-report-2026-12-07/contributions/references.json": "d6c5ee0165e8c2b5629f85d72034387ba6ed8cef0f1d3a98c9b6adad023596d6",
+    "research/pilot-report-2026-12-07/manuscript.md": "37dadb44c4510c4c4687b3d9cc0589c7a09fe2a57ea79821b54317f818fca42c"
+  },
+  "notes_rendering": "Use native speaker notes with Notes and Sources headings. Exact paths and full citations belong in notes, with a compact reader-facing source line on each evidence slide.",
+  "editability": "Build charts, tables and diagrams natively from the data provided. No fabricated timeline or example frame.",
+  "data_scope": "All analyses are already completed audited outputs. No models or statistical analyses were refitted for this narrative.",
+  "slides": [
+    {
+      "number": 1,
+      "kind": "main",
+      "section": "Cover",
+      "title": "AI Assistance in Mock Interviews",
+      "subtitle": "An IA-informed multimodal feasibility pilot",
+      "main_evidence": [],
+      "chart_or_table_data": null,
+      "notes": [
+        "Opening: We studied how external assistance may reorganize answering, and whether ordinary recordings can support an interpretable analysis. The independent sample is seven people.",
+        "Present the talk as a pilot with implemented extraction and completed exploratory results. Author names and affiliation must come from actual study records."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/manuscript.md"
+      ],
+      "suggested_seconds": 20
+    },
+    {
+      "number": 2,
+      "kind": "main",
+      "section": "Question and contribution",
+      "title": "How does assistance change the work of answering?",
+      "subtitle": "We examine observable behavior, retrospective reports and assigned condition",
+      "main_evidence": [
+        "Can behavior recognize reported activity modes?",
+        "Do reported modes and measured behavior relate to assigned assistance?",
+        "Which apparent differences depend on task context or recording setup?"
+      ],
+      "chart_or_table_data": {
+        "type": "editable_relationship_diagram",
+        "nodes": [
+          "Measured behavior",
+          "Reported activity modes",
+          "Assigned condition"
+        ],
+        "edges": [
+          {
+            "from": "Measured behavior",
+            "to": "Reported activity modes",
+            "label": "Mode recognition"
+          },
+          {
+            "from": "Reported activity modes",
+            "to": "Assigned condition",
+            "label": "Reported-profile reference"
+          },
+          {
+            "from": "Measured behavior",
+            "to": "Assigned condition",
+            "label": "Direct condition model"
+          }
+        ]
+      },
+      "notes": [
+        "Roadmap: foundations and study design, then the results, followed by limitations and the next study.",
+        "A fourth layer cuts across the triangle: measurement and context can change every relationship. The condition is assigned assistance, because actual suggestion exposure and uptake were not authenticated."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/manuscript.md",
+        "research/pilot-report-2026-12-07/contributions/numeric-manifest.json"
+      ],
+      "suggested_seconds": 40
+    },
+    {
+      "number": 3,
+      "kind": "main",
+      "section": "Foundations",
+      "title": "Thinking displays require interactional context",
+      "subtitle": "Heller and Nielsen motivate configurations, overlap and temporal coordination",
+      "main_evidence": [
+        "Heller (2021): embodied displays of doing thinking gain meaning within an activity sequence",
+        "Nielsen (2021): talk and note-taking involve concurrency, suspension and resumption",
+        "Our six modes are retrospective participant reports with a locally implemented codebook"
+      ],
+      "chart_or_table_data": {
+        "type": "two_column_concept_comparison",
+        "columns": [
+          {
+            "heading": "Heller: doing thinking",
+            "items": [
+              "Talk, gaze and posture together",
+              "Sequence and others’ responses"
+            ]
+          },
+          {
+            "heading": "Nielsen: coordinated activities",
+            "items": [
+              "Talk and material activity",
+              "Overlap, suspension and return"
+            ]
+          }
+        ]
+      },
+      "notes": [
+        "These foundations justify examining how signals are coordinated. They do not establish a one-to-one mapping from an isolated movement to private thought.",
+        "The app elicits responses without a responsive live interviewer. A complete source-grounded IA case collection remains unfinished."
+      ],
+      "citations": [
+        {
+          "key": "Heller2021",
+          "reference": "Heller, Vivien. 2021. “Embodied Displays of “Doing Thinking.” Epistemic and Interactive Functions of Thinking Displays in Children’s Argumentative Activities.” Frontiers in Psychology 12: Article 636671. https://doi.org/10.3389/fpsyg.2021.636671.",
+          "url": "https://doi.org/10.3389/fpsyg.2021.636671",
+          "read_scope": "Local primary fulltext: methods pp4–5, five-practice analysis and discussion; visually verified Tables1–2 pp13/18. Publisher fulltext verified online this audit."
+        },
+        {
+          "key": "Nielsen2021",
+          "reference": "Nielsen, Søren Beck. 2021. “Interactional Integration of Talk and Note-Taking.” Psychology of Language and Communication 25 (1): 145-167. https://doi.org/10.2478/plc-2021-0007.",
+          "url": "https://doi.org/10.2478/plc-2021-0007",
+          "read_scope": "Local full primarytext; online internal PDF title/author/DOI verified, journalpp148–160 methods/results/conclusion; Table1 visually verified p150."
+        }
+      ],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/manuscript.md §2.1",
+        "research/pilot-report-2026-12-07/contributions/background-discussion.md"
+      ],
+      "suggested_seconds": 50
+    },
+    {
+      "number": 4,
+      "kind": "main",
+      "section": "Foundations",
+      "title": "Multimodal traces can describe externally supported work",
+      "subtitle": "MMLA informs measurement, while offloading and AI studies motivate the process question",
+      "main_evidence": [
+        "MMLA and EZ-MMLA motivate synchronized measurement with explicit validity checks",
+        "Cognitive offloading motivates studying how external resources redistribute work",
+        "AI writing and consulting studies show why task and incorporation matter"
+      ],
+      "chart_or_table_data": null,
+      "notes": [
+        "Our implementation is a custom offline pipeline rather than the unchanged EZ-MMLA web toolkit. The targeted feature review appraised Heller, Nielsen and eighteen further papers. It was not an exhaustive systematic review.",
+        "Noy and Zhang concern writing, and Dell’Acqua and colleagues concern consulting. Their findings motivate a question about work organization rather than validate interview-assistance detection. No learning or answer-quality outcome was collected here."
+      ],
+      "citations": [
+        {
+          "key": "OchoaWorsley2016",
+          "reference": "Ochoa, Xavier and Marcelo Worsley. 2016. “Augmenting Learning Analytics with Multimodal Sensory Data.” Journal of Learning Analytics 3 (2): 213–219. https://doi.org/10.18608/jla.2016.32.10.",
+          "url": "https://doi.org/10.18608/jla.2016.32.10",
+          "read_scope": "PDFpp1–5 (journal213–217), §§1–4; recording/fusion/noise discussion; primary PDF first/last pages independently rechecked for names and full page range in this contribution."
+        },
+        {
+          "key": "SchneiderEtAl2022",
+          "reference": "Schneider, Bertrand, Javaria Hassan, and Gahyun Sung. 2022. “Augmenting Social Science Research with Multimodal Data Collection: The EZ-MMLA Toolkit.” Sensors 22 (2): 568. https://doi.org/10.3390/s22020568.",
+          "url": "https://doi.org/10.3390/s22020568",
+          "read_scope": "Fulltext §§4,4.1–4.3,5.1; Table1 and explicit accuracy limitations; author full names independently rechecked on primary PMC record in this contribution."
+        },
+        {
+          "key": "RiskoGilbert2016",
+          "reference": "Risko, Evan F. and Sam J. Gilbert. 2016. “Cognitive Offloading.” Trends in Cognitive Sciences 20 (9): 676–688. https://doi.org/10.1016/j.tics.2016.07.002.",
+          "url": "https://doi.org/10.1016/j.tics.2016.07.002",
+          "read_scope": "Author manuscript definition, metacognitive framework and concluding argument, selected PDFpp1,7–10."
+        },
+        {
+          "key": "NoyZhang2023",
+          "reference": "Noy, Shakked and Whitney Zhang. 2023. “Experimental evidence on the productivity effects of generative artificial intelligence.” Science 381 (6654): 187–192. https://doi.org/10.1126/science.adh2586.",
+          "url": "https://doi.org/10.1126/science.adh2586",
+          "read_scope": "Final bibliographic record verified. Accessible March2,2023 MIT author preprint methods/results PDFpp2–5 inspected; final fulltext cookie-blocked."
+        },
+        {
+          "key": "DellAcquaEtAl2026",
+          "reference": "Dell’Acqua, Fabrizio, Edward McFowland III, Ethan Mollick, Hila Lifshitz, Katherine C. Kellogg, Saran Rajendran, Lisa Krayer, François Candelon, and Karim R. Lakhani. 2026. “Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality.” Organization Science 37 (2): 403–423. https://doi.org/10.1287/orsc.2025.21838.",
+          "url": "https://doi.org/10.1287/orsc.2025.21838",
+          "read_scope": "Published abstract, methods PDFpp5–6 and selected discussion passages PDFpp16–18."
+        }
+      ],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/manuscript.md §2.2–2.3",
+        "research/feature-evidence-review-2026-12-06/outputs/evidence_matrix.json"
+      ],
+      "suggested_seconds": 45
+    },
+    {
+      "number": 5,
+      "kind": "main",
+      "section": "Study design",
+      "title": "Seven participants completed twelve fixed-order questions",
+      "subtitle": "Three assigned Cluely assistance and four assigned no external assistance",
+      "main_evidence": [
+        "Between-participant design with researcher-assigned conditions",
+        "Three case, three Fermi, three logic and three behavioral questions",
+        "Camera and microphone capture, replay reports, then a reading/paraphrase task"
+      ],
+      "chart_or_table_data": {
+        "type": "editable_procedure_diagram",
+        "stages": [
+          "Equipment and practice",
+          "12 interview responses",
+          "Replay interval reports",
+          "Final reading/paraphrase"
+        ],
+        "task_order": [
+          {
+            "family": "Case",
+            "count": 3
+          },
+          {
+            "family": "Fermi",
+            "count": 3
+          },
+          {
+            "family": "Logic",
+            "count": 3
+          },
+          {
+            "family": "Behavioral",
+            "count": 3
+          }
+        ]
+      },
+      "notes": [
+        "All seven exports say researcherAssigned. Randomization outside the app is undocumented. Every participant remained in one condition.",
+        "Both groups could write notes. Assisted instructions required Cluely as the sole assistance for practice and interview answers and instructed participants to stop it for replay and the final task. The 39 start confirmations are self-reports, not telemetry.",
+        "Task family, item and order are confounded. Behavioral follow-ups were marked shown for all 21 relevant responses."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/manuscript.md §4",
+        "research/pilot-report-2026-12-07/contributions/study-information-status.json"
+      ],
+      "suggested_seconds": 50,
+      "visible_qualification": "Target: assigned condition. Actual AI suggestion exposure and uptake were not recorded"
+    },
+    {
+      "number": 6,
+      "kind": "main",
+      "section": "Data and extraction",
+      "title": "The corpus contains 84 interview responses",
+      "subtitle": "105 source movies include practice, final-task and device-test recordings",
+      "main_evidence": [
+        "127.43 minutes of interview media from seven people",
+        "1,487 complete five-second interview windows",
+        "1,410 windows in the selected-response sensitivity scope"
+      ],
+      "chart_or_table_data": {
+        "type": "table",
+        "columns": [
+          "Role",
+          "Movies",
+          "Media minutes"
+        ],
+        "rows": [
+          [
+            "interview",
+            84,
+            127.43
+          ],
+          [
+            "practice",
+            7,
+            3.14
+          ],
+          [
+            "reading",
+            7,
+            7.48
+          ],
+          [
+            "device test source files",
+            7,
+            0.79
+          ]
+        ]
+      },
+      "notes": [
+        "The source-media clock and the original session annotation clock differ slightly: 127.43 versus 127.30 interview minutes. Keep them distinct.",
+        "One interview movie is about 2.94 seconds long and has no complete five-second window. It remains part of the 84-response source inventory. Practice, final reading and device tests do not enter main interview fitting.",
+        "The selected scope uses automatic prompt-region handling. It is a sensitivity analysis rather than a fully human-verified speaker-only crop."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/contributions/numeric-manifest.json duration_clocks",
+        "research/pilot-report-2026-12-07/manuscript.md §4.2"
+      ],
+      "suggested_seconds": 35
+    },
+    {
+      "number": 7,
+      "kind": "main",
+      "section": "Data and extraction",
+      "title": "A 20-field descriptive core qualifies in 90.2% of selected windows",
+      "subtitle": "Implemented measurements have different visibility and validity requirements",
+      "main_evidence": [
+        "64 behavioral fields have observed values",
+        "13 declared fields have no qualified measurement",
+        "Two fields describe measurement quality"
+      ],
+      "chart_or_table_data": {
+        "type": "native_bar_or_table",
+        "categories": [
+          "Observed behavioral",
+          "Unavailable",
+          "Quality only"
+        ],
+        "values": [
+          64,
+          13,
+          2
+        ],
+        "total": 79,
+        "unit": "declared numeric fields",
+        "core": {
+          "features": 20,
+          "qualified_windows": 1272,
+          "possible_windows": 1410,
+          "percent": 90.2127659574468
+        }
+      },
+      "notes": [
+        "Audio uses Silero VAD, Praat/Parselmouth and faster-whisper small.en. Visual processing uses MediaPipe and OpenFace 3.0 at five hertz.",
+        "Qualification does not establish human measurement accuracy. ASR repetitions and conditional phrases remain candidates pending source review.",
+        "The 20-field descriptive core differs from the original fitted 18 fields. The latter are jointly complete in 1,111 of 1,487 full windows, or 74.7%. Training-fold imputation handles their missing values."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/contributions/numeric-manifest.json inventory",
+        "deliverables/readable-feature-comparison-2026-12-07/all_features_readable.json"
+      ],
+      "suggested_seconds": 45,
+      "visible_qualification": "Coverage establishes computability. Event and angular accuracy still need independent validation"
+    },
+    {
+      "number": 8,
+      "kind": "main",
+      "section": "Modeling",
+      "title": "We implemented both two-stage and direct condition models",
+      "subtitle": "Every generalization check holds out an entire participant",
+      "main_evidence": [
+        "Stage 1 estimates overlapping report-mode scores from five-second features",
+        "Stage 2 summarizes the score sequences to predict assigned condition",
+        "Direct models predict condition from raw feature summaries"
+      ],
+      "chart_or_table_data": {
+        "type": "editable_pipeline_diagram",
+        "two_stage": [
+          "5-second feature windows",
+          "Six independent mode scores",
+          "Mean, SD and adjacent change",
+          "Assigned condition"
+        ],
+        "direct": [
+          "Feature windows",
+          "Equal-recording person summaries",
+          "Within-fold feature selection",
+          "Assigned condition"
+        ],
+        "model": "L2 logistic models",
+        "outer_split": "Leave one participant out"
+      },
+      "notes": [
+        "Stage 1 uses fixed C=1 L2 logistic models with soft occupancy targets. The six outputs may overlap and need not sum to one.",
+        "Stage 2 uses eighteen score descriptors, with participant cross-fitting so the held-out person’s reports do not train their mode generator.",
+        "Direct sparse models select one to three fields within the training folds. The nested variant chooses k and C inside the outer training set. These are compact engineered-feature models suitable for a pilot, not deep sequence learning.",
+        "Results remain exploratory because feature development and repeated result inspection used this cohort."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/manuscript.md §5.3–5.4",
+        ".local-data/models/cohort-seven-person-2026-12-07/run.json"
+      ],
+      "suggested_seconds": 60,
+      "visible_qualification": "Seven people remain seven independent observations, regardless of the number of windows"
+    },
+    {
+      "number": 9,
+      "kind": "main",
+      "section": "Findings",
+      "title": "Reported wording increased while working-out decreased",
+      "subtitle": "Conditional shares among time covered by the six protocol reports",
+      "main_evidence": [
+        "Choosing wording: 30.73% assisted versus 10.82% unassisted",
+        "Working out an answer: 12.97% assisted versus 34.28% unassisted"
+      ],
+      "chart_or_table_data": {
+        "type": "native_clustered_bar",
+        "categories": [
+          "Taking in information",
+          "Remembering",
+          "Working out an answer",
+          "Choosing wording",
+          "Following existing wording",
+          "Mixed activity"
+        ],
+        "series": [
+          {
+            "name": "Assigned assisted (3)",
+            "values": [
+              20.867864780237547,
+              0.0,
+              12.969866201824692,
+              30.725747992968135,
+              29.588760158811176,
+              6.114854883252467
+            ]
+          },
+          {
+            "name": "Unassisted (4)",
+            "values": [
+              21.24223598487539,
+              8.966092309425566,
+              34.28134948819498,
+              10.816704866913977,
+              19.591534386306286,
+              13.154079858487538
+            ]
+          }
+        ],
+        "unit": "reported share (%)",
+        "source_person_profiles": [
+          {
+            "alias": "P01",
+            "condition": "Unassisted",
+            "taking-in": 0.1432107814112887,
+            "remembering": 0.006264526183313868,
+            "working-out": 0.11775008353473186,
+            "wording": 0.2070867609306057,
+            "following": 0.541076390816309,
+            "mixed": 0.0
+          },
+          {
+            "alias": "P02",
+            "condition": "Assigned assisted",
+            "taking-in": 0.21683716235794895,
+            "remembering": 0.0,
+            "working-out": 0.14792239662120207,
+            "wording": 0.4203306327799284,
+            "following": 0.14692103103490323,
+            "mixed": 0.07600159771883791
+          },
+          {
+            "alias": "P03",
+            "condition": "Unassisted",
+            "taking-in": 0.26001575450586134,
+            "remembering": 0.2196067858231908,
+            "working-out": 0.3558750666151855,
+            "wording": 0.04034669153363935,
+            "following": 0.0,
+            "mixed": 0.21213227931327314
+          },
+          {
+            "alias": "P04",
+            "condition": "Assigned assisted",
+            "taking-in": 0.18128818254920143,
+            "remembering": 0.0,
+            "working-out": 0.13395768368500038,
+            "wording": 0.2412723895498705,
+            "following": 0.3377721788440306,
+            "mixed": 0.1057095653718971
+          },
+          {
+            "alias": "P05",
+            "condition": "Assigned assisted",
+            "taking-in": 0.22791059849997602,
+            "remembering": 0.0,
+            "working-out": 0.10721590574853831,
+            "wording": 0.2601694174592451,
+            "following": 0.4029695948854015,
+            "mixed": 0.0017344834068390056
+          },
+          {
+            "alias": "P06",
+            "condition": "Unassisted",
+            "taking-in": 0.1604585374062488,
+            "remembering": 0.0,
+            "working-out": 0.33599272293904386,
+            "wording": 0.1246286816062534,
+            "following": 0.2425849846359424,
+            "mixed": 0.3140309150262284
+          },
+          {
+            "alias": "P07",
+            "condition": "Unassisted",
+            "taking-in": 0.28600436607161667,
+            "remembering": 0.132772380370518,
+            "working-out": 0.5616361064388377,
+            "wording": 0.0606060606060606,
+            "following": 0.0,
+            "mixed": 0.0
+          }
+        ]
+      },
+      "notes": [
+        "Average recordings equally within each person and then people equally within group. The profile denominator excludes custom-only, uncertain-only and unreported time. Mode overlaps mean the shares need not sum to 100%.",
+        "All three assisted wording shares exceed all four unassisted shares. Nevertheless the exact absolute-mean p-value is .0571 and six-mode BH q is .3429. No mode effect survives correction.",
+        "This supports a hypothesis about redistribution of answering work, not proof that assistance reduced thinking."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/feature-relatedness-2026-12-07/reported-modes/results.json",
+        "research/pilot-report-2026-12-07/contributions/numeric-manifest.json original_reported_profiles",
+        "research/pilot-report-2026-12-07/manuscript.md §6.2"
+      ],
+      "suggested_seconds": 60,
+      "visible_qualification": "Exploratory. None of the six mode contrasts survives multiplicity correction"
+    },
+    {
+      "number": 10,
+      "kind": "main",
+      "section": "Findings",
+      "title": "Following existing wording also appeared without assigned assistance",
+      "subtitle": "P01’s reported share exceeds every assigned-assisted participant",
+      "main_evidence": [
+        "P01, assigned unassisted: 54.11% following existing wording",
+        "Assisted participants: 14.69%, 33.78% and 40.30%",
+        "Custom reports describe borrowing AI structure while reasoning or wording personally"
+      ],
+      "chart_or_table_data": {
+        "type": "native_dot_plot",
+        "unit": "following existing wording share (%)",
+        "people": [
+          {
+            "alias": "P01",
+            "condition": "Unassisted",
+            "value": 54.1076390816309
+          },
+          {
+            "alias": "P02",
+            "condition": "Assigned assisted",
+            "value": 14.692103103490323
+          },
+          {
+            "alias": "P03",
+            "condition": "Unassisted",
+            "value": 0.0
+          },
+          {
+            "alias": "P04",
+            "condition": "Assigned assisted",
+            "value": 33.77721788440306
+          },
+          {
+            "alias": "P05",
+            "condition": "Assigned assisted",
+            "value": 40.29695948854015
+          },
+          {
+            "alias": "P06",
+            "condition": "Unassisted",
+            "value": 24.25849846359424
+          },
+          {
+            "alias": "P07",
+            "condition": "Unassisted",
+            "value": 0.0
+          }
+        ]
+      },
+      "notes": [
+        "The negative case prevents us from treating the report label as a unique signature of assigned assistance. We cannot identify what P01 followed from this label alone.",
+        "P02’s custom reports often distinguish AI-provided structure from personal formulation or reasoning. P05 reports paraphrasing and prompting. These are participants’ retrospective accounts and do not authenticate suggestion content or uptake.",
+        "The six-mode profile reference also uses a different known-time denominator from the original Stage 1 targets, which include custom substantive reports."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/feature-relatedness-2026-12-07/reported-modes/results.json",
+        "research/pilot-report-2026-12-07/manuscript.md §4.3 and §6.2"
+      ],
+      "suggested_seconds": 45,
+      "visible_qualification": "Reports and assigned condition are different evidence sources"
+    },
+    {
+      "number": 11,
+      "kind": "main",
+      "section": "Findings",
+      "title": "Two descriptors show the largest observed condition separation",
+      "subtitle": "Conditional-expression candidates and camera-relative gaze pitch rank first",
+      "main_evidence": [
+        "Both fields order all twelve observed assisted–unassisted pairs consistently",
+        "Both enter the top-three sets in every saved six-person training-fold ranking",
+        "Twelve of eighteen fields never enter those top-three sets"
+      ],
+      "chart_or_table_data": {
+        "type": "native_horizontal_dot_or_bar",
+        "unit": "observed rank separation (0–100)",
+        "rows": [
+          {
+            "rank": 1,
+            "feature": "Conditional-expression candidates",
+            "score": 100.0,
+            "single_feature_correct_people": 5,
+            "top3_training_folds": 7,
+            "omit_one_min": 100.0,
+            "omit_one_max": 100.0
+          },
+          {
+            "rank": 1,
+            "feature": "Camera-relative gaze pitch",
+            "score": 100.0,
+            "single_feature_correct_people": 4,
+            "top3_training_folds": 7,
+            "omit_one_min": 100.0,
+            "omit_one_max": 100.0
+          },
+          {
+            "rank": 3,
+            "feature": "Immediate word-repeat candidates",
+            "score": 50.0,
+            "single_feature_correct_people": 6,
+            "top3_training_folds": 4,
+            "omit_one_min": 25.0,
+            "omit_one_max": 100.0
+          },
+          {
+            "rank": 3,
+            "feature": "Head low-motion fraction",
+            "score": 50.0,
+            "single_feature_correct_people": 2,
+            "top3_training_folds": 1,
+            "omit_one_min": 25.0,
+            "omit_one_max": 100.0
+          },
+          {
+            "rank": 3,
+            "feature": "Camera-relative gaze yaw",
+            "score": 50.0,
+            "single_feature_correct_people": 2,
+            "top3_training_folds": 1,
+            "omit_one_min": 25.0,
+            "omit_one_max": 100.0
+          },
+          {
+            "rank": 6,
+            "feature": "Internal pause fraction",
+            "score": 33.33333333333333,
+            "single_feature_correct_people": 0,
+            "top3_training_folds": 1,
+            "omit_one_min": 0.0,
+            "omit_one_max": 75.0
+          },
+          {
+            "rank": 6,
+            "feature": "Gaze angular speed",
+            "score": 33.33333333333333,
+            "single_feature_correct_people": 2,
+            "top3_training_folds": 0,
+            "omit_one_min": 0.0,
+            "omit_one_max": 100.0
+          }
+        ],
+        "all_rows_source": "research/feature-relatedness-2026-12-07/ranking/feature_ranking.csv"
+      },
+      "notes": [
+        "The score is 100 times the absolute rank-biserial delta. It describes marginal ordering of these seven people. A score of 100 is not 100% prediction accuracy or confidence.",
+        "Conditional candidates yield 5/7 single-feature LOPO decisions and gaze pitch yields 4/7. The ranking helps prioritize verification and compact models; it does not demonstrate psychological specificity.",
+        "All eighteen rows appear in backup slides. Features with little condition separation could still help describe local behavior or recognize reported modes."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/feature-relatedness-2026-12-07/ranking/feature_ranking.csv",
+        "research/pilot-report-2026-12-07/contributions/numeric-manifest.json original18_ranking",
+        "research/pilot-report-2026-12-07/manuscript.md §6.3"
+      ],
+      "suggested_seconds": 55,
+      "visible_qualification": "Rank separation describes this cohort. It does not establish reliable prediction"
+    },
+    {
+      "number": 12,
+      "kind": "main",
+      "section": "Findings",
+      "title": "Feature ranking is useful only with its uncertainty and scope",
+      "subtitle": "Small-sample sensitivity prevents a validated “important versus irrelevant” split",
+      "main_evidence": [
+        "Eight of eighteen separation scores change between full and selected windows",
+        "No raw-feature comparison survives the original 63-test correction",
+        "The best of fifty one-field models is unconvincing after accounting for the search"
+      ],
+      "chart_or_table_data": {
+        "type": "table",
+        "columns": [
+          "Diagnostic",
+          "Observed result"
+        ],
+        "rows": [
+          [
+            "Conditional candidates: full / selected score",
+            "66.7 / 100"
+          ],
+          [
+            "Head speed: full / selected score",
+            "33.3 / 0"
+          ],
+          [
+            "Immediate repetition: single-field decisions",
+            "6/7"
+          ],
+          [
+            "Search-aware best-model p",
+            "29/35 = .8286"
+          ]
+        ]
+      },
+      "notes": [
+        "The ranking uses rank-biserial ordering, while the saved exact association p-values use absolute group-mean differences. These are different statistics.",
+        "All original 63 raw-feature BH/BY q-values are 1. The complete search-aware permutation rerun across fifty one-field models makes a 6/7 winner unsurprising under alternative assignments.",
+        "A zero marginal score means opposing cross-group orderings balance. It does not establish that a field is permanently unrelated or useless in conditional/nonlinear analysis.",
+        "These permutation references assume exchangeability and do not create a randomized causal design."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/manuscript.md §5.2 and §6.3",
+        "deliverables/direct-feature-assistance-2026-12-07/predictive_permutation/",
+        "research/feature-relatedness-2026-12-07/ranking/feature_ranking.csv"
+      ],
+      "suggested_seconds": 55,
+      "visible_qualification": "All current associations and comparisons remain exploratory"
+    },
+    {
+      "number": 13,
+      "kind": "main",
+      "section": "Findings",
+      "title": "Conditional-language ordering reverses across question families",
+      "subtitle": "Native candidate counts per 1,000 recognized ASR tokens",
+      "main_evidence": [
+        "Assisted rates are higher in Fermi and logic questions",
+        "Unassisted rates are higher in case and behavioral questions"
+      ],
+      "chart_or_table_data": {
+        "type": "native_clustered_column",
+        "categories": [
+          "Case",
+          "Fermi",
+          "Logic",
+          "Behavioral"
+        ],
+        "series": [
+          {
+            "name": "Assigned assisted (3)",
+            "values": [
+              5.76142455467907,
+              10.760678856331978,
+              17.65321473908357,
+              2.754717669803483
+            ]
+          },
+          {
+            "name": "Unassisted (4)",
+            "values": [
+              8.60784738334819,
+              1.5290519877675843,
+              10.258117972860802,
+              4.161575688507041
+            ]
+          }
+        ],
+        "unit": "candidates / 1,000 recognized tokens"
+      },
+      "notes": [
+        "Candidate strings such as “if” and “unless” can perform different functions in an estimate, a logical branch or a personal narrative. They are not a validated reasoning-depth scale.",
+        "Rates use original candidate/token opportunities before higher-level aggregation. The review set has 110 conditional candidates and seven immediate-repetition candidates across 13,117 recognized tokens.",
+        "Task family is confounded with item and fixed order. The diagnostic has no new task-interaction significance test. Source audio also needs checking, especially where prompt speech may enter the transcript."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/contributions/numeric-manifest.json context_figures.conditional_per1000_by_task",
+        "research/pilot-report-readiness-2026-12-07/data-diagnostics/extended_results.json",
+        "research/pilot-report-2026-12-07/manuscript.md §6.5"
+      ],
+      "suggested_seconds": 55,
+      "visible_qualification": "Descriptive task contrast. Task family, item and order remain confounded"
+    },
+    {
+      "number": 14,
+      "kind": "main",
+      "section": "Findings",
+      "title": "Interview gaze pitch differs by 3.61° between groups",
+      "subtitle": "A smaller difference also appears during the final reading/paraphrase task",
+      "main_evidence": [
+        "Interview: +1.96° assisted versus −1.65° unassisted",
+        "Final task: −2.01° assisted versus −3.69° unassisted",
+        "Interview-minus-final-task group difference: +1.93°"
+      ],
+      "chart_or_table_data": {
+        "type": "native_clustered_column_or_table",
+        "columns": [
+          "Context",
+          "Assigned assisted",
+          "Unassisted",
+          "A − U"
+        ],
+        "rows": [
+          [
+            "interview",
+            1.9586032055022364,
+            -1.6521332400479343,
+            3.6107364455501707
+          ],
+          [
+            "reading",
+            -2.0114203826455124,
+            -3.6908763407766023,
+            1.67945595813109
+          ],
+          [
+            "Within-person interview minus final",
+            3.9700235881477486,
+            2.0387431007286683,
+            1.9312804874190803
+          ]
+        ],
+        "unit": "model-estimated camera-relative degrees"
+      },
+      "notes": [
+        "Keep the model-coordinate wording. Angular mapping has been checked, but anatomical sign, mirroring, screen target and cohort measurement accuracy are uncalibrated.",
+        "The final task asks participants to read supplied text and explain it in their own words under instructions to stop Cluely. It follows the interview, so it is neither pure reading nor a pretreatment baseline.",
+        "The result invites competing explanations rather than an immediate psychological diagnosis."
+      ],
+      "citations": [
+        {
+          "key": "ZhangEtAl2019",
+          "reference": "Zhang, Xucong, Yusuke Sugano, Mario Fritz, and Andreas Bulling. 2019. “MPIIGaze: Real-World Dataset and Deep Appearance-Based Gaze Estimation.” IEEE Transactions on Pattern Analysis and Machine Intelligence 41 (1): 162–175. https://doi.org/10.1109/TPAMI.2017.2778103.",
+          "url": "https://doi.org/10.1109/TPAMI.2017.2778103",
+          "read_scope": "PDF4–6 §§3.1–4.2: camera/screen geometry, target construction, coordinate transforms; §5 cross-dataset evaluation checked"
+        },
+        {
+          "key": "HuEtAl2025",
+          "reference": "Hu, Jiewen, Leena Mathur, Paul Pu Liang, and Louis-Philippe Morency. 2025. “OpenFace 3.0: A Lightweight Multitask System for Comprehensive Facial Behavior Analysis.” arXiv author manuscript; metadata states IEEE FG2025 2506.02891v1. https://doi.org/10.48550/arXiv.2506.02891.",
+          "url": "https://arxiv.org/abs/2506.02891",
+          "read_scope": "Fulltext §§III,IV-A3,IV-B/TableIII andIV-C; task-level uncertainty weighting distinguished from per-frame confidence; title/authors/conference comment independently rechecked on primary arXiv record."
+        }
+      ],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/contributions/numeric-manifest.json context_figures",
+        "research/pilot-report-2026-12-07/manuscript.md §6.6"
+      ],
+      "suggested_seconds": 55,
+      "visible_qualification": "Model-estimated camera-relative angles. No calibrated screen target or psychological interpretation"
+    },
+    {
+      "number": 15,
+      "kind": "main",
+      "section": "Findings",
+      "title": "One participant strongly influences the gaze-change contrast",
+      "subtitle": "P05 remains in the primary analysis",
+      "main_evidence": [
+        "P05’s interview-minus-final-task change: +8.04°",
+        "Other assisted changes: +2.19° and +1.68°",
+        "Omitting P05 changes the group contrast from +1.93° to −0.10°"
+      ],
+      "chart_or_table_data": {
+        "type": "native_influence_dot_plot",
+        "unit": "A − U task-change contrast (degrees)",
+        "rows": [
+          {
+            "omitted": "none",
+            "value": 1.9312804874190803
+          },
+          {
+            "omitted": "P01",
+            "value": 2.035627409387999
+          },
+          {
+            "omitted": "P02",
+            "value": 2.8188858360999243
+          },
+          {
+            "omitted": "P03",
+            "value": 1.4250654101949243
+          },
+          {
+            "omitted": "P04",
+            "value": 3.078312987095508
+          },
+          {
+            "omitted": "P05",
+            "value": -0.10335736093819126
+          },
+          {
+            "omitted": "P06",
+            "value": 1.5955258513089738
+          },
+          {
+            "omitted": "P07",
+            "value": 2.6689032787844233
+          }
+        ]
+      },
+      "notes": [
+        "This is an influence diagnostic, not a justified exclusion or evidence that P05 is wrong. Keep P05 in the main analysis.",
+        "Screen position, habitual orientation, camera geometry and task-specific consultation remain plausible. The near-zero head-pitch/gaze-pitch person correlation does not rule out those explanations.",
+        "At five hertz, the gaze output also cannot support word-level fixations or fine saccade claims."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/contributions/numeric-manifest.json context_figures.gaze_leave_one_influence",
+        "research/pilot-report-readiness-2026-12-07/data-diagnostics/extended_results.json",
+        "research/pilot-report-2026-12-07/manuscript.md §6.6–7.3"
+      ],
+      "suggested_seconds": 50,
+      "visible_qualification": "Influence analysis is descriptive. The final task does not calibrate away setup effects"
+    },
+    {
+      "number": 16,
+      "kind": "main",
+      "section": "Findings",
+      "title": "Mode recognition misses many reported activity windows",
+      "subtitle": "Lowering the display threshold increases detections and false positives",
+      "main_evidence": [
+        "Any predicted mode: 20.5% of windows at .5, 76.5% at .3",
+        "Remembering recall remains zero",
+        "All six models have worse cross-entropy than fold-specific report priors"
+      ],
+      "chart_or_table_data": {
+        "type": "native_clustered_bar",
+        "categories": [
+          "Taking in information",
+          "Remembering",
+          "Working out an answer",
+          "Choosing wording",
+          "Following existing wording",
+          "Mixed activity"
+        ],
+        "series": [
+          {
+            "name": "Recall at .5",
+            "values": [
+              6.872319434270718,
+              0.0,
+              15.717705568338127,
+              0.28847563065840237,
+              9.72778586138717,
+              0.0
+            ]
+          },
+          {
+            "name": "Recall at .3",
+            "values": [
+              39.24231290584148,
+              0.0,
+              36.44537090667773,
+              11.462026617367249,
+              35.49840464539091,
+              1.3243804338328238
+            ]
+          }
+        ],
+        "unit": "reported-mode recall (%)",
+        "precision_at_0_3": [
+          37.13302441084179,
+          0.0,
+          33.43276643271682,
+          13.418351467803902,
+          30.47385048910253,
+          3.4873125004051744
+        ]
+      },
+      "notes": [
+        "Metrics use 1,423 eligible windows from 82 recordings with each recording’s total metric weight one. Report occupancy of at least .5 defines a positive reference window.",
+        "High overall accuracy can arise from correctly calling the many negative windows. At .3, taking-in recall is 39.2% with 37.1% precision and working-out recall is 36.4% with 33.4% precision.",
+        "These are the same held-out scores at two display thresholds, not a newly trained or validated operating point. Stage 2 uses continuous scores, so lowering this display cutoff alone does not change its predictions."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/contributions/numeric-manifest.json stage1",
+        "research/pilot-report-2026-12-07/manuscript.md §6.7"
+      ],
+      "suggested_seconds": 65,
+      "visible_qualification": "Retrospective reports are the reference. The six scores may overlap and need not sum to one"
+    },
+    {
+      "number": 17,
+      "kind": "main",
+      "section": "Findings",
+      "title": "Several routes reach 5/7 with different class-level outcomes",
+      "subtitle": "Participant-level leave-one-out decisions at the saved .5 condition threshold",
+      "main_evidence": [],
+      "chart_or_table_data": {
+        "type": "table",
+        "columns": [
+          "Representation",
+          "Correct people",
+          "Assisted found",
+          "Unassisted correct",
+          "Brier"
+        ],
+        "rows": [
+          [
+            "Predicted-mode route",
+            "5/7",
+            "1/3",
+            "4/4",
+            0.20762571802048527
+          ],
+          [
+            "Reported-mode reference",
+            "5/7",
+            "2/3",
+            "3/4",
+            0.23099354553846943
+          ],
+          [
+            "Direct fixed 18, selected",
+            "1/7",
+            "0/3",
+            "1/4",
+            0.5034435019430036
+          ],
+          [
+            "Sparse direct, selected",
+            "5/7",
+            "2/3",
+            "3/4",
+            0.1819815528739906
+          ]
+        ],
+        "round_brier_to": 3
+      },
+      "notes": [
+        "The predicted-mode route finds only one of three assisted people despite 5/7 overall. Sparse selected-response direct finds two assisted and three unassisted.",
+        "The retrospective report-profile reference requires post-recording reports. It is not an automatic system or validated upper bound. It also differs from Stage 1 in source/denominator details.",
+        "Brier loss evaluates probability error and is lower-is-better. The routes are not controlled superiority comparisons, and the independent sample remains seven."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/contributions/numeric-manifest.json condition_prediction",
+        "research/pilot-report-2026-12-07/manuscript.md §6.8"
+      ],
+      "suggested_seconds": 60,
+      "visible_qualification": "Exploratory internal validation. No untouched external test or calibrated probability study"
+    },
+    {
+      "number": 18,
+      "kind": "main",
+      "section": "Findings",
+      "title": "Sparse inputs improve the direct model’s observed result",
+      "subtitle": "Input count and response scope matter together",
+      "main_evidence": [],
+      "chart_or_table_data": {
+        "type": "table",
+        "columns": [
+          "Policy",
+          "Full windows",
+          "Selected response windows"
+        ],
+        "rows": [
+          [
+            "Original 18 inputs",
+            "1/7",
+            "1/7"
+          ],
+          [
+            "Within-fold top 1",
+            "3/7",
+            "5/7"
+          ],
+          [
+            "Within-fold top 2",
+            "3/7",
+            "5/7"
+          ],
+          [
+            "Within-fold top 3",
+            "3/7",
+            "5/7"
+          ],
+          [
+            "Nested k = 1–3 and C",
+            "3/7",
+            "5/7"
+          ]
+        ]
+      },
+      "notes": [
+        "Every feature ranking, scale estimate and imputation policy excludes the outer held-out person. The nested method tunes k in one to three and C in .01, .1 and 1 inside training data.",
+        "The full-scope sparse models find zero of three assisted people. The selected-response sparse models find two of three. Automatic prompt masking is therefore a material source-scope sensitivity, not a small cosmetic change.",
+        "The fixed-18 model fits all six training people in every fold but only one held-out person overall. Thirteen coefficient signs vary across folds. An audit rules out reversed condition coding.",
+        "This supports a compact follow-up baseline and verification of the selected scope, not a claim that discarded fields are inherently unrelated to behavior."
+      ],
+      "citations": [],
+      "source_locators": [
+        "deliverables/sparse-direct-assistance-2026-12-07/summary.json",
+        "deliverables/sparse-direct-assistance-2026-12-07/selected_window_sensitivity/summary.json",
+        "research/pilot-report-2026-12-07/manuscript.md §6.8"
+      ],
+      "suggested_seconds": 60,
+      "visible_qualification": "Feature selection occurs inside folds. Repeated inspection of this cohort still makes the comparison exploratory"
+    },
+    {
+      "number": 19,
+      "kind": "main",
+      "section": "Findings",
+      "title": "Equal accuracy conceals different participant errors",
+      "subtitle": "Each of these three representations classifies five of seven people correctly",
+      "main_evidence": [],
+      "chart_or_table_data": {
+        "type": "editable_case_matrix",
+        "columns": [
+          "Person",
+          "Assigned",
+          "Sparse direct",
+          "Reported modes",
+          "Predicted modes"
+        ],
+        "rows": [
+          [
+            "P01",
+            "U",
+            "A",
+            "A",
+            "U"
+          ],
+          [
+            "P02",
+            "A",
+            "A",
+            "A",
+            "A"
+          ],
+          [
+            "P03",
+            "U",
+            "U",
+            "U",
+            "U"
+          ],
+          [
+            "P04",
+            "A",
+            "A",
+            "U",
+            "U"
+          ],
+          [
+            "P05",
+            "A",
+            "U",
+            "A",
+            "U"
+          ],
+          [
+            "P06",
+            "U",
+            "U",
+            "U",
+            "U"
+          ],
+          [
+            "P07",
+            "U",
+            "U",
+            "U",
+            "U"
+          ]
+        ],
+        "highlight_mismatch_to_column": 1
+      },
+      "notes": [
+        "Sparse direct misses P01 and P05. The report-profile reference misses P01 and P04. The predicted-mode route misses P04 and P05. All three identify P02 as assigned assisted.",
+        "These cases make a useful qualitative follow-up collection: what differs between reports, measured conduct and condition?",
+        "No ensemble or post hoc majority-vote model has been trained and independently evaluated. This table does not establish mediation or a single recognition bottleneck."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/feature-relatedness-2026-12-07/representation_case_matrix.csv",
+        "research/pilot-report-2026-12-07/manuscript.md §6.9"
+      ],
+      "suggested_seconds": 45,
+      "visible_qualification": "A = assigned assisted, U = unassisted. Representation scopes and references differ"
+    },
+    {
+      "number": 20,
+      "kind": "main",
+      "section": "Findings",
+      "title": "The reporting procedure shapes the available reference",
+      "subtitle": "High coverage coexists with ten-second intervals and delayed additions",
+      "main_evidence": [
+        "96.31% union coverage across main interview time",
+        "678 of 827 intervals last at least 9.9 seconds",
+        "P05 and P07 initially completed all review screens with zero coverage"
+      ],
+      "chart_or_table_data": {
+        "type": "compact_table",
+        "columns": [
+          "Reference characteristic",
+          "Observed result"
+        ],
+        "rows": [
+          [
+            "Near ten-second cap",
+            "81.98% of retained intervals"
+          ],
+          [
+            "P05 median first-add delay",
+            "70.53 hours"
+          ],
+          [
+            "P07 median first-add delay",
+            "16.27 minutes"
+          ],
+          [
+            "Other five median delays",
+            "6–19 seconds"
+          ]
+        ]
+      },
+      "notes": [
+        "First-ever annotation event timing differs from retained interval creation timing when participants delete or replace intervals. Delays are device-clock gaps, not active annotation duration.",
+        "The reading/paraphrase task was captured 11–96 seconds after the final interview answer. P05’s multi-day annotation delay does not mean the final task was recorded days later.",
+        "The editor’s ten-second cap may constrain reported boundaries. Independent category interpretation checks and coder agreement are not available. This could contribute to transfer problems, but we have not established a causal explanation."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/contributions/methods-protocol.md",
+        "research/pilot-report-2026-12-07/manuscript.md §4.3 and §7.4"
+      ],
+      "suggested_seconds": 50
+    },
+    {
+      "number": 21,
+      "kind": "main",
+      "section": "Interpretation",
+      "title": "The pilot suggests several explanations worth testing",
+      "subtitle": "The completed evidence extends beyond a single classifier score",
+      "main_evidence": [
+        "Reported wording and working-out may reflect redistribution of answering work",
+        "Lexical contrasts depend on the question’s demands",
+        "Static gaze orientation may carry setup or person information",
+        "Different model errors identify cases for contextual analysis"
+      ],
+      "chart_or_table_data": {
+        "type": "evidence_hypothesis_table",
+        "columns": [
+          "Observed evidence",
+          "Generated hypothesis"
+        ],
+        "rows": [
+          [
+            "Wording up, working-out down",
+            "Assistance changes where formulation work occurs"
+          ],
+          [
+            "Conditional rates reverse by task",
+            "Assistance-related language depends on task"
+          ],
+          [
+            "Final-task gaze difference and P05 influence",
+            "Setup/person effects partly explain mean angles"
+          ],
+          [
+            "Three 5/7 routes miss different people",
+            "Reports and measured behavior capture different aspects"
+          ]
+        ]
+      },
+      "notes": [
+        "Use the word hypothesis deliberately. None of these mechanisms has been confirmed.",
+        "This is the academic contribution of a pilot: a functioning measurement system, documented reference quality, informative counterexamples and a narrower plan for a stronger test.",
+        "A feature can be useful for one target and weak for another. Marginal condition separation, local behavior description, report-mode recognition and assistance prediction are separate uses."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/manuscript.md §7 and §9"
+      ],
+      "suggested_seconds": 55,
+      "visible_qualification": "Generated hypotheses, not confirmed psychological or causal mechanisms"
+    },
+    {
+      "number": 22,
+      "kind": "main",
+      "section": "Limits",
+      "title": "Seven people and missing references bound the conclusions",
+      "subtitle": "Current outcomes concern assigned condition within this corpus",
+      "main_evidence": [
+        "External randomization, recruitment and participant background are undocumented",
+        "Actual AI suggestions, reading and uptake were not captured",
+        "Screen geometry, independent event/coder validation and answer-quality scores are missing",
+        "No untouched external test cohort is available"
+      ],
+      "chart_or_table_data": null,
+      "notes": [
+        "Ethical-review/consent documentation, author/affiliation details and compensation records must also be supplied from actual study administration records. Application permission gates do not establish institutional approval.",
+        "A participant-level split handles repeated windows better than random frame splits, but it does not undo development on this cohort or the confounding of condition with person.",
+        "Do not infer demographic attributes from face or voice. Do not claim learning gains, cognitive load changes or a reliable detector of authenticated use."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/manuscript.md §8",
+        "research/pilot-report-2026-12-07/contributions/study-information-status.json"
+      ],
+      "suggested_seconds": 50
+    },
+    {
+      "number": 23,
+      "kind": "main",
+      "section": "Next study",
+      "title": "The next work should validate measurements and test new people",
+      "subtitle": "A short targeted plan is more informative than another broad model search",
+      "main_evidence": [
+        "Review 117 lexical candidates and a prespecified non-event sample",
+        "Build synchronized IA cases around contrasting reports and model errors",
+        "Collect counterbalanced tasks with actual-use logs and measured setup",
+        "Freeze compact models before evaluating a new participant cohort"
+      ],
+      "chart_or_table_data": {
+        "type": "prioritized_steps",
+        "steps": [
+          {
+            "priority": 1,
+            "action": "Validate source events",
+            "needed": "Candidate precision plus missed-event sampling"
+          },
+          {
+            "priority": 2,
+            "action": "Explain episodes in context",
+            "needed": "Verified transcripts, conduct and material events"
+          },
+          {
+            "priority": 3,
+            "action": "Run a stronger collection",
+            "needed": "Allocation records, counterbalanced order, tool/screen events"
+          },
+          {
+            "priority": 4,
+            "action": "Test frozen model routes",
+            "needed": "Untouched participant cohort and calibrated scores"
+          }
+        ]
+      },
+      "notes": [
+        "Existing recordings could support a blinded answer-quality study after an independent rubric and rating procedure are established. That work has not been completed.",
+        "Pupil response is a possible future extension, requiring validated diameter measurements and control of luminance, viewing geometry and baseline. Iris landmarks alone are not pupil response.",
+        "No single confident sample-size target is established by this pilot. Plan the next N for the participant-level precision or effect of interest."
+      ],
+      "citations": [
+        {
+          "key": "Mathot2018",
+          "reference": "Mathôt, Sebastiaan. 2018. “Pupillometry: Psychology, physiology, and function.” Journal of Cognition 1 (1): Article 16. https://doi.org/10.5334/joc.18.",
+          "url": "https://doi.org/10.5334/joc.18",
+          "read_scope": "Prior appraisal: mechanisms of light/near/psychosensoryresponses,cognitive influences,adaptivegain caveats; illustrativeFigures4–7 checked in fulltext/author descriptions. Reused scope."
+        }
+      ],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/manuscript.md §9",
+        "research/pilot-report-2026-12-07/contributions/references.json"
+      ],
+      "suggested_seconds": 55,
+      "visible_qualification": "Future extension: pupil response requires new validated measurement and recording controls"
+    },
+    {
+      "number": 24,
+      "kind": "main",
+      "section": "Close",
+      "title": "The pilot identifies useful patterns and a clear validation agenda",
+      "subtitle": "Completed extraction and exploratory evidence support a stronger next study",
+      "main_evidence": [
+        "A source-linked pipeline extracts a substantial qualified feature set",
+        "Reported modes, task-specific language and gaze provide distinct exploratory findings",
+        "Sparse and two-stage models reach 5/7 but reveal different weaknesses",
+        "Reliable detection of actual assistance remains unestablished"
+      ],
+      "chart_or_table_data": null,
+      "notes": [
+        "Closing: The study has outcomes beyond classification. It shows which measurements are feasible, where the reference is heterogeneous, which contrasts deserve contextual explanation, and how model representations differ.",
+        "Invite questions about the ranking statistic, unlabeled windows, small-sample uncertainty and the two modeling routes. The backups contain those details."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/manuscript.md §10"
+      ],
+      "suggested_seconds": 30
+    },
+    {
+      "number": 25,
+      "kind": "backup",
+      "section": "Backup",
+      "title": "Different analyses use different eligible populations",
+      "subtitle": "Missing reference windows never become negative mode labels",
+      "main_evidence": [],
+      "chart_or_table_data": {
+        "type": "table",
+        "columns": [
+          "Analysis",
+          "Population",
+          "Rule"
+        ],
+        "rows": [
+          [
+            "Source interview corpus",
+            "84 movies",
+            "Retain all source identities"
+          ],
+          [
+            "Full feature grid",
+            "1,487 windows, 83 movies",
+            "Complete five-second windows"
+          ],
+          [
+            "Selected response scope",
+            "1,410 windows",
+            "Automatic prompt-region sensitivity"
+          ],
+          [
+            "Stage 1 evaluation",
+            "1,423 windows, 82 movies",
+            "At least four seconds of known substantive report"
+          ],
+          [
+            "Unknown/insufficient mode reference",
+            "64 windows",
+            "Exclude from supervised mode fit/metrics"
+          ],
+          [
+            "Reported protocol profiles",
+            "83 movies",
+            "Positive six-protocol-report union"
+          ]
+        ]
+      },
+      "notes": [
+        "Stage 2 can infer mode scores for unknown-reference regions, which remain sequence inputs. They do not count as correct negative mode labels.",
+        "Forty-nine eligible mode windows have partial report coverage satisfying the four-second rule: target denominator uses known time, while features summarize all five seconds.",
+        "The 83 profile movies differ from the 83 feature-grid movies. P07’s unreported behavioral answer has windows, while P04’s short Fermi answer has a profile but no full window.",
+        "The new profile denominator excludes custom-only reports, whereas original Stage 1 target denominators include known custom substantive reports."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/manuscript.md §5.3 and §6.2",
+        "research/pilot-report-2026-12-07/contributions/numeric-manifest.json"
+      ],
+      "suggested_seconds": 0
+    },
+    {
+      "number": 26,
+      "kind": "backup",
+      "section": "Backup",
+      "title": "All eighteen descriptor rankings, 1 of 2",
+      "subtitle": "Selected-response person summaries with training-fold selection frequencies",
+      "main_evidence": [],
+      "chart_or_table_data": {
+        "type": "table",
+        "columns": [
+          "Rank",
+          "Descriptor",
+          "Separation /100",
+          "One-field correct",
+          "Top-3 folds"
+        ],
+        "rows": [
+          [
+            1,
+            "Conditional-expression candidates",
+            100.0,
+            "5/7",
+            "7/7"
+          ],
+          [
+            1,
+            "Camera-relative gaze pitch",
+            100.0,
+            "4/7",
+            "7/7"
+          ],
+          [
+            3,
+            "Immediate word repetitions",
+            50.0,
+            "6/7",
+            "4/7"
+          ],
+          [
+            3,
+            "Head low-motion fraction",
+            50.0,
+            "2/7",
+            "1/7"
+          ],
+          [
+            3,
+            "Camera-relative gaze yaw",
+            50.0,
+            "2/7",
+            "1/7"
+          ],
+          [
+            6,
+            "Internal pause fraction",
+            33.3,
+            "0/7",
+            "1/7"
+          ],
+          [
+            6,
+            "Gaze angular speed",
+            33.3,
+            "2/7",
+            "0/7"
+          ],
+          [
+            8,
+            "Internal pause count",
+            16.7,
+            "1/7",
+            "0/7"
+          ],
+          [
+            8,
+            "Internal pause rate",
+            16.7,
+            "1/7",
+            "0/7"
+          ]
+        ]
+      },
+      "notes": [
+        "Separation equals 100 times absolute rank-biserial delta across three assisted and four unassisted person summaries. Twelve pair comparisons reuse those seven people.",
+        "A weak marginal condition association does not establish absence of local behavioral information. Selection frequencies reflect tiny training samples, correlated fields and deterministic tie handling.",
+        "Only three of 153 pairs among the eighteen fields have |Spearman rho| at least .9. Pause count/rate and two related gaze-summary pairs are nearly redundant; the entire inventory is not redundant."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/feature-relatedness-2026-12-07/ranking/feature_ranking.csv",
+        "research/feature-relatedness-2026-12-07/redundancy/README.md"
+      ],
+      "suggested_seconds": 0,
+      "visible_qualification": "Observed ordering, not accuracy or confidence. No corrected raw-feature effect is established"
+    },
+    {
+      "number": 27,
+      "kind": "backup",
+      "section": "Backup",
+      "title": "All eighteen descriptor rankings, 2 of 2",
+      "subtitle": "Selected-response person summaries with training-fold selection frequencies",
+      "main_evidence": [],
+      "chart_or_table_data": {
+        "type": "table",
+        "columns": [
+          "Rank",
+          "Descriptor",
+          "Separation /100",
+          "One-field correct",
+          "Top-3 folds"
+        ],
+        "rows": [
+          [
+            8,
+            "Head pitch",
+            16.7,
+            "1/7",
+            "0/7"
+          ],
+          [
+            8,
+            "Head yaw",
+            16.7,
+            "1/7",
+            "0/7"
+          ],
+          [
+            8,
+            "Gaze baseline returns",
+            16.7,
+            "0/7",
+            "0/7"
+          ],
+          [
+            13,
+            "Phrase repetitions",
+            0.0,
+            "1/7",
+            "0/7"
+          ],
+          [
+            13,
+            "Tentative-expression candidates",
+            0.0,
+            "0/7",
+            "0/7"
+          ],
+          [
+            13,
+            "Head angular speed",
+            0.0,
+            "0/7",
+            "0/7"
+          ],
+          [
+            13,
+            "Gaze excursion count",
+            0.0,
+            "0/7",
+            "0/7"
+          ],
+          [
+            13,
+            "Non-VAD excursion fraction",
+            0.0,
+            "0/7",
+            "0/7"
+          ],
+          [
+            13,
+            "Overall excursion occupancy",
+            0.0,
+            "1/7",
+            "0/7"
+          ]
+        ]
+      },
+      "notes": [
+        "Separation equals 100 times absolute rank-biserial delta across three assisted and four unassisted person summaries. Twelve pair comparisons reuse those seven people.",
+        "A weak marginal condition association does not establish absence of local behavioral information. Selection frequencies reflect tiny training samples, correlated fields and deterministic tie handling.",
+        "Only three of 153 pairs among the eighteen fields have |Spearman rho| at least .9. Pause count/rate and two related gaze-summary pairs are nearly redundant; the entire inventory is not redundant."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/feature-relatedness-2026-12-07/ranking/feature_ranking.csv",
+        "research/feature-relatedness-2026-12-07/redundancy/README.md"
+      ],
+      "suggested_seconds": 0,
+      "visible_qualification": "Observed ordering, not accuracy or confidence. No corrected raw-feature effect is established"
+    },
+    {
+      "number": 28,
+      "kind": "backup",
+      "section": "Backup",
+      "title": "Mode probability losses do not beat simple report priors",
+      "subtitle": "Lower is better for expected Brier loss and soft cross-entropy",
+      "main_evidence": [],
+      "chart_or_table_data": {
+        "type": "table",
+        "columns": [
+          "Mode",
+          "Model Brier",
+          "Prior Brier",
+          "Model CE",
+          "Prior CE"
+        ],
+        "rows": [
+          [
+            "Taking in information",
+            0.15757392679096374,
+            0.16255878209098878,
+            0.5135928136552481,
+            0.5072366486949512
+          ],
+          [
+            "Remembering",
+            0.05327437286014257,
+            0.051248793033888705,
+            0.23646322951746082,
+            0.23519835405702438
+          ],
+          [
+            "Working out an answer",
+            0.18578924924688842,
+            0.19075557787288672,
+            0.5764848293378709,
+            0.5747681327197163
+          ],
+          [
+            "Choosing wording",
+            0.1762453791009295,
+            0.1607449827994478,
+            0.5608160490596427,
+            0.5066133786556866
+          ],
+          [
+            "Following existing wording",
+            0.19509041680256703,
+            0.1949109570448154,
+            0.5912970927896691,
+            0.5859421838499713
+          ],
+          [
+            "Mixed activity",
+            0.09714388750796356,
+            0.08673985657727046,
+            0.36902016465198656,
+            0.3359094085489604
+          ]
+        ],
+        "round_to": 3
+      },
+      "notes": [
+        "Expected Brier here evaluates a Bernoulli interpretation of soft report occupancy and differs from squared error directly to occupancy.",
+        "Taking-in and working-out have slightly better expected Brier than fold-specific priors, but all six cross-entropies are worse.",
+        "The .3 threshold trades recall for false positives and remains a sensitivity display. Changing it does not improve these probability losses or change Stage 2’s continuous inputs."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/contributions/numeric-manifest.json stage1.six_mode_metrics",
+        "research/pilot-report-2026-12-07/manuscript.md §6.7"
+      ],
+      "suggested_seconds": 0
+    },
+    {
+      "number": 29,
+      "kind": "backup",
+      "section": "Backup",
+      "title": "Model unit changes the result",
+      "subtitle": "Person-descriptor and person-balanced recording models are different learners",
+      "main_evidence": [],
+      "chart_or_table_data": {
+        "type": "table",
+        "columns": [
+          "Model and unit",
+          "Accuracy",
+          "Balanced accuracy",
+          "Assisted recall",
+          "Brier"
+        ],
+        "rows": [
+          [
+            "Original person-descriptor two-stage",
+            "5/7",
+            66.6666666667,
+            33.3333333333,
+            0.20762571802048527
+          ],
+          [
+            "Recording-unit two-stage",
+            "53.6% weighted",
+            49.3055555556,
+            19.4444444444,
+            0.26625650941129736
+          ],
+          [
+            "Recording model, then mean probability/person",
+            "4/7",
+            50,
+            0,
+            0.24040563257216255
+          ],
+          [
+            "Always call unassisted",
+            "4/7",
+            50,
+            0,
+            null
+          ],
+          [
+            "Fixed .5 probability",
+            "Probability reference",
+            null,
+            null,
+            0.25
+          ]
+        ],
+        "percentage_columns": [
+          2,
+          3
+        ],
+        "round_brier_to": 3
+      },
+      "notes": [
+        "Each person has total weight one in the recording-unit evaluation across 83 eligible movies. Weighted recording accuracy cannot be reported as a correct-person count.",
+        "Always-unassisted is a transparent full-cohort reference. A leave-one-out empirical-prior classifier gives 0/7 under the saved >=.5 tie rule because leaving out an unassisted person produces a tied training split; do not market that artifact as a meaningful zero baseline.",
+        "Condition probability calibration and an independent threshold study are unavailable. AUC ranks scores and differs from the saved hard-decision accuracy."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/contributions/numeric-manifest.json condition_prediction",
+        "research/pilot-report-2026-12-07/manuscript.md §6.8"
+      ],
+      "suggested_seconds": 0
+    },
+    {
+      "number": 30,
+      "kind": "backup",
+      "section": "Backup",
+      "title": "Unavailable fields need additional measurement references",
+      "subtitle": "Thirteen declared fields lack qualified measurements in this batch",
+      "main_evidence": [
+        "Direct material activity and its speech overlap, suspension and resumption",
+        "Answer-onset proxies, substantive onset and self-directed talk",
+        "Confirmed self-touch, compatible eye-in-head angle and target gaze withdrawal",
+        "Baseline-corrected pupil response"
+      ],
+      "chart_or_table_data": {
+        "type": "measurement_status_table",
+        "columns": [
+          "Measure family",
+          "Missing prerequisite"
+        ],
+        "rows": [
+          [
+            "Material coordination",
+            "Direct material reference and timing"
+          ],
+          [
+            "Semantic onset / self-directed talk",
+            "Verified prompt/answer/speaker interpretation"
+          ],
+          [
+            "Confirmed self-touch",
+            "Contact evidence beyond 2D near-face proxy"
+          ],
+          [
+            "Eye-in-head / target gaze",
+            "Compatible calibrated coordinates and screen targets"
+          ],
+          [
+            "Pupil response",
+            "Validated diameter, luminance/distance and baseline controls"
+          ]
+        ]
+      },
+      "notes": [
+        "Observed visual proxies remain distinct from unavailable confirmed constructs. In particular, the hand-near-face assisted occupancy of 95.6% is conditional on qualified opportunity, and the field appears in only 106 of 1,410 selected windows, with two assisted and four unassisted person summaries.",
+        "The report’s complete appendix lists all 79 fields, original readable means, support and limits. It should accompany detailed technical questions rather than compress 79 rows onto one projected slide."
+      ],
+      "citations": [
+        {
+          "key": "Mathot2018",
+          "reference": "Mathôt, Sebastiaan. 2018. “Pupillometry: Psychology, physiology, and function.” Journal of Cognition 1 (1): Article 16. https://doi.org/10.5334/joc.18.",
+          "url": "https://doi.org/10.5334/joc.18",
+          "read_scope": "Prior appraisal: mechanisms of light/near/psychosensoryresponses,cognitive influences,adaptivegain caveats; illustrativeFigures4–7 checked in fulltext/author descriptions. Reused scope."
+        }
+      ],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/manuscript.md Appendix A",
+        "research/pilot-report-2026-12-07/contributions/feature-appendix.json"
+      ],
+      "suggested_seconds": 0
+    },
+    {
+      "number": 31,
+      "kind": "backup",
+      "section": "Backup",
+      "title": "Selected foundations and methodological references",
+      "subtitle": "Full citations and reading scope are preserved in the report and speaker notes",
+      "main_evidence": [
+        "Heller (2021), embodied displays of doing thinking",
+        "Nielsen (2021), integration of talk and note-taking",
+        "Ochoa and Worsley (2016), multimodal sensory data",
+        "Schneider, Hassan and Sung (2022), EZ-MMLA toolkit",
+        "Risko and Gilbert (2016), cognitive offloading",
+        "Dell’Acqua et al. (2026), task-dependent AI support",
+        "Vabalas et al. (2019), small-sample model validation"
+      ],
+      "chart_or_table_data": null,
+      "notes": [
+        "The earlier feature review critically appraised twenty papers. It was targeted rather than systematic.",
+        "Heller and Nielsen support contextual interpretation, not a validated six-label thought taxonomy. EZ-MMLA supports tooling accessibility rather than measurement validity for this cohort.",
+        "The final published Dell’Acqua article is the 2026 Organization Science version. Noy/Zhang full-text reading relied on an early author manuscript, and the interviewer-assistance comparator by Liu et al. is a 2026 preprint about support for interviewers.",
+        "Jordan/Henderson was bibliographically verified and selected portions of Goodwin were examined. Do not claim a fresh complete reading of every cited source."
+      ],
+      "citations": [
+        {
+          "key": "Heller2021",
+          "reference": "Heller, Vivien. 2021. “Embodied Displays of “Doing Thinking.” Epistemic and Interactive Functions of Thinking Displays in Children’s Argumentative Activities.” Frontiers in Psychology 12: Article 636671. https://doi.org/10.3389/fpsyg.2021.636671.",
+          "url": "https://doi.org/10.3389/fpsyg.2021.636671",
+          "read_scope": "Local primary fulltext: methods pp4–5, five-practice analysis and discussion; visually verified Tables1–2 pp13/18. Publisher fulltext verified online this audit."
+        },
+        {
+          "key": "Nielsen2021",
+          "reference": "Nielsen, Søren Beck. 2021. “Interactional Integration of Talk and Note-Taking.” Psychology of Language and Communication 25 (1): 145-167. https://doi.org/10.2478/plc-2021-0007.",
+          "url": "https://doi.org/10.2478/plc-2021-0007",
+          "read_scope": "Local full primarytext; online internal PDF title/author/DOI verified, journalpp148–160 methods/results/conclusion; Table1 visually verified p150."
+        },
+        {
+          "key": "OchoaWorsley2016",
+          "reference": "Ochoa, Xavier and Marcelo Worsley. 2016. “Augmenting Learning Analytics with Multimodal Sensory Data.” Journal of Learning Analytics 3 (2): 213–219. https://doi.org/10.18608/jla.2016.32.10.",
+          "url": "https://doi.org/10.18608/jla.2016.32.10",
+          "read_scope": "PDFpp1–5 (journal213–217), §§1–4; recording/fusion/noise discussion; primary PDF first/last pages independently rechecked for names and full page range in this contribution."
+        },
+        {
+          "key": "SchneiderEtAl2022",
+          "reference": "Schneider, Bertrand, Javaria Hassan, and Gahyun Sung. 2022. “Augmenting Social Science Research with Multimodal Data Collection: The EZ-MMLA Toolkit.” Sensors 22 (2): 568. https://doi.org/10.3390/s22020568.",
+          "url": "https://doi.org/10.3390/s22020568",
+          "read_scope": "Fulltext §§4,4.1–4.3,5.1; Table1 and explicit accuracy limitations; author full names independently rechecked on primary PMC record in this contribution."
+        },
+        {
+          "key": "RiskoGilbert2016",
+          "reference": "Risko, Evan F. and Sam J. Gilbert. 2016. “Cognitive Offloading.” Trends in Cognitive Sciences 20 (9): 676–688. https://doi.org/10.1016/j.tics.2016.07.002.",
+          "url": "https://doi.org/10.1016/j.tics.2016.07.002",
+          "read_scope": "Author manuscript definition, metacognitive framework and concluding argument, selected PDFpp1,7–10."
+        },
+        {
+          "key": "DellAcquaEtAl2026",
+          "reference": "Dell’Acqua, Fabrizio, Edward McFowland III, Ethan Mollick, Hila Lifshitz, Katherine C. Kellogg, Saran Rajendran, Lisa Krayer, François Candelon, and Karim R. Lakhani. 2026. “Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality.” Organization Science 37 (2): 403–423. https://doi.org/10.1287/orsc.2025.21838.",
+          "url": "https://doi.org/10.1287/orsc.2025.21838",
+          "read_scope": "Published abstract, methods PDFpp5–6 and selected discussion passages PDFpp16–18."
+        },
+        {
+          "key": "VabalasEtAl2019",
+          "reference": "Vabalas, Andrius, Emma Gowen, Ellen Poliakoff, and Alexander J. Casson. 2019. “Machine learning algorithm validation with a limited sample size.” PLOS ONE 14 (11): e0224365. https://doi.org/10.1371/journal.pone.0224365.",
+          "url": "https://doi.org/10.1371/journal.pone.0224365",
+          "read_scope": "Primary fulltext abstract and nested/partially nested validation methods/results inspected in methodological review."
+        },
+        {
+          "key": "NoyZhang2023",
+          "reference": "Noy, Shakked and Whitney Zhang. 2023. “Experimental evidence on the productivity effects of generative artificial intelligence.” Science 381 (6654): 187–192. https://doi.org/10.1126/science.adh2586.",
+          "url": "https://doi.org/10.1126/science.adh2586",
+          "read_scope": "Final bibliographic record verified. Accessible March2,2023 MIT author preprint methods/results PDFpp2–5 inspected; final fulltext cookie-blocked."
+        },
+        {
+          "key": "LiuEtAl2026",
+          "reference": "Liu, Zhe, Jiamin Dai, and Joanna McGrenere. 2026. “The Interviewer's Perspective: Unpacking the Impact of Real-Time AI Interviewing Assistance on Social Dynamics.” arXiv preprint 2609.30388v1, September24. https://doi.org/10.48550/arXiv.2609.30388.",
+          "url": "https://arxiv.org/abs/2609.30388",
+          "read_scope": "Prototype role and study-design description§4, selected findings§5.2–5.4 and discussion§6 passages."
+        },
+        {
+          "key": "JordanHenderson1995",
+          "reference": "Jordan, Brigitte and Austin Henderson. 1995. “Interaction Analysis: Foundations and Practice.” Journal of the Learning Sciences 4 (1): 39–103. https://doi.org/10.1207/s15327809jls0401_2.",
+          "url": "https://doi.org/10.1207/s15327809jls0401_2",
+          "read_scope": "Publisher title/authors/journal/pages/year verified; author-uploaded ResearchGate existence verified. Fulltext download attempts blocked403/unavailable. Not counted as a fulltext-read foundational source in this audit."
+        },
+        {
+          "key": "Goodwin2000",
+          "reference": "Goodwin, Charles. 2000. “Action and embodiment within situated human interaction.” Journal of Pragmatics 32 (10): 1489–1522. https://doi.org/10.1016/S0378-2166(99)00096-X.",
+          "url": "https://doi.org/10.1016/S0378-2166(99)00096-X",
+          "read_scope": "Primary article PDF retrieved; visually read abstract/introduction pp1489–1490 and concluding argument p1519. Scanned PDF has no extractable text; do not claim all34pages independently read."
+        },
+        {
+          "key": "CawleyTalbot2010",
+          "reference": "Cawley, Gavin C. and Nicola L. C. Talbot. 2010. “On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation.” Journal of Machine Learning Research 11 (70): 2079–2107. https://www.jmlr.org/papers/v11/cawley10a.html.",
+          "url": "https://www.jmlr.org/papers/v11/cawley10a.html",
+          "read_scope": "Primary publisher metadata and abstract verified this contribution; no claim of a fresh fulltext read."
+        }
+      ],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/contributions/references.json",
+        "research/feature-evidence-review-2026-12-06/outputs/references.bib"
+      ],
+      "suggested_seconds": 0
+    },
+    {
+      "number": 32,
+      "kind": "backup",
+      "section": "Backup",
+      "title": "Questions about the metrics and conclusions",
+      "subtitle": "Answers that preserve the actual analysis scope",
+      "main_evidence": [],
+      "chart_or_table_data": {
+        "type": "qa_table",
+        "columns": [
+          "Question",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "Does 5/7 mean five assisted people detected?",
+            "No. It means five correct condition calls among seven people. Show 1/3 or 2/3 assisted recall separately."
+          ],
+          [
+            "Does score 100 mean a perfect feature?",
+            "It means complete observed cross-group rank ordering. Its LOPO prediction can be 4/7 or 5/7."
+          ],
+          [
+            "Were unlabeled parts counted as negatives?",
+            "No. Unknown references are excluded from supervised mode fitting/metrics. Inference can still score those regions."
+          ],
+          [
+            "Is the 1/7 direct model reversed?",
+            "The coding audit confirms assisted = 1. A post hoc probability flip is not a valid correction."
+          ],
+          [
+            "Are low-ranked fields unrelated to assistance?",
+            "No stable absence is established. They show weak marginal condition ordering in this small sample."
+          ],
+          [
+            "Can we claim a psychological gaze effect?",
+            "No. Screen geometry, task and person influences remain unresolved."
+          ]
+        ]
+      },
+      "notes": [
+        "Answer briefly, then point to the relevant evidence exhibit or report section.",
+        "The study’s strongest pilot claims concern implemented measurement, qualified coverage, descriptive contrasts, source-scope effects and validation requirements.",
+        "Do not construct an ensemble from the known error table or declare a new winning feature after inspecting all results."
+      ],
+      "citations": [],
+      "source_locators": [
+        "research/pilot-report-2026-12-07/manuscript.md §5–9"
+      ],
+      "suggested_seconds": 0
+    }
+  ]
+}

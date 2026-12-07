@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "checks_total": 4692,
+  "checks_passed": 4692,
+  "canonical_sources_checked": 105,
+  "new_sources_completed": 90,
+  "participant_count": 7,
+  "source_roles": {
+    "interview": 84,
+    "reading": 7,
+    "practice": 7,
+    "unreferenced": 7
+  },
+  "pending": [],
+  "failed_checks": []
+}

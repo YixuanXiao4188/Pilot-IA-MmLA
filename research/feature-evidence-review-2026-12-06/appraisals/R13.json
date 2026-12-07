@@ -1,0 +1,95 @@
+{
+  "id": "R13",
+  "citation": "Kaakinen, J. K., & Hyönä, J. (2010). Task effects on eye movements during reading. Journal of Experimental Psychology: Learning, Memory, and Cognition, 36(6), 1561–1566.",
+  "doi": "10.1037/a0020693",
+  "year": 2010,
+  "title": "Task effects on eye movements during reading",
+  "source_url": "https://www.researchgate.net/publication/46379527_Task_Effects_on_Eye_Movements_During_Reading",
+  "landing_url": "https://users.utu.fi/johkaa/publications/",
+  "source_file": "R13-Kaakinen-Hyona-2010-web-fulltext.txt",
+  "text_file": "R13-Kaakinen-Hyona-2010.txt",
+  "source_type": "complete browser-extracted author-uploaded text, uploader Jukka Hyönä explicitly credited",
+  "rights": "APA copyright; author upload identified; no open-license claim",
+  "design": "within-person reading-task comparison with length/frequency manipulation; comprehension always before proofreading",
+  "independent_empirical_sample": true,
+  "n_participants": 37,
+  "task": "Finnish sentences with80 compound target words; target sentences error-free; errors only in proofreading fillers",
+  "unit": "sentence-level means and target-word measures; participant/item ANOVAs",
+  "reference_standard": "instructed task plus comprehension/error-detection performance; not momentary display annotation",
+  "operational_features": [
+    "initial landing position in characters",
+    "first fixation duration",
+    "intraword saccade between first/second fixation",
+    "refixation probability: more than one first-pass fixation",
+    "gaze duration",
+    "rereading time after exiting word"
+  ],
+  "verified_results": [
+    {
+      "finding": "mean sentence fixation count proofreading/comprehension",
+      "value": [
+        20.62,
+        16.31
+      ],
+      "p": "<.001",
+      "anchor": "p.1563"
+    },
+    {
+      "finding": "mean saccade length proofreading/comprehension",
+      "value": [
+        6.78,
+        8.64
+      ],
+      "unit": "character spaces",
+      "p": "<.001",
+      "anchor": "p.1563"
+    },
+    {
+      "finding": "mean fixation duration proofreading/comprehension",
+      "value": [
+        229,
+        211
+      ],
+      "unit": "ms",
+      "p": "<.001",
+      "anchor": "p.1563"
+    },
+    {
+      "finding": "later rereading task main effect participant/item p",
+      "value": [
+        0.274,
+        0.073
+      ],
+      "anchor": "p.1564"
+    }
+  ],
+  "validation": {
+    "held_out_people": "none; experimental inferential analyses",
+    "held_out_tasks": "none",
+    "external_accuracy": "NR; no detector"
+  },
+  "equipment": "EyeLink1000,1000Hz,right eye;9-point calibration; fixed text geometry; shorter-than50ms fixations removed",
+  "limitations": [
+    "fixed comprehension-then-proofreading order",
+    "within-task half comparisons cannot remove all task/order confounding",
+    "long Finnish compounds may magnify effects",
+    "attentional zoom interpretation explicitly preliminary",
+    "original PDF download403, layout not visually checked; full body and Table1 read in accessible text"
+  ],
+  "decision": "Retain duration/saccade/first-pass measures conditionally with reading goal/language/lexical context; no direct thinking or recall labels; later rereading not established task discriminator",
+  "evidence_role_and_applicability": "Controlled task association with fixed-order confound; indirect for observable displays; no target detector validation",
+  "read_anchors": [
+    "pp.1561–1562 rationale",
+    "p.1563 methods/results",
+    "pp.1563–1564 target analyses/Table1",
+    "pp.1565–1566 discussion/order footnote",
+    "archived continuous body web lines52–1255"
+  ],
+  "review_date_local": "2026-12-06",
+  "target_scope": "observable thinking/planning/reading interactional displays; current software/data intentionally ignored",
+  "full_text_reviewed": true,
+  "production_code_changed": false,
+  "source_sha256": "d9a88e30e11fdbeb19285e1dc5d14b8898480ebd69acfb750832f16ad73fd88f",
+  "source_bytes": 77509,
+  "appraisal_file": "appraisals/R13.md"
+}

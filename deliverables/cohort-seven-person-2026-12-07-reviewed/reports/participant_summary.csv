@@ -1,0 +1,8 @@
+participant_id,source_recordings,source_duration_seconds,profiles,roles,parent_suite_incomplete_recordings,parent_audio_status_counts,parent_asr_status_counts,all_source_windows,all_interview_source_windows,selected_interview_windows
+P01,15,1373.082767,"{""research"": 15}","{""interview"": 12, ""practice"": 1, ""reading"": 1, ""unreferenced"": 1}",5,"{""complete"": 15}","{""complete"": 11, ""complete_with_untimed_words"": 4}",265,251,249
+P02,15,1353.522897,"{""research"": 15}","{""interview"": 12, ""practice"": 1, ""reading"": 1, ""unreferenced"": 1}",6,"{""complete"": 15}","{""complete"": 9, ""complete_with_untimed_words"": 6}",264,235,220
+P03,15,1382.456627,"{""research"": 15}","{""interview"": 12, ""practice"": 1, ""reading"": 1, ""unreferenced"": 1}",8,"{""complete"": 15}","{""complete"": 7, ""complete_with_untimed_words"": 8}",268,252,246
+P04,15,964.209316,"{""research"": 15}","{""interview"": 12, ""practice"": 1, ""reading"": 1, ""unreferenced"": 1}",8,"{""complete"": 15}","{""complete"": 8, ""complete_with_untimed_words"": 6, ""insufficient_speech"": 1}",186,170,160
+P05,15,1197.44417,"{""research"": 15}","{""interview"": 12, ""practice"": 1, ""reading"": 1, ""unreferenced"": 1}",2,"{""complete"": 15}","{""complete"": 13, ""complete_with_untimed_words"": 2}",232,218,196
+P06,15,1117.377748,"{""research"": 15}","{""interview"": 12, ""practice"": 1, ""reading"": 1, ""unreferenced"": 1}",10,"{""complete"": 15}","{""complete"": 5, ""complete_with_untimed_words"": 10}",217,197,195
+P07,15,942.4626059999999,"{""full"": 15}","{""interview"": 12, ""practice"": 1, ""reading"": 1, ""unreferenced"": 1}",0,"{""complete"": 15}","{""complete"": 15}",182,164,144

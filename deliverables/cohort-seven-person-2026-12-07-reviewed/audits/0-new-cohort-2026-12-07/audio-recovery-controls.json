@@ -1,0 +1,113 @@
+{
+  "status": "passed",
+  "source_sha256": "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2",
+  "audio_code_fingerprint": "5a02616242650f19178883f029d86e9f89c79e042edd6706f44aa5cd88ff8808",
+  "proof": {
+    "policy": "exact-source-overlapping-audio-PTS-quarantine-v1",
+    "source_sha256": "f9de768c55008be3a9c16483044c6e2c62b2b6cc70700a7ab8731ed90c8b2ad2",
+    "sample_rate": 16000,
+    "native_audio_frames": 6187,
+    "resampled_audio_frames": 6188,
+    "native_overlap_signatures": [
+      [
+        7,
+        6398,
+        7168
+      ],
+      [
+        15,
+        14209,
+        14590
+      ],
+      [
+        52,
+        51194,
+        52097
+      ]
+    ],
+    "resampled_overlap_signatures": [
+      [
+        7,
+        2116,
+        2373
+      ],
+      [
+        15,
+        4720,
+        4847
+      ],
+      [
+        52,
+        17048,
+        17349
+      ]
+    ],
+    "guard_seconds": 0.02,
+    "invalid_sample_ranges": [
+      [
+        1796,
+        2710
+      ],
+      [
+        4400,
+        5184
+      ],
+      [
+        16728,
+        17686
+      ]
+    ],
+    "invalid_source_intervals": [
+      [
+        0.11225,
+        0.169375
+      ],
+      [
+        0.275,
+        0.324
+      ],
+      [
+        1.0455,
+        1.105375
+      ]
+    ],
+    "valid_intervals": [
+      [
+        0.0,
+        0.11225
+      ],
+      [
+        0.169375,
+        0.275
+      ],
+      [
+        0.324,
+        1.0455
+      ],
+      [
+        1.105375,
+        131.9465
+      ]
+    ],
+    "sample_count": 2111144,
+    "zero_padding_sample_count": 2656,
+    "zero_padding_is_known_missing_not_observed_silence": true,
+    "no_clock_shift": true,
+    "no_concatenation": true,
+    "no_source_bytes_changed": true,
+    "original_audio_status": "unavailable",
+    "original_audio_error": "Overlapping/nonmonotonic decoded audio",
+    "rule": "Original resampled sample indices preserved; native+resampled ambiguous overlap union receives20ms guard rounded outward to sample boundaries; only those masks are zero padded and excluded from valid exposure."
+  },
+  "samples_after2s_bitwise_equal_to_original_resampled_chunks": 2079077,
+  "invalid_padding_excluded_from_valid_exposure": true,
+  "first5s_valid_fraction": 0.9667999999999999,
+  "previous_control_code_fingerprint": "02c9ffece54a259136b1a09f7874662ef8cf984de04018a16b8118ca66b0cedd",
+  "media_module_sha256": "bea9db250b7ee0bca56e88912694f057458887387faa1ed68976dbb3457a5851",
+  "final_snapshot_control_refresh": "Same media implementation; actual source masks/valid exposure rerun after clearer pipeline reuse log labels",
+  "negative_controls": [
+    "wrong_source_SHA",
+    "unapproved_sample_rate",
+    "preview_rejected"
+  ]
+}

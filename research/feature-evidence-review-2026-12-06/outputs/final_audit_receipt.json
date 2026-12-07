@@ -1,0 +1,36 @@
+{
+  "created_utc": "2026-12-07T03:35:03.545949+00:00",
+  "status": "passed",
+  "counts": {
+    "papers": 20,
+    "additional_papers": 18,
+    "feature_families": 18,
+    "established_DOIs": 19,
+    "source_support_artifacts": 79
+  },
+  "checks": [
+    "20 distinct papers, 18 additional to Heller/Nielsen; 20 appraisal texts; raw individual record hashes unchanged",
+    "All 79 registered local source/support artifact hashes match",
+    "Normalized output hashes match the normalization receipt",
+    "18 complete feature families; CSV/JSON agree; every feature source ID resolves; all 20 papers represented",
+    "BibTeX, RIS and structured bibliography each contain 20 paper records",
+    "Native footnote references, nonempty note contents and final rendered page counts verified against visually inspected DOCX hashes"
+  ],
+  "documents": {
+    "Feature-Evidence-Review.docx": {
+      "sha256": "11a22b2641afd6ccf51fb75a326abed8e94b8b70bf440d22aff3d0c2e139d93b",
+      "native_footnotes": 26,
+      "pages": 10,
+      "render_dir": "english-final",
+      "visual_review": "All final pages 1–5 and 6–10 inspected individually by two AI review agents; footnote 16 inspected enlarged. No blocking layout defects."
+    },
+    "Feature-Research-Summary-ZH.docx": {
+      "sha256": "380164ab8936692bb4e8654337f9587a13105b4be4585613ef925751e5a2aa25",
+      "native_footnotes": 6,
+      "pages": 4,
+      "render_dir": "chinese-final",
+      "visual_review": "All four final pages inspected individually by the primary AI reviewer. Chinese glyphs, tables, notes and centered footers readable."
+    }
+  },
+  "interpretation": "Structural consistency and AI visual review only; not independent human screening, scientific validation, diagnostic validation or an exhaustive systematic search."
+}

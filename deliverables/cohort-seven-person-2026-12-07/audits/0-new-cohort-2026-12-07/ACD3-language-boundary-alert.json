@@ -1,0 +1,27 @@
+{
+  "receipt": "$PROJECT_ROOT/.local-data/results/new-cohort-2026-12-07/P04/clips/ACD3C3A0-2C7D-4860-B1E0-168BA7B8EF2E/extraction.json",
+  "regions": [
+    [
+      9.187437500000001,
+      62.281438
+    ]
+  ],
+  "valid_audio": [
+    [
+      0.1374375,
+      62.2174375
+    ]
+  ],
+  "partial_component": "language",
+  "source_asr_status": "complete",
+  "response_boundary_ambiguous_word_count": 1,
+  "whole_source_language_status": "complete",
+  "research_status": "complete",
+  "boundary_words": [
+    {
+      "start": 9.037437500000001,
+      "end": 9.9974375,
+      "probability": 0.23797443509101868
+    }
+  ]
+}
