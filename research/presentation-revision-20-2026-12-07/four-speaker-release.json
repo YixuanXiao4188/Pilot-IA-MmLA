@@ -54,8 +54,8 @@
   "speaker_note_slides": 20,
   "complete_script_in_native_notes": true,
   "script": "deliverables/pilot-presentation-2026-12-07/SPEAKING-SCRIPT.md",
-  "sha256": "dd9b07365ff9121b3e02db9f64ba8eceaa6d746c1f982846d022ab8eee0335dc",
-  "script_sha256": "3049dc4930314c60351ba9c0f159f4c2f48ca7090076acc283b891ac55ec4090",
+  "sha256": "a354a5c95e302bee363d8310deec663a38971b32bd97351d43570d392f6dfb71",
+  "script_sha256": "a63938de481751c3fcf13ccd31c9882659dd5a6b4d451794c064c2d98f13bf5f",
   "native_powerpoint_application_tested": false,
   "structural_font_geometry_workbook_and_first_party_import_checks": "passed",
   "layout_warnings": [],
@@ -65,5 +65,8 @@
   "argument_map": "research/presentation-revision-20-2026-12-07/argument-map.json",
   "no_new_measurements_or_model_fits": true,
   "inferential_target": "Assigned assistance condition. Actual suggestion exposure and uptake were not authenticated.",
-  "IA_scope": "IA-informed measurement and interpretation. Detailed synchronized sequence analysis remains future work."
+  "IA_scope": "IA-informed measurement and interpretation. Detailed synchronized sequence analysis remains future work.",
+  "previous_pptx_sha256_before_notes_cleanup": "dd9b07365ff9121b3e02db9f64ba8eceaa6d746c1f982846d022ab8eee0335dc",
+  "presenter_notes_content": "Exact read-aloud script only",
+  "latest_notes_validation": "research/presentation-revision-20-2026-12-07/script-only-notes-check.json"
 }

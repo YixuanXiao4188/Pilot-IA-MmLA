@@ -2,7 +2,7 @@
   "status": "ready",
   "native_google_slides_url": "https://docs.google.com/presentation/d/1tRr_xpWn24j1PsNWF_5CIHJBB08hyJuqoMea5nKFSS4/edit?usp=drivesdk",
   "presentation_id": "1tRr_xpWn24j1PsNWF_5CIHJBB08hyJuqoMea5nKFSS4",
-  "verified_revision_id": "Rm5KdHwHB42pJg",
+  "verified_revision_id": "iGnHbsClHpOoZQ",
   "title": "AI Assistance in Mock Interviews \u2014 Four-Speaker Pilot Presentation",
   "native_mime_type": "application/vnd.google-apps.presentation",
   "total_slides": 20,
@@ -26,7 +26,6 @@
   "chart_values_and_units_verified_against_source": true,
   "all_283_source_text_runs_preserved": true,
   "spoken_paragraphs_in_native_notes": 60,
-  "sources_and_speaker_assignments_preserved": true,
   "speaker_ranges": [
     [
       1,
@@ -50,7 +49,7 @@
     18
   ],
   "spoken_words_including_handovers": 1861,
-  "native_notes_match_script_sha256": "3049dc4930314c60351ba9c0f159f4c2f48ca7090076acc283b891ac55ec4090",
+  "native_notes_match_script_sha256": "a63938de481751c3fcf13ccd31c9882659dd5a6b4d451794c064c2d98f13bf5f",
   "input_pptx_sha256": "dd9b07365ff9121b3e02db9f64ba8eceaa6d746c1f982846d022ab8eee0335dc",
   "all_20_slides_individually_reviewed_from_google_pdf": true,
   "body_slide_numbers_restored_as_editable_text": 19,
@@ -58,5 +57,10 @@
   "final_numbered_pdf_sha256": "906e74562f7b5e016d10a2b992625d67023e0072958e96e2ec38f053cae9cb88",
   "source_data_and_model_results_changed": false,
   "sharing_permissions_changed": false,
-  "raw_connector_responses_and_temporary_download_urls_excluded": true
+  "raw_connector_responses_and_temporary_download_urls_excluded": true,
+  "speaker_assignments_preserved_on_slides": true,
+  "source_citations_retained_on_slides_and_in_report": true,
+  "presenter_notes_content": "Exact read-aloud script only",
+  "latest_notes_validation": "research/presentation-revision-20-2026-12-07/script-only-notes-check.json",
+  "pdf_review_scope": "Visible slides unchanged by notes-only cleanup"
 }

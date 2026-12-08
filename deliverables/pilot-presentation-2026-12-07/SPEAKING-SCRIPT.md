@@ -1,18 +1,3 @@
-# English speaking script for the 20-slide presentation
-
-Aim for **15–18 minutes**, including brief pauses to point at figures. Only the paragraphs under the twenty slide headings are spoken. Handovers are included at the ends of slides 6, 10 and 14. Slide headings, this guidance and the final reminders are not spoken. Round figures naturally without changing their units or denominators.
-
-## Four-speaker division
-
-| Speaker | Slides | Responsibility | Approximate time with pauses |
-| --- | --- | --- | --- |
-| Person 1 | 1–6 | Motivation, IA/MMLA foundations, research questions and study design | 4–4.5 minutes |
-| Person 2 | 7–10 | Extraction feasibility, modeling approach and reported-activity findings | 3–3.5 minutes |
-| Person 3 | 11–14 | Feature associations, task/gaze context and mode recognition | 4–4.5 minutes |
-| Person 4 | 15–20 | Condition prediction, sparsity, reference quality and conclusions | 4–5 minutes |
-
-The three research-question labels are **F: measurement feasibility**, **B: behavior and reported-activity associations**, and **M: recognition and condition prediction**. The talk describes an **IA-informed MMLA pilot**. Detailed sequence-level Interaction Analysis is a next step, not a completed result.
-
 ## Slide 1. AI assistance in mock interviews
 
 Today we present a pilot combining Interaction Analysis ideas with multimodal measurement of AI-assisted mock interviews. We study what can be extracted, which behaviors and reported activities differ between conditions, and whether models can predict those conditions. Our contribution is a working pipeline and interpretable pilot findings, with a clear account of what still requires validation.
@@ -172,17 +157,3 @@ Next, verify all 117 lexical candidates and sample non-events to check what the 
 Then freeze a compact model before testing new participants. Pupil response is a future extension requiring validated diameter measurements and lighting and baseline controls.
 
 Our contribution is an implemented multimodal pipeline, interpretable pilot associations, and specific validation priorities. This gives us a foundation for studying externally supported answering, while keeping the claims aligned with the evidence.
-
-## Presenter reminders, not spoken
-
-- Person 1 speaks slides 1–6; Person 2 speaks 7–10; Person 3 speaks 11–14; Person 4 speaks 15–20. The three handovers are already included in the spoken paragraphs.
-- F = measurement feasibility; B = behavior/reported-activity associations; M = recognition/condition prediction. Use the visible tags to connect motivation with outcomes.
-- The framing is an IA-informed MMLA pilot. Detailed sequence-level IA cases have not been completed. Profiles are an initial step toward coordination analysis, not direct evidence of private cognitive processes.
-- Use “assigned assisted” when precision matters. Actual suggestion exposure and uptake are unverified.
-- A separation score of 100 differs from 100 percent prediction accuracy. Brier 0.182 differs from 18.2 percent accuracy or error rate.
-- The gaze omission result concerns the interview-minus-final-task change contrast. The final task is neither a calibrated gaze baseline nor a pretreatment comparison.
-- The q-value .3429 represents multiplicity-adjusted evidence, not the probability that the null hypothesis is true. It need not be read aloud.
-- Distinguish recall, labeling frequency and precision on slide 14 from person-level condition accuracy on slide 15. Cross-entropy, not every probability-loss measure, is worse than the mode-frequency baselines.
-- Keep protocol-reported time, selected-response windows and model-reference denominators distinct. More windows do not increase the independent participant sample.
-
-Source: the current 20-slide PowerPoint, `research/presentation-revision-20-2026-12-07/`, and the audited report at `research/pilot-report-2026-12-07/manuscript.md`. This script introduces no new measurements, model fits or confirmed causal findings.

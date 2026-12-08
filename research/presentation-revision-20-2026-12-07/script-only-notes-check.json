@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "presenter_notes_content": "Exact read-aloud script only",
+  "notes_slides": 20,
+  "spoken_paragraphs": 60,
+  "spoken_words_including_handovers": 1861,
+  "handovers_at": [
+    6,
+    10,
+    14
+  ],
+  "script_text_unchanged": true,
+  "source_citations_retained_on_visible_slides_and_in_research_report": true,
+  "visible_parts_byte_identical_to_previous_pptx": 107,
+  "only_changed_parts": [
+    "ppt/notesSlides/notesSlide1.xml",
+    "ppt/notesSlides/notesSlide2.xml",
+    "ppt/notesSlides/notesSlide3.xml",
+    "ppt/notesSlides/notesSlide4.xml",
+    "ppt/notesSlides/notesSlide5.xml",
+    "ppt/notesSlides/notesSlide6.xml",
+    "ppt/notesSlides/notesSlide7.xml",
+    "ppt/notesSlides/notesSlide8.xml",
+    "ppt/notesSlides/notesSlide9.xml",
+    "ppt/notesSlides/notesSlide10.xml",
+    "ppt/notesSlides/notesSlide11.xml",
+    "ppt/notesSlides/notesSlide12.xml",
+    "ppt/notesSlides/notesSlide13.xml",
+    "ppt/notesSlides/notesSlide14.xml",
+    "ppt/notesSlides/notesSlide15.xml",
+    "ppt/notesSlides/notesSlide16.xml",
+    "ppt/notesSlides/notesSlide17.xml",
+    "ppt/notesSlides/notesSlide18.xml",
+    "ppt/notesSlides/notesSlide19.xml",
+    "ppt/notesSlides/notesSlide20.xml"
+  ],
+  "pptx_sha256": "a354a5c95e302bee363d8310deec663a38971b32bd97351d43570d392f6dfb71",
+  "script_file_sha256": "a63938de481751c3fcf13ccd31c9882659dd5a6b4d451794c064c2d98f13bf5f",
+  "google_slides_revision_id": "iGnHbsClHpOoZQ",
+  "google_slides_20_notes_exact_string_match": true,
+  "saved_spaces_20_notes_exact_string_match": true,
+  "bulleted_guide_source_and_reminder_sections_removed": true,
+  "planned_minutes": [
+    15,
+    18
+  ]
+}

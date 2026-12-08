@@ -11,7 +11,7 @@ participants and target assigned condition rather than authenticated use.
 
 - [Preferred editable deck](../../deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation-20-Slides.pptx).
 - [Matching canonical copy](../../deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation.pptx).
-- [English speaking script](../../deliverables/pilot-presentation-2026-12-07/SPEAKING-SCRIPT.md), also included in native presenter notes.
+- [English speaking script](../../deliverables/pilot-presentation-2026-12-07/SPEAKING-SCRIPT.md): the exact spoken paragraphs and handovers also form the entire presenter-notes body on each slide.
 
 ## Speakers and argument
 
@@ -22,9 +22,14 @@ participants and target assigned condition rather than authenticated use.
 | Person 3 | 11–14 | Feature associations, task/gaze context and mode recognition | 4–4.5 min |
 | Person 4 | 15–20 | Condition prediction, sparsity, reference quality and conclusions | 4–5 min |
 
-Handovers occur at the end of slides 6, 10 and 14. Only the paragraphs under the
-twenty slide headings are spoken; timing guidance and script headings are not.
-The 15–18-minute budget is a plan, not a measured rehearsal result.
+Handovers occur at the end of slides 6, 10 and 14. The separate script contains
+twenty slide headings and the spoken paragraphs only; headings are navigation
+and are not spoken. Presenter notes contain those exact paragraphs and handovers
+only, without guide headings, Notes/Sources sections, references or reminders.
+Speaker assignment and timing remain on the slides and in this documentation,
+outside the script and presenter notes. Source citations remain in visible slide
+footers, the full report and reference ledgers. The 15–18-minute budget is a plan,
+not a measured rehearsal result.
 
 `argument-map.json` links every slide's evidence and claim boundary to:
 
@@ -74,6 +79,19 @@ PILOT_PPTX_NAME=Pilot-Study-Presentation-Four-Speakers-Rebuilt.pptx node researc
 Choose a new output filename for each build because finalization deliberately
 refuses to overwrite an existing output or validation receipt. The source deck
 above is the earlier 20-slide revision, not the current four-speaker output.
+
+Apply the current script-only presenter-notes step to a newly built file:
+
+```sh
+node research/presentation-revision-20-2026-12-07/update-script-only-notes.mjs deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation-Four-Speakers-Rebuilt.pptx deliverables/pilot-presentation-2026-12-07/Pilot-Study-Presentation-Four-Speakers-Rebuilt-Script-Only.pptx
+```
+
+This step authors the exact spoken paragraphs from `SPEAKING-SCRIPT.md` and uses
+`retain-script-only-notes.py` to retain only the new notes XML. Its checks require
+exact script agreement and byte-identical non-note package parts, preserving
+visible slides, native charts and embedded workbooks. The released Google Slides
+and PowerPoint versions use this script-only notes policy. Historical builders
+and receipts may describe earlier notes that also carried guidance or sources.
 
 ## Earlier revision provenance
 

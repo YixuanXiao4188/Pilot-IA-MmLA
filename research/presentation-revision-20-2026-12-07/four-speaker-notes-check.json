@@ -1,5 +1,5 @@
 {
-  "status": "passed",
+  "status": "historical-superseded",
   "presentation_sha256": "dd9b07365ff9121b3e02db9f64ba8eceaa6d746c1f982846d022ab8eee0335dc",
   "script_sha256": "3049dc4930314c60351ba9c0f159f4c2f48ca7090076acc283b891ac55ec4090",
   "all_20_native_notes_match_spoken_script": true,
@@ -129,5 +129,6 @@
       "spoken_paragraphs_verified": 3,
       "script_and_sources_present": true
     }
-  ]
+  ],
+  "superseded_by": "research/presentation-revision-20-2026-12-07/script-only-notes-check.json"
 }

@@ -4,8 +4,6 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const dir=path.dirname(fileURLToPath(import.meta.url));
 const root=path.resolve(dir,'../..');
-const skill=(typeof process==='undefined'?null:process.env.PILOT_PRESENTATIONS_SKILL)||'/Users/yixuanxiao/.codex/plugins/cache/openai-primary-runtime/presentations/26.1205.12249/skills/presentations';
-const {makeSpeakerNotesParagraphs}=await import(path.join(skill,'container_tools/artifact_tool_utils.mjs'));
 const argument=JSON.parse(await fs.readFile(path.join(dir,'argument-map.json'),'utf8'));
 const script=await fs.readFile(path.join(root,'deliverables/pilot-presentation-2026-12-07/SPEAKING-SCRIPT.md'),'utf8');
 const blocks=[...script.matchAll(/^## Slide (\d+)\. (.+)\n([\s\S]*?)(?=^## |$(?![\s\S]))/gm)].map(m=>({slide:Number(m[1]),title:m[2],paragraphs:m[3].trim().split(/\n\s*\n/).filter(Boolean)}));
@@ -52,10 +50,8 @@ function named(s,name){const a=all(s).find(x=>x.name===name);if(!a)throw new Err
 function set(s,name,value){named(s,name).text=value;}
 function tx(s,name,text,x,y,w,h,size='22pt',color=C.ink,bold=false){const a=s.shapes.add({name,geometry:'textbox',position:{left:x,top:y,width:w,height:h},fill:'none',line:{style:'solid',fill:'none',width:0}});a.text=text;a.text.style={typeface:'Arial',fontSize:size,color,bold,insets:0,autoFit:'none',verticalAlignment:'top'};return a;}
 function table(s,values,left,top,width,height,widths,rowHeights){const t=s.tables.add({rows:values.length,columns:values[0].length,left,top,width,height,columnWidths:widths,values});t.borders.assign({style:'solid',fill:'#D1DBDF',width:.6});t.cells.block({row:0,column:0,rowCount:values.length,columnCount:values[0].length}).assign({margins:{top:2,bottom:2,left:12,right:12}});for(let i=0;i<values.length;i++){t.rows[i].height=rowHeights[i];for(let j=0;j<values[0].length;j++){const c=t.getCell(i,j);c.fill=i===0?C.navy:(i%2===0?'#F1F5F6':'#FFFFFF');c.text.style={typeface:'Arial',fontSize:'20pt',color:i===0?'#FFFFFF':C.ink,bold:i===0,alignment:'left',verticalAlignment:'middle'};}}return t;}
-function sourceNotes(s){const text=String(s.speakerNotes.text);const pos=text.indexOf('\nSources\n');return pos<0?[]:[...new Set(text.slice(pos+9).split('\n').map(x=>x.trim()).filter(Boolean))];}
 export async function reviseFourSpeakers({presentation}){
  if(presentation.slides.items.length!==20)throw new Error('The source must have exactly 20 slides');
- const previousSources=presentation.slides.items.map(sourceNotes);
  const evidence=await presentation.inspect({select:'$.slides[4].elements[*]',include:['id','name','kind','position']});
  const agendaRecord=evidence.records.find(e=>e.kind==='table'&&e.position?.top>=490);
  if(!agendaRecord)throw new Error('Missing speaker agenda table');
@@ -76,8 +72,11 @@ export async function reviseFourSpeakers({presentation}){
   if(n===18){const t=s.tables.items[0];const rows=[['Question and evidence','Contribution to the motivation'],['F: 20 fields qualify in 90.2% of windows','Feasible inputs for a follow-up study'],['B: Wording +19.91 pp\nWorking-out −21.31 pp','Hypothesis: answering activity is redistributed'],['B: Language and gaze vary by context','Check task, person and setup explanations'],['M: Weak mode recall, condition calls 5/7','Validate reports and test compact models']];for(let i=0;i<5;i++)for(let j=0;j<2;j++)t.getCell(i,j).value=rows[i][j];}
   if(n===19){const p=['7 people, one condition each, no untouched test cohort','Task family and fixed question order remain confounded','Actual suggestion exposure and screen targets are unverified','Event accuracy, independent coding and answer quality need validation'];for(let i=0;i<4;i++)set(s,'Point '+(i+1),p[i]);}
   if(n===20){const heads=all(s).filter(x=>x.name==='Panel heading'),texts=all(s).filter(x=>x.name==='Next action');const steps=[['F. Verify measurements','Review 117 lexical candidates and sample non-events'],['B. Explain activity in context','Build sequence-level IA cases and record actual assistance exposure'],['M. Test generalization','Freeze compact models before testing new participants']];for(let i=0;i<3;i++){heads[i].text=steps[i][0];texts[i].text=steps[i][1];}set(s,'Closing finding','Feasible measurements and candidate patterns guide a stronger test');}
-  const a=argument.slides[n-1];
-  s.speakerNotes.text=makeSpeakerNotesParagraphs({cues:[`Presenter guidance, not spoken: Person ${speaker.person}, slides ${speaker.start}–${speaker.end}, approximately ${speaker.minutes} minutes for the section.`,...blocks[n-1].paragraphs,`Research link, not spoken: ${a.question}. ${a.contribution}`,`Claim boundary, not spoken: ${a.claim_boundary}`],sources:[...previousSources[n-1],'deliverables/pilot-presentation-2026-12-07/SPEAKING-SCRIPT.md','research/presentation-revision-20-2026-12-07/argument-map.json']});
+  // Presenter notes contain only the exact words to read, in plain paragraphs.
+  s.speakerNotes.text=blocks[n-1].paragraphs.flatMap((paragraph,index)=>[
+   ...(index?[{runs:[]}]:[]),
+   {runs:[{run:paragraph,style:{typeface:'Arial',fontSize:'12pt',bold:false,italic:false,color:'#000000'}}],marginLeft:0,indent:0}
+  ]);
  }
  return {slides:20,backup_slides:0,speakers:SPEAKERS,questions:argument.question_definitions,table_slides:[4,5,11,13,15,16,17,18],chart_slides:[7,9,10,12,14],titles:presentation.slides.items.map((s,i)=>({slide:i+1,title:String(named(s,'Title').text),speaker:SPEAKERS.find(p=>i+1>=p.start&&i+1<=p.end).person,question:argument.slides[i].question})),script_blocks:blocks};
 }
