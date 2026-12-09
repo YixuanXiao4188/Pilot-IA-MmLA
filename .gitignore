@@ -24,6 +24,9 @@ dist/*
 *.aiff
 *.zip
 
+# Reviewed final-submission code and aliased numeric example; no source media.
+!final-submission/CODE-AND-EXAMPLE.zip
+
 # Reviewed distribution archives contain only the app, guide and manifest.
 !dist/InterviewPilot-Mac-Participant-Kit.zip
 !dist/InterviewPilot-Mac-Participant-Kit.zip.sha256

@@ -1,0 +1,66 @@
+{
+  "status": "verified",
+  "recorded_date": "2026-12-08",
+  "data_kind": "Real derived participant feature summaries from existing aliased repository copies; not synthetic and not raw recordings",
+  "source_repository": "https://github.com/YixuanXiao4188/Pilot-IA-MmLA",
+  "source_commit": "2a4d14ce0408c5289477f2d812c8bfa877ac7efc",
+  "source_files": [
+    {
+      "path": "research/feature-relatedness-2026-12-07/redundancy/selected_person_feature_matrix.csv",
+      "sha256": "0d5f600cefd6e4983930fe37c9fc01c34cd34214891e21ac404b22b5ba441551",
+      "role": "Seven aliased participant rows and eighteen selected-response feature means"
+    },
+    {
+      "path": "research/feature-relatedness-2026-12-07/reported-modes/participant_mode_profiles.csv",
+      "sha256": "1bde7e1c6036448f7dfd452db424d35bd19445b88ec41ca1f359dedca84903f4",
+      "role": "Assigned-condition target joined by repository alias; only target copied"
+    }
+  ],
+  "output_file": "real-data-example.csv",
+  "output_sha256": "60165c37b1d8c655b19e4ec4ca64745b896f069721ecf8f570efe7641835aa24",
+  "rows": 7,
+  "feature_columns": 18,
+  "feature_cells": 126,
+  "missing_feature_cells": 0,
+  "condition_counts": {
+    "assigned_assisted": 3,
+    "unassisted": 4
+  },
+  "transformations": [
+    "Preserve participant aliases P01\u2013P07",
+    "Copy all eighteen numeric feature strings exactly, without rounding or rescaling",
+    "Join target as assigned_assisted (1 assisted,0 unassisted)",
+    "Write UTF-8 CSV with LF line endings"
+  ],
+  "source_scope": "1410 automatically selected five-second interview-response windows; observed qualified-window means within recording, then equal observed-recording means within participant",
+  "exact_feature_string_copy_verified": true,
+  "new_extraction_or_model_fitting": false,
+  "source_excerpt_not_external_test_set": true,
+  "excluded": [
+    "Raw recordings and audio",
+    "Transcripts and lexical context",
+    "Original participant/session UUIDs",
+    "Names,emails,device labels and source file paths",
+    "Device/session timestamps"
+  ],
+  "supporting_code": [
+    "analysis/pilot_features/research_speech.py",
+    "analysis/pilot_features/research_visual.py",
+    "research/feature-relatedness-2026-12-07/redundancy/describe_feature_overlap.py"
+  ],
+  "demo": "demo.py",
+  "demo_scope": "Missingness/integrity checks and equal-person descriptive group means only; no feature selection,model fitting or significance tests",
+  "demo_validation": {
+    "status": "passed",
+    "output_file": "demo-output.csv",
+    "output_sha256": "ddb022e76304326cfda08a2b36f1d0b9e7c393350d4cb480344ed0da705b1c94",
+    "reported_rows": 18,
+    "missing_feature_cells": 0,
+    "gaze_pitch_assisted_mean_deg": 1.9586032055022362,
+    "gaze_pitch_unassisted_mean_deg": -1.6521332400479343,
+    "gaze_pitch_difference_deg": 3.6107364455501703,
+    "gaze_difference_matches_audited_report_to_1e_minus_12": true,
+    "identifier_and_private_path_scan": "passed"
+  },
+  "repository_access": "Private repository; a URL alone does not confer access. Submission owner handles instructor read permission."
+}

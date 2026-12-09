@@ -1,0 +1,95 @@
+{
+  "reviewed_on": "2026-12-08",
+  "reviewer": "independent methods and evidence subagent",
+  "scope": "Short final paper claims and methods rationale; not a new model run, source-media validation, layout review or independent coding audit",
+  "paper": "research/final-submission-2026-12-08/manuscript.md",
+  "paper_sha256_at_review": "f69ac8035cc4cf25911fe46335535311e30cc1b4025b4b4d90beb2331c8ea5fc",
+  "verdict": "All material wording findings resolved. No numerical mismatches identified in the prior evidence checks; no additional numerical or model runs performed for this prose follow-up.",
+  "faculty_feedback_assessment": {
+    "analytical_choice_justification_explicit": true,
+    "reason": "Background connects IA to contextual feature interpretation; MMLA to synchronized feature-level fusion and validity masks; L2 logistic regression to coefficient shrinkage with six outer-training people; independent sigmoids to overlapping targets; compact sequence summaries to limited sample size; participant holdout, nested selection and per-class metrics to specific methodological references.",
+    "limits_explicit": "The paper acknowledges pretrained neural extractors, repeated cohort inspection, unavailable validation, unverified actual AI use, exploratory rather than confirmatory hypotheses, and seven independent people rather than independent windows.",
+    "claim_boundary": "These references justify the design rationale; they do not establish that seven participants are sufficient or that nested evaluation removes earlier cohort-informed feature development."
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "material clarification",
+      "location": "Section 4, RQ2 paragraph after Table 1",
+      "current": "Conditional candidates and gaze pitch achieve complete observed cross-group rank ordering, yet their single-feature held-out classifiers reach only 5/7 and 4/7.",
+      "issue": "The conditional feature ranked here is mean raw candidate count per qualified five-second window, aggregated within responses and people in the selected-response scope. Table 1 reports different, token-normalized task-specific measures. Without an explicit scope/unit distinction readers can attribute complete rank separation to those rates.",
+      "suggested": "In the selected-response scope, the original conditional-candidate count descriptor and gaze pitch show complete observed cross-group rank ordering; their single-feature held-out classifiers reach only 5/7 and 4/7. The count descriptor differs from the token-normalized task rates in Table 1.",
+      "evidence": [
+        "research/feature-relatedness-2026-12-07/ranking/feature_ranking.csv",
+        "final-submission/example-data/DATA-DICTIONARY.md",
+        "research/pilot-report-2026-12-07/contributions/numeric-manifest.json"
+      ],
+      "status": "resolved in final manuscript",
+      "resolved_text": "The original conditional-count descriptor in selected windows and gaze pitch completely separate the observed group ranks, yet single-feature held-out classifiers reach only 5/7 and 4/7. This count descriptor differs from Table 1's task-specific token rates."
+    },
+    {
+      "id": "F2",
+      "severity": "material wording correction",
+      "location": "Section 4, last RQ3 paragraph",
+      "current": "Sparsity helps only together with response-window selection;",
+      "issue": "Sparsity also improves full-window direct classification from 1/7 to 3/7. The stronger 5/7 result occurs with the selected-response scope, but the word only overstates the evidence.",
+      "suggested": "The best sparse result, 5/7, occurs in the selected-response scope;",
+      "evidence": [
+        "research/pilot-report-2026-12-07/contributions/numeric-manifest.json: condition_prediction.rows, direct_fixed18_primary_full_matched_1487 and sparse_full_nested_k_C"
+      ],
+      "status": "resolved in final manuscript",
+      "resolved_text": "Sparsity improves full-window results from 1/7 to 3/7; its best 5/7 result uses selected-response windows."
+    }
+  ],
+  "checks_passed": [
+    "Cohort: 7 people, 3 assigned assisted, 4 unassisted; 84 interview responses within 105 source movies.",
+    "Availability: descriptive 20-field core 1272/1410 = 90.2%; different original 18-input set 1074/1410 = 76.2%. Neither is measurement accuracy.",
+    "Stage 1: independent L2 soft-occupancy sigmoid models C=1; recording-balanced weights; 1423 eligible full-source windows from 82 recordings; 64 unknown/insufficient windows excluded, not negatives.",
+    "Stage 2: 6 mode-score sequences times mean/standard deviation/mean adjacent absolute change = 18 inputs; nested participant cross-fitting; continuous scores do not change with display cutoff.",
+    "Table 1 equal-person means, percentage-point differences and task-rate reversal match the evidence manifest.",
+    "Table 2 all five decision rows and assisted/unassisted counts match the saved participant-level results.",
+    "Taking-in recall 6.9% to 39.2%, precision 37.1% at .3, remembering recall zero and all six cross-entropies worse than training priors match the frozen audit.",
+    "Gaze interview difference 3.61 degrees, final-task difference 1.68 degrees, change contrast 1.93 degrees and omit-P05 contrast -0.10 degrees match source evidence; the paper correctly limits the sensitivity to the change contrast.",
+    "Exact 35-label assignments and absence of corrected mode/raw-feature effects match the existing evidence; no causal/randomized inference is claimed.",
+    "Real example has 7 rows, 18 feature columns, 3 assisted labels and 4 unassisted labels. Its output SHA matches PROVENANCE.json.",
+    "Both source-file hashes in example PROVENANCE.json match git-show bytes at pinned commit 2a4d14ce0408c5289477f2d812c8bfa877ac7efc. All 126 feature strings exactly match the pinned source. Current working-tree bytes differ, so hash checks must honor the pinned commit.",
+    "The example reproduces gaze means +1.9586032055 and -1.6521332400 degrees and complete raw-count/pitch rank separation."
+  ],
+  "not_revalidated": [
+    "Actual source-video or audio measurement accuracy",
+    "A new extraction or ML fit",
+    "Independent annotation interpretation",
+    "External generalization",
+    "PDF/DOCX layout",
+    "Recruitment, demographics, authorship or ethics records unavailable to the project"
+  ],
+  "evidence_paths": [
+    "research/final-submission-2026-12-08/manuscript.md",
+    "research/final-submission-2026-12-08/manuscript.json",
+    "research/final-submission-2026-12-08/references-methods.json",
+    "research/pilot-report-2026-12-07/contributions/numeric-manifest.json",
+    "research/feature-relatedness-2026-12-07/ranking/feature_ranking.csv",
+    "final-submission/example-data/PROVENANCE.json",
+    "final-submission/example-data/DATA-DICTIONARY.md",
+    "final-submission/example-data/real-data-example.csv"
+  ],
+  "initial_paper_sha256_at_review": "b14d1f474230a52cb894297f770dbe86684fc6058aab66e446c9d68af53875d9",
+  "latest_manuscript_json_sha256_at_review": "6b057c7f33fa6c59c4e549d2d78691107ee368e21543a2b665cb83b5cd9740e4",
+  "followup_review": {
+    "date": "2026-12-08",
+    "scope": "Verify requested prose resolutions, exact frozen Stage 2 C=1 specification and concise narrative read-through; no new numerical runs.",
+    "material_findings_unresolved": 0,
+    "additional_resolution_checks": [
+      "P01 is described as assigned unassisted; observed label behavior is not equated with verified AI use.",
+      "Duplicated et al. periods removed.",
+      "Both Table 2 sparse rows explicitly say Sparse nested, matching the Methods nested k/C description.",
+      "Stage 2 now explicitly says L2 logistic C=1; frozen evaluation rules and saved fold methods agree, as does the implementation objective sum cross-entropy + 0.5 coefficient squared norm with unpenalized intercept."
+    ],
+    "narrative_assessment": "The motivation leads to three explicit questions: extraction availability, contextual behavioral/report comparisons, and new-participant prediction via two representations. The results answer these in the same order. Discussion connects the strongest descriptive patterns and their counterexamples to concrete exposure, geometry, coding and follow-up validation needs. No generic or disconnected passage requires a material repair at the present length.",
+    "faculty_feedback_assessment": "Algorithm choice and measurement/validation rationale are explicit and source-linked, while the seven-person limits and absent IA casework remain candid. No additional prose repair requested.",
+    "stage2_specification_evidence": [
+      ".local-data/models/cohort-seven-person-2026-12-07/stage2_evaluation.json: metadata.rules.logistic_c=1.0 and fold model.method",
+      "analysis/pilot_features/assistance_sequence.py: _train objective and saved method description"
+    ]
+  }
+}

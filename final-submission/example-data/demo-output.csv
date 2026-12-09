@@ -1,0 +1,19 @@
+feature,mean_unit,assisted_mean,unassisted_mean,assisted_minus_unassisted,difference_unit,n_assisted,n_unassisted
+research_speech.conditional_phrase_candidate_count,mean candidates/events per qualified 5-second window,0.101219,0.054544,0.046676,same as mean unit,3,4
+research_speech.immediate_repetition_count,mean candidates/events per qualified 5-second window,0.001634,0.005788,-0.004154,same as mean unit,3,4
+research_speech.phrase_repetition_count,mean candidates/events per qualified 5-second window,0.005758,0.005034,0.000724,same as mean unit,3,4
+research_speech.silent_pause_count,mean candidates/events per qualified 5-second window,1.014145,0.945362,0.068782,same as mean unit,3,4
+research_speech.silent_pause_fraction,percent of qualified opportunity,24.080160,29.837950,-5.757790,percentage points,3,4
+research_speech.silent_pause_rate_per_valid_minute,onsets/valid minute,12.173803,11.348201,0.825602,onsets/valid minute,3,4
+research_speech.tentative_phrase_candidate_count,mean candidates/events per qualified 5-second window,0.096963,0.095403,0.001560,same as mean unit,3,4
+research_visual.head_pitch_mean_deg,degrees,-1.751375,-3.637749,1.886374,degrees,3,4
+research_visual.head_relative_hold_fraction,percent of qualified opportunity,13.343345,16.828662,-3.485317,percentage points,3,4
+research_visual.head_speed_mean_deg_s,degrees/second,24.059223,23.318747,0.740476,degrees/second,3,4
+research_visual.head_yaw_mean_deg,degrees,0.803062,-0.986561,1.789623,degrees,3,4
+research_visual.model_gaze_pitch_mean_deg,degrees,1.958603,-1.652133,3.610736,degrees,3,4
+research_visual.model_gaze_speed_mean_deg_s,degrees/second,21.948771,23.632307,-1.683536,degrees/second,3,4
+research_visual.model_gaze_yaw_mean_deg,degrees,-10.720554,-9.628065,-1.092489,degrees,3,4
+research_visual.relative_gaze_excursion_count,mean candidates/events per qualified 5-second window,0.652487,0.677551,-0.025064,same as mean unit,3,4
+research_visual.relative_gaze_excursion_during_nonvad_fraction,percent of qualified opportunity,31.970904,29.358769,2.612136,percentage points,3,4
+research_visual.relative_gaze_excursion_occupancy,percent of qualified opportunity,33.208196,28.997993,4.210203,percentage points,3,4
+research_visual.relative_gaze_return_count,mean candidates/events per qualified 5-second window,0.643639,0.675682,-0.032043,same as mean unit,3,4

@@ -1,0 +1,29 @@
+# Analytical approach: evidence and limits
+
+This contribution addresses the instructor's request to justify the analytical approach, not merely name IA and MMLA. It records supporting literature, the implemented decisions and the limits of transferring that evidence to seven participants. The following prose is a drafting resource; the short paper can condense it further.
+
+## Why these measurements and models
+
+IA supplies an interpretive constraint: a pause, gaze shift or repetition acquires meaning in the surrounding activity. Heller and Nielsen therefore guide candidate behaviors and caution against interpreting one measurement as a private mental state. They do not validate the six participant-report categories. MMLA supplies the complementary computational rationale. Ochoa and Worsley discuss combining sensory streams and the problems of synchronization and noise; Schneider and colleagues demonstrate accessible multimodal measurement while acknowledging accuracy limitations. We operationalized these ideas as aligned five-second speech, lexical, head and estimated-gaze descriptors with feature-specific qualification masks. This is a custom offline pipeline, rather than an unchanged EZ-MMLA deployment. Its feature-level fusion preserves interpretable units, but aggregated descriptors cannot by themselves establish IA-style temporal coordination. [OchoaWorsley2016; SchneiderEtAl2022]
+
+We chose L2-regularized logistic models for the condition learners because only six participants are available in each outer training fold. Ridge logistic regression constrains coefficient magnitude; le Cessie and van Houwelingen provide a specific statistical foundation for this choice. This is a bias-variance tradeoff, not evidence that logistic regression is universally best or adequate at n = 7. The pipeline does use pretrained neural extractors for speech and visual signals. We did not train a new deep assistance classifier on this cohort. The original eighteen-input model's perfect training fit and poor held-out result make the capacity concern concrete. Sparse one-to-three-input variants are consequently sensitivity analyses and candidates for a future frozen baseline. [LeCessieVanHouwelingen1992]
+
+The first stage fits six independent regularized sigmoid models to soft reported-occupancy targets. Reports can overlap, so a multinomial softmax or forced single label would impose the wrong target structure. Only sufficiently reported windows enter supervised fitting; unknown exposure is excluded rather than coded negative. Each recording contributes total weight one. The second stage summarizes each mode-score sequence by its mean, standard deviation and mean adjacent absolute change, yielding eighteen descriptors before person-level condition prediction. This preserves limited temporal variation without fitting a high-capacity sequence model. It does not validate the scores as psychological constructs or retain the detailed ordering of interaction.
+
+Validation follows the intended use case of predicting a new person. Saeb and colleagues show how sharing subjects between train and test can let person recognition substitute for the intended prediction task. Accordingly, we hold out complete participants, not random windows. Varma and Simon and Vabalas and colleagues justify repeating feature selection and tuning within validation loops. Our imputation, scaling and sparse selection exclude the outer held-out person; a nested variant chooses k in {1,2,3} and C in {0.01,0.1,1}. The two-stage route additionally cross-fits its mode generators so the held-out person's reports do not train their condition representation. [SaebEtAl2017; VarmaSimon2006; VabalasEtAl2019]
+
+These protections concern individual fits. They do not reverse earlier feature development or repeated examination of the same cohort. Cawley and Talbot explain why model-selection variability can itself produce optimistic evaluations. We therefore describe the current outcomes as exploratory internal checks, not an untouched test. [CawleyTalbot2010]
+
+Finally, rare activity labels make overall accuracy misleading. Saito and Rehmsmeier motivate examining class-dependent errors and precision-recall behavior. We report mode recall and precision, condition confusion counts and probability losses alongside accuracy. We did not compute or report a PR-curve comparison, and the original learners did not use inverse-class weighting. Lowering the display cutoff changes detections, not the learned scores; Stage 2 still uses continuous mode scores. [SaitoRehmsmeier2015]
+
+## Claims to avoid
+
+- Do not call the design randomized unless separate allocation records establish that fact.
+- Do not describe the many windows as independent participants or claim that leave-one-person-out validation guarantees precise generalization with seven people.
+- Do not claim all preprocessing or feature development was isolated from the cohort. Fold-local fitting and globally inspected feature development are different issues.
+- Do not call the 20-field availability core the original fitted 18-field model, or describe qualification coverage as measurement accuracy.
+- Do not imply Stage 1 uses calibrated categorical probabilities, mutually exclusive labels, inverse-class weights or a deep sequence classifier.
+- Do not infer that two-stage condition prediction validates the semantics of weak mode scores, or that equal 5/7 outcomes demonstrate superiority.
+- Do not describe references checked for this final revision as a preregistered or documented pre-data justification. They provide a defensible rationale and critique of choices actually implemented.
+
+Source implementation description: `research/pilot-report-2026-12-07/manuscript.md`, sections 5.1-5.4. Bibliographic metadata, read scope and transfer boundaries are recorded in `references-methods.json`.

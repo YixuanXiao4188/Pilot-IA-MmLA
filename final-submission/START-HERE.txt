@@ -1,0 +1,41 @@
+AI ASSISTANCE IN MOCK INTERVIEWS — FINAL PROJECT SUBMISSION
+Prepared 8 December 2026
+
+READ FIRST
+FINAL-PAPER.pdf is the primary five-page paper, including references.
+FINAL-PAPER.docx is the matching editable version.
+
+The paper includes motivation and research questions, theoretical and
+computational background, data collection and analysis methods, exploratory
+hypotheses, preliminary results, discussion/future work, limitations and a
+conclusion. It explains the regularized models and participant-level validation
+choices. Results concern assigned condition, not authenticated AI uptake.
+
+CODE AND EXAMPLE DATA
+CODE-AND-EXAMPLE.zip contains the source code, frozen numeric analyses and real
+seven-participant derived-data example. Start with the README inside the ZIP.
+After extraction, run with Python 3.9+ (standard library only):
+
+  python3 final-submission/example-data/demo.py
+
+The demo prints eighteen equal-participant feature comparisons; it does not
+train a model or create a new test set. Full video re-extraction requires the
+private recordings and pretrained dependencies, which are not distributed.
+The separate real-data-example.csv is the same real derived example.
+
+SUPPLEMENTS
+PRESENTATION-20-SLIDES.pptx is the prior presentation. Its notes contain only
+the exact spoken script. SUPPLEMENT-DETAILED-REPORT.docx is the longer working
+report with feature inventory and supporting tables, not the primary paper.
+
+Native online slides:
+https://docs.google.com/presentation/d/1tRr_xpWn24j1PsNWF_5CIHJBB08hyJuqoMea5nKFSS4/edit
+
+Repository (private; authorized GitHub access required):
+https://github.com/YixuanXiao4188/Pilot-IA-MmLA
+
+OPEN INFORMATION
+Author names/order were not supplied, so the paper's byline is omitted.
+Recruitment/demographic and formal ethical-review details were not established
+by available records. Measurement accuracy, independent coding and actual
+suggestion exposure/uptake remain unvalidated. The paper states these limits.

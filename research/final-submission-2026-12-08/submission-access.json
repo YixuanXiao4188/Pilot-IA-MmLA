@@ -1,0 +1,38 @@
+{
+  "checked_utc": "2026-12-09T00:52:51.934689+00:00",
+  "repository": "https://github.com/YixuanXiao4188/Pilot-IA-MmLA",
+  "repository_private": true,
+  "instructor_github": "tiiltlab",
+  "requested_permission": "pull",
+  "permission_after": "none",
+  "pending_invitations": [],
+  "add_response_status": 422,
+  "add_response": {
+    "message": "Validation Failed",
+    "errors": "Cannot assign tiiltlab permission of read",
+    "documentation_url": "https://docs.github.com/rest/reference/repos#add-a-repository-collaborator",
+    "status": "422"
+  },
+  "access_status": "folder_access_pending_user_action",
+  "google_workspace_read_access": {
+    "email": "marcelo.worsley@u.northwestern.edu",
+    "presentation_id": "1tRr_xpWn24j1PsNWF_5CIHJBB08hyJuqoMea5nKFSS4",
+    "chart_data_sheet_id": "1ceasnWBaHHNyplv8udzf2EeN2xu20ftENFmVjVHomKk",
+    "role": "reader",
+    "verified_by": "Drive metadata readback after file share",
+    "email_notification_sent": false
+  },
+  "scope": "Permission verification, not a claim that the recipient has opened or accepted the materials.",
+  "github_read_access": "Rejected422: Cannot assign tiiltlab permission of read; no write grant made.",
+  "drive_folder": {
+    "id": "1pozJPXTWN7W2jxk1y911IKkOorA6qMJ4",
+    "url": "https://drive.google.com/drive/folders/1pozJPXTWN7W2jxk1y911IKkOorA6qMJ4",
+    "faculty_permission_confirmed": false,
+    "reason": "Connector sharing supports files, not folder URLs; Chrome saved security policy denies Drive access. User asked to enable Drive or authorize standard GitHub collaborator access."
+  },
+  "individual_submission_files": {
+    "count": 7,
+    "faculty_reader_verified": true,
+    "receipt": "drive-files-verification.json"
+  }
+}

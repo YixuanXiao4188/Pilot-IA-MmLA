@@ -1,5 +1,15 @@
 # Interview Pilot
 
+## Final course submission, 8 December 2026
+
+Start with the [final-submission folder](final-submission/): the five-page paper
+(PDF and editable Word), real example data, a runnable descriptive demo, and
+links to the extraction/modeling code and frozen results. The longer working
+report below is a supplement. The short paper connects each research question
+to its findings and explains the literature behind the model and validation
+choices. Faculty access status is recorded with the submission materials;
+a private-repository link alone does not grant access.
+
 ## Current pilot results, 7 December 2026
 
 The completed pilot contains **seven participants** (three assigned assisted, four unassisted), **84 interview responses**, and 105 source movies including practice, final reading/paraphrase and device checks. The implemented research layer declares 79 numeric fields: **64 observed behavioral fields, 13 unavailable fields and two quality diagnostics**. A 20-field descriptive core is jointly qualified in 1,272 of 1,410 selected-response windows (90.2%). These coverage results establish computability; independent event and gaze-angle accuracy remain unverified.

@@ -1,0 +1,54 @@
+{
+  "page_count": 5,
+  "visually_reviewed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "reference_pages_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "native_tables": 2,
+  "native_references": 14,
+  "fonts": [
+    "/BAAAAA+LinuxBiolinumGB",
+    "/CAAAAA+LinuxLibertineG",
+    "/DAAAAA+Caladea-Regular",
+    "/EAAAAA+LinuxLibertineGB",
+    "/FAAAAA+LinuxLibertineG",
+    "/GAAAAA+LinuxBiolinumGB",
+    "/HAAAAA+LinuxBiolinumG",
+    "/IAAAAA+LinuxLibertineGB",
+    "/JAAAAA+LinuxLibertineG"
+  ],
+  "manuscript_sha256": "6b057c7f33fa6c59c4e549d2d78691107ee368e21543a2b665cb83b5cd9740e4",
+  "docx_sha256": "ed8dec2c5fed3f031d0948ddd5965564575112de2efdb9235ecd342dcfe35415",
+  "pdf_sha256": "e8febb12b38daca8878cd24962cb9f8867c455f138178ed29c456793e6da8f98",
+  "private_pdf_matches_delivery": true,
+  "no_placeholder_byline_or_publication_block": true,
+  "root_final_content_review_required": false,
+  "root_review": {
+    "date": "2026-12-08",
+    "all_five_page_images_inspected": true,
+    "pdfinfo_pages": 5,
+    "docx_required_sections_checked": true,
+    "native_tables_checked": 2,
+    "artifact_hashes_match_render_manifest": true,
+    "example_demo_matches_saved_output": true,
+    "authors": "not supplied; byline omitted"
+  }
+}

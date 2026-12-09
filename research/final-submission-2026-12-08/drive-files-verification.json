@@ -1,0 +1,161 @@
+{
+  "recorded_date": "2026-12-08",
+  "faculty_email": "marcelo.worsley@u.northwestern.edu",
+  "file_metadata_readback": [
+    {
+      "id": "1j6BnOJ-NkqwTAiRYPgdf6QB9TAHSVnFR",
+      "title": "FINAL-PAPER.pdf",
+      "mime_type": "application/pdf",
+      "size": "174832",
+      "url": "https://drive.google.com/file/d/1j6BnOJ-NkqwTAiRYPgdf6QB9TAHSVnFR/view?usp=drivesdk",
+      "parents": [
+        "1pozJPXTWN7W2jxk1y911IKkOorA6qMJ4"
+      ],
+      "faculty_permission": [
+        {
+          "type": "user",
+          "role": "reader",
+          "emailAddress": "marcelo.worsley@u.northwestern.edu",
+          "domain": null,
+          "displayName": null,
+          "allowFileDiscovery": null
+        }
+      ]
+    },
+    {
+      "id": "17nIYva3ceOaMpV7_RLAP--Y3wce_jqBq",
+      "title": "FINAL-PAPER.docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": "26636",
+      "url": "https://docs.google.com/document/d/17nIYva3ceOaMpV7_RLAP--Y3wce_jqBq/edit?usp=drivesdk&ouid=115798329376661788701&rtpof=true&sd=true",
+      "parents": [
+        "1pozJPXTWN7W2jxk1y911IKkOorA6qMJ4"
+      ],
+      "faculty_permission": [
+        {
+          "type": "user",
+          "role": "reader",
+          "emailAddress": "marcelo.worsley@u.northwestern.edu",
+          "domain": null,
+          "displayName": null,
+          "allowFileDiscovery": null
+        }
+      ]
+    },
+    {
+      "id": "1LhX4gTeh3H6cF-csq_Q6I7KCpY_W7TPI",
+      "title": "PRESENTATION-20-SLIDES.pptx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": "121989",
+      "url": "https://docs.google.com/presentation/d/1LhX4gTeh3H6cF-csq_Q6I7KCpY_W7TPI/edit?usp=drivesdk&ouid=115798329376661788701&rtpof=true&sd=true",
+      "parents": [
+        "1pozJPXTWN7W2jxk1y911IKkOorA6qMJ4"
+      ],
+      "faculty_permission": [
+        {
+          "type": "user",
+          "role": "reader",
+          "emailAddress": "marcelo.worsley@u.northwestern.edu",
+          "domain": null,
+          "displayName": null,
+          "allowFileDiscovery": null
+        }
+      ]
+    },
+    {
+      "id": "1uctLtqXhA0E0ZdkF1IfZC_2DhfjGw9er",
+      "title": "START-HERE.txt",
+      "mime_type": "text/plain",
+      "size": "1974",
+      "url": "https://drive.google.com/file/d/1uctLtqXhA0E0ZdkF1IfZC_2DhfjGw9er/view?usp=drivesdk",
+      "parents": [
+        "1pozJPXTWN7W2jxk1y911IKkOorA6qMJ4"
+      ],
+      "faculty_permission": [
+        {
+          "type": "user",
+          "role": "reader",
+          "emailAddress": "marcelo.worsley@u.northwestern.edu",
+          "domain": null,
+          "displayName": null,
+          "allowFileDiscovery": null
+        }
+      ]
+    },
+    {
+      "id": "1K8LYzjt7Jj6sLCMbSuxkSPcYfjYqGl3A",
+      "title": "real-data-example.csv",
+      "mime_type": "text/csv",
+      "size": "3267",
+      "url": "https://drive.google.com/file/d/1K8LYzjt7Jj6sLCMbSuxkSPcYfjYqGl3A/view?usp=drivesdk",
+      "parents": [
+        "1pozJPXTWN7W2jxk1y911IKkOorA6qMJ4"
+      ],
+      "faculty_permission": [
+        {
+          "type": "user",
+          "role": "reader",
+          "emailAddress": "marcelo.worsley@u.northwestern.edu",
+          "domain": null,
+          "displayName": null,
+          "allowFileDiscovery": null
+        }
+      ]
+    },
+    {
+      "id": "1m3kFT3SQ3QI5NjVpi4tTxzYOmTlkWwy1",
+      "title": "SUPPLEMENT-DETAILED-REPORT.docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": "418529",
+      "url": "https://docs.google.com/document/d/1m3kFT3SQ3QI5NjVpi4tTxzYOmTlkWwy1/edit?usp=drivesdk&ouid=115798329376661788701&rtpof=true&sd=true",
+      "parents": [
+        "1pozJPXTWN7W2jxk1y911IKkOorA6qMJ4"
+      ],
+      "faculty_permission": [
+        {
+          "type": "user",
+          "role": "reader",
+          "emailAddress": "marcelo.worsley@u.northwestern.edu",
+          "domain": null,
+          "displayName": null,
+          "allowFileDiscovery": null
+        }
+      ]
+    },
+    {
+      "id": "17sMbbtQQEu1ANmnU5j4ndnT0AHBjD0Me",
+      "title": "CODE-AND-EXAMPLE.zip",
+      "mime_type": "application/zip",
+      "size": "10842296",
+      "url": "https://drive.google.com/file/d/17sMbbtQQEu1ANmnU5j4ndnT0AHBjD0Me/view?usp=drivesdk",
+      "parents": [
+        "1pozJPXTWN7W2jxk1y911IKkOorA6qMJ4"
+      ],
+      "faculty_permission": [
+        {
+          "type": "user",
+          "role": "reader",
+          "emailAddress": "marcelo.worsley@u.northwestern.edu",
+          "domain": null,
+          "displayName": null,
+          "allowFileDiscovery": null
+        }
+      ]
+    },
+    {
+      "id": "1pozJPXTWN7W2jxk1y911IKkOorA6qMJ4",
+      "title": "AI Assistance in Mock Interviews — Final Submission",
+      "mime_type": "application/vnd.google-apps.folder",
+      "size": null,
+      "url": "https://drive.google.com/drive/folders/1pozJPXTWN7W2jxk1y911IKkOorA6qMJ4",
+      "parents": [
+        "0AMygFksdOV6qUk9PVA"
+      ],
+      "faculty_permission": []
+    }
+  ],
+  "all_seven_files_reader_verified": true,
+  "folder_reader_verified": false,
+  "folder_blocker": "Chrome saved site permission denies drive.google.com; connector share_file does not accept folder URLs.",
+  "scope": "Metadata verifies file existence, sizes, parent folder and faculty reader permission. It does not claim recipient sign-in or folder access."
+}
