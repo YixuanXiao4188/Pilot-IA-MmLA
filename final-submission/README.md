@@ -4,7 +4,7 @@
 
 Start with the **[final paper, PDF](FINAL-PAPER.pdf)**. The
 **[editable Word version](FINAL-PAPER.docx)** contains the same manuscript.
-It is **five pages including fourteen references**, in the ACM single-column
+It is **four pages including fourteen references**, in the ACM single-column
 manuscript format, with two result tables. [Plain-text manuscript](FINAL-PAPER.md).
 
 The paper examines an IA-informed multimodal pilot of mock interviews with
@@ -77,4 +77,4 @@ substitute. See the [access receipt](../research/final-submission-2026-12-08/sub
 for the recorded state. The folder should not be submitted as accessible until
 its sharing permission is confirmed.
 
-Author names/order remain unavailable and the paper's byline is omitted.
+The paper lists Joey Shao, Joseph Zhao, Luke de Souza, and Yixuan Xiao.

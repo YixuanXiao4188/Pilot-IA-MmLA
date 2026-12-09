@@ -2,7 +2,7 @@ AI ASSISTANCE IN MOCK INTERVIEWS — FINAL PROJECT SUBMISSION
 Prepared 8 December 2026
 
 READ FIRST
-FINAL-PAPER.pdf is the primary five-page paper, including references.
+FINAL-PAPER.pdf is the primary four-page paper, including references.
 FINAL-PAPER.docx is the matching editable version.
 
 The paper includes motivation and research questions, theoretical and
@@ -35,7 +35,7 @@ Repository (private; authorized GitHub access required):
 https://github.com/YixuanXiao4188/Pilot-IA-MmLA
 
 OPEN INFORMATION
-Author names/order were not supplied, so the paper's byline is omitted.
+Authors: Joey Shao, Joseph Zhao, Luke de Souza, and Yixuan Xiao.
 Recruitment/demographic and formal ethical-review details were not established
 by available records. Measurement accuracy, independent coding and actual
 suggestion exposure/uptake remain unvalidated. The paper states these limits.

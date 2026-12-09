@@ -2,7 +2,7 @@
 
 ## Final course submission, 8 December 2026
 
-Start with the [final-submission folder](final-submission/): the five-page paper
+Start with the [final-submission folder](final-submission/): the four-page paper
 (PDF and editable Word), real example data, a runnable descriptive demo, and
 links to the extraction/modeling code and frozen results. The longer working
 report below is a supplement. The short paper connects each research question

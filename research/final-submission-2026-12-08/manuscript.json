@@ -1,14 +1,19 @@
 {
   "title": "AI Assistance in Mock Interviews: A Multimodal Pilot",
   "short_title": "AI Assistance in Mock Interviews",
-  "authors": [],
+  "authors": [
+    "Joey Shao",
+    "Joseph Zhao",
+    "Luke de Souza",
+    "Yixuan Xiao"
+  ],
   "affiliation": "",
-  "author_status": "Individual author names and order have not yet been supplied; omit the byline rather than invent one.",
-  "abstract": "We examined whether ordinary camera and microphone recordings can support analysis of externally assisted answering. Seven participants, three assigned AI assistance and four unassisted, answered twelve mock-interview questions and reported their activities during replay. A 20-field descriptive core qualified in 90.2% of selected five-second windows. Assisted participants reported more wording and less working-out, but no mode contrast survived multiple-testing correction. Language differences reversed by question family, and gaze differences had plausible contextual alternatives. Automatic mode recognition was weak. Two-stage and sparse direct models each classified five of seven participants correctly, with different errors. The pilot establishes extraction feasibility and identifies measurement and modeling problems that a larger study must resolve.",
+  "author_status": "Four author names and order are supplied by the final manuscript.",
+  "abstract": "Can camera and microphone recordings help explain how people construct an interview answer when AI assistance is available? Seven participants answered twelve mock-interview questions and described their activities while replaying the recordings. Three were assigned AI assistance and four answered without it. All 20 core measurements met our quality rules in 90.2% of selected five-second windows. Assisted participants reported spending more time choosing wording and less time working out answers. Neither difference survived correction for multiple comparisons. Language patterns varied by question type, and one unassisted participant reported the most time following existing wording. Two models each classified five of seven participants correctly, compared with four for an always-unassisted prediction. They identified different assisted participants. The pilot provides a reusable measurement pipeline and shows why future studies need to record when people actually see and use suggestions before drawing conclusions about AI use from their behavior.",
   "keywords": "Multimodal learning analytics; interaction analysis; AI assistance; participant-held-out validation",
   "sections": [
     {
-      "heading": "1 Introduction and research questions",
+      "heading": "Introduction and research questions",
       "blocks": [
         {
           "type": "paragraph",
@@ -16,24 +21,36 @@
         },
         {
           "type": "paragraph",
-          "text": "We studied a self-guided mock interview using video, audio and participant replay reports. RQ1 asks which measurements are available under explicit quality rules. RQ2 asks whether reported activity and measured behavior differ across assigned conditions. RQ3 asks whether compact models can recognize reported modes and predict a new participant's condition, either through mode scores or directly from behavior. Our target is assigned condition: we did not authenticate when participants saw or used particular AI suggestions."
+          "text": "We asked three questions about assigned assistance in a self-guided mock interview."
         },
         {
           "type": "paragraph",
-          "text": "Our working hypothesis is that external support may change the balance between constructing an answer and formulating it. Reported modes might provide an interpretable intermediate representation. We have no preregistered or dated pre-data hypothesis record, so these expectations organize exploratory analysis rather than confirmatory tests."
+          "text": "RQ1. Measurement. Which speech, language and visual measurements meet our quality rules?"
+        },
+        {
+          "type": "paragraph",
+          "text": "RQ2. Behavior. How do reported activities and observed behaviors differ across the two assigned conditions?"
+        },
+        {
+          "type": "paragraph",
+          "text": "RQ3. Prediction. Can compact models recognize reported activities and predict the condition of a new participant, either directly from behavior or through predicted activities?"
+        },
+        {
+          "type": "paragraph",
+          "text": "The prediction target was the condition assigned to each participant. The recordings did not establish when participants saw or used individual AI suggestions."
         }
       ]
     },
     {
-      "heading": "2 Background and analytical rationale",
+      "heading": "Background and analytical rationale",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Heller analyzes public displays of thinking through embodied conduct; Nielsen examines how talk and note-taking overlap, stop and resume [1,2]. These studies motivate gaze, posture, speech and intermittency measurements, while requiring interpretation in sequence and context. They do not validate our six report categories or make a pause a direct measure of thought. Our current work is IA-informed measurement design; detailed interaction-analytic episode studies remain unfinished."
+          "text": "Heller analyzes public displays of thinking through embodied conduct; Nielsen examines how talk and note-taking overlap, stop and resume [4,7]. These studies motivate gaze, posture, speech and intermittency measurements, while requiring interpretation in sequence and context. They do not validate our six report categories or make a pause a direct measure of thought. Interaction analysis (IA) informs our measurement design; detailed interaction-analytic episode studies remain unfinished."
         },
         {
           "type": "paragraph",
-          "text": "MMLA motivates combining synchronized sensory streams, while EZ-MMLA demonstrates accessible tools and their measurement limits [3,4]. We therefore use feature-level fusion: align interpretable speech, lexical and visual descriptors, retain validity masks, and standardize within training folds. This custom offline pipeline is not an unchanged EZ-MMLA deployment. Speech-disfluency research makes pauses and lexical candidates worth inspecting, without giving them a single cause [13]. Cognitive offloading and task-dependent AI-work results motivate a redistribution hypothesis, rather than equating assistance with less thinking [5,14]."
+          "text": "Multimodal learning analytics (MMLA) motivates combining synchronized sensory streams, while EZ-MMLA demonstrates accessible tools and their measurement limits [8,12]. We therefore use feature-level fusion: align interpretable speech, lexical and visual descriptors, retain validity masks, and standardize within training folds. This custom offline pipeline is not an unchanged EZ-MMLA deployment. Speech-disfluency research makes pauses and lexical candidates worth inspecting, without giving them a single cause [2]. Cognitive offloading and task-dependent AI-work results motivate a redistribution hypothesis, rather than equating assistance with less thinking [3,9]."
         },
         {
           "type": "paragraph",
@@ -41,13 +58,25 @@
         },
         {
           "type": "paragraph",
-          "text": "Validation must match prediction for a new person. Saeb et al. show how record-wise splits can exploit person identity [7]. We hold out entire participants and repeat preprocessing, selection and tuning inside the training data, following nested-validation work [8,12]. These precautions do not undo earlier feature development or repeated inspection of this cohort, a remaining model-selection concern [9]. We report class-specific errors and precision/recall because overall accuracy can conceal rare-class failures [10]."
+          "text": "Validation must match predictions for a new person. Saeb et al. show how record-wise splits can exploit person identity [10]. We hold out entire participants and repeat preprocessing, selection and tuning inside the training data, following nested-validation work [13,14]. These precautions do not undo earlier feature development or repeated inspection of this cohort, a remaining model-selection concern [1]. We report class-specific errors and precision/recall because overall accuracy can conceal rare-class failures [11]."
         }
       ]
     },
     {
-      "heading": "3 Methods",
+      "heading": "Methods",
       "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Working hypothesis"
+        },
+        {
+          "type": "paragraph",
+          "text": "We expected access to external suggestions to shift some effort from working out an answer to choosing how to express it. If participants could distinguish these activities during replay, their reports might also help explain differences between conditions. We had no dated, preregistered hypothesis. We therefore treat these expectations as exploratory."
+        },
+        {
+          "type": "paragraph",
+          "text": "Participants, interview and replay"
+        },
         {
           "type": "paragraph",
           "text": "Seven participant IDs appear in the corpus: three researcher-assigned to Cluely assistance and four assigned no external assistance. Each completed the same twelve questions in fixed order: three case, three estimation, three logic and three behavioral questions. Both groups could write notes. The app presented prompts, recorded camera/microphone data and offered replay annotation. A final reading-and-paraphrasing task followed the interview. There are 84 interview responses totaling 127.43 media minutes, within 105 movies including practice and device checks. External randomization is undocumented."
@@ -58,7 +87,11 @@
         },
         {
           "type": "paragraph",
-          "text": "The offline pipeline uses Silero voice-activity detection, Praat/Parselmouth acoustics, timed faster-whisper ASR, lexical rules, MediaPipe descriptors and OpenFace 3.0 gaze estimates [11]. Five-second features require feature-specific visibility or opportunity. Missing measurements remain missing. Of 79 numeric fields, 64 have behavioral observations, 13 lack qualified measurements and two are quality diagnostics. The original models use eighteen pause, lexical and head/gaze inputs. A separate 20-field core describes availability. Camera-relative gaze has no calibrated screen target or cohort-specific angular-accuracy reference."
+          "text": "Feature extraction and analysis"
+        },
+        {
+          "type": "paragraph",
+          "text": "The offline pipeline uses Silero voice-activity detection, Praat/Parselmouth acoustics, time-aligned automatic speech recognition (ASR) with faster-whisper, lexical rules, MediaPipe descriptors and OpenFace 3.0 gaze estimates [5]. Five-second features require feature-specific visibility or opportunity. Missing measurements remain missing. Of 79 numeric fields, 64 have behavioral observations, 13 lack qualified measurements and two are quality diagnostics. The original models use eighteen pause, lexical and head/gaze inputs. A separate 20-field core describes availability. Camera-relative gaze has no calibrated screen target or cohort-specific angular-accuracy reference."
         },
         {
           "type": "paragraph",
@@ -71,16 +104,27 @@
       ]
     },
     {
-      "heading": "4 Preliminary results",
+      "heading": "Preliminary results",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "RQ1: extraction is feasible, selectively. Twenty fields jointly qualify in 1,272 of 1,410 selected windows (90.2%). This establishes availability under our rules, not 90.2% measurement accuracy. The original eighteen model inputs are jointly complete in only 76.2% of selected windows. Conditional body/hand measures have fewer opportunities. Pupil response, target-specific gaze and several semantic onsets remain unavailable."
+          "text": "RQ1. Measurement coverage"
+        },
+        {
+          "type": "paragraph",
+          "text": "Twenty fields jointly qualify in 1,272 of 1,410 selected windows (90.2%). This establishes availability under our rules, not 90.2% measurement accuracy. The original eighteen model inputs are jointly complete in only 76.2% of selected windows. Conditional body/hand measures have fewer opportunities. Pupil response, target-specific gaze and several semantic onsets remain unavailable."
+        },
+        {
+          "type": "paragraph",
+          "text": "RQ2. Reported activities and behavior"
+        },
+        {
+          "type": "paragraph",
+          "text": "The largest reported shifts are +19.91 percentage points for wording and -21.31 for working-out (Table 1). No mode contrast survives six-mode correction; wording BH q = .3429. P01, assigned unassisted, nevertheless reports the most following-existing-wording time (54.11%); this label does not uniquely identify the assigned-assisted group. The original conditional-count descriptor in selected windows and gaze pitch completely separate the observed group ranks, yet single-feature held-out classifiers reach only 5/7 and 4/7. This count descriptor differs from Table 1's task-specific token rates. Rank separation is not prediction accuracy, and no raw-feature comparison survives its correction."
         },
         {
           "type": "table",
-          "id": "behavior",
-          "caption": "Table 1. Descriptive equal-participant means. A = assigned assisted (n = 3); U = unassisted (n = 4). Reported shares use six-protocol-reported time, not all video time. No corrected effect is established.",
+          "caption": "Table 1. Participant-weighted means for assisted (A, n = 3) and unassisted (U, n = 4) groups. Percentages use time labeled with the six protocol activities.",
           "columns": [
             "Measure and unit",
             "A",
@@ -116,16 +160,23 @@
         },
         {
           "type": "paragraph",
-          "text": "RQ2: the largest reported shifts are +19.91 percentage points for wording and -21.31 for working-out (Table 1). No mode contrast survives six-mode correction; wording BH q = .3429. P01, assigned unassisted, nevertheless reports the most following-existing-wording time (54.11%); this label does not uniquely identify the assigned-assisted group. The original conditional-count descriptor in selected windows and gaze pitch completely separate the observed group ranks, yet single-feature held-out classifiers reach only 5/7 and 4/7. This count descriptor differs from Table 1's task-specific token rates. Rank separation is not prediction accuracy, and no raw-feature comparison survives its correction."
-        },
-        {
-          "type": "paragraph",
           "text": "Context challenges a general behavioral signature. Conditional-language ordering reverses between estimation/logic and case/behavioral questions. The 3.61-degree interview gaze gap also has a 1.68-degree counterpart in the final task. The between-group contrast in interview-minus-final change is +1.93 degrees; omitting P05 changes that contrast to -0.10 degrees. We retain P05. This sensitivity concerns the change contrast, not the raw interview gap, and does not identify a psychological mechanism."
         },
         {
+          "type": "paragraph",
+          "text": "RQ3. Predicting activity and condition"
+        },
+        {
+          "type": "paragraph",
+          "text": "The six models struggled to recognize reported activities. Lowering only the prediction cutoff from .5 to .3 raises taking-in recall from 6.9% to 39.2%, with 37.1% precision at .3; remembering recall stays zero. All six modes have worse cross-entropy than training-frequency priors. Stage 2 still uses continuous scores."
+        },
+        {
+          "type": "paragraph",
+          "text": "Both the two-stage model and the sparse selected-response model classified five of seven people correctly, compared with four for always predicting unassisted. The former identified one of three assisted participants and the latter identified two (Table 2). The all-eighteen direct model fits all six training people in every fold but generalizes poorly. Sparsity improves full-window results from 1/7 to 3/7; its best 5/7 result uses selected-response windows. Neither 5/7 result establishes a validated detector."
+        },
+        {
           "type": "table",
-          "id": "models",
-          "caption": "Table 2. Leave-one-participant-out condition decisions at cutoff .5. These are seven people, not independent windows. Full and selected-response scopes differ.",
+          "caption": "Table 2. Condition predictions for seven held-out participants at a cutoff of 0.5. A and U denote the assigned groups. Selected windows use the automatic prompt-region mask.",
           "columns": [
             "Model and scope",
             "Correct",
@@ -164,15 +215,11 @@
               "3/4"
             ]
           ]
-        },
-        {
-          "type": "paragraph",
-          "text": "RQ3: mode recognition is weak. Lowering only the prediction cutoff from .5 to .3 raises taking-in recall from 6.9% to 39.2%, with 37.1% precision at .3; remembering recall stays zero. All six modes have worse cross-entropy than training-frequency priors. Stage 2 still uses continuous scores. Both two-stage and sparse selected-response routes classify 5/7 correctly, but find different assisted participants (Table 2). The all-eighteen direct model fits all six training people in every fold but generalizes poorly. Sparsity improves full-window results from 1/7 to 3/7; its best 5/7 result uses selected-response windows. Neither 5/7 result establishes a validated detector."
         }
       ]
     },
     {
-      "heading": "5 Discussion and future work",
+      "heading": "Discussion and future work",
       "blocks": [
         {
           "type": "paragraph",
@@ -185,7 +232,7 @@
       ]
     },
     {
-      "heading": "6 Limitations",
+      "heading": "Limitations",
       "blocks": [
         {
           "type": "paragraph",
@@ -194,7 +241,7 @@
       ]
     },
     {
-      "heading": "7 Conclusion",
+      "heading": "Conclusion",
       "blocks": [
         {
           "type": "paragraph",
@@ -206,365 +253,59 @@
   "references": [
     {
       "number": 1,
-      "key": "Heller2021",
-      "text": "Vivien Heller. 2021. Embodied Displays of “Doing Thinking.” Epistemic and Interactive Functions of Thinking Displays in Children’s Argumentative Activities. Frontiers in Psychology 12: Article 636671. https://doi.org/10.3389/fpsyg.2021.636671",
-      "url": "https://doi.org/10.3389/fpsyg.2021.636671",
-      "full_record": {
-        "key": "Heller2021",
-        "authors": [
-          "Vivien Heller"
-        ],
-        "year": 2021,
-        "title": "Embodied Displays of “Doing Thinking.” Epistemic and Interactive Functions of Thinking Displays in Children’s Argumentative Activities",
-        "venue": "Frontiers in Psychology",
-        "details": "12: Article 636671",
-        "doi": "10.3389/fpsyg.2021.636671",
-        "url": "https://doi.org/10.3389/fpsyg.2021.636671",
-        "fulltext_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.636671/full",
-        "read_scope": "Local primary fulltext: methods pp4–5, five-practice analysis and discussion; visually verified Tables1–2 pp13/18. Publisher fulltext verified online this audit.",
-        "citation": "Heller, Vivien. 2021. “Embodied Displays of “Doing Thinking.” Epistemic and Interactive Functions of Thinking Displays in Children’s Argumentative Activities.” Frontiers in Psychology 12: Article 636671. https://doi.org/10.3389/fpsyg.2021.636671.",
-        "chicago": "Heller, Vivien. 2021. “Embodied Displays of “Doing Thinking.” Epistemic and Interactive Functions of Thinking Displays in Children’s Argumentative Activities.” Frontiers in Psychology 12: Article 636671. https://doi.org/10.3389/fpsyg.2021.636671.",
-        "notes": null
-      }
+      "text": "Gavin C. Cawley, Nicola L. C. Talbot. 2010. On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation. Journal of Machine Learning Research 11 (70): 2079–2107. https://www.jmlr.org/papers/v11/cawley10a.html"
     },
     {
       "number": 2,
-      "key": "Nielsen2021",
-      "text": "Søren Beck Nielsen. 2021. Interactional Integration of Talk and Note-Taking. Psychology of Language and Communication 25 (1): 145-167. https://doi.org/10.2478/plc-2021-0007",
-      "url": "https://doi.org/10.2478/plc-2021-0007",
-      "full_record": {
-        "key": "Nielsen2021",
-        "authors": [
-          "Søren Beck Nielsen"
-        ],
-        "year": 2021,
-        "title": "Interactional Integration of Talk and Note-Taking",
-        "venue": "Psychology of Language and Communication",
-        "details": "25 (1): 145-167",
-        "doi": "10.2478/plc-2021-0007",
-        "url": "https://doi.org/10.2478/plc-2021-0007",
-        "fulltext_url": "https://sciendo.com/2/v2/download/article/10.2478/plc-2021-0007.pdf",
-        "read_scope": "Local full primarytext; online internal PDF title/author/DOI verified, journalpp148–160 methods/results/conclusion; Table1 visually verified p150.",
-        "citation": "Nielsen, Søren Beck. 2021. “Interactional Integration of Talk and Note-Taking.” Psychology of Language and Communication 25 (1): 145-167. https://doi.org/10.2478/plc-2021-0007.",
-        "chicago": "Nielsen, Søren Beck. 2021. “Interactional Integration of Talk and Note-Taking.” Psychology of Language and Communication 25 (1): 145-167. https://doi.org/10.2478/plc-2021-0007.",
-        "notes": "External extractor title mismatch; internal PDF author/title/DOI verified."
-      }
+      "text": "H. H. Clark, J. E. Fox Tree. 2002. Using uh and um in spontaneous speaking. Cognition 84 (1): 73-111. https://doi.org/10.1016/S0010-0277(02)00017-3"
     },
     {
       "number": 3,
-      "key": "OchoaWorsley2016",
-      "text": "Xavier Ochoa, Marcelo Worsley. 2016. Augmenting Learning Analytics with Multimodal Sensory Data. Journal of Learning Analytics 3 (2): 213–219. https://doi.org/10.18608/jla.2016.32.10",
-      "url": "https://doi.org/10.18608/jla.2016.32.10",
-      "full_record": {
-        "key": "OchoaWorsley2016",
-        "authors": [
-          "Xavier Ochoa",
-          "Marcelo Worsley"
-        ],
-        "year": 2016,
-        "title": "Augmenting Learning Analytics with Multimodal Sensory Data",
-        "venue": "Journal of Learning Analytics",
-        "details": "3 (2): 213–219",
-        "doi": "10.18608/jla.2016.32.10",
-        "url": "https://doi.org/10.18608/jla.2016.32.10",
-        "fulltext_url": "https://sesp.northwestern.edu/docs/faculty/worsley-augmenting-learning-analytics.pdf",
-        "citation": "Ochoa, Xavier and Marcelo Worsley. 2016. “Augmenting Learning Analytics with Multimodal Sensory Data.” Journal of Learning Analytics 3 (2): 213–219. https://doi.org/10.18608/jla.2016.32.10.",
-        "chicago": "Ochoa, Xavier and Marcelo Worsley. 2016. “Augmenting Learning Analytics with Multimodal Sensory Data.” Journal of Learning Analytics 3 (2): 213–219. https://doi.org/10.18608/jla.2016.32.10.",
-        "notes": "Editorial/conceptual foundation, not a new validation sample.",
-        "existing_ledger_read_scope": "PDFpp1–5 (journal213–217), §§1–4; recording/fusion/noise discussion; primary PDF first/last pages independently rechecked for names and full page range in this contribution.",
-        "read_scope": "Existing reviewed primary-text ledger reused; not re-read in full in this final-paper contribution. See existing_ledger_read_scope.",
-        "supports": "Synchronized multi-sensor learning-analytics measurement, fusion and noise challenges.",
-        "does_not_support": "Validation of this detector, labels or extraction accuracy; it is conceptual/editorial framing."
-      }
+      "text": "Fabrizio Dell’Acqua et al. 2026. Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality. Organization Science 37 (2): 403–423. https://doi.org/10.1287/orsc.2025.21838"
     },
     {
       "number": 4,
-      "key": "SchneiderEtAl2022",
-      "text": "Bertrand Schneider, Javaria Hassan, Gahyun Sung. 2022. Augmenting Social Science Research with Multimodal Data Collection: The EZ-MMLA Toolkit. Sensors 22 (2): 568. https://doi.org/10.3390/s22020568",
-      "url": "https://doi.org/10.3390/s22020568",
-      "full_record": {
-        "key": "SchneiderEtAl2022",
-        "authors": [
-          "Bertrand Schneider",
-          "Javaria Hassan",
-          "Gahyun Sung"
-        ],
-        "year": 2022,
-        "title": "Augmenting Social Science Research with Multimodal Data Collection: The EZ-MMLA Toolkit",
-        "venue": "Sensors",
-        "details": "22 (2): 568",
-        "doi": "10.3390/s22020568",
-        "url": "https://doi.org/10.3390/s22020568",
-        "fulltext_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8780387/",
-        "citation": "Schneider, Bertrand, Javaria Hassan, and Gahyun Sung. 2022. “Augmenting Social Science Research with Multimodal Data Collection: The EZ-MMLA Toolkit.” Sensors 22 (2): 568. https://doi.org/10.3390/s22020568.",
-        "chicago": "Schneider, Bertrand, Javaria Hassan, and Gahyun Sung. 2022. “Augmenting Social Science Research with Multimodal Data Collection: The EZ-MMLA Toolkit.” Sensors 22 (2): 568. https://doi.org/10.3390/s22020568.",
-        "notes": "System description/course case; not universal measurement accuracy.",
-        "existing_ledger_read_scope": "Fulltext §§4,4.1–4.3,5.1; Table1 and explicit accuracy limitations; author full names independently rechecked on primary PMC record in this contribution.",
-        "read_scope": "Existing reviewed primary-text ledger reused; not re-read in full in this final-paper contribution. See existing_ledger_read_scope.",
-        "supports": "Practical multimodal tools and need to check tracking/measurement limitations.",
-        "does_not_support": "A claim that the present custom offline pipeline is an unchanged EZ-MMLA system."
-      }
+      "text": "Vivien Heller. 2021. Embodied Displays of “Doing Thinking.” Epistemic and Interactive Functions of Thinking Displays in Children’s Argumentative Activities. Frontiers in Psychology 12: Article 636671. https://doi.org/10.3389/fpsyg.2021.636671"
     },
     {
       "number": 5,
-      "key": "RiskoGilbert2016",
-      "text": "Evan F. Risko, Sam J. Gilbert. 2016. Cognitive Offloading. Trends in Cognitive Sciences 20 (9): 676–688. https://doi.org/10.1016/j.tics.2016.07.002",
-      "url": "https://doi.org/10.1016/j.tics.2016.07.002",
-      "full_record": {
-        "key": "RiskoGilbert2016",
-        "authors": [
-          "Evan F. Risko",
-          "Sam J. Gilbert"
-        ],
-        "year": 2016,
-        "title": "Cognitive Offloading",
-        "venue": "Trends in Cognitive Sciences",
-        "details": "20 (9): 676–688",
-        "doi": "10.1016/j.tics.2016.07.002",
-        "url": "https://doi.org/10.1016/j.tics.2016.07.002",
-        "fulltext_url": "https://samgilbert.net/pubs/Risko2016TiCS.pdf",
-        "read_scope": "Author manuscript definition, metacognitive framework and concluding argument, selected PDFpp1,7–10.",
-        "citation": "Risko, Evan F. and Sam J. Gilbert. 2016. “Cognitive Offloading.” Trends in Cognitive Sciences 20 (9): 676–688. https://doi.org/10.1016/j.tics.2016.07.002.",
-        "chicago": "Risko, Evan F. and Sam J. Gilbert. 2016. “Cognitive Offloading.” Trends in Cognitive Sciences 20 (9): 676–688. https://doi.org/10.1016/j.tics.2016.07.002.",
-        "notes": "Conceptual review predating current generative AI; no AI treatment effect established here."
-      }
+      "text": "Jiewen Hu et al. 2025. OpenFace 3.0: A Lightweight Multitask System for Comprehensive Facial Behavior Analysis. arXiv:2506.02891v1. https://doi.org/10.48550/arXiv.2506.02891"
     },
     {
       "number": 6,
-      "key": "LeCessieVanHouwelingen1992",
-      "text": "S. le Cessie, J. C. van Houwelingen. 1992. Ridge Estimators in Logistic Regression. Journal of the Royal Statistical Society Series C: Applied Statistics 41(1):191-201. https://doi.org/10.2307/2347628",
-      "url": "https://doi.org/10.2307/2347628",
-      "full_record": {
-        "key": "LeCessieVanHouwelingen1992",
-        "authors": [
-          "S. le Cessie",
-          "J. C. van Houwelingen"
-        ],
-        "year": 1992,
-        "title": "Ridge Estimators in Logistic Regression",
-        "venue": "Journal of the Royal Statistical Society Series C: Applied Statistics",
-        "details": "41(1):191-201",
-        "doi": "10.2307/2347628",
-        "url": "https://academic.oup.com/jrsssc/article/41/1/191/6990520",
-        "citation": "le Cessie, S., and J. C. van Houwelingen. 1992. Ridge Estimators in Logistic Regression. Journal of the Royal Statistical Society Series C: Applied Statistics 41(1):191-201. https://doi.org/10.2307/2347628.",
-        "read_scope": "2026-12-08: primary publisher indexed summary and original publisher PDF title/summary inspected; full 11-page reading not completed. Direct publisher open failed and PMC returned browser challenge. Original article year is1992; 2018/2025 web or digitization dates must not replace it.",
-        "supports": "Ridge estimators constrain logistic models; abstract explicitly discusses prediction errors and relatively many covariates.",
-        "does_not_support": "A guarantee of performance, calibration or an optimal C for seven interview participants."
-      }
+      "text": "S. le Cessie, J. C. van Houwelingen. 1992. Ridge Estimators in Logistic Regression. Journal of the Royal Statistical Society Series C: Applied Statistics 41(1):191-201. https://doi.org/10.2307/2347628"
     },
     {
       "number": 7,
-      "key": "SaebEtAl2017",
-      "text": "Sohrab Saeb et al. 2017. The need to approximate the use-case in clinical machine learning. GigaScience 6(5):gix019,1-9. https://doi.org/10.1093/gigascience/gix019",
-      "url": "https://doi.org/10.1093/gigascience/gix019",
-      "full_record": {
-        "key": "SaebEtAl2017",
-        "authors": [
-          "Sohrab Saeb",
-          "Luca Lonini",
-          "Arun Jayaraman",
-          "David C. Mohr",
-          "Konrad P. Kording"
-        ],
-        "year": 2017,
-        "title": "The need to approximate the use-case in clinical machine learning",
-        "venue": "GigaScience",
-        "details": "6(5):gix019,1-9",
-        "doi": "10.1093/gigascience/gix019",
-        "url": "https://doi.org/10.1093/gigascience/gix019",
-        "fulltext_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5441397/",
-        "citation": "Saeb, Sohrab, Luca Lonini, Arun Jayaraman, David C. Mohr, and Konrad P. Kording. 2017. The need to approximate the use-case in clinical machine learning. GigaScience 6(5):gix019. https://doi.org/10.1093/gigascience/gix019.",
-        "read_scope": "2026-12-08: primary PMC title/authors/DOI, introductory use-case example, real-data and simulated subject-wise versus record-wise CV results, and discussion inspected. Not a claim of an exhaustive fulltext critical appraisal.",
-        "supports": "When the intended prediction target is a new person, subject overlap between train/test can inflate performance by allowing subject identification.",
-        "does_not_support": "A clinical or interview accuracy estimate transferable to this pilot; proof that every subject-wise estimator is unbiased or low-variance."
-      }
+      "text": "Søren Beck Nielsen. 2021. Interactional Integration of Talk and Note-Taking. Psychology of Language and Communication 25 (1): 145-167. https://doi.org/10.2478/plc-2021-0007"
     },
     {
       "number": 8,
-      "key": "VarmaSimon2006",
-      "text": "Sudhir Varma, Richard Simon. 2006. Bias in error estimation when using cross-validation for model selection. BMC Bioinformatics 7: 91. https://doi.org/10.1186/1471-2105-7-91",
-      "url": "https://doi.org/10.1186/1471-2105-7-91",
-      "full_record": {
-        "key": "VarmaSimon2006",
-        "authors": [
-          "Sudhir Varma",
-          "Richard Simon"
-        ],
-        "year": 2006,
-        "title": "Bias in error estimation when using cross-validation for model selection",
-        "venue": "BMC Bioinformatics",
-        "details": "7: 91",
-        "doi": "10.1186/1471-2105-7-91",
-        "url": "https://doi.org/10.1186/1471-2105-7-91",
-        "fulltext_url": "https://brb.nci.nih.gov/techreport/Varma-Simon-CrossValid.pdf",
-        "citation": "Varma, Sudhir and Richard Simon. 2006. “Bias in error estimation when using cross-validation for model selection.” BMC Bioinformatics 7: 91. https://doi.org/10.1186/1471-2105-7-91.",
-        "chicago": "Varma, Sudhir and Richard Simon. 2006. “Bias in error estimation when using cross-validation for model selection.” BMC Bioinformatics 7: 91. https://doi.org/10.1186/1471-2105-7-91.",
-        "notes": null,
-        "existing_ledger_read_scope": "Primary fulltext methods and conclusion on repeating all selection steps inside validation loops.",
-        "read_scope": "2026-12-08: primary publisher abstract, Background discussion of feature-selection leakage, nested CV construction and conclusion inspected; agrees with existing primary-text ledger.",
-        "supports": "Repeat all model/feature selection inside validation loops to avoid selection bias.",
-        "does_not_support": "An untouched evaluation of prior corpus-guided feature development."
-      }
+      "text": "Xavier Ochoa, Marcelo Worsley. 2016. Augmenting Learning Analytics with Multimodal Sensory Data. Journal of Learning Analytics 3 (2): 213–219. https://doi.org/10.18608/jla.2016.32.10"
     },
     {
       "number": 9,
-      "key": "CawleyTalbot2010",
-      "text": "Gavin C. Cawley, Nicola L. C. Talbot. 2010. On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation. Journal of Machine Learning Research 11 (70): 2079–2107. https://www.jmlr.org/papers/v11/cawley10a.html",
-      "url": "https://www.jmlr.org/papers/v11/cawley10a.html",
-      "full_record": {
-        "key": "CawleyTalbot2010",
-        "authors": [
-          "Gavin C. Cawley",
-          "Nicola L. C. Talbot"
-        ],
-        "year": 2010,
-        "title": "On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation",
-        "venue": "Journal of Machine Learning Research",
-        "details": "11 (70): 2079–2107",
-        "doi": null,
-        "url": "https://www.jmlr.org/papers/v11/cawley10a.html",
-        "fulltext_url": null,
-        "citation": "Cawley, Gavin C. and Nicola L. C. Talbot. 2010. “On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation.” Journal of Machine Learning Research 11 (70): 2079–2107. https://www.jmlr.org/papers/v11/cawley10a.html.",
-        "chicago": "Cawley, Gavin C. and Nicola L. C. Talbot. 2010. “On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation.” Journal of Machine Learning Research 11 (70): 2079–2107. https://www.jmlr.org/papers/v11/cawley10a.html.",
-        "notes": "No DOI established from inspected publisher record; use stable JMLR URL.",
-        "existing_ledger_read_scope": "Primary publisher metadata and abstract verified this contribution; no claim of a fresh fulltext read.",
-        "read_scope": "2026-12-08: primary JMLR metadata and complete abstract read; fresh full 29-page reading not completed. No DOI established; use stable publisher URL.",
-        "supports": "Finite-sample model-selection variance can cause overfitting and evaluation selection bias.",
-        "does_not_support": "A numeric correction for this pilot or proof that one selected result is significant."
-      }
+      "text": "Evan F. Risko, Sam J. Gilbert. 2016. Cognitive Offloading. Trends in Cognitive Sciences 20 (9): 676–688. https://doi.org/10.1016/j.tics.2016.07.004"
     },
     {
       "number": 10,
-      "key": "SaitoRehmsmeier2015",
-      "text": "Takaya Saito, Marc Rehmsmeier. 2015. The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets. PLOS ONE 10(3):e0118432. https://doi.org/10.1371/journal.pone.0118432",
-      "url": "https://doi.org/10.1371/journal.pone.0118432",
-      "full_record": {
-        "key": "SaitoRehmsmeier2015",
-        "authors": [
-          "Takaya Saito",
-          "Marc Rehmsmeier"
-        ],
-        "year": 2015,
-        "title": "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets",
-        "venue": "PLOS ONE",
-        "details": "10(3):e0118432",
-        "doi": "10.1371/journal.pone.0118432",
-        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118432",
-        "citation": "Saito, Takaya, and Marc Rehmsmeier. 2015. The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets. PLOS ONE 10(3):e0118432. https://doi.org/10.1371/journal.pone.0118432.",
-        "read_scope": "2026-12-08: primary PLOS title/authors/DOI, Evaluation measures/Table1 and precision-recall/imbalance discussion inspected.",
-        "supports": "Metric interpretation depends on class distribution; precision and recall expose errors hidden by aggregate performance.",
-        "does_not_support": "A statement that this project computed PR curves, optimized a PR operating point or used class-weighting/resampling."
-      }
+      "text": "Sohrab Saeb et al. 2017. The need to approximate the use-case in clinical machine learning. GigaScience 6(5):gix019,1-9. https://doi.org/10.1093/gigascience/gix019"
     },
     {
       "number": 11,
-      "key": "HuEtAl2025",
-      "text": "Jiewen Hu et al. 2025. OpenFace 3.0: A Lightweight Multitask System for Comprehensive Facial Behavior Analysis. arXiv author manuscript; metadata states IEEE FG2025 2506.02891v1. https://doi.org/10.48550/arXiv.2506.02891",
-      "url": "https://doi.org/10.48550/arXiv.2506.02891",
-      "full_record": {
-        "key": "HuEtAl2025",
-        "authors": [
-          "Jiewen Hu",
-          "Leena Mathur",
-          "Paul Pu Liang",
-          "Louis-Philippe Morency"
-        ],
-        "year": 2025,
-        "title": "OpenFace 3.0: A Lightweight Multitask System for Comprehensive Facial Behavior Analysis",
-        "venue": "arXiv author manuscript; metadata states IEEE FG2025",
-        "details": "2506.02891v1",
-        "doi": "10.48550/arXiv.2506.02891",
-        "url": "https://arxiv.org/abs/2506.02891",
-        "fulltext_url": "https://arxiv.org/html/2506.02891v1",
-        "read_scope": "Fulltext §§III,IV-A3,IV-B/TableIII andIV-C; task-level uncertainty weighting distinguished from per-frame confidence; title/authors/conference comment independently rechecked on primary arXiv record.",
-        "citation": "Hu, Jiewen, Leena Mathur, Paul Pu Liang, and Louis-Philippe Morency. 2025. “OpenFace 3.0: A Lightweight Multitask System for Comprehensive Facial Behavior Analysis.” arXiv author manuscript; metadata states IEEE FG2025 2506.02891v1. https://doi.org/10.48550/arXiv.2506.02891.",
-        "chicago": "Hu, Jiewen, Leena Mathur, Paul Pu Liang, and Louis-Philippe Morency. 2025. “OpenFace 3.0: A Lightweight Multitask System for Comprehensive Facial Behavior Analysis.” arXiv author manuscript; metadata states IEEE FG2025 2506.02891v1. https://doi.org/10.48550/arXiv.2506.02891.",
-        "notes": "Cite the inspected arXiv version; IEEE conference DOI not independently established. Benchmark is not cohort calibration."
-      }
+      "text": "Takaya Saito, Marc Rehmsmeier. 2015. The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets. PLOS ONE 10(3):e0118432. https://doi.org/10.1371/journal.pone.0118432"
     },
     {
       "number": 12,
-      "key": "VabalasEtAl2019",
-      "text": "Andrius Vabalas et al. 2019. Machine learning algorithm validation with a limited sample size. PLOS ONE 14 (11): e0224365. https://doi.org/10.1371/journal.pone.0224365",
-      "url": "https://doi.org/10.1371/journal.pone.0224365",
-      "full_record": {
-        "key": "VabalasEtAl2019",
-        "authors": [
-          "Andrius Vabalas",
-          "Emma Gowen",
-          "Ellen Poliakoff",
-          "Alexander J. Casson"
-        ],
-        "year": 2019,
-        "title": "Machine learning algorithm validation with a limited sample size",
-        "venue": "PLOS ONE",
-        "details": "14 (11): e0224365",
-        "doi": "10.1371/journal.pone.0224365",
-        "url": "https://doi.org/10.1371/journal.pone.0224365",
-        "fulltext_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0224365",
-        "citation": "Vabalas, Andrius, Emma Gowen, Ellen Poliakoff, and Alexander J. Casson. 2019. “Machine learning algorithm validation with a limited sample size.” PLOS ONE 14 (11): e0224365. https://doi.org/10.1371/journal.pone.0224365.",
-        "chicago": "Vabalas, Andrius, Emma Gowen, Ellen Poliakoff, and Alexander J. Casson. 2019. “Machine learning algorithm validation with a limited sample size.” PLOS ONE 14 (11): e0224365. https://doi.org/10.1371/journal.pone.0224365.",
-        "notes": null,
-        "existing_ledger_read_scope": "Primary fulltext abstract and nested/partially nested validation methods/results inspected in methodological review.",
-        "read_scope": "2026-12-08: primary PLOS publication metadata, nested/partially-nested validation methods and result that tuning-only nesting does not control leaked feature selection inspected; agrees with existing ledger.",
-        "supports": "Small samples and non-nested feature selection can bias ML performance estimates.",
-        "does_not_support": "Precise or established performance with seven independent people."
-      }
+      "text": "Bertrand Schneider, Javaria Hassan, Gahyun Sung. 2022. Augmenting Social Science Research with Multimodal Data Collection: The EZ-MMLA Toolkit. Sensors 22 (2): 568. https://doi.org/10.3390/s22020568"
     },
     {
       "number": 13,
-      "key": "ClarkFoxTree2002",
-      "text": "H. H. Clark, J. E. Fox Tree. 2002. Using uh and um in spontaneous speaking. Cognition 84 (1): 73-111. https://doi.org/10.1016/S0010-0277(02)00017-3",
-      "url": "https://doi.org/10.1016/S0010-0277(02)00017-3",
-      "full_record": {
-        "key": "ClarkFoxTree2002",
-        "authors": [
-          "H. H. Clark",
-          "J. E. Fox Tree"
-        ],
-        "year": 2002,
-        "title": "Using uh and um in spontaneous speaking",
-        "venue": "Cognition",
-        "details": "84 (1): 73-111",
-        "doi": "10.1016/S0010-0277(02)00017-3",
-        "url": "https://doi.org/10.1016/S0010-0277(02)00017-3",
-        "fulltext_url": "https://www.columbia.edu/~rmk7/HC/HC_Readings/Clark_Fox.pdf",
-        "read_scope": "Prior critical-review record documents all39PDFpages read; corpus definitions,delay/context/speaker analyses,tables and conclusions. This contribution reuses that documented scope, not a claim of fresh full rereading.",
-        "citation": "Clark, H. H. and J. E. Fox Tree. 2002. “Using uh and um in spontaneous speaking.” Cognition 84 (1): 73-111. https://doi.org/10.1016/S0010-0277(02)00017-3.",
-        "chicago": "Clark, H. H. and J. E. Fox Tree. 2002. “Using uh and um in spontaneous speaking.” Cognition 84 (1): 73-111. https://doi.org/10.1016/S0010-0277(02)00017-3.",
-        "notes": null
-      }
+      "text": "Andrius Vabalas et al. 2019. Machine learning algorithm validation with a limited sample size. PLOS ONE 14 (11): e0224365. https://doi.org/10.1371/journal.pone.0224365"
     },
     {
       "number": 14,
-      "key": "DellAcquaEtAl2026",
-      "text": "Fabrizio Dell’Acqua et al. 2026. Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality. Organization Science 37 (2): 403–423. https://doi.org/10.1287/orsc.2025.21838",
-      "url": "https://doi.org/10.1287/orsc.2025.21838",
-      "full_record": {
-        "key": "DellAcquaEtAl2026",
-        "authors": [
-          "Fabrizio Dell’Acqua",
-          "Edward McFowland III",
-          "Ethan Mollick",
-          "Hila Lifshitz",
-          "Katherine C. Kellogg",
-          "Saran Rajendran",
-          "Lisa Krayer",
-          "François Candelon",
-          "Karim R. Lakhani"
-        ],
-        "year": 2026,
-        "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality",
-        "venue": "Organization Science",
-        "details": "37 (2): 403–423",
-        "doi": "10.1287/orsc.2025.21838",
-        "url": "https://doi.org/10.1287/orsc.2025.21838",
-        "fulltext_url": "https://www.hbs.edu/ris/Publication%20Files/dell-acqua-et-al-2026-navigating-the-jagged-technological-frontier_5c589c8c-fbb5-458f-b285-c944746cd717.pdf",
-        "read_scope": "Published abstract, methods PDFpp5–6 and selected discussion passages PDFpp16–18.",
-        "citation": "Dell’Acqua, Fabrizio, Edward McFowland III, Ethan Mollick, Hila Lifshitz, Katherine C. Kellogg, Saran Rajendran, Lisa Krayer, François Candelon, and Karim R. Lakhani. 2026. “Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality.” Organization Science 37 (2): 403–423. https://doi.org/10.1287/orsc.2025.21838.",
-        "chicago": "Dell’Acqua, Fabrizio, Edward McFowland III, Ethan Mollick, Hila Lifshitz, Katherine C. Kellogg, Saran Rajendran, Lisa Krayer, François Candelon, and Karim R. Lakhani. 2026. “Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality.” Organization Science 37 (2): 403–423. https://doi.org/10.1287/orsc.2025.21838.",
-        "notes": "Use2026published version rather than2023workingpaper; DOIcontains2025but article year2026."
-      }
+      "text": "Sudhir Varma, Richard Simon. 2006. Bias in error estimation when using cross-validation for model selection. BMC Bioinformatics 7: 91. https://doi.org/10.1186/1471-2105-7-91"
     }
   ]
 }

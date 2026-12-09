@@ -1,79 +1,30 @@
-"""Freeze the short paper's prose, exhibits and numbered reference mapping."""
-import json,re
+#!/usr/bin/env python3
+"""Render the frozen manuscript JSON as readable Markdown."""
+import json
 from pathlib import Path
-R=Path(__file__).resolve().parents[2]
-old={x['key']:x for x in json.loads((R/'research/pilot-report-2026-12-07/contributions/references.json').read_text())}
-new={x['key']:x for x in json.loads((R/'research/final-submission-2026-12-08/references-methods.json').read_text())['references']}
-refs={**old,**new}
-keys=['Heller2021','Nielsen2021','OchoaWorsley2016','SchneiderEtAl2022','RiskoGilbert2016','LeCessieVanHouwelingen1992','SaebEtAl2017','VarmaSimon2006','CawleyTalbot2010','SaitoRehmsmeier2015','HuEtAl2025','VabalasEtAl2019','ClarkFoxTree2002','DellAcquaEtAl2026']
-for k in keys:assert k in refs,k
-p=lambda text:{'type':'paragraph','text':text}
-paper={
-'title':'AI Assistance in Mock Interviews: A Multimodal Pilot',
-'short_title':'AI Assistance in Mock Interviews',
-'authors':[],
-'affiliation':'',
-'author_status':'Individual author names and order have not yet been supplied; omit the byline rather than invent one.',
-'abstract':"We examined whether ordinary camera and microphone recordings can support analysis of externally assisted answering. Seven participants, three assigned AI assistance and four unassisted, answered twelve mock-interview questions and reported their activities during replay. A 20-field descriptive core qualified in 90.2% of selected five-second windows. Assisted participants reported more wording and less working-out, but no mode contrast survived multiple-testing correction. Language differences reversed by question family, and gaze differences had plausible contextual alternatives. Automatic mode recognition was weak. Two-stage and sparse direct models each classified five of seven participants correctly, with different errors. The pilot establishes extraction feasibility and identifies measurement and modeling problems that a larger study must resolve.",
-'keywords':'Multimodal learning analytics; interaction analysis; AI assistance; participant-held-out validation',
-'sections':[
-{'heading':'1 Introduction and research questions','blocks':[
-p("An interview answer can combine a respondent's own work with external support. If the answer is used to judge that person's ability, understanding how it was produced matters. Our long-term motivation is to investigate observable evidence of undisclosed assistance. We first need to establish which signals are measurable and whether their interpretation survives basic contextual checks."),
-p("We studied a self-guided mock interview using video, audio and participant replay reports. RQ1 asks which measurements are available under explicit quality rules. RQ2 asks whether reported activity and measured behavior differ across assigned conditions. RQ3 asks whether compact models can recognize reported modes and predict a new participant's condition, either through mode scores or directly from behavior. Our target is assigned condition: we did not authenticate when participants saw or used particular AI suggestions."),
-p("Our working hypothesis is that external support may change the balance between constructing an answer and formulating it. Reported modes might provide an interpretable intermediate representation. We have no preregistered or dated pre-data hypothesis record, so these expectations organize exploratory analysis rather than confirmatory tests.")
-]},
-{'heading':'2 Background and analytical rationale','blocks':[
-p("Heller analyzes public displays of thinking through embodied conduct; Nielsen examines how talk and note-taking overlap, stop and resume [1,2]. These studies motivate gaze, posture, speech and intermittency measurements, while requiring interpretation in sequence and context. They do not validate our six report categories or make a pause a direct measure of thought. Our current work is IA-informed measurement design; detailed interaction-analytic episode studies remain unfinished."),
-p("MMLA motivates combining synchronized sensory streams, while EZ-MMLA demonstrates accessible tools and their measurement limits [3,4]. We therefore use feature-level fusion: align interpretable speech, lexical and visual descriptors, retain validity masks, and standardize within training folds. This custom offline pipeline is not an unchanged EZ-MMLA deployment. Speech-disfluency research makes pauses and lexical candidates worth inspecting, without giving them a single cause [13]. Cognitive offloading and task-dependent AI-work results motivate a redistribution hypothesis, rather than equating assistance with less thinking [5,14]."),
-p("The classifier choice follows the sample size. Each outer fold has six training participants. We use L2-regularized logistic models, drawing on ridge logistic regression's coefficient-shrinkage rationale [6], rather than fitting a new deep condition classifier. The extractors themselves include pretrained neural models. Independent sigmoid outputs allow overlapping activities; a mutually exclusive softmax would impose a different target. Summarizing score sequences preserves limited temporal variation without fitting a high-capacity sequence model."),
-p("Validation must match prediction for a new person. Saeb et al. show how record-wise splits can exploit person identity [7]. We hold out entire participants and repeat preprocessing, selection and tuning inside the training data, following nested-validation work [8,12]. These precautions do not undo earlier feature development or repeated inspection of this cohort, a remaining model-selection concern [9]. We report class-specific errors and precision/recall because overall accuracy can conceal rare-class failures [10].")
-]},
-{'heading':'3 Methods','blocks':[
-p("Seven participant IDs appear in the corpus: three researcher-assigned to Cluely assistance and four assigned no external assistance. Each completed the same twelve questions in fixed order: three case, three estimation, three logic and three behavioral questions. Both groups could write notes. The app presented prompts, recorded camera/microphone data and offered replay annotation. A final reading-and-paraphrasing task followed the interview. There are 84 interview responses totaling 127.43 media minutes, within 105 movies including practice and device checks. External randomization is undocumented."),
-p("Participants could mark taking in information, remembering, working out an answer, choosing wording, following existing wording and mixed activity. Reports could overlap; custom and uncertainty categories were also available. The editor capped each interval at ten seconds. Reviewed-time coverage reached 96.31%, but 678 of 827 intervals lasted at least 9.9 seconds. Annotation delays varied from seconds to days. Coverage therefore does not establish accurate boundaries or shared category meanings."),
-p("The offline pipeline uses Silero voice-activity detection, Praat/Parselmouth acoustics, timed faster-whisper ASR, lexical rules, MediaPipe descriptors and OpenFace 3.0 gaze estimates [11]. Five-second features require feature-specific visibility or opportunity. Missing measurements remain missing. Of 79 numeric fields, 64 have behavioral observations, 13 lack qualified measurements and two are quality diagnostics. The original models use eighteen pause, lexical and head/gaze inputs. A separate 20-field core describes availability. Camera-relative gaze has no calibrated screen target or cohort-specific angular-accuracy reference."),
-p("Stage 1 fits six independent L2 sigmoid models to soft reported-occupancy targets, with C = 1. A window needs four of five seconds of known report exposure. Of 1,487 full interview windows, 1,423 from 82 recordings enter mode fitting; the other 64 are excluded, not treated as negative. Each recording contributes total weight one. Stage 2 uses each mode sequence's mean, standard deviation and mean adjacent absolute change, yielding eighteen descriptors. A second L2 logistic model (C = 1) predicts condition. Nested participant cross-fitting keeps held-out reports out of their mode generator."),
-p("Direct models aggregate qualified windows within responses and responses within people. We compare all eighteen inputs with training-fold selection of one to three. A nested variant chooses k in {1,2,3} and C in {0.01,0.1,1}; imputation and scaling also exclude the held-out person. A later automatic prompt-region mask retains 1,410 selected-response windows. It is a source-scope sensitivity analysis, not verified diarization. Descriptive group means weight participants equally. Exact label permutations enumerate all 35 assignments of three of seven people; these are exploratory exchangeability references, not causal randomization tests. We apply separate multiple-testing corrections to reported-mode and raw-feature comparisons.")
-]},
-{'heading':'4 Preliminary results','blocks':[
-p("RQ1: extraction is feasible, selectively. Twenty fields jointly qualify in 1,272 of 1,410 selected windows (90.2%). This establishes availability under our rules, not 90.2% measurement accuracy. The original eighteen model inputs are jointly complete in only 76.2% of selected windows. Conditional body/hand measures have fewer opportunities. Pupil response, target-specific gaze and several semantic onsets remain unavailable."),
-{'type':'table','id':'behavior','caption':'Table 1. Descriptive equal-participant means. A = assigned assisted (n = 3); U = unassisted (n = 4). Reported shares use six-protocol-reported time, not all video time. No corrected effect is established.','columns':['Measure and unit','A','U'],'rows':[
-['Choosing wording, reported %','30.73','10.82'],['Working out, reported %','12.97','34.28'],['Interview gaze pitch, degrees','+1.96','-1.65'],['Conditional candidates / 1,000 tokens, Fermi','10.76','1.53'],['Conditional candidates / 1,000 tokens, case','5.76','8.61']]},
-p("RQ2: the largest reported shifts are +19.91 percentage points for wording and -21.31 for working-out (Table 1). No mode contrast survives six-mode correction; wording BH q = .3429. P01, assigned unassisted, nevertheless reports the most following-existing-wording time (54.11%); this label does not uniquely identify the assigned-assisted group. The original conditional-count descriptor in selected windows and gaze pitch completely separate the observed group ranks, yet single-feature held-out classifiers reach only 5/7 and 4/7. This count descriptor differs from Table 1's task-specific token rates. Rank separation is not prediction accuracy, and no raw-feature comparison survives its correction."),
-p("Context challenges a general behavioral signature. Conditional-language ordering reverses between estimation/logic and case/behavioral questions. The 3.61-degree interview gaze gap also has a 1.68-degree counterpart in the final task. The between-group contrast in interview-minus-final change is +1.93 degrees; omitting P05 changes that contrast to -0.10 degrees. We retain P05. This sensitivity concerns the change contrast, not the raw interview gap, and does not identify a psychological mechanism."),
-{'type':'table','id':'models','caption':'Table 2. Leave-one-participant-out condition decisions at cutoff .5. These are seven people, not independent windows. Full and selected-response scopes differ.','columns':['Model and scope','Correct','A found','U correct'],'rows':[
-['Always predict U','4/7','0/3','4/4'],['Predicted modes, full','5/7','1/3','4/4'],['Direct 18, selected','1/7','0/3','1/4'],['Sparse nested, full','3/7','0/3','3/4'],['Sparse nested, selected','5/7','2/3','3/4']]},
-p("RQ3: mode recognition is weak. Lowering only the prediction cutoff from .5 to .3 raises taking-in recall from 6.9% to 39.2%, with 37.1% precision at .3; remembering recall stays zero. All six modes have worse cross-entropy than training-frequency priors. Stage 2 still uses continuous scores. Both two-stage and sparse selected-response routes classify 5/7 correctly, but find different assisted participants (Table 2). The all-eighteen direct model fits all six training people in every fold but generalizes poorly. Sparsity improves full-window results from 1/7 to 3/7; its best 5/7 result uses selected-response windows. Neither 5/7 result establishes a validated detector.")
-]},
-{'heading':'5 Discussion and future work','blocks':[
-p("The results change what the detection goal requires. More reported wording is compatible with adapting external material, but the unassisted following case prevents a simple label-to-AI interpretation. Task reversals and the final-task gaze contrast show why a visually plausible cue needs contextual checks. Weak mode recognition also means that a successful condition decision cannot validate the intermediate scores as cognitive modes. We have not demonstrated a benefit from inserting that representation."),
-p("The next iteration should connect transcripts, visible conduct and reports in synchronized IA cases, especially where they disagree. Record actual suggestion exposure and uptake, register screen geometry, counterbalance task order and collect a within-person comparison where feasible. Independently review the 117 lexical candidates and sample non-events to estimate missed events. Then freeze a compact model and test new participants. Pupil response needs validated diameter measurements and lighting/baseline controls. Other researchers can reuse the extraction/qualification code, inspect the real seven-person example and adapt the reference checks to their own tasks; the current thresholds should not be transferred as validated settings.")
-]},
-{'heading':'6 Limitations','blocks':[
-p("Seven people in one condition each cannot establish broad generalization or causal effects. More windows do not increase that independent sample. Fixed item order mixes task with practice and fatigue; repeated cohort inspection limits the evaluation. ASR, gaze, lexical-event accuracy and independent report coding remain unvalidated, and answer quality was not scored. The final task is neither a pretreatment nor calibrated gaze baseline. The app included a consent gate, but recruitment, demographic and formal ethical-review details were not established in the available records. Assigned condition remains different from verified use.")
-]},
-{'heading':'7 Conclusion','blocks':[
-p("This pilot delivers an implemented multimodal pipeline and a more specific account of its limits. Substantial features are computable, reported activity and measured behavior yield contextual hypotheses, and the two modeling routes expose a weak recognition step. These findings support a better-controlled follow-up study, while reliable detection of actual AI use remains unestablished.")
-]}
-],
-'references':[]}
-for i,key in enumerate(keys,1):
- x=refs[key]
- # Keep complete titles and persistent primary identifiers in a compact ACM-style list.
- authors=x['authors'];names=', '.join(authors) if len(authors)<=3 else authors[0]+' et al.'
- link='https://doi.org/'+x['doi'] if x.get('doi') else x['url']
- paper['references'].append({'number':i,'key':key,'text':f"{names.rstrip('.')}. {x['year']}. {x['title']}. {x['venue']} {x['details']}. {link}",'url':link,'full_record':x})
-out=R/'research/final-submission-2026-12-08';out.mkdir(exist_ok=True,parents=True)
-(out/'manuscript.json').write_text(json.dumps(paper,ensure_ascii=False,indent=2)+'\n')
-lines=['# '+paper['title'],'','## Abstract',paper['abstract'],'']
-for section in paper['sections']:
- lines+=['## '+section['heading'],'']
- for b in section['blocks']:
-  if b['type']=='paragraph':lines+=[b['text'],'']
-  else:
-   lines += [b['caption'],'','| '+' | '.join(b['columns'])+' |','| '+' | '.join(['---']*len(b['columns']))+' |']
-   lines += ['| '+' | '.join(row)+' |' for row in b['rows']]+['']
-lines+=['## References','']+[f"[{x['number']}] {x['text']}"for x in paper['references']]
-(out/'manuscript.md').write_text('\n'.join(lines)+'\n')
-body=' '.join([paper['abstract']]+[b.get('text','')for s in paper['sections']for b in s['blocks']])
-print(json.dumps({'body_words':len(re.findall(r"\b[\w]+(?:[’'-][\w]+)*\b",body)),'reference_words':sum(len(x['text'].split())for x in paper['references']),'references':len(keys),'tables':2}))
+
+root = Path(__file__).resolve().parent
+paper = json.loads((root / "manuscript.json").read_text())
+
+lines = ["# " + paper["title"], "", "## Authors", ", ".join(paper["authors"]), "", "## Abstract", paper["abstract"], ""]
+if paper.get("keywords"):
+    lines += ["**Author Keywords:** " + paper["keywords"], ""]
+
+for section in paper["sections"]:
+    lines += ["## " + section["heading"], ""]
+    for block in section["blocks"]:
+        if block["type"] == "paragraph":
+            lines += [block["text"], ""]
+        elif block["type"] == "table":
+            lines += [
+                "| " + " | ".join(block["columns"]) + " |",
+                "| " + " | ".join(["---"] * len(block["columns"])) + " |",
+            ]
+            lines += ["| " + " | ".join(row) + " |" for row in block["rows"]]
+            lines += ["", block["caption"], ""]
+
+lines += ["## References", ""]
+for reference in paper["references"]:
+    lines += [f"[{reference['number']}] {reference['text']}"]
+
+(root / "manuscript.md").write_text("\n".join(lines) + "\n")

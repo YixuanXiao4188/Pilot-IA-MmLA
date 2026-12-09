@@ -30,12 +30,12 @@ spacing and margins. It maps only Linux Libertine O and Linux Biolinum O to
 their G variants to match the available fonts; no font-size compression was
 used. Sample authors, instructions and publication metadata were removed.
 
-The final paper is five Letter pages including fourteen references and two
+The final paper is four Letter pages including fourteen references and two
 editable tables. `layout-verification.json` identifies the exact rendered
 files. `paper-evidence-review.json` records the independent claim review and
 the wording repairs made after it. These checks do not validate the underlying
 video measurements or establish model generalization.
 
-Author names and order were not provided at preparation time, so the byline
-was omitted. Recruitment, demographic and formal ethical-review details also
+The paper lists Joey Shao, Joseph Zhao, Luke de Souza, and Yixuan Xiao.
+Recruitment, demographic and formal ethical-review details also
 remain unavailable; the paper states these limits rather than inventing them.
