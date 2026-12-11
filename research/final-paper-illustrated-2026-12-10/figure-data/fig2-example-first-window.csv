@@ -1,0 +1,2 @@
+participant_alias,question_id,start_s,end_s,vad_speech_fraction,internal_pause_fraction,gaze_pitch_deg,known_report_seconds,reported_occupancy_working-out,heldout_score_taking-in,heldout_score_working-out,source_audio_valid_fraction,gaze_valid_fraction
+P01,case-01,0.0,5.0,0.0,0.0,-1.389267733512523,5.0,1.0,0.3959093889860565,0.0887552030474724,0.9585625,1.0

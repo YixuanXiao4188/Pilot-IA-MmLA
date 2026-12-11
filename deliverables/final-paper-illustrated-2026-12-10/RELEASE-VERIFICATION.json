@@ -1,0 +1,276 @@
+{
+  "page_count": 5,
+  "visually_reviewed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "reference_pages_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "reference_sha256": "b6b9c475cf130cb3973547e0d6c72fb1967c9ed171b9ead5fc9087c04fcb4217",
+  "manuscript_sha256": "728d3f99f7ac5670d57544b7e6a8f883efe80b4b1dc9da676548759f413390ab",
+  "docx_sha256": "93b33228157b447fe12945e91da737116bc37d173135b0921ab1f6c107a0b162",
+  "pdf_sha256": "6adf4b08ed1dbb8b337b833323063d7b5ce65cdf205050280a02ca83c2f254fe",
+  "builder_sha256": "8a1d88db70b5d00a31740d9edf7704b62924712b9dd10c90e8da8ccc51af7495",
+  "figure_assets": [
+    {
+      "path": "research/final-paper-illustrated-2026-12-10/figures/fig1-study-pipeline.png",
+      "sha256": "fb2569ecd3c383e8c6a8b7bd0eba956af24805c9909874984ba868bc52d91c94",
+      "span": "full",
+      "display_inches": [
+        7.0,
+        2.3
+      ],
+      "pixels": [
+        2100,
+        690
+      ],
+      "part": "word/media/study-figure-1.png"
+    },
+    {
+      "path": "research/final-paper-illustrated-2026-12-10/figures/fig2-real-recording-excerpt.png",
+      "sha256": "826ebbe4bd49e31d7fbbb96f78004d6440a4094024743247e476c3557180e0e7",
+      "span": "full",
+      "display_inches": [
+        7.0,
+        2.5
+      ],
+      "pixels": [
+        2100,
+        750
+      ],
+      "part": "word/media/study-figure-2.png"
+    },
+    {
+      "path": "research/final-paper-illustrated-2026-12-10/figures/fig3-participant-patterns.png",
+      "sha256": "3c8378b3fe21c3946d56bebd16c458fc273f032b2ed0622ce7bb637f2d1d6ea7",
+      "span": "full",
+      "display_inches": [
+        7.0,
+        2.0
+      ],
+      "pixels": [
+        2100,
+        600
+      ],
+      "part": "word/media/study-figure-3.png"
+    }
+  ],
+  "section_count": 8,
+  "sections": [
+    {
+      "size": {
+        "w": "12240",
+        "h": "15840",
+        "code": "1"
+      },
+      "margins": {
+        "top": "1224",
+        "right": "1080",
+        "bottom": "1440",
+        "left": "1080",
+        "header": "720",
+        "footer": "720",
+        "gutter": "0"
+      },
+      "columns": {
+        "space": "720"
+      }
+    },
+    {
+      "size": {
+        "w": "12240",
+        "h": "15840",
+        "code": "1"
+      },
+      "margins": {
+        "top": "1224",
+        "right": "1080",
+        "bottom": "1440",
+        "left": "1080",
+        "header": "720",
+        "footer": "720",
+        "gutter": "0"
+      },
+      "columns": {
+        "num": "2",
+        "space": "432"
+      }
+    },
+    {
+      "size": {
+        "w": "12240",
+        "h": "15840",
+        "code": "1"
+      },
+      "margins": {
+        "top": "1224",
+        "right": "1080",
+        "bottom": "1440",
+        "left": "1080",
+        "header": "720",
+        "footer": "720",
+        "gutter": "0"
+      },
+      "columns": {
+        "space": "432"
+      }
+    },
+    {
+      "size": {
+        "w": "12240",
+        "h": "15840",
+        "code": "1"
+      },
+      "margins": {
+        "top": "1224",
+        "right": "1080",
+        "bottom": "1440",
+        "left": "1080",
+        "header": "720",
+        "footer": "720",
+        "gutter": "0"
+      },
+      "columns": {
+        "num": "2",
+        "space": "432"
+      }
+    },
+    {
+      "size": {
+        "w": "12240",
+        "h": "15840",
+        "code": "1"
+      },
+      "margins": {
+        "top": "1224",
+        "right": "1080",
+        "bottom": "1440",
+        "left": "1080",
+        "header": "720",
+        "footer": "720",
+        "gutter": "0"
+      },
+      "columns": {
+        "space": "432"
+      }
+    },
+    {
+      "size": {
+        "w": "12240",
+        "h": "15840",
+        "code": "1"
+      },
+      "margins": {
+        "top": "1224",
+        "right": "1080",
+        "bottom": "1440",
+        "left": "1080",
+        "header": "720",
+        "footer": "720",
+        "gutter": "0"
+      },
+      "columns": {
+        "num": "2",
+        "space": "432"
+      }
+    },
+    {
+      "size": {
+        "w": "12240",
+        "h": "15840",
+        "code": "1"
+      },
+      "margins": {
+        "top": "1224",
+        "right": "1080",
+        "bottom": "1440",
+        "left": "1080",
+        "header": "720",
+        "footer": "720",
+        "gutter": "0"
+      },
+      "columns": {
+        "space": "432"
+      }
+    },
+    {
+      "size": {
+        "w": "12240",
+        "h": "15840",
+        "code": "1"
+      },
+      "margins": {
+        "top": "1224",
+        "right": "1080",
+        "bottom": "1440",
+        "left": "1080",
+        "header": "720",
+        "footer": "720",
+        "gutter": "0"
+      },
+      "columns": {
+        "num": "2",
+        "space": "432"
+      }
+    }
+  ],
+  "native_tables": 2,
+  "inline_figures": 3,
+  "floating_anchors": 0,
+  "sample_fields": 0,
+  "native_references": 14,
+  "active_reference_links": 14,
+  "pdf_font_sizes_by_character_count": {
+    "18.0": 52,
+    "12.0": 73,
+    "9.0": 1716,
+    "10.0": 17723
+  },
+  "pdf_fonts": [
+    "/BAAAAA+LiberationSans-Bold",
+    "/CAAAAA+LiberationSerif-Bold",
+    "/DAAAAA+LiberationSerif",
+    "/EAAAAA+LiberationSans-Bold",
+    "/FAAAAA+LiberationSerif",
+    "/GAAAAA+LiberationSerif-Bold",
+    "/HAAAAA+LiberationSerif-Bold",
+    "/IAAAAA+LiberationSerif"
+  ],
+  "preserve_only_part_count": 14,
+  "preserve_only_bytes_unchanged": true,
+  "source_template_unchanged": true,
+  "delivery_pdf_matches_exact_reviewed_render": true,
+  "template_fidelity_diff": ".local-data/illustrated-paper-2026-12-10/template-fidelity-final-1",
+  "delivery_render": ".local-data/illustrated-paper-2026-12-10/final-public-render",
+  "no_font_or_margin_compression": true,
+  "root_substantive_review_required": false,
+  "unchanged_pages_verified_by_png_byte_equality": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "changed_pages_visually_reviewed": [
+    5
+  ],
+  "last_authorized_revision": "Removed obsolete access-controlled parenthesis after root verified repository is public. No other prose, figures, style or geometry changed.",
+  "previous_full_fidelity_review": ".local-data/illustrated-paper-2026-12-10/template-fidelity-final-1",
+  "root_review": {
+    "all_five_pages_visually_checked": true,
+    "new_reader_argument_review": "passed",
+    "real_example_numeric_cells_independently_verified": 160,
+    "new_model_training": false,
+    "repository_visibility_verified": "public",
+    "faculty_github_permission": "read"
+  },
+  "code_example_zip_sha256": "bb6aa4c73fddb5c7532321862d2563dc22fa43c7d986220c6de4164adf29fa5c",
+  "base_manuscript_commit": "fcf300040946a639c0f2bee36aad875a619119bb"
+}

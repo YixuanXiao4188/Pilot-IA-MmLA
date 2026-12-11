@@ -1,0 +1,4 @@
+participant_alias,question_id,reported_mode,start_s,end_s
+P01,case-01,working-out,0.0,6
+P01,case-01,wording,6,16
+P01,case-01,following,16,50.0

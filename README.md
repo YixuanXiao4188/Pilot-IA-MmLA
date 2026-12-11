@@ -1,18 +1,18 @@
 # Interview Pilot
 
-## Final course submission, 8 December 2026
+## Final course submission, 10 December 2026
 
-Start with the [final-submission folder](final-submission/): the four-page paper
-(PDF and editable Word), real example data, a runnable descriptive demo, and
-links to the extraction/modeling code and frozen results. The longer working
-report below is a supplement. The short paper connects each research question
-to its findings and explains the literature behind the model and validation
-choices. Faculty access status is recorded with the submission materials;
-a private-repository link alone does not grant access.
+Start with the [final-submission folder](final-submission/): a matching five-page
+Word/PDF paper in the supplied SIGCHI template, three explanatory figures, real
+example data and a runnable code bundle. The paper shows the actual study flow,
+a 50-second aligned recording example and all seven participant summaries.
+[Paper/figure source and data](research/final-paper-illustrated-2026-12-10/)
+are included for inspection and reuse. The longer working report is a supplement.
+The repository is public as verified 10 December 2026.
 
 ## Current pilot results, 7 December 2026
 
-The completed pilot contains **seven participants** (three assigned assisted, four unassisted), **84 interview responses**, and 105 source movies including practice, final reading/paraphrase and device checks. The implemented research layer declares 79 numeric fields: **64 observed behavioral fields, 13 unavailable fields and two quality diagnostics**. A 20-field descriptive core is jointly qualified in 1,272 of 1,410 selected-response windows (90.2%). These coverage results establish computability; independent event and gaze-angle accuracy remain unverified.
+The completed pilot contains **seven participants** (three assigned assisted, four unassisted), **84 interview responses**, and 105 source movies including practice, final reading/paraphrase and device checks. The implemented research layer declares 79 numeric fields: **64 observed behavioral fields, 13 unavailable fields and two quality diagnostics**. A 20-field descriptive core is jointly qualified in 1, 272 of 1, 410 selected-response windows (90.2%). These coverage results establish computability; independent event and gaze-angle accuracy remain unverified.
 
 - [Academic report, editable Word](deliverables/pilot-report-2026-12-07/AI-Assistance-Mock-Interview-Pilot-Report.docx): methods, actual results, all 79 fields, missing information, hypotheses and limitations.
 - [Google Slides, current online presentation](https://docs.google.com/presentation/d/1tRr_xpWn24j1PsNWF_5CIHJBB08hyJuqoMea5nKFSS4/edit?usp=drivesdk): the native online version of the 20-slide, four-speaker talk.

@@ -1,41 +1,42 @@
-AI ASSISTANCE IN MOCK INTERVIEWS — FINAL PROJECT SUBMISSION
-Prepared 8 December 2026
+AI ASSISTANCE IN MOCK INTERVIEWS — FINAL SUBMISSION
+Illustrated revision, 10 December 2026
 
 READ FIRST
-FINAL-PAPER.pdf is the primary four-page paper, including references.
-FINAL-PAPER.docx is the matching editable version.
+FINAL-PAPER.pdf: the five-page final paper, including references.
+FINAL-PAPER.docx: matching editable Word source using the supplied SIGCHI format.
 
-The paper includes motivation and research questions, theoretical and
-computational background, data collection and analysis methods, exploratory
-hypotheses, preliminary results, discussion/future work, limitations and a
-conclusion. It explains the regularized models and participant-level validation
-choices. Results concern assigned condition, not authenticated AI uptake.
+The paper now shows:
+1. A visual schematic of questions, recording, replay and the two ML routes.
+2. An actual 50-second response with aligned features, reports and held-out scores.
+3. All seven participants' wording, working-out and estimated gaze-pitch patterns.
 
-CODE AND EXAMPLE DATA
-CODE-AND-EXAMPLE.zip contains the source code, frozen numeric analyses and real
-seven-participant derived-data example. Start with the README inside the ZIP.
-After extraction, run with Python 3.9+ (standard library only):
+CODE AND REAL EXAMPLE DATA
+CODE-AND-EXAMPLE.zip contains code, frozen analyses, the three editable figures,
+source data and build instructions. Start with its README. After extraction:
 
   python3 final-submission/example-data/demo.py
 
-The demo prints eighteen equal-participant feature comparisons; it does not
-train a model or create a new test set. Full video re-extraction requires the
-private recordings and pretrained dependencies, which are not distributed.
-The separate real-data-example.csv is the same real derived example.
+The demo requires Python 3.9+ and only the standard library. It prints eighteen
+feature comparisons. The new ten-row recording example is under
+research/final-paper-illustrated-2026-12-10/figure-data/ inside the ZIP.
+The separate real-data-example.csv contains seven real participant summaries.
+The reports are retrospective references; the model scores are uncalibrated.
+These existing participants are not a new test set.
 
 SUPPLEMENTS
-PRESENTATION-20-SLIDES.pptx is the prior presentation. Its notes contain only
-the exact spoken script. SUPPLEMENT-DETAILED-REPORT.docx is the longer working
-report with feature inventory and supporting tables, not the primary paper.
+PRESENTATION-20-SLIDES.pptx contains the earlier presentation and exact spoken
+notes. SUPPLEMENT-DETAILED-REPORT.docx is a longer inventory/evidence report.
+Neither replaces the primary five-page paper.
 
-Native online slides:
-https://docs.google.com/presentation/d/1tRr_xpWn24j1PsNWF_5CIHJBB08hyJuqoMea5nKFSS4/edit
+PUBLIC SUBMISSION FOLDER
+https://github.com/YixuanXiao4188/Pilot-IA-MmLA/tree/main/final-submission
 
-Repository (private; authorized GitHub access required):
-https://github.com/YixuanXiao4188/Pilot-IA-MmLA
+The GitHub repository is public as verified 10 December 2026. The Drive files
+have faculty reader permission, while folder-level permission is unconfirmed.
 
-OPEN INFORMATION
-Authors: Joey Shao, Joseph Zhao, Luke de Souza, and Yixuan Xiao.
-Recruitment/demographic and formal ethical-review details were not established
-by available records. Measurement accuracy, independent coding and actual
-suggestion exposure/uptake remain unvalidated. The paper states these limits.
+AUTHORS AND LIMITS
+Joey Shao, Joseph Zhao, Luke de Souza, Yixuan Xiao; Northwestern University.
+Seven participants, 3 assigned assisted and4 assigned unassisted. The target
+is assignment, not authenticated AI use. Raw recordings/transcripts/identity
+maps and pretrained weights are excluded. See the paper for measurement,
+reference-quality, study-design and generalization limits.

@@ -1,0 +1,245 @@
+{
+  "purpose": "Source-backed scientific illustrations; no extraction, model fitting, selection experiment or validation rerun",
+  "created_date": "2026-12-10",
+  "png_dpi": 300,
+  "svg_text_editable": true,
+  "privacy": "Only repository aliases, question aliases, relative elapsed seconds and derived numeric measurements. No faces,audio,transcript,original response/source identifiers or local source paths copied into figure data.",
+  "figures": {
+    "fig1-study-pipeline": {
+      "caption": "Study protocol and two analysis routes (schematic). Seven participants were assigned one condition each and completed twelve fixed mock-interview questions, followed by reading/paraphrasing. Camera/microphone recordings and retrospective replay reports are separate evidence sources. Reports provide Stage1 training references; a held-out participant's reports do not enter its score generator. The mode route uses six model-score sequences summarized by mean, standard deviation and adjacent absolute change; the direct route uses eighteen behavioral inputs, optionally selecting one to three within training folds. Both predict participant-level assigned condition under participant holdout; actual AI exposure/uptake is unverified.",
+      "size_inches": [
+        7,
+        2.3
+      ],
+      "kind": "source-faithful schematic; exact public case-01 prompt; generic screen layout/person/microphone icons; no participant image or measured trajectory simulated",
+      "sources": [
+        {
+          "path": "research/pilot-report-readiness-2026-12-07/ia-design/protocol-audit.md",
+          "sha256": "e3ccd8dbe2ff2e67c1b8e396125703954837de5a2de5015a0c0c2f7f827f9a3c",
+          "bytes": 12284
+        },
+        {
+          "path": "research/pilot-report-2026-12-07/contributions/numeric-manifest.json",
+          "sha256": "99a0e39a91739c5f03c829382cdb445de51f4b8fc212bcc8a7c4a265a98a9bb5",
+          "bytes": 120568
+        },
+        {
+          "path": "Sources/InterviewPilot/Resources/questions.json",
+          "sha256": "6ba0c5bb1b610fc2e9587afaf6b2e7d3fb77dd6c77dfa7e3acf3cc4316106e33",
+          "bytes": 10465
+        },
+        {
+          "path": "Sources/InterviewPilot/AnnotationEditor.swift",
+          "sha256": "1a3861585b31dc60d2a1c7429a3c537f630fffabfecf480eba659739cd388146",
+          "bytes": 14621
+        },
+        {
+          "path": "Sources/InterviewPilot/InterviewPilotApp.swift",
+          "sha256": "c93191ff29a66eee9c2ee85b3b43745413125b84079cb78f277bfa6856e8848f",
+          "bytes": 23063
+        }
+      ],
+      "public_question_prompt_verbatim": "A local ice cream shop wants to increase its revenue during the winter months. What are three practical ways it could do so?"
+    },
+    "fig2-real-recording-excerpt": {
+      "caption": "A real, deterministically selected recording excerpt: the lowest participant alias's first protocol response with at least 45 contiguous qualified seconds (P01, first case question, 0–50 s). It was not selected for successful prediction and is not claimed representative. The upper traces are five-second VAD speech fraction, internal bounded-pause fraction and camera-relative gaze pitch; pause is not all silence and is not the complement of speech. The middle bands show all six replay-report tracks at their recorded boundaries, merging adjacent same-mode selections only for display; empty gray tracks mean no substantive report of that mode during known time, not missing data or psychological absence. The lower heatmap shows the six continuous participant-held-out scores (trained without P01), not calibrated probabilities. All ten displayed windows meet the shown audio/gaze/report eligibility rules; no unqualified window is substituted with zero. Reports are retrospective accounts, not independent cognitive ground truth.",
+      "size_inches": [
+        7,
+        2.5
+      ],
+      "sources": [
+        {
+          "path": "reproducibility/cohort-seven-person-2026-12-07/features/all_source_windows.jsonl.gz",
+          "sha256": "981ff907370197296872bc50afe2c0b5e9c23f8047b48046c2e585bcc601d76a",
+          "bytes": 1019433
+        },
+        {
+          "path": "reproducibility/cohort-seven-person-2026-12-07/models/labels/temporal_all_source_windows.jsonl.gz",
+          "sha256": "28410ddb705a45ae37f765db88aac387e1d4aa70038a726086bb0971ea8ed2e0",
+          "bytes": 554432
+        },
+        {
+          "path": "reproducibility/cohort-seven-person-2026-12-07/models/recording_probability_sequences.jsonl.gz",
+          "sha256": "693ba471f13b752dfdfdc0abe162beec90ed3a93034366d21a85741b880bb36a",
+          "bytes": 315603
+        }
+      ],
+      "selection_rule": "Lowest alias, protocol question order, earliest contiguous >=45-second run satisfying finite qualified pause/gaze, >=80% valid audio, assessable six-mode reports and finite participant-held-out scores; show at most60seconds. Target values/prediction success never rank candidates.",
+      "selected": {
+        "participant_alias": "P01",
+        "question_id": "case-01",
+        "start_s": 0.0,
+        "end_s": 50.0,
+        "recording_duration_s": 50.7885,
+        "windows": 10,
+        "training_participant_aliases": [
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P06",
+          "P07"
+        ],
+        "held_out_alias": "P01",
+        "all_windows_qualified": true,
+        "all_known_report_seconds": [
+          5.0,
+          5.0,
+          5.0,
+          5.0,
+          5.0,
+          5.0,
+          5.0,
+          5.0,
+          5.0,
+          5.0
+        ],
+        "report_interval_unions": {
+          "taking-in": [],
+          "remembering": [],
+          "working-out": [
+            [
+              0.0,
+              6
+            ]
+          ],
+          "wording": [
+            [
+              6,
+              16
+            ]
+          ],
+          "following": [
+            [
+              16,
+              50.0
+            ]
+          ],
+          "mixed": []
+        }
+      },
+      "example_first_window": {
+        "participant_alias": "P01",
+        "question_id": "case-01",
+        "start_s": 0.0,
+        "end_s": 5.0,
+        "vad_speech_fraction": 0.0,
+        "internal_pause_fraction": 0.0,
+        "gaze_pitch_deg": -1.389267733512523,
+        "known_report_seconds": 5.0,
+        "reported_occupancy_working-out": 1.0,
+        "heldout_score_taking-in": 0.3959093889860565,
+        "heldout_score_working-out": 0.0887552030474724,
+        "source_audio_valid_fraction": 0.9585625,
+        "gaze_valid_fraction": 1.0
+      },
+      "data": [
+        "figure-data/fig2-real-window-data.csv",
+        "figure-data/fig2-reported-interval-unions.csv",
+        "figure-data/fig2-example-first-window.csv"
+      ],
+      "alignment": "Exact join on original participant,response,start,end within source copies, followed by removal of source identifiers; all display times are recording-relative seconds, not wall clock.",
+      "field_semantics": {
+        "vad_speech_fraction": "source VAD speech seconds / valid source-audio seconds; explanatory context descriptor, not an additional original18 predictor",
+        "internal_pause_fraction": "fully observed internal bounded-pause overlap / valid source-audio duration; excludes unbounded leading/trailing silence",
+        "gaze_pitch_deg": "OpenFace camera-relative mean pitch in degrees; not anatomically calibrated screen position",
+        "reported_occupancy_MODE": "mode-specific report interval union / substantive known report union in the window; modes overlap",
+        "heldout_score_MODE": "saved independent sigmoid score from a Stage1 model excluding this participant; uncalibrated",
+        "source_audio_valid_fraction": "valid source-audio seconds /5; >=0.8 throughout this excerpt",
+        "gaze_valid_fraction": "valid model-gaze seconds /5",
+        "qualification_flags": "copied feature-specific eligibility flags; all shown are true, zero values remain observed zeros"
+      }
+    },
+    "fig3-participant-patterns": {
+      "caption": "Individual participants and descriptive group means. A denotes assigned AI assistance (n=3); U denotes assigned no external assistance (n=4), not authenticated use. Reported shares are each activity's interval union divided by the six-protocol-report union within a response; usable responses are averaged equally within each person, then people equally within groups. Cross-label overlap is permitted. Gaze is an uncalibrated camera-relative estimate averaged over qualified selected windows within responses, then equally over responses and people. Black bars and values beneath the groups are group means; no confidence interval or corrected group effect is claimed.",
+      "size_inches": [
+        7,
+        2.0
+      ],
+      "sources": [
+        {
+          "path": "research/feature-relatedness-2026-12-07/reported-modes/participant_mode_profiles.csv",
+          "sha256": "1bde7e1c6036448f7dfd452db424d35bd19445b88ec41ca1f359dedca84903f4",
+          "bytes": 1524
+        },
+        {
+          "path": "research/feature-relatedness-2026-12-07/redundancy/selected_person_feature_matrix.csv",
+          "sha256": "0d5f600cefd6e4983930fe37c9fc01c34cd34214891e21ac404b22b5ba441551",
+          "bytes": 3235
+        }
+      ],
+      "group_means": {
+        "wording_reported_percent": {
+          "A": 30.725747992968135,
+          "U": 10.816704866913977
+        },
+        "working_out_reported_percent": {
+          "A": 12.969866201824692,
+          "U": 34.28134948819497
+        },
+        "camera_gaze_pitch_deg": {
+          "A": 1.9586032055022364,
+          "U": -1.6521332400479343
+        }
+      },
+      "data": "figure-data/fig3-participant-patterns.csv"
+    }
+  },
+  "outputs": [
+    {
+      "path": "figures/fig1-study-pipeline.png",
+      "sha256": "fb2569ecd3c383e8c6a8b7bd0eba956af24805c9909874984ba868bc52d91c94",
+      "bytes": 194980
+    },
+    {
+      "path": "figures/fig1-study-pipeline.svg",
+      "sha256": "a7c6cd750cbef81c7c9c8d46f940bfe133a49a1e6c95b6484e45d44d835fe234",
+      "bytes": 22157
+    },
+    {
+      "path": "figures/fig2-real-recording-excerpt.png",
+      "sha256": "826ebbe4bd49e31d7fbbb96f78004d6440a4094024743247e476c3557180e0e7",
+      "bytes": 91856
+    },
+    {
+      "path": "figures/fig2-real-recording-excerpt.svg",
+      "sha256": "7c3daed039c26eecfdffa4d3da9cf529b1f117f4493e9fdb203ae7fcbdc98b4d",
+      "bytes": 29684
+    },
+    {
+      "path": "figures/fig3-participant-patterns.png",
+      "sha256": "3c8378b3fe21c3946d56bebd16c458fc273f032b2ed0622ce7bb637f2d1d6ea7",
+      "bytes": 130715
+    },
+    {
+      "path": "figures/fig3-participant-patterns.svg",
+      "sha256": "141b64ccf091cba8d73a479bb2d86c969e6a79c6121e3bfb0292d4582cbd5d99",
+      "bytes": 26249
+    },
+    {
+      "path": "figure-data/CAPTIONS.md",
+      "sha256": "09109500a517c8c08569b8f85a72a022e1e0fea2d78574d2ed823423c4b5060f",
+      "bytes": 2571
+    },
+    {
+      "path": "figure-data/fig2-example-first-window.csv",
+      "sha256": "63422204b1ad88b22531de91e39ea4bf2f70ec735ac972a02efcf596d456926d",
+      "bytes": 360
+    },
+    {
+      "path": "figure-data/fig2-real-window-data.csv",
+      "sha256": "b1c9ca79823120b2d542027dc608a91937e6ba250a7ada46a162f5bfbe9c70f4",
+      "bytes": 3126
+    },
+    {
+      "path": "figure-data/fig2-reported-interval-unions.csv",
+      "sha256": "4b286a6da9e4b9878f41fb210f9c6e6957be032cd1ab17b75a5c3c75e4e0435a",
+      "bytes": 143
+    },
+    {
+      "path": "figure-data/fig3-participant-patterns.csv",
+      "sha256": "eeed513d71b2455cd6eb8196edf2a507b70f763b6f3fbaa5cf4d1cdf75627529",
+      "bytes": 548
+    }
+  ]
+}

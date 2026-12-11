@@ -26,6 +26,15 @@ ROOTS = (
     "analysis", "Sources", "Tests", "Package.swift", "scripts", "protocol",
     "reproducibility/cohort-seven-person-2026-12-07",
 )
+ILLUSTRATED = "research/final-paper-illustrated-2026-12-10"
+PAPER_DEPENDENCIES = (
+    "research/pilot-report-2026-12-07/contributions/feature-appendix.json",
+    "research/pilot-report-2026-12-07/contributions/numeric-manifest.json",
+    "research/pilot-report-readiness-2026-12-07/ia-design/protocol-audit.md",
+    "research/feature-relatedness-2026-12-07/reported-modes/participant_mode_profiles.csv",
+    "research/feature-relatedness-2026-12-07/redundancy/selected_person_feature_matrix.csv",
+)
+PAPER_SUFFIXES = {".py", ".md", ".json", ".csv", ".svg", ".png"}
 SKIP_PARTS = {
     ".git", ".build", ".swiftpm", ".pytest_cache", "__pycache__", ".mypy_cache",
     ".ruff_cache", "node_modules", "dist", "build", "distkits", ".DS_Store",
@@ -91,6 +100,32 @@ excluded. Numeric tables cannot reproduce audio/text/context judgments that
 require those excluded materials. Some existing source instructions document
 historical development runs; use the frozen snapshot for the reported cohort.
 
+## Illustrated final-paper source
+
+When present, `research/final-paper-illustrated-2026-12-10/` includes the revised
+manuscript JSON/Markdown, build scripts, three scientific figures in SVG/PNG,
+their real aliased window/person data and provenance, and feature inventories.
+The figures contain no faces, source recordings or transcript context. Small
+aliased research dependencies used to rebuild the figures/inventories are
+included at their original repository-relative locations.
+
+Read that folder's `PAPER-BUILD.md` for the verified template hash and build
+instructions. Composition from the included `manuscript.json` requires the
+course's original **10-point SIGCHI Word template**, supplied separately; the
+template and the separately delivered paper PDF/Word files are not in this ZIP.
+Python packages for paper/figure building are `lxml`, `Pillow`, `matplotlib` and
+`numpy`. From the extracted root, a composition command is:
+
+```sh
+python3 research/final-paper-illustrated-2026-12-10/compose_illustrated_paper.py \\
+  --template /path/to/course-template.docx --output FINAL-PAPER.docx
+```
+
+The generated manuscript can be composed without Git history. Regenerating its
+text with `prepare_manuscript.py` also requires a Git clone containing its
+pinned base commit `fcf300040946a639c0f2bee36aad875a619119bb`; this ZIP excludes
+`.git`. Use the provided manuscript for the portable composition route.
+
 ## Integrity and privacy transformation
 
 `ZIP-CONTENTS.json` lists every other archive member with SHA-256 and byte
@@ -126,6 +161,11 @@ def sha256(data: bytes) -> str:
 
 
 def source_text(name: str, data: bytes) -> str:
+    if name.endswith(".png"):
+        if not data.startswith(b"\x89PNG\r\n\x1a\n"):
+            raise ValueError(f"Invalid scientific-figure PNG: {name}")
+        # Scan ASCII metadata without changing binary image bytes.
+        return data.decode("latin-1")
     if name.endswith(".gz"):
         if not name.endswith(".jsonl.gz"):
             raise ValueError(f"Unrecognized compressed input: {name}")
@@ -137,7 +177,7 @@ def included(relative: Path) -> bool:
     return not any(p in SKIP_PARTS for p in relative.parts) and relative.suffix not in SKIP_SUFFIXES
 
 
-def collect(worktree: Path, example_data: Path) -> dict[str, tuple[bytes, str]]:
+def collect(worktree: Path, example_data: Path, illustrated_paper: Path | None = None) -> dict[str, tuple[bytes, str]]:
     files: dict[str, tuple[bytes, str]] = {}
     for item in ROOTS:
         base = worktree / item
@@ -154,6 +194,26 @@ def collect(worktree: Path, example_data: Path) -> dict[str, tuple[bytes, str]]:
             if path.suffix.lower() in MEDIA_SUFFIXES:
                 raise ValueError(f"Media/model/archive artifact inside source selection: {rel}")
             files[rel.as_posix()] = (path.read_bytes(), "aliased-worktree/" + rel.as_posix())
+    if illustrated_paper is not None:
+        if not illustrated_paper.is_dir():
+            raise ValueError("Illustrated-paper source must be a directory")
+        for path in sorted(illustrated_paper.rglob("*")):
+            rel = path.relative_to(illustrated_paper)
+            if not included(rel):
+                continue
+            if len(rel.parts) > 1 and rel.parts[0] not in {"figures", "figure-data"}:
+                continue
+            if path.is_symlink():
+                raise ValueError(f"Symbolic links are not accepted: {rel}")
+            if not path.is_file() or path.suffix.lower() not in PAPER_SUFFIXES:
+                continue
+            entry = ILLUSTRATED + "/" + rel.as_posix()
+            files[entry] = (path.read_bytes(), "illustrated-paper/" + rel.as_posix())
+        for name in PAPER_DEPENDENCIES:
+            path = worktree / name
+            if not path.is_file() or path.is_symlink():
+                raise ValueError(f"Required aliased paper dependency missing: {name}")
+            files[name] = (path.read_bytes(), "aliased-worktree/" + name)
     expected = {
         "real-data-example.csv", "DATA-DICTIONARY.md", "PROVENANCE.json",
         "demo.py", "demo-output.csv",
@@ -171,6 +231,10 @@ def collect(worktree: Path, example_data: Path) -> dict[str, tuple[bytes, str]]:
 
 def transform(name: str, data: bytes, aliases: dict[str, str]) -> tuple[bytes, bool]:
     text = source_text(name, data)
+    if name.endswith(".png"):
+        if UUID_RE.search(text) or PRIVATE_PATH_RE.search(text):
+            raise ValueError(f"Scientific-figure PNG contains private metadata: {name}")
+        return data, False
     changed = UUID_RE.sub(lambda m: aliases[m.group().lower()], text)
     if PRIVATE_PATH_RE.search(changed):
         raise ValueError(f"Private machine path retained: {name}")
@@ -193,15 +257,15 @@ def safe_name(name: str) -> None:
 
 def write_entry(archive: zipfile.ZipFile, name: str, data: bytes) -> None:
     safe_name(name)
-    info = zipfile.ZipInfo(name, date_time=(2026, 12, 8, 0, 0, 0))
+    info = zipfile.ZipInfo(name, date_time=(2026, 12, 10, 0, 0, 0))
     info.create_system = 3
     info.external_attr = 0o100644 << 16
     info.compress_type = zipfile.ZIP_DEFLATED
     archive.writestr(info, data, compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
 
 
-def build(worktree: Path, example_data: Path, output: Path) -> dict:
-    files = collect(worktree, example_data)
+def build(worktree: Path, example_data: Path, output: Path, illustrated_paper: Path | None = None) -> dict:
+    files = collect(worktree, example_data, illustrated_paper)
     originals: set[str] = set()
     for name, (data, _) in files.items():
         originals.update(s.lower() for s in UUID_RE.findall(source_text(name, data)))
@@ -227,14 +291,16 @@ def build(worktree: Path, example_data: Path, output: Path) -> dict:
         })
     records.append({"path": "README.md", "bytes": len(payload["README.md"]), "sha256": sha256(payload["README.md"]), "source": "generated-by-archive-builder"})
     manifest = {
-        "format": "interview-pilot-code-example-zip-v1", "prepared_date": "2026-12-08",
-        "source_scope": "Already aliased repository publication copy plus real derived example data; no raw recordings",
+        "format": "interview-pilot-code-example-zip-v2", "prepared_date": "2026-12-10",
+        "source_scope": "Aliased repository publication copy, real derived example data and optional illustrated-paper source; no raw recordings",
         "source_file_count": len(files), "manifested_file_count": len(records),
+        "illustrated_paper_file_count": sum(name.startswith(ILLUSTRATED + "/") for name in files),
+        "paper_dependency_file_count": sum(name in PAPER_DEPENDENCIES for name in files),
         "opaque_uuid_alias_count": len(originals - fixture_ids), "synthetic_fixture_uuid_count": len(fixture_ids),
         "uuid_mapping": "Deterministic UUID5 pseudonyms preserve UUID syntax; original-ID mapping intentionally excluded",
         "uuid_mapping_sha256": sha256(json.dumps(aliases, sort_keys=True, separators=(",", ":")).encode("utf-8")),
         "numeric_values": "No numeric measurement strings changed; only UUID-shaped references remapped",
-        "excluded": ["raw media", "pretrained weights", "build outputs", "caches", "papers supplied separately"],
+        "excluded": ["raw media", "pretrained weights", "build outputs", "caches", "papers supplied separately", "course template supplied separately", "paper prerenders"],
         "manifest_self_hash": "Excluded to avoid self-reference; every other archive entry is listed",
         "entries": sorted(records, key=lambda r: r["path"]),
     }
@@ -271,6 +337,8 @@ def build(worktree: Path, example_data: Path, output: Path) -> dict:
     return {
         "archive_bytes": output.stat().st_size, "archive_sha256": sha256(output.read_bytes()),
         "source_file_count": len(files), "zip_entry_count": len(payload),
+        "illustrated_paper_file_count": manifest["illustrated_paper_file_count"],
+        "paper_dependency_file_count": manifest["paper_dependency_file_count"],
         "uuid_reference_alias_count": len(originals - fixture_ids),
         "synthetic_fixture_uuid_count": len(fixture_ids),
         "transformed_file_count": sum(bool(r.get("uuid_references_remapped")) for r in records),
@@ -283,8 +351,12 @@ def main() -> None:
     parser.add_argument("--worktree", required=True, type=Path, help="Already aliased publishing worktree, never canonical source media")
     parser.add_argument("--example-data", required=True, type=Path, help="Completed real-data example folder")
     parser.add_argument("--output", required=True, type=Path, help="Output ZIP")
+    candidates = (Path.cwd(), *Path(__file__).resolve().parents)
+    default_paper = next((root / ILLUSTRATED for root in candidates if (root / ILLUSTRATED).is_dir()), None)
+    parser.add_argument("--illustrated-paper", type=Path, default=default_paper,
+                        help="Illustrated-paper source directory; defaults to repository research source if present")
     args = parser.parse_args()
-    print(json.dumps(build(args.worktree, args.example_data, args.output), indent=2, sort_keys=True))
+    print(json.dumps(build(args.worktree, args.example_data, args.output, args.illustrated_paper), indent=2, sort_keys=True))
 
 
 if __name__ == "__main__":

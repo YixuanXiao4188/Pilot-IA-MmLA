@@ -1,137 +1,126 @@
 # AI Assistance in Mock Interviews: A Multimodal Pilot
 
-Joey Shao, Joseph Zhao, Luke de Souza, and Yixuan Xiao
+Joey Shao, Joseph Zhao, Luke de Souza, Yixuan Xiao
+Northwestern University
 
 ## Abstract
+Can camera and microphone recordings help explain how people construct an interview answer when AI assistance is available? Seven participants answered twelve mock-interview questions in a desktop application and reported their activities while replaying each response. Three were assigned AI assistance and four were assigned no external assistance. A 20-field measurement core qualified in 90.2% of selected five-second windows. Assisted participants reported a larger share of choosing wording and a smaller share of working out answers; neither contrast survived correction for multiple comparisons. Language patterns varied by task, and camera-relative gaze differences had plausible contextual alternatives. Automatic activity recognition was weak. Two condition models each classified five of seven people correctly, against four for always predicting unassisted, with different errors. We contribute an implemented pipeline, inspectable aligned data and specific measurement checks for a better-controlled study, rather than a validated detector of actual AI use.
 
-Can camera and microphone recordings help explain how people construct an interview answer when AI assistance is available? Seven participants answered twelve mock-interview questions and described their activities while replaying the recordings. Three were assigned AI assistance and four answered without it. All 20 core measurements met our quality rules in 90.2% of selected five-second windows. Assisted participants reported spending more time choosing wording and less time working out answers. Neither difference survived correction for multiple comparisons. Language patterns varied by question type, and one unassisted participant reported the most time following existing wording. Two models each classified five of seven participants correctly, compared with four for an always-unassisted prediction. They identified different assisted participants. The pilot provides a reusable measurement pipeline and shows why future studies need to record when people actually see and use suggestions before drawing conclusions about AI use from their behavior.
+**Keywords:** Multimodal learning analytics; interaction analysis; AI assistance; participant-held-out validation
 
-**Author Keywords:** Multimodal learning analytics; interaction analysis; AI assistance; participant-held-out validation
-
-**CCS Concepts:** Human-centered computing -> Empirical studies in HCI.
+**CCS Concepts:** Human-centered computing → Empirical studies in HCI.
 
 ## Introduction and research questions
 
-An interview answer can combine a respondent's own work with external support. If the answer is used to judge that person's ability, understanding how it was produced matters. Our long-term motivation is to investigate observable evidence of undisclosed assistance. We first need to establish which signals are measurable and whether their interpretation survives basic contextual checks.
+An interview answer can combine a respondent's own work with external suggestions. If the answer is used to judge that person's ability, how it was produced matters. A pause or a downward glance could accompany reading, remembering, planning or checking notes. Our motivation is to investigate observable evidence of undisclosed assistance while testing whether those cues have more ordinary explanations.
 
-We asked three questions about assigned assistance in a self-guided mock interview.
+We studied this problem in a self-guided mock interview, using camera/microphone recordings and participant replay reports. We asked: RQ1, which measurements meet explicit quality rules? RQ2, how do reported activities and measured behavior differ across assigned conditions? RQ3, can compact models recognize reported activities and predict the condition of a new participant, directly from behavior or through predicted activities? Figure 1 shows what participants did and what the two modeling routes receive.
 
-**RQ1. Measurement.** Which speech, language and visual measurements meet our quality rules?
-
-**RQ2. Behavior.** How do reported activities and observed behaviors differ across the two assigned conditions?
-
-**RQ3. Prediction.** Can compact models recognize reported activities and predict the condition of a new participant, either directly from behavior or through predicted activities?
-
-The prediction target was the condition assigned to each participant. The recordings did not establish when participants saw or used individual AI suggestions.
+The target is assigned condition. We did not authenticate when participants saw or used individual AI suggestions. The activity reports are retrospective references, not direct observations of private thought.
 
 ## Background and analytical rationale
 
-Heller analyzes public displays of thinking through embodied conduct; Nielsen examines how talk and note-taking overlap, stop and resume [4,7]. These studies motivate gaze, posture, speech and intermittency measurements, while requiring interpretation in sequence and context. They do not validate our six report categories or make a pause a direct measure of thought. Interaction analysis (IA) informs our measurement design; detailed interaction-analytic episode studies remain unfinished.
+Heller studies embodied displays of thinking; Nielsen examines how talk and note-taking overlap, stop and resume [4,7]. These studies motivate gaze, posture, speech and intermittency measurements interpreted in context. They do not validate our six report categories. Interaction analysis (IA) informs the measurement design; detailed sequence-level IA remains future work.
 
-Multimodal learning analytics (MMLA) motivates combining synchronized sensory streams, while EZ-MMLA demonstrates accessible tools and their measurement limits [8,12]. We therefore use feature-level fusion: align interpretable speech, lexical and visual descriptors, retain validity masks, and standardize within training folds. This custom offline pipeline is not an unchanged EZ-MMLA deployment. Speech-disfluency research makes pauses and lexical candidates worth inspecting, without giving them a single cause [2]. Cognitive offloading and task-dependent AI-work results motivate a redistribution hypothesis, rather than equating assistance with less thinking [3,9].
+Multimodal learning analytics (MMLA) motivates synchronizing sensory streams, while EZ-MMLA provides practical tools and cautions about measurement limits [8,12]. Our custom offline pipeline combines interpretable speech, lexical and visual features with qualification masks. Research on filled pauses motivates inspecting disfluency candidates [2]; conditional phrases remain exploratory lexical probes. Cognitive offloading and task-dependent AI-work results motivate a redistribution hypothesis, without equating assistance with less thinking [3,9].
 
-The classifier choice follows the sample size. Each outer fold has six training participants. We use L2-regularized logistic models, drawing on ridge logistic regression's coefficient-shrinkage rationale [6], rather than fitting a new deep condition classifier. The extractors themselves include pretrained neural models. Independent sigmoid outputs allow overlapping activities; a mutually exclusive softmax would impose a different target. Summarizing score sequences preserves limited temporal variation without fitting a high-capacity sequence model.
+Each outer training fold has only six people. We use L2-regularized logistic models for coefficient shrinkage [6], independent sigmoid outputs for overlapping reports, and compact sequence summaries rather than training a new deep sequence classifier. The extractors include pretrained neural models. Entire participants are held out to match prediction for a new person [10]. Preprocessing, ranking and tuning repeat inside training folds [13,14]; earlier feature development and repeated inspection of this cohort still limit evaluation [1]. Class-specific errors expose failures hidden by overall accuracy [11].
 
-Validation must match predictions for a new person. Saeb et al. show how record-wise splits can exploit person identity [10]. We hold out entire participants and repeat preprocessing, selection and tuning inside the training data, following nested-validation work [13,14]. These precautions do not undo earlier feature development or repeated inspection of this cohort, a remaining model-selection concern [1]. We report class-specific errors and precision/recall because overall accuracy can conceal rare-class failures [11].
+## Study design and collected data
 
-## Methods
+Our exploratory expectation was a larger reported wording share and smaller working-out share with assistance. Activity scores might provide an interpretable intermediate representation. No dated pre-data hypothesis record is available, so these expectations organize exploratory analysis rather than confirmatory tests.
 
-### Working hypothesis
+We analyzed seven participants: three researcher-assigned Cluely assistance and four assigned no external assistance. The desktop app displayed twelve fixed-order prompts: three case, three estimation, three logic and three behavioral questions. For example: "A local ice cream shop wants to increase its revenue during the winter months. What are three practical ways it could do so?" Participants answered aloud and could write notes. The app recorded camera and microphone directly; a video call was unnecessary. Prompts remained visible after recording began, with an optional Read prompt aloud control. The study did not capture screen content or a timestamped feed of AI suggestions.
 
-We expected access to external suggestions to shift some effort from working out an answer to choosing how to express it. If participants could distinguish these activities during replay, their reports might also help explain differences between conditions. We had no dated, preregistered hypothesis. We therefore treat these expectations as exploratory.
+![Study and analysis overview (schematic). Each answer produces a camera/microphone clip and replay intervals. Both condition-prediction routes use participant-held-out evaluation. Assigned assistance is distinct from verified suggestion uptake.](../research/final-paper-illustrated-2026-12-10/figures/fig1-study-pipeline.png)
 
-### Participants, interview and replay
+Figure 1. Study and analysis overview (schematic). Each answer produces a camera/microphone clip and replay intervals. Both condition-prediction routes use participant-held-out evaluation. Assigned assistance is distinct from verified suggestion uptake.
 
-Seven participant IDs appear in the corpus: three researcher-assigned to Cluely assistance and four assigned no external assistance. Each completed the same twelve questions in fixed order: three case, three estimation, three logic and three behavioral questions. Both groups could write notes. The app presented prompts, recorded camera/microphone data and offered replay annotation. A final reading-and-paraphrasing task followed the interview. There are 84 interview responses totaling 127.43 media minutes, within 105 movies including practice and device checks. External randomization is undocumented.
+The assisted instructions specified Cluely's free plan as the only external assistance, a fresh session for each answer, and stopping it before replay and the final reading task. Unassisted instructions prohibited AI, searches and prepared material. These instructions and confirmations do not verify compliance. A final task asked participants to consult a short library-booking passage and explain its rules in their own words.
 
-Participants could mark taking in information, remembering, working out an answer, choosing wording, following existing wording and mixed activity. Reports could overlap; custom and uncertainty categories were also available. The editor capped each interval at ten seconds. Reviewed-time coverage reached 96.31%, but 678 of 827 intervals lasted at least 9.9 seconds. Annotation delays varied from seconds to days. Coverage therefore does not establish accurate boundaries or shared category meanings.
+After an answer, the participant replayed the clip, selected an interval and labeled what they remembered doing. Choices were taking in information, remembering, working out an answer, choosing wording, following existing wording and mixed activity; custom and uncertain reports were allowed. Different labels could overlap, and each individual selection was capped at ten seconds. Thus "following wording" is a participant report, not proof of reading AI text.
 
-### Feature extraction and analysis
+The corpus contains 84 interview responses (127.43 media minutes), within 105 movies including practice, final reading and device checks. Reviewed-time coverage was 96.31%, but 678 of 827 intervals lasted at least 9.9 seconds, and reporting delays ranged from seconds to days. High coverage therefore does not validate timing or shared label meanings.
 
-The offline pipeline uses Silero voice-activity detection, Praat/Parselmouth acoustics, time-aligned automatic speech recognition (ASR) with faster-whisper, lexical rules, MediaPipe descriptors and OpenFace 3.0 gaze estimates [5]. Five-second features require feature-specific visibility or opportunity. Missing measurements remain missing. Of 79 numeric fields, 64 have behavioral observations, 13 lack qualified measurements and two are quality diagnostics. The original models use eighteen pause, lexical and head/gaze inputs. A separate 20-field core describes availability. Camera-relative gaze has no calibrated screen target or cohort-specific angular-accuracy reference.
+## Measurements and learning pipeline
 
-Stage 1 fits six independent L2 sigmoid models to soft reported-occupancy targets, with C = 1. A window needs four of five seconds of known report exposure. Of 1,487 full interview windows, 1,423 from 82 recordings enter mode fitting; the other 64 are excluded, not treated as negative. Each recording contributes total weight one. Stage 2 uses each mode sequence's mean, standard deviation and mean adjacent absolute change, yielding eighteen descriptors. A second L2 logistic model (C = 1) predicts condition. Nested participant cross-fitting keeps held-out reports out of their mode generator.
+A recording is the response-level unit; its elapsed-time intervals align audio, video-derived measurements and replay reports. The pipeline creates five-second rows containing participant alias, response ID, start/end time, feature values, qualification flags and reported occupancy. Saved held-out predictions add six mode scores. Condition is a person-level target, repeated across that person's responses, not a new independent outcome for every window.
 
-Direct models aggregate qualified windows within responses and responses within people. We compare all eighteen inputs with training-fold selection of one to three. A nested variant chooses k in {1,2,3} and C in {0.01,0.1,1}; imputation and scaling also exclude the held-out person. A later automatic prompt-region mask retains 1,410 selected-response windows. It is a source-scope sensitivity analysis, not verified diarization. Descriptive group means weight participants equally. Exact label permutations enumerate all 35 assignments of three of seven people; these are exploratory exchangeability references, not causal randomization tests. We apply separate multiple-testing corrections to reported-mode and raw-feature comparisons.
+We use Silero voice-activity detection (VAD), Praat/Parselmouth acoustics, faster-whisper automatic speech recognition (ASR), lexical rules, MediaPipe head/body descriptors and OpenFace 3.0 gaze [5]. Features require sufficient observed audio, visible tracking or event opportunities; failed prerequisites remain missing. Internal pauses are fully observed VAD gaps of at least 0.2 s between speech segments. There are 79 numeric fields: 64 observed behavioral fields, 13 with no qualified measurement and two quality diagnostics. Table 1 distinguishes the original 18 model inputs from the later 20-field availability core. Exact names, units and rules accompany the submission.
+
+| Family and examples | Model | Core |
+| --- | --- | --- |
+| Speech: pauses; word/phrase repetitions; conditional and tentative candidates | 7 | 12 |
+| Head: pitch, yaw, angular speed; model also uses relative hold | 4 | 3 |
+| Gaze: pitch/yaw; relative excursion occupancy/count and returns | 7 | 5 |
+
+Table 1. Different inventories: model 18, descriptive core 20. The core adds five lexical counts and omits head hold, gaze speed and non-speech gaze-excursion occupancy. Angles are uncalibrated camera-relative estimates; lexical hits are candidates.
+
+Figure 2 makes one real response inspectable. It shows the first 50 seconds of P01's first case answer, selected by alias and question order. Adjacent replay selections are combined visually. Speech, gaze and the report bands share the same recording clock, whereas the features and predicted scores use five-second windows. This example illustrates the data structure, not a representative performance estimate.
+
+![Real aligned excerpt: P01, first case response, 0–50 s. Upper traces are five-second summaries. Reports combine adjacent selections; model scores come from a fold excluding P01. They are independent, uncalibrated sigmoid scores and need not sum to one. First-window values are described below; all ten rows are supplied as CSV. No participant image or transcript is reproduced.](../research/final-paper-illustrated-2026-12-10/figures/fig2-real-recording-excerpt.png)
+
+Figure 2. Real aligned excerpt: P01, first case response, 0–50 s. Upper traces are five-second summaries. Reports combine adjacent selections; model scores come from a fold excluding P01. They are independent, uncalibrated sigmoid scores and need not sum to one. First-window values are described below; all ten rows are supplied as CSV. No participant image or transcript is reproduced.
+
+For 0–5 s, P01 reports working out throughout the known interval. Detected-speech fraction is 0; internal-pause fraction is also 0 because leading silence is not a bounded internal pause. Estimated gaze pitch is -1.39 degrees. The model scores taking-in at .396 and working-out at .089. A low working-out score despite that report makes the recognition problem visible.
+
+Reported group shares divide each mode's interval union by time covered by any of the six nonuncertain protocol reports, then average usable responses within people and people within groups. Shares can overlap. Stage 1 instead predicts each mode's occupancy within substantive known report time, including custom reports. A window needs four known seconds out of five; 1,423 of 1,487 full-source windows from 82 responses qualify. The remaining 64 are excluded from mode fitting and metrics, not labeled negative. Each response contributes total weight one. Six independent L2 sigmoid models use C = 1. For precision/recall, reference-positive means reported occupancy >= .5; prediction cutoffs are assessed separately.
+
+Stage 2 summarizes each response's six score sequences by mean, standard deviation and mean adjacent absolute change, then averages response descriptors within a person. These 18 descriptors enter a C = 1 L2 logistic condition model. Nested participant cross-fitting keeps held-out reports out of their score generator. Direct models instead aggregate observed features within responses and people. Sparse models rank by absolute training-fold rank-biserial separation; inner participant holdout selects k in {1,2,3} and C in {.01,.1,1} by mean Brier loss (squared probability error). Imputation and scaling also exclude the held-out person.
+
+A later automatic prompt-region mask yields 1,410 selected-response windows; it checks sensitivity to prompt-related content, without verifying speaker identity. Exploratory comparisons enumerate all 35 assignments of three of seven people, with separate corrections for reported modes and raw features. These exchangeability references are not causal randomization tests.
 
 ## Preliminary results
 
-### RQ1. Measurement coverage
+RQ1: the 20-field core jointly qualifies in 1,272/1,410 selected windows (90.2%). This measures availability, not measurement accuracy. The original 18 inputs are jointly available in only 76.2%. Conditional body/hand measures have fewer opportunities. Pupil response and calibrated target-specific gaze remain unavailable.
 
-Twenty fields jointly qualify in 1,272 of 1,410 selected windows (90.2%). This establishes availability under our rules, not 90.2% measurement accuracy. The original eighteen model inputs are jointly complete in only 76.2% of selected windows. Conditional body/hand measures have fewer opportunities. Pupil response, target-specific gaze and several semantic onsets remain unavailable.
+![Every participant, not independent windows: assigned assisted (n = 3) and unassisted (n = 4). Points show person summaries; bars show equal-person group means. Report shares use protocol-labeled time. Gaze is a model-angle estimate. These descriptive contrasts do not survive their respective multiple-testing corrections.](../research/final-paper-illustrated-2026-12-10/figures/fig3-participant-patterns.png)
 
-### RQ2. Reported activities and behavior
+Figure 3. Every participant, not independent windows: assigned assisted (n = 3) and unassisted (n = 4). Points show person summaries; bars show equal-person group means. Report shares use protocol-labeled time. Gaze is a model-angle estimate. These descriptive contrasts do not survive their respective multiple-testing corrections.
 
-The largest reported shifts are +19.91 percentage points for wording and -21.31 for working-out (Table 1). No mode contrast survives six-mode correction; wording BH q = .3429. P01, assigned unassisted, nevertheless reports the most following-existing-wording time (54.11%); this label does not uniquely identify the assigned-assisted group. The original conditional-count descriptor in selected windows and gaze pitch completely separate the observed group ranks, yet single-feature held-out classifiers reach only 5/7 and 4/7. This count descriptor differs from Table 1's task-specific token rates. Rank separation is not prediction accuracy, and no raw-feature comparison survives its correction.
+RQ2: Figure 3 shows larger reported wording share for assigned-assisted people (30.73% versus 10.82%, +19.91 percentage points) and smaller working-out share (12.97% versus 34.28%, -21.31 points). No mode contrast survives six-mode correction; wording Benjamini-Hochberg q = .3429. P01, assigned unassisted, reports the most following-existing-wording time (54.11%). The reported category does not uniquely identify the assigned-assisted group.
 
-Measure and unit | A | U
---- | ---: | ---:
-Choosing wording, reported % | 30.73 | 10.82
-Working out, reported % | 12.97 | 34.28
-Interview gaze pitch, degrees | +1.96 | -1.65
-Conditional candidates / 1,000 tokens, Fermi | 10.76 | 1.53
-Conditional candidates / 1,000 tokens, case | 5.76 | 8.61
+Gaze pitch differs by 3.61 degrees (+1.96 versus -1.65). A 1.68-degree difference also appears in the final task. The interview-minus-final change contrast is +1.93 degrees but becomes -0.10 when P05 is omitted; P05 remains in our analyses. Conditional-candidate rates also reverse by task: assisted/unassisted means per 1,000 tokens are 10.76/1.53 for estimation, but 5.76/8.61 for case questions. These contextual checks weaken a general psychological interpretation. Complete observed rank separation for gaze and the original conditional-count descriptor still yields only 4/7 and 5/7 single-feature held-out decisions. No raw-feature comparison survives correction; underlying associations remain unresolved.
 
-**Table 1.** Participant-weighted means for assisted (A, n = 3) and unassisted (U, n = 4) groups. Percentages use time labeled with the six protocol activities.
+RQ3: all six mode models have worse cross-entropy (probability loss) than using each mode's frequency in the training data. Lowering the prediction cutoff from .5 to .3 increases taking-in recall from 6.9% to 39.2%, with 37.1% precision at .3; remembering recall remains zero. Stage 2 uses continuous scores throughout. Table 2 preserves both successful and failed condition outcomes. The original direct model fits all six training people in each fold but predicts only 1/7 held-out people correctly. The two 5/7 results have different class errors and only one more correct decision than always predicting unassisted.
 
-Context challenges a general behavioral signature. Conditional-language ordering reverses between estimation/logic and case/behavioral questions. The 3.61-degree interview gaze gap also has a 1.68-degree counterpart in the final task. The between-group contrast in interview-minus-final change is +1.93 degrees; omitting P05 changes that contrast to -0.10 degrees. We retain P05. This sensitivity concerns the change contrast, not the raw interview gap, and does not identify a psychological mechanism.
+| Model and scope | Correct | A found | U correct |
+| --- | --- | --- | --- |
+| Always predict U | 4/7 | 0/3 | 4/4 |
+| Mode scores, full | 5/7 | 1/3 | 4/4 |
+| Direct 18, selected | 1/7 | 0/3 | 1/4 |
+| Sparse nested, full | 3/7 | 0/3 | 3/4 |
+| Sparse nested, selected | 5/7 | 2/3 | 3/4 |
 
-### RQ3. Predicting activity and condition
-
-The six models struggled to recognize reported activities. Lowering only the prediction cutoff from .5 to .3 raises taking-in recall from 6.9% to 39.2%, with 37.1% precision at .3; remembering recall stays zero. All six modes have worse cross-entropy than training-frequency priors. Stage 2 still uses continuous scores.
-
-Both the two-stage model and the sparse selected-response model classified five of seven people correctly, compared with four for always predicting unassisted. The former identified one of three assisted participants and the latter identified two (Table 2). The all-eighteen direct model fits all six training people in every fold but generalizes poorly. Sparsity improves full-window results from 1/7 to 3/7; its best 5/7 result uses selected-response windows. Neither 5/7 result establishes a validated detector.
-
-Model and scope | Correct | A found | U correct
---- | ---: | ---: | ---:
-Always predict U | 4/7 | 0/3 | 4/4
-Predicted modes, full | 5/7 | 1/3 | 4/4
-Direct 18, selected | 1/7 | 0/3 | 1/4
-Sparse nested, full | 3/7 | 0/3 | 3/4
-Sparse nested, selected | 5/7 | 2/3 | 3/4
-
-**Table 2.** Condition predictions for seven held-out participants at a cutoff of 0.5. A and U denote the assigned groups. Selected windows use the automatic prompt-region mask.
+Table 2. Leave-one-participant-out condition decisions at .5. A/U denote assigned conditions. Full and selected-response scopes differ. These are seven people, not thousands of independent cases.
 
 ## Discussion and future work
 
-The results change what the detection goal requires. More reported wording is compatible with adapting external material, but the unassisted following case prevents a simple label-to-AI interpretation. Task reversals and the final-task gaze contrast show why a visually plausible cue needs contextual checks. Weak mode recognition also means that a successful condition decision cannot validate the intermediate scores as cognitive modes. We have not demonstrated a benefit from inserting that representation.
+The study supports a feasible measurement process and contextual hypotheses, rather than assistance-specific behavioral markers. More reported wording is compatible with adapting external material, but following-wording reports, task reversals and final-task gaze differences show why plausible cues require context. Weak mode recognition prevents interpreting the intermediate scores as validated cognitive modes. The best direct and two-stage results also use different window scopes, so their comparison does not isolate a benefit from the intermediate representation.
 
-The next iteration should connect transcripts, visible conduct and reports in synchronized IA cases, especially where they disagree. Record actual suggestion exposure and uptake, register screen geometry, counterbalance task order and collect a within-person comparison where feasible. Independently review the 117 lexical candidates and sample non-events to estimate missed events. Then freeze a compact model and test new participants. Pupil response needs validated diameter measurements and lighting/baseline controls. Other researchers can reuse the extraction/qualification code, inspect the real seven-person example and adapt the reference checks to their own tasks; the current thresholds should not be transferred as validated settings.
+A follow-up should record actual suggestion exposure and uptake, document screen geometry, counterbalance task order and add a within-person comparison where feasible. Synchronized transcript/video/report cases should examine disagreements like Figure 2. Independent review of the 117 lexical candidates plus sampled non-events would estimate event precision and misses. A compact model should then be frozen before testing new participants. Pupil response is a possible extension after validating diameter estimates and controlling illumination and baseline. Other researchers can reuse the extraction and qualification code, aligned example and contextual checks; the present thresholds remain development settings.
 
 ## Limitations
 
-Seven people in one condition each cannot establish broad generalization or causal effects. More windows do not increase that independent sample. Fixed item order mixes task with practice and fatigue; repeated cohort inspection limits the evaluation. ASR, gaze, lexical-event accuracy and independent report coding remain unvalidated, and answer quality was not scored. The final task is neither a pretreatment nor calibrated gaze baseline. The app included a consent gate, but recruitment, demographic and formal ethical-review details were not established in the available records. Assigned condition remains different from verified use.
+Seven people in one condition each cannot establish generalization or causality. More windows do not enlarge that independent sample. Fixed task order mixes task with practice/fatigue; cohort-informed feature development and repeated inspection limit evaluation. ASR, gaze, candidate-event accuracy and independent report coding remain unvalidated, and answer quality was not scored. The final reading task is neither pretreatment nor a calibrated gaze baseline. Available records do not establish recruitment, demographics or formal ethical-review details; the app's consent gate is not evidence of approval. Assignment does not establish actual tool use.
 
 ## Conclusion
 
-This pilot delivers an implemented multimodal pipeline and a more specific account of its limits. Substantial features are computable, reported activity and measured behavior yield contextual hypotheses, and the two modeling routes expose a weak recognition step. These findings support a better-controlled follow-up study, while reliable detection of actual AI use remains unestablished.
+This pilot implements an inspectable route from recordings and replay reports to qualified features and participant-held-out predictions. It identifies workable measurements, context-dependent patterns and a weak activity-recognition step. Reliable detection of actual AI use remains unestablished. Code, derived examples, complete feature definitions and frozen results accompany this submission at https://github.com/YixuanXiao4188/Pilot-IA-MmLA; raw recordings and transcript context are excluded.
 
 ## References
 
 [1] Gavin C. Cawley, Nicola L. C. Talbot. 2010. On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation. Journal of Machine Learning Research 11 (70): 2079–2107. https://www.jmlr.org/papers/v11/cawley10a.html
-
 [2] H. H. Clark, J. E. Fox Tree. 2002. Using uh and um in spontaneous speaking. Cognition 84 (1): 73-111. https://doi.org/10.1016/S0010-0277(02)00017-3
-
-[3] Fabrizio Dell'Acqua et al. 2026. Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality. Organization Science 37 (2): 403–423. https://doi.org/10.1287/orsc.2025.21838
-
-[4] Vivien Heller. 2021. Embodied Displays of “Doing Thinking.” Epistemic and Interactive Functions of Thinking Displays in Children's Argumentative Activities. Frontiers in Psychology 12: Article 636671. https://doi.org/10.3389/fpsyg.2021.636671
-
+[3] Fabrizio Dell’Acqua et al. 2026. Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality. Organization Science 37 (2): 403–423. https://doi.org/10.1287/orsc.2025.21838
+[4] Vivien Heller. 2021. Embodied Displays of “Doing Thinking.” Epistemic and Interactive Functions of Thinking Displays in Children’s Argumentative Activities. Frontiers in Psychology 12: Article 636671. https://doi.org/10.3389/fpsyg.2021.636671
 [5] Jiewen Hu et al. 2025. OpenFace 3.0: A Lightweight Multitask System for Comprehensive Facial Behavior Analysis. arXiv:2506.02891v1. https://doi.org/10.48550/arXiv.2506.02891
-
 [6] S. le Cessie, J. C. van Houwelingen. 1992. Ridge Estimators in Logistic Regression. Journal of the Royal Statistical Society Series C: Applied Statistics 41(1):191-201. https://doi.org/10.2307/2347628
-
 [7] Søren Beck Nielsen. 2021. Interactional Integration of Talk and Note-Taking. Psychology of Language and Communication 25 (1): 145-167. https://doi.org/10.2478/plc-2021-0007
-
 [8] Xavier Ochoa, Marcelo Worsley. 2016. Augmenting Learning Analytics with Multimodal Sensory Data. Journal of Learning Analytics 3 (2): 213–219. https://doi.org/10.18608/jla.2016.32.10
-
-[9] Evan F. Risko, Sam J. Gilbert. 2016. Cognitive Offloading. Trends in Cognitive Sciences 20 (9): 676–688. https://doi.org/10.1016/j.tics.2016.07.004
-
+[9] Evan F. Risko, Sam J. Gilbert. 2016. Cognitive Offloading. Trends in Cognitive Sciences 20 (9): 676–688. https://doi.org/10.1016/j.tics.2016.07.002
 [10] Sohrab Saeb et al. 2017. The need to approximate the use-case in clinical machine learning. GigaScience 6(5):gix019,1-9. https://doi.org/10.1093/gigascience/gix019
-
 [11] Takaya Saito, Marc Rehmsmeier. 2015. The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets. PLOS ONE 10(3):e0118432. https://doi.org/10.1371/journal.pone.0118432
-
 [12] Bertrand Schneider, Javaria Hassan, Gahyun Sung. 2022. Augmenting Social Science Research with Multimodal Data Collection: The EZ-MMLA Toolkit. Sensors 22 (2): 568. https://doi.org/10.3390/s22020568
-
 [13] Andrius Vabalas et al. 2019. Machine learning algorithm validation with a limited sample size. PLOS ONE 14 (11): e0224365. https://doi.org/10.1371/journal.pone.0224365
-
 [14] Sudhir Varma, Richard Simon. 2006. Bias in error estimation when using cross-validation for model selection. BMC Bioinformatics 7: 91. https://doi.org/10.1186/1471-2105-7-91
